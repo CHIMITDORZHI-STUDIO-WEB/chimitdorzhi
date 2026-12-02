@@ -433,7 +433,7 @@ const translations = {
         "ui.collapse": "Свернуть",
 
         "cookie.title": "Мы используем cookie",
-        "cookie.text": "Сайт использует файлы cookie. Необходимые cookie всегда включены — они нужны для работы сайта. Аналитические и маркетинговые cookie вы можете включить или отключить ниже. Подробнее — в <a href=\"privacy_policy.html\">Политике конфиденциальности</a>.",
+        "cookie.text": "Сайт использует файлы cookie. Необходимые cookie всегда включены — они нужны для работы сайта. Аналитические и маркетинговые cookie вы можете включить или отключить ниже. Подробнее — в <a href=\"/privacy_policy.html\">Политике конфиденциальности</a>.",
         "cookie.cat.essential": "Необходимые",
         "cookie.cat.essential_desc": "Авторизация, выбор языка/темы, согласие на cookie. Не отключаются.",
         "cookie.cat.analytics": "Аналитика",
@@ -952,7 +952,7 @@ const translations = {
         "ui.collapse": "Collapse",
 
         "cookie.title": "We use cookies",
-        "cookie.text": "This site uses cookies. Essential cookies are always on — they are required for the site to work. Analytics and marketing cookies can be enabled or disabled below. See <a href=\"privacy_policy.html\">Privacy Policy</a> for details.",
+        "cookie.text": "This site uses cookies. Essential cookies are always on — they are required for the site to work. Analytics and marketing cookies can be enabled or disabled below. See <a href=\"/privacy_policy.html\">Privacy Policy</a> for details.",
         "cookie.cat.essential": "Essential",
         "cookie.cat.essential_desc": "Authentication, language/theme choice, consent storage. Cannot be disabled.",
         "cookie.cat.analytics": "Analytics",
@@ -1471,7 +1471,7 @@ const translations = {
         "ui.collapse": "收起",
 
         "cookie.title": "我们使用 cookie",
-        "cookie.text": "本网站使用 cookie。必要 cookie 始终启用——它们是网站运行所必需的。分析与营销 cookie 可在下方启用或关闭。详情见<a href=\"privacy_policy.html\">隐私政策</a>。",
+        "cookie.text": "本网站使用 cookie。必要 cookie 始终启用——它们是网站运行所必需的。分析与营销 cookie 可在下方启用或关闭。详情见<a href=\"/privacy_policy.html\">隐私政策</a>。",
         "cookie.cat.essential": "必要",
         "cookie.cat.essential_desc": "身份验证、语言/主题选择、同意状态存储。不可关闭。",
         "cookie.cat.analytics": "分析",
@@ -1988,7 +1988,7 @@ const translations = {
         "ui.collapse": "Хураах",
 
         "cookie.title": "Бид cookie ашигладаг",
-        "cookie.text": "Сайт cookie файл ашигладаг. Зайлшгүй шаардлагатай cookie үргэлж идэвхтэй байдаг — тэдгээр нь сайт ажиллахад шаардлагатай. Аналитик болон маркетингийн cookie-г доор идэвхжүүлэх эсвэл идэвхгүй болгож болно. Дэлгэрэнгүйг <a href=\"privacy_policy.html\">Нууцлалын бодлого</a>-оос үзнэ үү.",
+        "cookie.text": "Сайт cookie файл ашигладаг. Зайлшгүй шаардлагатай cookie үргэлж идэвхтэй байдаг — тэдгээр нь сайт ажиллахад шаардлагатай. Аналитик болон маркетингийн cookie-г доор идэвхжүүлэх эсвэл идэвхгүй болгож болно. Дэлгэрэнгүйг <a href=\"/privacy_policy.html\">Нууцлалын бодлого</a>-оос үзнэ үү.",
         "cookie.cat.essential": "Зайлшгүй шаардлагатай",
         "cookie.cat.essential_desc": "Нэвтрэлт, хэл/загвар сонголт, cookie-д өгсөн зөвшөөрөл. Идэвхгүй болгож болохгүй.",
         "cookie.cat.analytics": "Аналитик",
