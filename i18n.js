@@ -4,6 +4,12 @@
 // ================================
 const translations = {
     ru: {
+        "fs.channel": "Канал",
+        "fs.vk": "ВКонтакте",
+        "fs.dzen": "Дзен",
+        "fs.ok": "Одноклассники",
+        "fs.habr": "Хабр Карьера",
+        "footer.yreviews": "Отзывы на Яндексе",
         "nx.dir.t": "Направления",
         "nx.dir.all": "Все услуги",
         "nx.d1": "Сайты и лендинги",
@@ -715,6 +721,12 @@ const translations = {
     },
 
     en: {
+        "fs.channel": "Channel",
+        "fs.vk": "VK",
+        "fs.dzen": "Dzen",
+        "fs.ok": "OK.ru",
+        "fs.habr": "Habr Career",
+        "footer.yreviews": "Reviews on Yandex",
         "nx.dir.t": "What I build",
         "nx.dir.all": "All services",
         "nx.d1": "Websites and landing pages",
@@ -1428,6 +1440,12 @@ const translations = {
     },
 
     cn: {
+        "fs.channel": "频道",
+        "fs.vk": "VK",
+        "fs.dzen": "Dzen",
+        "fs.ok": "OK.ru",
+        "fs.habr": "Habr Career",
+        "footer.yreviews": "Yandex 评价",
         "nx.dir.t": "业务方向",
         "nx.dir.all": "全部服务",
         "nx.d1": "网站与落地页",
@@ -2141,6 +2159,12 @@ const translations = {
     },
 
     mn: {
+        "fs.channel": "Суваг",
+        "fs.vk": "VK",
+        "fs.dzen": "Dzen",
+        "fs.ok": "OK.ru",
+        "fs.habr": "Habr Career",
+        "footer.yreviews": "Yandex дахь сэтгэгдэл",
         "nx.dir.t": "Чиглэл",
         "nx.dir.all": "Бүх үйлчилгээ",
         "nx.d1": "Сайт ба лэндинг",

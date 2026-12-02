@@ -212,7 +212,7 @@ function main() {
         fs.mkdirSync(outDir, { recursive: true });
         // Относительные ссылки корневой главной из /en/, /cn/, /mn/ вели бы в никуда
         const fixed = html.replace(/(href|src)="(universe_buryat[/]|market[/]|privacy_policy[.]html|oferta[.]html|terms[.]html|legal[.]html)/g, '$1="/$2');
-        // Соцсети Meta (Instagram, Facebook, Threads) в России признаны экстремистскими:
+        // Соцсети Meta (Instagram, Facebook, Threads) в России признаны экстремистскими, LinkedIn заблокирован:
         // на русской главной их нет, ставим только на английскую версию.
         let out = fixed;
         if (cfg.code === 'en') {
@@ -220,12 +220,14 @@ function main() {
                 ['https://www.instagram.com/chimitdorzhi/', 'Instagram', 'ph-instagram-logo'],
                 ['https://www.facebook.com/chimitdorzhi.darizhapov', 'Facebook', 'ph-facebook-logo'],
                 ['https://www.threads.com/@chimitdorzhi', 'Threads', 'ph-threads-logo'],
+                ['https://www.linkedin.com/in/chimitdorzhi/', 'LinkedIn', 'ph-linkedin-logo'],
             ];
+            const ICONS = JSON.parse(fs.readFileSync(path.join(__dirname, 'nx-icons.json'), 'utf8'));
             const NL = '\n                    ';
-            const links = META.map(([u, n, ic]) => '<a href="' + u + '" target="_blank" rel="noopener me" aria-label="' + n + '"><i class="ph ' + ic + '" aria-hidden="true"></i><span>' + n + '</span></a>').join(NL);
+            const links = META.map(([u, n, ic]) => '<a href="' + u + '" target="_blank" rel="noopener me" aria-label="' + n + '">' + (ICONS[ic] || '') + '<span>' + n + '</span></a>').join(NL);
             out = out.replace(/(<div class="footer-socials">[\s\S]*?)(\n\s*<\/div>)/, (m, a, b) => a + NL + links + b);
-            const yt = '"https://www.youtube.com/@chimitdorzhi_studio"';
-            out = out.split(yt + ']').join(yt + ',' + META.map(x => JSON.stringify(x[0])).join(',') + ']');
+            // дописываем в sameAs персоны (однострочный JSON-LD с "@type":"Person")
+            out = out.replace(/("@type":"Person"[\s\S]*?"sameAs":\[)([^\]]*)\]/, (m, a, list) => a + list + ',' + META.map(x => JSON.stringify(x[0])).join(',') + ']');
         }
         fs.writeFileSync(outPath, out, 'utf8');
 
