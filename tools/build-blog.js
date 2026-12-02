@@ -624,10 +624,10 @@ function head({ title, description, keywords, canonical, ogImage = `${SITE}/hero
     <meta name="twitter:description" content="${esc(description)}">
     <meta name="twitter:image" content="${ogImage}">
 
-    <link rel="icon" href="/favicon.svg?v=5" type="image/svg+xml">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=5">
-    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=5">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=5">
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
     <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
