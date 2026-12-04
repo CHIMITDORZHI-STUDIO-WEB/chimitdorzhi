@@ -6,16 +6,16 @@
 const BASE = [
   {
     id: 'qwen', name: 'Qwen', developer: 'Alibaba', country: 'Китай',
-    modality: ['text', 'vlm'], first: '2023-08', latest: '2026-08', sizes: '0,6B – 2,4T-A95B',
+    modality: ['text', 'vlm'], first: '2023-08', latest: '2026-12', sizes: '0,6B – 2,4T-A95B',
     license: 'Apache 2.0 (большинство версий); у старших Qwen3.8 — своя лицензия', commercial: 'conditional', hardware: ['min', 'gpu', 'multi'], ru: 'yes', industries: ['support', 'retail', 'docs', 'dev'], ollama: true, cpu: true,
-    summary: 'Семейство языковых моделей с сильным русским языком: от маленьких версий для ноутбука до флагмана уровня коммерческих API.',
+    summary: 'Семейство языковых моделей с сильным русским языком: от маленьких версий для ноутбука до флагмана уровня коммерческих API. 3 декабря вышла Qwen4-35B-A3B (Apache 2.0): 35B параметров, из них 3B активных (плюс 20B на n-граммные эмбеддинги и 2B на предсказание нескольких токенов), гибрид линейного внимания Gated DeltaNet и разреженного внимания, контекст 1 048 576 токенов, принимает текст и картинки. Идёт в vLLM, SGLang, llama.cpp и Ollama. По словам авторов, серия открытых Qwen4 будет расширяться.',
     tasks: ['Чат-бот и ассистент по базе знаний', 'Ответы на письма и обращения', 'Разбор и классификация документов', 'Генерация описаний товаров'],
     where: ['Поддержка клиентов', 'E-commerce', 'Юристы и бухгалтерия', 'Внутренние базы знаний'],
-    versions: [['Qwen', '2023-08'], ['Qwen1.5', '2024-02'], ['Qwen2', '2024-06'], ['Qwen2.5', '2024-09'], ['Qwen3', '2025-04'], ['Qwen3.5', '2026-02'], ['Qwen3.6', '2026-04'], ['Qwen3.8 (27B – 2.4T-A95B)', '2026-08']],
+    versions: [['Qwen', '2023-08'], ['Qwen1.5', '2024-02'], ['Qwen2', '2024-06'], ['Qwen2.5', '2024-09'], ['Qwen3', '2025-04'], ['Qwen3.5', '2026-02'], ['Qwen3.6', '2026-04'], ['Qwen3.8 (27B – 2.4T-A95B)', '2026-08'], ['Qwen4-35B-A3B', '2026-12']],
     hf: 'https://huggingface.co/Qwen', github: 'https://github.com/QwenLM',
     alternatives: ['llama', 'gemma', 'mistral'],
     en: {
-      summary: 'A family of language models with strong Russian language support, from small versions for a laptop to a flagship on par with commercial APIs.',
+      summary: 'A family of language models with strong Russian language support, from small versions for a laptop to a flagship on par with commercial APIs. On December 3 Qwen4-35B-A3B came out (Apache 2.0): 35B parameters with 3B active (plus 20B for n-gram embeddings and 2B for multi-token prediction), a hybrid of Gated DeltaNet linear attention and sparse attention, a 1,048,576 token context, taking text and images. It runs in vLLM, SGLang, llama.cpp and Ollama. According to the authors, the open Qwen4 series will be expanded.',
       tasks: ['Chatbot and knowledge-base assistant', 'Replies to emails and customer requests', 'Document parsing and classification', 'Product description generation'],
       where: ['Customer support', 'E-commerce', 'Legal and accounting', 'Internal knowledge bases'],
       license: 'Apache 2.0 (most versions); the larger Qwen3.8 models have their own license',
