@@ -934,4 +934,9 @@ module.exports = [
       result: 'The conclusion went straight into practice: where a mini app existed only for layout, it is no longer needed — a whole layer of hosting and maintenance leaves the estimate, and the message works in groups and channels where mini apps are unavailable. Mini apps stay where there is real state: a cart, a booking calendar, a personal account.',
     },
   },
+  // 7 декабря 2026: новые рабочие кейсы.
+  require('./_case-gps-server-vmesto-abonplaty-putevye-listy-keys-2026.js').flagship,
+  require('./_case-reklama-v-yandekse-dlya-mastera-birzha-uslug-keys-2026.js').flagship,
+  require('./_case-ii-buhgalter-akty-sverki-iz-1s-keys-2026.js').flagship,
+  require('./_case-lite-sayt-za-12000-po-podpiske-keys-2026.js').flagship,
 ];
