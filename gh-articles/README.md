@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2796**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2821**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -157,6 +157,10 @@
 
 ## cases
 
+- [Свой GPS-сервер вместо абонентской платы: путевые листы из данных трекера](./gps-server-vmesto-abonplaty-putevye-listy-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/gps-server-vmesto-abonplaty-putevye-listy-keys-2026/)
+- [Реклама в Яндексе внутри биржи мастеров Калининграда](./reklama-v-yandekse-dlya-mastera-birzha-uslug-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/reklama-v-yandekse-dlya-mastera-birzha-uslug-keys-2026/)
+- [ИИ-бухгалтер: акты сверки из 1С и протокол разногласий](./ii-buhgalter-akty-sverki-iz-1s-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-buhgalter-akty-sverki-iz-1s-keys-2026/)
+- [LITE: сайт за 12 000 ₽ по подписке для малого бизнеса](./lite-sayt-za-12000-po-podpiske-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/lite-sayt-za-12000-po-podpiske-keys-2026/)
 - [Сервис соседской взаимопомощи: карта, боты Telegram и MAX](./servis-sosedskoy-vzaimopomoschi-telegram-max-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/servis-sosedskoy-vzaimopomoschi-telegram-max-keys-2026/)
 - [Биржа срочных мастеров: бот, Mini App и цена по спросу](./birzha-srochnyh-masterov-bot-mini-app-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/birzha-srochnyh-masterov-bot-mini-app-keys-2026/)
 - [Автопостинг туров в закрытый канал MAX с ценой по курсу ЦБ](./avtoposting-turov-v-zakrytyy-kanal-max-kurs-cb-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/avtoposting-turov-v-zakrytyy-kanal-max-kurs-cb-keys-2026/)
@@ -206,8 +210,8 @@
 - [MVP ИИ-сервиса для управления личной жизнью и делами](./ii-servis-upravleniya-zhiznyu-mvp-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-servis-upravleniya-zhiznyu-mvp-keys-2026/)
 - [Платформа мероприятий в Telegram: билеты с QR, оплата в USDT и нетворкинг](./platforma-meropriyatiy-bilety-qr-usdt-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/platforma-meropriyatiy-bilety-qr-usdt-keys-2026/)
 - [Аудиты, исследования и ролик для маркетингового агентства в ОАЭ](./audity-i-analitika-dlya-agentstva-oae-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/audity-i-analitika-dlya-agentstva-oae-keys-2026/)
-- [Битрикс24 для логистики: от своей системы к ремонту, приложению и ИИ](./logistika-svoya-sistema-vmesto-bitrix24-predlozhenie-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/logistika-svoya-sistema-vmesto-bitrix24-predlozhenie-keys-2026/)
-- [Автоматизация доставки еды в Чите: от предложения к рабочему стенду](./dostavka-edy-chita-avtomatizaciya-predlozhenie-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dostavka-edy-chita-avtomatizaciya-predlozhenie-keys-2026/)
+- [Битрикс24 для логистики: ремонт портала, приложение водителя и ИИ](./logistika-svoya-sistema-vmesto-bitrix24-predlozhenie-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/logistika-svoya-sistema-vmesto-bitrix24-predlozhenie-keys-2026/)
+- [Автоматизация доставки еды в Чите: от предложения к рабочей системе](./dostavka-edy-chita-avtomatizaciya-predlozhenie-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dostavka-edy-chita-avtomatizaciya-predlozhenie-keys-2026/)
 - [Предзаказ кофе для двух кофеен при медклиниках в Кыргызстане: PWA](./predzakaz-kofe-pwa-kofeyni-v-klinikah-predlozhenie-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/predzakaz-kofe-pwa-kofeyni-v-klinikah-predlozhenie-keys-2026/)
 - [CRM для студии тренировок с одним тренером: КП с макетами экранов](./crm-studii-trenirovok-makety-predlozhenie-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-studii-trenirovok-makety-predlozhenie-keys-2026/)
 - [Одно окно для частной клиники и ИИ-черновик протокола: типовое КП](./odno-okno-kliniki-ii-protokol-predlozhenie-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/odno-okno-kliniki-ii-protokol-predlozhenie-keys-2026/)
@@ -1334,6 +1338,12 @@
 
 ## Отрасли
 
+- [Битрикс24 для транспортной компании: рейсы, план-факт, отчёты](./bitrix24-dlya-transportnoy-kompanii-reysy-plan-fakt-otchety-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-dlya-transportnoy-kompanii-reysy-plan-fakt-otchety-2027/)
+- [Внедрение Битрикс24 в Улан-Удэ, Красноярске и Калининграде: как начать](./vnedrenie-bitrix24-ulan-ude-krasnoyarsk-kaliningrad-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnedrenie-bitrix24-ulan-ude-krasnoyarsk-kaliningrad-2026/)
+- [МойСклад (MoySklad) или 1С:УНФ для магазина в 2027: что выбрать](./moysklad-ili-1s-unf-dlya-magazina-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/moysklad-ili-1s-unf-dlya-magazina-2027/)
+- [ТСД для маленького склада: какой взять и сколько стоит в сумме](./tsd-dlya-malenkogo-sklada-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/tsd-dlya-malenkogo-sklada-skolko-stoit-2027/)
+- [Уход от абонплаты за GPS/ГЛОНАСС: что спросить у провайдера](./chto-sprosit-u-provaydera-gps-monitoringa-pered-uhodom-na-svoy-server-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chto-sprosit-u-provaydera-gps-monitoringa-pered-uhodom-na-svoy-server-2026/)
+- [Приёмка по штрихкодам без 1С: телефон вместо ТСД на малом складе](./priemka-postavki-po-shtrihkodam-na-telefone-bez-1s-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/priemka-postavki-po-shtrihkodam-na-telefone-bez-1s-2026/)
 - [ИИ-протокол приёма врача в закрытом контуре клиники](./ii-protokol-priema-vracha-zakrytyy-kontur-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-protokol-priema-vracha-zakrytyy-kontur-2026/)
 - [Сайт аренды авто в Дубае: лицензия RTA, депозит, Salik и цены](./sayt-arendy-avto-v-dubae-rta-depozit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-arendy-avto-v-dubae-rta-depozit-2026/)
 - [Как своя система такси раздаёт заказы: очередь, зоны, час пик](./raspredelenie-zakazov-taksi-ochered-stoyanok-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspredelenie-zakazov-taksi-ochered-stoyanok-2026/)
@@ -1881,6 +1891,8 @@
 
 ## Продажи
 
+- [Заявки из MAX в Битрикс24: бот, открытая линия и карточка сделки](./zayavki-iz-max-v-bitrix24-otkrytye-linii-kartochka-sdelki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zayavki-iz-max-v-bitrix24-otkrytye-linii-kartochka-sdelki-2026/)
+- [Телефония в Битрикс24 и ИИ-разбор звонков: что попадёт в сделку](./bitrix24-telefoniya-ii-razbor-zvonkov-kartochka-sdelki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-telefoniya-ii-razbor-zvonkov-kartochka-sdelki-2026/)
 - [Как внедрить анализ звонков менеджеров нейросетью: план по шагам](./analiz-zvonkov-menedzherov-neyrosetyu-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/analiz-zvonkov-menedzherov-neyrosetyu-2026/)
 - [call.md: ИИ разбирает звонки отдела продаж по ходу разговора](./call-md-ii-razbor-vstrech-i-zvonkov-v-realnom-vremeni-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/call-md-ii-razbor-vstrech-i-zvonkov-v-realnom-vremeni-2026/)
 - [ИИ-агент изучает клиента вместо менеджера перед звонком](./trycompai-crm-ii-agent-issleduet-kontakty-pered-zvonkom-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/trycompai-crm-ii-agent-issleduet-kontakty-pered-zvonkom-2026/)
@@ -2035,6 +2047,18 @@
 
 ## Разработка
 
+- [Таблица в Битрикс24 не открывается: новый редактор и что делать](./bitrix24-novyy-redaktor-dokumentov-tablica-ne-otkryvaetsya-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-novyy-redaktor-dokumentov-tablica-ne-otkryvaetsya-2026/)
+- [Сколько стоит внедрение Битрикс24 в 2027: лицензия, интегратор, допы](./skolko-stoit-vnedrenie-bitrix24-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/skolko-stoit-vnedrenie-bitrix24-2027/)
+- [Приложение водителя к Битрикс24: статусы рейса с телефона](./statusy-reysa-s-telefona-voditelya-v-bitrix24-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/statusy-reysa-s-telefona-voditelya-v-bitrix24-2026/)
+- [Интегратор бросил Битрикс24 недоделанным: как спасти портал](./integrator-brosil-bitrix24-nedodelannym-kak-spasti-portal-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integrator-brosil-bitrix24-nedodelannym-kak-spasti-portal-2026/)
+- [Роботы Битрикс24: 10 готовых сценариев для малого бизнеса](./roboty-bitrix24-10-scenariev-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/roboty-bitrix24-10-scenariev-2026/)
+- [BitrixGPT (БитриксGPT) или свой ИИ-агент для Битрикс24: что выбрать](./bitrixgpt-ili-svoy-ii-agent-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrixgpt-ili-svoy-ii-agent-2027/)
+- [Отчёты из Битрикс24 руководителю в Telegram (Телеграм) и MAX (МАКС)](./otchety-iz-bitrix24-v-telegram-max-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/otchety-iz-bitrix24-v-telegram-max-2026/)
+- [Битрикс24: коробка на своём сервере или облако в 2027, цена и 152-ФЗ](./bitrix24-korobka-ili-oblako-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-korobka-ili-oblako-2027/)
+- [МойСклад (MoySklad) и Битрикс24: сделки, остатки и отгрузки вместе](./moysklad-bitrix24-sdelki-ostatki-otgruzki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/moysklad-bitrix24-sdelki-ostatki-otgruzki-2026/)
+- [Заказы из бота в MAX сразу в МойСклад (MoySklad): корзина и статусы](./zakazy-iz-bota-max-v-moysklad-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zakazy-iz-bota-max-v-moysklad-2027/)
+- [С Excel на МойСклад (MoySklad) за неделю: что перенести, что выбросить](./s-excel-na-moysklad-za-nedelyu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/s-excel-na-moysklad-za-nedelyu-2027/)
+- [Расширения в 1C:Fresh (1С:Фреш): что можно и как пройти аудит](./rasshireniya-v-1s-fresh-audit-kak-projti-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rasshireniya-v-1s-fresh-audit-kak-projti-2026/)
 - [Backend Skills: бэкенд от ИИ без сюрпризов в проде, что требовать](./backendskills-navyki-dlya-ii-agenta-protiv-oshibok-bekenda-chto-trebovat-ot-studii-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/backendskills-navyki-dlya-ii-agenta-protiv-oshibok-bekenda-chto-trebovat-ot-studii-2026/)
 - [Agent Autoloop: ИИ-агент зовёт человека только по делу](./agent-autoloop-avtonomnyj-ii-agent-zovyot-cheloveka-tolko-po-delu-kuda-uhodyat-kartochki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/agent-autoloop-avtonomnyj-ii-agent-zovyot-cheloveka-tolko-po-delu-kuda-uhodyat-kartochki-2026/)
 - [DeepSeek Super Agent: можно ли пускать его в репозиторий](./deepseek-super-agent-prototip-zadachi-iz-github-v-pr-mozhno-li-puskat-v-repozitorij-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/deepseek-super-agent-prototip-zadachi-iz-github-v-pr-mozhno-li-puskat-v-repozitorij-2026/)
@@ -2629,6 +2653,7 @@
 
 ## Экспертное
 
+- [ИИ сверяет акты в 1С: сколько часов экономит бухгалтеру и где подвох](./ii-sverka-aktov-v-1s-chasy-ekonomii-i-podvoh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-sverka-aktov-v-1s-chasy-ekonomii-i-podvoh-2026/)
 - [Как перенести бота на другой сервер и не потерять пользователей](./perenesti-bota-na-drugoy-server-ne-poteryav-polzovateley-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perenesti-bota-na-drugoy-server-ne-poteryav-polzovateley-2026/)
 - [Оплата в боте Telegram и MAX с автоматическим доступом в канал](./oplata-v-bote-telegram-i-max-avtomaticheskiy-dostup-v-kanal-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oplata-v-bote-telegram-i-max-avtomaticheskiy-dostup-v-kanal-2026/)
 - [Розыгрыш в канале MAX: как провести честно и снизить риск блокировки](./rozygrysh-v-kanale-max-chestno-i-bez-blokirovki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rozygrysh-v-kanale-max-chestno-i-bez-blokirovki-2026/)
