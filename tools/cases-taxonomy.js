@@ -223,6 +223,7 @@ const MAP = {
   'reklama-v-yandekse-dlya-mastera-birzha-uslug-keys-2026': ['platform', 'services'],
   'ii-buhgalter-akty-sverki-iz-1s-keys-2026': ['ai', 'services'],
   'lite-sayt-za-12000-po-podpiske-keys-2026': ['site', 'services'],
+  'ii-buhgalter-rasshirenie-1s-fresh-keys-2026': ['ai', 'services'],
   'banny-kompleks-edinoe-okno-bronirovanie-predlozhenie-keys-2026': ['doc', 'services'],
   'klub-puteshestviy-po-podpiske-telegram-predlozhenie-keys-2026': ['doc', 'travel'],
   'bot-i-crm-dlya-marketingovogo-agentstva-telegram-keys-2026': ['crm', 'services'],

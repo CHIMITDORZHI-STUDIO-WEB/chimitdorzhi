@@ -939,4 +939,5 @@ module.exports = [
   require('./_case-reklama-v-yandekse-dlya-mastera-birzha-uslug-keys-2026.js').flagship,
   require('./_case-ii-buhgalter-akty-sverki-iz-1s-keys-2026.js').flagship,
   require('./_case-lite-sayt-za-12000-po-podpiske-keys-2026.js').flagship,
+  require('./_case-ii-buhgalter-rasshirenie-1s-fresh-keys-2026.js').flagship,
 ];
