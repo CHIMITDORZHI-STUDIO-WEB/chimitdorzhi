@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2853**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2860**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1348,6 +1348,8 @@
 - [Автоматизация производства и опта в Рязани: 1С, Меркурий, цена](./avtomatizaciya-pishchevogo-proizvodstva-i-opta-ryazan-1c-merkuriy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/avtomatizaciya-pishchevogo-proizvodstva-i-opta-ryazan-1c-merkuriy-2027/)
 - [Производители Бурятии на Wildberries (Вайлдберриз) и Ozon (Озон)](./proizvoditeli-buryatii-na-wildberries-i-ozon-uchet-markirovka-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/proizvoditeli-buryatii-na-wildberries-i-ozon-uchet-markirovka-2027/)
 - [Торговля с Монголией из Улан-Удэ и Кяхты: сайт и бот на монгольском](./torgovlya-s-mongoliey-sayt-bot-na-mongolskom-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/torgovlya-s-mongoliey-sayt-bot-na-mongolskom-2027/)
+- [Сайт и бот для турагентства: туры в Китай, каталог и заявки](./sayt-i-bot-dlya-turagentstva-tury-v-kitay-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-i-bot-dlya-turagentstva-tury-v-kitay-2027/)
+- [ИИ-менеджер салона красоты в мессенджере: границы и обучение](./ii-menedzher-salona-krasoty-v-messendzhere-granicy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-menedzher-salona-krasoty-v-messendzhere-granicy-2027/)
 - [Битрикс24 для транспортной компании: рейсы, план-факт, отчёты](./bitrix24-dlya-transportnoy-kompanii-reysy-plan-fakt-otchety-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-dlya-transportnoy-kompanii-reysy-plan-fakt-otchety-2027/)
 - [Внедрение Битрикс24 в Улан-Удэ, Красноярске и Калининграде: как начать](./vnedrenie-bitrix24-ulan-ude-krasnoyarsk-kaliningrad-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnedrenie-bitrix24-ulan-ude-krasnoyarsk-kaliningrad-2026/)
 - [МойСклад (MoySklad) или 1С:УНФ для магазина в 2027: что выбрать](./moysklad-ili-1s-unf-dlya-magazina-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/moysklad-ili-1s-unf-dlya-magazina-2027/)
@@ -1907,6 +1909,7 @@
 - [ИИ в отделе продаж и колл-центре: звонки, оценка, подсказки, цена](./ii-v-otdele-prodazh-i-koll-centre-20-menedzherov-pilot-byudzhet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-v-otdele-prodazh-i-koll-centre-20-menedzherov-pilot-byudzhet-2027/)
 - [Битрикс24 (Bitrix24) и 1С в Барнауле, Кемерове, Новокузнецке: цена](./vnedrenie-bitrix24-1s-barnaul-kemerovo-novokuzneck-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnedrenie-bitrix24-1s-barnaul-kemerovo-novokuzneck-2027/)
 - [Магазин, 1С, маркетплейсы и склад: единая схема и бюджет](./edinaya-shema-magazin-1s-marketpleysy-sklad-byudzhet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/edinaya-shema-magazin-1s-marketpleysy-sklad-byudzhet-2027/)
+- [Партнёрская сеть 50/50: как делить доход и вести учёт в CRM](./partnerskaya-set-50-50-kak-delit-dohod-i-vesti-uchet-v-crm-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/partnerskaya-set-50-50-kak-delit-dohod-i-vesti-uchet-v-crm-2027/)
 - [Заявки из MAX в Битрикс24: бот, открытая линия и карточка сделки](./zayavki-iz-max-v-bitrix24-otkrytye-linii-kartochka-sdelki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zayavki-iz-max-v-bitrix24-otkrytye-linii-kartochka-sdelki-2026/)
 - [Телефония в Битрикс24 и ИИ-разбор звонков: что попадёт в сделку](./bitrix24-telefoniya-ii-razbor-zvonkov-kartochka-sdelki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-telefoniya-ii-razbor-zvonkov-kartochka-sdelki-2026/)
 - [Как внедрить анализ звонков менеджеров нейросетью: план по шагам](./analiz-zvonkov-menedzherov-neyrosetyu-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/analiz-zvonkov-menedzherov-neyrosetyu-2026/)
@@ -2076,6 +2079,9 @@
 - [1С в Улан-Удэ: что автоматизировать, как связать и сколько стоит](./1c-v-ulan-ude-integraciya-s-saytom-marketpleysami-bitriks24-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1c-v-ulan-ude-integraciya-s-saytom-marketpleysami-bitriks24-2027/)
 - [Технический аудит ИТ в Улан-Удэ: удалённо, цена, что получите](./tehnicheskiy-audit-it-ulan-ude-udalenno-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/tehnicheskiy-audit-it-ulan-ude-udalenno-2027/)
 - [Сайт и бот на бурятском и русском языках: цена и проверка перевода](./sayt-i-bot-na-buryatskom-i-russkom-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-i-bot-na-buryatskom-i-russkom-2027/)
+- [Смена IP-адреса сервера: что ломается и как проверить](./smena-ip-adresa-servera-chto-lomaetsya-chek-list-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/smena-ip-adresa-servera-chto-lomaetsya-chek-list-2026/)
+- [Взлом сервера: что делать в первые 24 часа](./vzlom-servera-pervye-24-chasa-chto-delat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vzlom-servera-pervye-24-chasa-chto-delat-2026/)
+- [SSH только по ключу: как закрыть пароль и не потерять доступ](./ssh-tolko-po-klyuchu-kak-zakryt-parol-i-ne-poteryat-dostup-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ssh-tolko-po-klyuchu-kak-zakryt-parol-i-ne-poteryat-dostup-2026/)
 - [Таблица в Битрикс24 не открывается: новый редактор и что делать](./bitrix24-novyy-redaktor-dokumentov-tablica-ne-otkryvaetsya-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-novyy-redaktor-dokumentov-tablica-ne-otkryvaetsya-2026/)
 - [Сколько стоит внедрение Битрикс24 в 2027: лицензия, интегратор, допы](./skolko-stoit-vnedrenie-bitrix24-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/skolko-stoit-vnedrenie-bitrix24-2027/)
 - [Приложение водителя к Битрикс24: статусы рейса с телефона](./statusy-reysa-s-telefona-voditelya-v-bitrix24-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/statusy-reysa-s-telefona-voditelya-v-bitrix24-2026/)
@@ -2685,6 +2691,7 @@
 - [Своя система вместо Битрикс24 (Bitrix24) и 5 подписок: когда дешевле](./svoya-sistema-vmesto-bitrix24-i-podpisok-raschet-5-let-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoya-sistema-vmesto-bitrix24-i-podpisok-raschet-5-let-2027/)
 - [Персональные данные в ОАЭ (PDPL): переписка с клиентами, бот и CRM](./pdpl-oae-perepiska-s-klientami-bot-crm-personalnye-dannye-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/pdpl-oae-perepiska-s-klientami-bot-crm-personalnye-dannye-2026/)
 - [Технический ИТ-аудит для малого бизнеса: что проверяют и сколько стоит](./tehnicheskiy-it-audit-malogo-biznesa-chto-proveryaem-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/tehnicheskiy-it-audit-malogo-biznesa-chto-proveryaem-skolko-stoit-2027/)
+- [ИИ-помощник бухгалтера в ОАЭ: что можно поручить, а что нет](./ii-pomoshchnik-buhgaltera-v-oae-chto-poruchit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-pomoshchnik-buhgaltera-v-oae-chto-poruchit-2027/)
 - [ИИ сверяет акты в 1С: сколько часов экономит бухгалтеру и где подвох](./ii-sverka-aktov-v-1s-chasy-ekonomii-i-podvoh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-sverka-aktov-v-1s-chasy-ekonomii-i-podvoh-2026/)
 - [Как перенести бота на другой сервер и не потерять пользователей](./perenesti-bota-na-drugoy-server-ne-poteryav-polzovateley-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perenesti-bota-na-drugoy-server-ne-poteryav-polzovateley-2026/)
 - [Оплата в боте Telegram и MAX с автоматическим доступом в канал](./oplata-v-bote-telegram-i-max-avtomaticheskiy-dostup-v-kanal-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oplata-v-bote-telegram-i-max-avtomaticheskiy-dostup-v-kanal-2026/)
