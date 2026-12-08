@@ -27,10 +27,10 @@
     <meta name="twitter:description" content="Email и push-рассылки в РФ без зарубежных сервисов: российские платформы или свой SMTP, доставляемость через SPF, DKIM и DMARC, прогрев домена.">
     <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/email-push-rassylki-rf-2026/cover.png">
 
-    <link rel="icon" href="/favicon.svg?v=5" type="image/svg+xml">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=5">
-    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=5">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=5">
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
     <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
@@ -237,6 +237,8 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
     if (!a) return;
     var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
     for (var i = 0; i < GOALS.length; i++) {
       if (GOALS[i].re.test(href)) {
         try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
@@ -299,14 +301,6 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
                             <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
                         </span>
                         <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
-                    </a>
-                    <a href="/mwrlife/" class="nav-dropdown-item">
-                        <span class="nav-dropdown-icon nav-dropdown-icon--mwr"><img src="/assets/mwrlife/mwr-life.png" alt="MWR Life" loading="lazy"></span>
-                        <span class="nav-dropdown-text">
-                            <span class="nav-dropdown-title">MWR Life</span>
-                            <span class="nav-dropdown-desc">Travel-клуб и партнёрка</span>
-                        </span>
-                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
                     </a>
                 </div>
             </li>
@@ -378,13 +372,6 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
                         </a>
                     </li>
                     <li>
-                        <a href="/mwrlife/" class="mobile-sub-item">
-                            <span class="nav-dropdown-icon nav-dropdown-icon--mwr"><img src="/assets/mwrlife/mwr-life.png" alt="MWR Life" loading="lazy"></span>
-                            <span class="mobile-sub-text">
-                                <span class="mobile-sub-title">MWR Life</span>
-                                <span class="mobile-sub-desc">Travel-клуб и партнёрка</span>
-                            </span>
-                        </a>
                     </li>
                 </ul>
             </details>
@@ -895,24 +882,24 @@ async function broadcast(title, body, url) {
   </div>
   <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
 </a>
-<a class="blog-card" href="/blog/sbor-otzyvov-na-sayt-2026/" data-category="marketing" data-clicks="0">
-  
-  <div class="blog-card-icon"><i class="ph-fill ph-quotes"></i></div>
-  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Маркетинг и контент</span>
-  <h3>Отзывы на сайт пишет клиент, а не вы</h3>
-  <p>На сайте пусто, а живые отзывы клиентов лежат по картам и соцсетям. Система сбора берёт отзыв сразу после сделки через форму или бота, вы модерируете, одобренные встают на сайт с оценкой и фото. Про честный сбор без накрутки и с согласием по закону.</p>
-  <div class="blog-card-meta">
-    <span><i class="ph ph-calendar" aria-hidden="true"></i> 27 сентября 2026</span>
-    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
-  </div>
-  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
-</a>
 <a class="blog-card" href="/blog/ii-vedet-socseti-kontent-2026/" data-category="marketing" data-clicks="0">
   
   <div class="blog-card-icon"><i class="ph-fill ph-magic-wand"></i></div>
   <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Маркетинг и контент</span>
   <h3>Некому вести соцсети? ИИ пишет посты за вас каждую неделю</h3>
   <p>Аккаунты стоят мёртвыми, потому что вести соцсети некому и руки не доходят. Разбираю, как собрать ИИ-конвейер контента: темы под нишу, посты в голосе бренда, картинки, расписание и автопост в Telegram, MAX и VK из одного окна. Честно про ограничения: ИИ даёт черновики, финал и живые фото за вами.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 27 сентября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/qr-nakleyki-partnerka-arenda-avto-2026/" data-category="marketing" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-qr-code"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Маркетинг и контент</span>
+  <h3>QR-наклейка на авто: каждая машина приводит клиента, и видно кто</h3>
+  <p>Сарафан есть, но кто привёл клиента и сколько ему платить, непонятно. Промокоды-слова забывают. Разбираю, как QR-наклейка на машине сама привязывает заявку к партнёру, а начисления и выплаты становятся прозрачными. На примере аренды авто с выкупом.</p>
   <div class="blog-card-meta">
     <span><i class="ph ph-calendar" aria-hidden="true"></i> 27 сентября 2026</span>
     <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
@@ -939,7 +926,7 @@ async function broadcast(title, body, url) {
                     <a class="blog-offer-cta" href="/predlozheniya/">
                         <span class="blog-offer-cta-body">
                             <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
-                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">451 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">451 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">451 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">451 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 451 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">471 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">471 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">471 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">471 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 471 бэлэн IT шийдэл</span></span>
                             <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
                         </span>
                         <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
