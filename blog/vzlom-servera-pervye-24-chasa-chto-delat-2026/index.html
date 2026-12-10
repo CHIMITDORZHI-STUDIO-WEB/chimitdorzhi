@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Взлом сервера: что делать в первые 24 часа</title>
+    <meta name="description" content="Взломали сервер, не сайт: признаки, изоляция, снимок диска, смена ключей, журналы, переустановка и уведомление Роскомнадзора по 152-ФЗ. План на первые сутки.">
+    <meta name="keywords" content="взлом сервера, инцидент, безопасность, 152-ФЗ, VPS">
+    <meta name="author" content="Дарижапов Чимитдоржи">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="canonical" href="https://chimitdorzhi.tech/blog/vzlom-servera-pervye-24-chasa-chto-delat-2026/">
+    <link rel="alternate" hreflang="ru" href="https://chimitdorzhi.tech/blog/vzlom-servera-pervye-24-chasa-chto-delat-2026/">
+    <link rel="alternate" hreflang="x-default" href="https://chimitdorzhi.tech/blog/vzlom-servera-pervye-24-chasa-chto-delat-2026/">
+    <link rel="alternate" type="application/rss+xml" title="Блог Чимитдоржи Дарижапова" href="https://chimitdorzhi.tech/blog/feed.xml">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chimitdorzhi.tech/blog/vzlom-servera-pervye-24-chasa-chto-delat-2026/">
+    <meta property="og:title" content="Взлом сервера: что делать в первые 24 часа">
+    <meta property="og:description" content="Взломали сервер, не сайт: признаки, изоляция, снимок диска, смена ключей, журналы, переустановка и уведомление Роскомнадзора по 152-ФЗ. План на первые сутки.">
+    <meta property="og:image" content="https://chimitdorzhi.tech/blog/vzlom-servera-pervye-24-chasa-chto-delat-2026/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="CHIMITDORZHI.TECH">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Взлом сервера: что делать в первые 24 часа">
+    <meta name="twitter:description" content="Взломали сервер, не сайт: признаки, изоляция, снимок диска, смена ключей, журналы, переустановка и уведомление Роскомнадзора по 152-ФЗ. План на первые сутки.">
+    <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/vzlom-servera-pervye-24-chasa-chto-delat-2026/cover.jpg">
+
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+    <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/phosphor/fill.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/phosphor/regular.css">
+        <link rel="stylesheet" href="/assets/phosphor/fill.css">
+    </noscript>
+    <link rel="stylesheet" href="/style.css?v=79">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Взлом сервера: что делать в первые 24 часа",
+  "description": "Взломали сервер, не сайт: признаки, изоляция, снимок диска, смена ключей, журналы, переустановка и уведомление Роскомнадзора по 152-ФЗ. План на первые сутки.",
+  "image": "https://chimitdorzhi.tech/blog/vzlom-servera-pervye-24-chasa-chto-delat-2026/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://chimitdorzhi.tech/#person",
+    "name": "Чимитдоржи Дарижапов",
+    "url": "https://chimitdorzhi.tech/about/",
+    "jobTitle": "IT-предприниматель, AI/ML-эксперт, специалист по 152-ФЗ",
+    "sameAs": [
+      "https://t.me/chimitdorzhi",
+      "https://t.me/chimitdorzhi_studio",
+      "https://max.ru/channel_chimitdorzhi",
+      "https://vk.com/chimitdorzhi",
+      "https://www.youtube.com/@chimitdorzhi_studio",
+      "https://github.com/chimitdorzhi",
+      "https://chimitdorzhi.tech/about/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Vanderbilt University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "MongoDB Inc."
+        }
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://chimitdorzhi.tech/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://chimitdorzhi.tech/#website"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chimitdorzhi.tech/blog/vzlom-servera-pervye-24-chasa-chto-delat-2026/"
+  },
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-09",
+  "keywords": "взлом сервера, инцидент, безопасность, 152-ФЗ, VPS",
+  "articleSection": "Разработка",
+  "inLanguage": "ru",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-lead",
+      ".blog-tldr"
+    ]
+  },
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://chimitdorzhi.tech/slovar/#152-fz",
+      "name": "152-ФЗ"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://chimitdorzhi.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://chimitdorzhi.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Взлом сервера: что делать в первые 24 часа",
+      "item": "https://chimitdorzhi.tech/blog/vzlom-servera-pervye-24-chasa-chto-delat-2026/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Выключать ли взломанный сервер сразу?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Лучше сначала отрезать его от сети и снять снимок диска. Выключение стирает память, где могли остаться следы, а изоляция сети останавливает ущерб и сохраняет улики. Если сервер рассылает спам и вы не можете отрезать сеть, выключайте, это тоже допустимо."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как отличить взлом от обычной нагрузки?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нагрузка без причины, незнакомые процессы и ключи, исходящий трафик, письма от хостера о жалобах и входы в нерабочее время вместе дают картину. Один признак ещё не доказательство, но повод проверить остальные."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли просто почистить и работать дальше?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Если у атакующего были права администратора, нет. Вы не узнаете наверняка, что осталось. Переустановка из чистого образа с данными из копии до взлома надёжнее."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Нужно ли уведомлять Роскомнадзор, если данные могли и не утечь?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Закон говорит об инциденте, повлёкшем нарушение прав субъектов: неправомерная или случайная передача данных, доступ к ним. Граница в спорных случаях проходит по фактам, поэтому решайте такие вопросы с юристом и не откладывайте: срок считается с момента выявления инцидента."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько стоит восстановление после взлома сервера?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Зависит от числа сервисов и состояния копий. Для одного сервера с понятным составом ориентир по моему прайсу начинается от 24 000 ₽ при допущении 8 часов по 3 000 ₽. Точную сумму называю после просмотра сервера."
+      }
+    }
+  ]
+}
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+var inject=function(){for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)};
+var go=function(){('requestIdleCallback' in window)?requestIdleCallback(inject,{timeout:5000}):setTimeout(inject,3000)};var run=function(){var c=null;try{c=JSON.parse(localStorage.getItem('cookieConsent'))}catch(_){}if(c&&c.analytics){go()}else{m.addEventListener('cookieConsent',function(ev){if(ev.detail&&ev.detail.analytics)go()})}};
+(e.readyState==='complete')?run():m.addEventListener('load',run);})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<!-- Цели Метрики: клики по контактам и услугам -->
+<script type="text/javascript">
+(function(){
+  var GOALS = [
+    { re: /t\.me\//i,                     goal: 'tg_click' },
+    { re: /max\.ru\//i,                    goal: 'max_click' },
+    { re: /audit\.chimitdorzhi\.tech/i,    goal: 'audit_click' },
+    { re: /chimitdorzhi\.tech\/services\//i, goal: 'service_click' },
+    { re: /chimitdorzhi\.tech\/predlozheniya\//i, goal: 'offer_click' }
+  ];
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
+    for (var i = 0; i < GOALS.length; i++) {
+      if (GOALS[i].re.test(href)) {
+        try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+</head>
+<body class="wx-read">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+
+    <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo">CHIMITDORZHI<span class="logo-dot">.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" data-i18n="nav.home">Главная</a></li>
+            <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+            <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+            <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+            <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+            <li class="nav-dropdown">
+                <a href="/cases/" class="nav-dropdown-toggle"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i></a>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-label" data-i18n="nav.proj.label">Наши продукты</div>
+                    <a href="https://gerel.space" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title">Gerel.space</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/universe_buryat/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/arey/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.arey">AREY</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </li>
+            <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-search-btn js-search-open" type="button" aria-label="Поиск по сайту"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+            <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Выбор языка">
+                <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+                <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+                <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">
+                <i class="ph ph-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://t.me/chimitdorzhi" target="_blank" class="btn btn-accent nav-cta" data-i18n="nav.cta">СВЯЗАТЬСЯ</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="/" data-i18n="nav.home">Главная</a></li>
+        <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+        <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+        <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+        <li class="mobile-has-submenu">
+            <details>
+                <summary aria-label="Проекты — развернуть"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down" aria-hidden="true"></i></summary>
+                <ul class="mobile-submenu">
+                    <li>
+                        <a href="https://gerel.space" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title">Gerel.space</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/universe_buryat/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/arey/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.arey">AREY</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                    </li>
+                </ul>
+            </details>
+        </li>
+        <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+    </ul>
+    <div class="mobile-controls">
+        <div class="mobile-lang-switcher" role="group" aria-label="Выбор языка">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+            <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle" aria-label="Переключить тему" aria-pressed="false">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-modal-backdrop js-search-close"></div>
+  <div class="search-modal-box">
+    <div class="search-modal-bar">
+      <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+      <input id="navSearchInput" type="search" placeholder="Поиск по статьям и предложениям…" autocomplete="off" aria-label="Поиск по сайту">
+      <button class="search-modal-close js-search-close" type="button" aria-label="Закрыть поиск"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="search-modal-results" id="navSearchResults"></div>
+  </div>
+</div>
+<style>
+.nav-search-btn{background:none;border:none;cursor:pointer;color:var(--text);font-size:1.2rem;padding:8px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;transition:color .2s;}
+.nav-search-btn:hover{color:var(--accent);}
+.search-modal{position:fixed;inset:0;z-index:10010;}
+.search-modal[hidden]{display:none;}
+.search-modal-backdrop{position:absolute;inset:0;background:rgba(10,12,16,.55);}
+.search-modal-box{position:relative;max-width:680px;margin:8vh auto 0;background:var(--bg-card);border:1.5px solid var(--border);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.3);overflow:hidden;}
+.search-modal-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--border);}
+.search-modal-bar i{color:var(--text-secondary);font-size:1.3rem;}
+.search-modal-bar input{flex:1;border:none;background:none;color:var(--text);font-family:inherit;font-size:1.05rem;outline:none;}
+.search-modal-close{background:none;border:none;color:var(--text-secondary);font-size:1.1rem;cursor:pointer;padding:4px 8px;line-height:1;}
+.search-modal-results{max-height:60vh;overflow:auto;}
+.search-modal-results .search-item{display:block;padding:12px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);}
+.search-modal-results .search-item:last-child{border-bottom:none;}
+.search-modal-results .search-item:hover{background:var(--bg-card-hover);}
+.search-modal-results .search-kind{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);}
+.search-modal-results .search-t{display:block;font-weight:700;font-size:.98rem;line-height:1.3;margin-top:1px;}
+.search-modal-results .search-d{display:block;color:var(--text-secondary);font-size:.85rem;line-height:1.4;margin-top:2px;}
+.search-modal-results .search-empty{padding:16px;color:var(--text-secondary);}
+@media(max-width:600px){.search-modal-box{margin:0;border-radius:0;height:100%;max-width:none;}.search-modal-results{max-height:calc(100vh - 62px);}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('searchModal');if(!modal)return;
+  var inp=document.getElementById('navSearchInput'),box=document.getElementById('navSearchResults');
+  var idx=null,loading=false,pending=null;
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function load(cb){if(idx)return cb();if(loading){pending=cb;return;}loading=true;fetch('/search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;cb();if(pending){var p=pending;pending=null;p();}}).catch(function(){});}
+  function render(q){var t=q.trim().toLowerCase();if(t.length<2){box.innerHTML='<div class="search-empty">Введите минимум 2 символа</div>';return;}var w=t.split(/\s+/);var res=idx.filter(function(it){var hay=(it.t+' '+it.d+' '+(it.g||'')+' '+(it.c||'')).toLowerCase();return w.every(function(x){return hay.indexOf(x)>=0;});});var n=res.length;res=res.slice(0,20);if(!n){box.innerHTML='<div class="search-empty">Ничего не найдено</div>';return;}box.innerHTML=res.map(function(it){return '<a class="search-item" href="'+it.u+'"><span class="search-kind">'+esc(it.k)+(it.c?' · '+esc(it.c):'')+'</span><span class="search-t">'+esc(it.t)+'</span><span class="search-d">'+esc(it.d).slice(0,110)+'</span></a>';}).join('')+(n>20?'<div class="search-empty">+ ещё '+(n-20)+' — уточните запрос</div>':'');}
+  function open(){modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){inp.focus();},30);load(function(){render(inp.value);});}
+  function close(){modal.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){if(e.target.closest('.js-search-open')){e.preventDefault();open();}else if(e.target.closest('.js-search-close')){close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)close();});
+  var deb;inp.addEventListener('input',function(){clearTimeout(deb);var q=inp.value;deb=setTimeout(function(){load(function(){render(q);});},110);});
+})();
+</script>
+
+    <main id="main" class="blog-article-wrap">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <a href="/">Главная</a>
+                <span class="breadcrumbs-sep">›</span>
+                <a href="/blog/">Блог</a>
+                <span class="breadcrumbs-sep">›</span>
+                <span aria-current="page">Взлом сервера: что делать в первые 24 часа</span>
+            </nav>
+
+            <div class="blog-article-layout">
+                <article class="blog-article">
+                    <div class="blog-meta">
+                        <a class="blog-meta-cat" href="/blog/category/development/"><i class="ph ph-bookmark" aria-hidden="true"></i> Разработка</a>
+                        <span><i class="ph ph-clock" aria-hidden="true"></i> 10 мин чтения</span>
+                        <time datetime="2026-12-08"><i class="ph ph-calendar" aria-hidden="true"></i> 8 декабря 2026</time>
+                    </div>
+
+                    <h1 class="blog-h1">Взлом сервера: что делать в первые 24 часа</h1>
+
+                    <p class="blog-lead">Когда взломан сервер, а не один сайт, лечить приходится всё: ключи, базы, журналы, копии. Пошаговый план первых суток для владельца бизнеса и администратора, с проверкой сроков уведомления по 152-ФЗ.</p>
+
+                    <div class="blog-tags"><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>взлом сервера</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>инцидент</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>безопасность</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>152-ФЗ</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>VPS</span></div>
+
+                    <div class="blog-body">
+                        
+<div class="blog-tldr"><h3>Коротко (TL;DR)</h3><ul>
+<li>Взлом сервера отличается от взлома сайта тем, что злоумышленник получает доступ к системе: он видит все ключи, пароли из конфигов и базы данных на машине. Лечить один сайт недостаточно, ключи надо менять все.</li>
+<li>Порядок первых часов: отрезать сервер от сети, но не выключать, снять копию диска, сохранить журналы, сменить ключи с чистого компьютера, поднять сервис на чистой системе из копии, сделанной до взлома.</li>
+<li>Если на сервере были персональные данные, по 152-ФЗ в течение 24 часов нужно уведомить Роскомнадзор, а в течение 72 часов отправить результаты внутреннего расследования. Про юридическую часть консультируйтесь с юристом.</li>
+</ul></div>
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю автоматизацию под ваш процесс: от 60 000 ₽, точную стоимость называю после разговора.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%92%D0%B7%D0%BB%D0%BE%D0%BC%20%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B0%3A%20%D1%87%D1%82%D0%BE%20%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B2%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%2024%20%D1%87%D0%B0%D1%81%D0%B0%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D1%83%20%D0%BF%D0%BE%D0%B4%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+
+
+<p>Про взлом сайта на этом блоге уже есть <a href="/blog/vzlomali-sayt-chto-delat-2026/">подробная инструкция</a>, а про утечку персональных данных <a href="/blog/utechki-pd-24-chasa-2026/">разбор первых суток</a> и <a href="/blog/plan-na-sluchay-utechki-dannyh-2026/">план реагирования</a>. Здесь про другой случай: взломан сам сервер, на котором живут сайт, бот, 1С или база. Статья для владельца бизнеса и для администратора с одним-двумя серверами и без отдела безопасности.</p>
+<p>Свой опыт опишу точно. В ноябре взломали хостера, у которого стояла часть моих серверов и серверов заказчиков. По официальному сообщению хостера, атакующие получили доступ к управляющему контуру и запустили скрипты, которые стёрли облачные машины. Сами мои серверы не взламывали, но у владельца задачи те же: машина недоступна или недоверенная, надо понять, что потеряно, что менять и откуда восстанавливаться. Дальше я описываю общий порядок, а своё привожу там, где оно помогает.</p>
+
+<h2 id="priznaki">Признаки взлома сервера</h2>
+<p>Редко бывает так, что взлом очевиден сразу. Чаще замечаешь странности, и каждую из них стоит проверить.</p>
+<div class="blog-table"><table>
+<thead><tr><th>Признак</th><th>Что смотреть</th></tr></thead>
+<tbody>
+<tr><td>Нагрузка на процессор без причины</td><td>Список процессов по нагрузке: майнеры любят называться системными службами</td></tr>
+<tr><td>Незнакомые учётные записи и ключи</td><td>Файлы пользователей и authorized_keys, список входов</td></tr>
+<tr><td>Незнакомые задания по расписанию</td><td>cron для всех пользователей, таймеры systemd</td></tr>
+<tr><td>Исходящий трафик и открытые порты, которых вы не открывали</td><td>Список слушающих портов и установленных соединений</td></tr>
+<tr><td>Письма от хостера о жалобах</td><td>Рассылка спама, сканирование чужих адресов, DDoS с вашего адреса</td></tr>
+<tr><td>Изменились файлы, которые вы не трогали</td><td>Список файлов, изменённых за последние дни</td></tr>
+<tr><td>Входы в ночное время или из неожиданных стран</td><td>Журнал успешных входов</td></tr>
+</tbody>
+</table></div>
+<p>Команды только для чтения, они ничего не меняют на сервере:</p>
+<pre class="blog-code"><code>last -a | head -30                 # последние входы
+ps aux --sort=-%cpu | head -15     # самые нагруженные процессы
+ss -tulpn                          # какие порты слушает сервер
+crontab -l; ls -la /etc/cron.d     # задания по расписанию
+cat ~/.ssh/authorized_keys         # какие ключи пускают в учётку</code></pre>
+<p>Оговорка: если атакующий получил права администратора, он мог подменить сами эти утилиты, и вывод будет красивым и неполным. Поэтому сравнивайте с тем, что видно снаружи: панель хостера, графики трафика, журнал файрвола у провайдера.</p>
+
+<h2 id="pervyy-chas">Первый час: изолировать, не выключать, снять копию</h2>
+<ol>
+<li><strong>Зафиксируйте время.</strong> Когда заметили, что сделали и в каком порядке. Эта запись пригодится для уведомления регулятора и для разбора.</li>
+<li><strong>Отрежьте сервер от сети, но не выключайте.</strong> Закройте входящие и исходящие подключения через файрвол в панели хостера, оставив доступ со своего адреса. Выключение стирает оперативную память, где могли остаться следы. В публичных рекомендациях CISA по реагированию на программы-вымогатели отдельно сказано беречь изменчивые данные, такие как память и буферы журналов файрвола, и отключать или гасить системы только тогда, когда нельзя сначала отсоединить сеть. Это рекомендации для федеральных ведомств США, но логика универсальна.</li>
+<li><strong>Снимите снимок диска.</strong> У большинства хостеров снимок делается в панели. Он нужен, чтобы потом спокойно разбирать улики и не потерять данные, если чистка пойдёт не так.</li>
+<li><strong>Не удаляйте подозрительное сразу.</strong> Атакующий может заметить уборку и закрепиться глубже, а вы потеряете сведения о точке входа.</li>
+</ol>
+
+<h2 id="klyuchi-i-paroli">Смена ключей и паролей</h2>
+<p>Всё, что лежало на сервере в открытом виде, считайте утёкшим. Это файлы настроек, переменные окружения, ключи API, токены ботов, пароли баз, закрытые ключи SSH, токены репозиториев. Меняйте с чистого компьютера, не с того, который заходил на взломанный сервер, если на нём тоже есть сомнения.</p>
+<p>Порядок по ценности для злоумышленника:</p>
+<ol>
+<li>доступ к панели хостера и платёжным системам, с включением двухфакторного входа;</li>
+<li>токены ботов: в Telegram через BotFather перевыпускается командой /revoke (проверьте в самом боте актуальный порядок), токен бота MAX перевыпускается в кабинете платформы;</li>
+<li>пароли и ключи баз данных, ключи API платёжных систем, почты, облачных хранилищ;</li>
+<li>SSH-ключи: новый ключ создаётся на чистом компьютере, старые удаляются из authorized_keys на всех серверах, куда он был вписан;</li>
+<li>токены репозиториев и доступы к CI.</li>
+</ol>
+<p>В ноябре хостер сам посоветовал всем сменить пароли и ключи, которые лежали на его серверах. Я записал себе то же правило: все токены и ключи из файлов настроек на затронутых машинах считать скомпрометированными. Менеджер паролей здесь реально выручает, об этом я писал в статье <a href="/blog/menedzher-paroley-vazhnee-antivirusa-2026/">про менеджер паролей</a>.</p>
+
+<h2 id="zhurnaly">Журналы: сохранить и найти точку входа</h2>
+<p>До любой чистки скопируйте журналы на другую машину: системные в каталоге /var/log, журнал службы SSH, журналы веб-сервера и панелей, историю команд пользователей. Потом ищите время первого чужого входа и то, что произошло до него. Типичные точки входа у малых серверов: пароль, подобранный перебором, забытая учётка, уязвимая панель управления, открытая база данных, утёкший ключ.</p>
+<p>Отдельный вопрос, выжили ли журналы. Если атакующий имел права администратора, он мог их почистить. Поэтому полезны копии логов, которые уходят на внешнее хранилище в реальном времени. Если такого нет, это пункт в плане на после взлома.</p>
+
+<h2 id="chistka-ili-pereustanovka">Чистить или переустанавливать</h2>
+<div class="blog-table"><table>
+<thead><tr><th>Вариант</th><th>Когда подходит</th><th>Риск</th></tr></thead>
+<tbody>
+<tr><td>Чистка на месте</td><td>Взлом на уровне одного приложения без прав администратора, точка входа найдена и закрыта</td><td>Остаются закладки, которых вы не нашли</td></tr>
+<tr><td>Переустановка с нуля из чистого образа</td><td>Были права администратора, есть сомнения, нет доверия к серверу</td><td>Долго, нужна рабочая копия данных</td></tr>
+</tbody>
+</table></div>
+<p>Для малого бизнеса я почти всегда советую переустановку, если у атакующего были права администратора. Данные берут из копии, сделанной до даты первого чужого входа, и проверяют уже на чистой системе: веб-оболочки в загрузках, подозрительные задания в базе, подмену файлов настроек. Подробнее о том, как устроить копии, чтобы они пережили такой день, в статье <a href="/blog/rezervnye-kopii-vazhnee-chem-kazhetsya-2026/">про резервные копии</a>.</p>
+<p>Копии в ноябре оказались главным делом. У хостера пропали бинарные снимки облачных машин, остались только файловые копии, и то не у всех. Выдавали их по запросу через форму, которая принимала адрес старой машины и подпись ключом, и копии появлялись в списке через сутки и дольше. Часть копий пришла в середине ноября, часть только в начале декабря. По одному проекту копия не появилась к тому моменту, когда его надо было запускать, и я поднял его заново на другом сервере с пустой базой. У части проектов копии базы лежали на том же сервере, что и сама база, и это было слабое место. Не держите копию там же, где данные.</p>
+
+<h2 id="uvedomlenie">Уведомления: Роскомнадзор, клиенты, 152-ФЗ</h2>
+<p>Если на сервере были персональные данные клиентов или сотрудников, а они могли попасть к посторонним, вы как оператор обязаны сообщить об этом. Я проверил текст части 3.1 статьи 21 закона 152-ФЗ в справочно-правовой системе. Там два срока:</p>
+<ul>
+<li>в течение 24 часов уведомить Роскомнадзор об инциденте, предполагаемых причинах, предполагаемом вреде правам субъектов, принятых мерах и лице, уполномоченном на взаимодействие с регулятором;</li>
+<li>в течение 72 часов направить результаты внутреннего расследования и сведения о лицах, действия которых стали причиной инцидента, если такие есть.</li>
+</ul>
+<p>Обязанность уведомлять самих клиентов в этой части закона я не нашёл. Но на практике клиентам лучше сообщить сами: о том, что произошло, какие данные могли затронуть и что им делать (сменить пароль, насторожиться к звонкам). Формулировки согласуйте с юристом. Сроки и штрафы по этому блоку я не пересказываю целиком, они есть в статьях <a href="/blog/utechki-pd-24-chasa-2026/">про первые 24 часа при утечке</a> и <a href="/blog/chto-grozit-kompanii-za-utechku-bazy-2026/">про последствия утечки базы</a>. Сверяйте их с актуальной редакцией закона.</p>
+<p>Отдельный случай: взломаны не сервер, а аккаунты в мессенджерах. Тогда нужны другие шаги, они описаны в статье <a href="/blog/vzlomali-telegram-ili-max-kompanii-2026/">про взлом аккаунтов Telegram и MAX</a>.</p>
+
+<h2 id="posle-vzloma">Что проверить после взлома и план по времени</h2>
+<div class="blog-table"><table>
+<thead><tr><th>Срок</th><th>Что делаем</th></tr></thead>
+<tbody>
+<tr><td>0-1 час</td><td>Фиксируем время, изолируем сервер, снимаем снимок диска</td></tr>
+<tr><td>1-4 часа</td><td>Копируем журналы, меняем доступы к панели хостера и токены, включаем двухфакторный вход</td></tr>
+<tr><td>4-24 часа</td><td>Определяем, затронуты ли персональные данные, уведомляем Роскомнадзор, поднимаем сервис на чистой системе</td></tr>
+<tr><td>1-3 суток</td><td>Отправляем результаты внутреннего расследования, сообщаем клиентам, проверяем данные и журналы</td></tr>
+<tr><td>1-2 недели</td><td>Закрываем найденную точку входа, настраиваем вход по ключу, копии вне сервера, мониторинг и вынос журналов</td></tr>
+</tbody>
+</table></div>
+<p>Что проверить после: изменились ли права и ключи на соседних серверах, не осталось ли старых токенов, нет ли новых входов в панель хостера, прошло ли очередное резервное копирование с новой системы. Для первого прохода по серверу хорошо подходит скрипт <a href="/blog/vps-audit-skript-proverki-bezopasnosti-vps-chto-proveryaet-i-chego-ne-vidit-2026/">vps-audit</a>, я разбирал, что он видит и чего нет.</p>
+
+<h2 id="kak-ya-rabotayu">Как я работаю и что нужно от вас</h2>
+<p>Если взлом уже случился, я иду по плану выше: изоляция, копия, журналы, ключи, чистая система, возврат сервиса, письмо в Роскомнадзор остаётся за вами с юристом. Если нужна судебная или криминалистическая экспертиза, это отдельная организация, я такую услугу не оказываю.</p>
+<p>От вас нужны доступ к панели хостера, к серверам, список сервисов на них и список людей, у кого были доступы. Хостинг и лицензии оплачиваются напрямую поставщику. Ориентир по моему прайсу, итог после технического аудита:</p>
+<div class="blog-table"><table>
+<thead><tr><th>Работа</th><th>Из чего складывается</th><th>Сумма</th></tr></thead>
+<tbody>
+<tr><td>Срочная переустановка одного сервера и возврат сервиса</td><td>Разработка по часам от 3 000 ₽/час, допущение 8 часов</td><td>от 24 000 ₽ (8 × 3 000)</td></tr>
+<tr><td>Защита после взлома: двухфакторный вход, копии, права доступа, защищённый удалённый доступ</td><td>Кибербезопасность</td><td>от 40 000 ₽, срок от 1 недели</td></tr>
+<tr><td>Разбор нескольких серверов и план исправлений</td><td>Технический аудит</td><td>от 50 000 ₽, срок от 1 недели</td></tr>
+<tr><td>Мониторинг и обновления постоянно</td><td>Поддержка</td><td>от 20 000 ₽/мес</td></tr>
+</tbody>
+</table></div>
+<p>Часы в первой строке допущение: реальное число зависит от объёма данных и количества сервисов. Если вы хотите проверить серверы до инцидента, начните с <a href="/services/cybersecurity/">услуги по кибербезопасности</a> или технического аудита.</p>
+
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю автоматизацию под ваш процесс: от 60 000 ₽, точную стоимость называю после разговора.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%92%D0%B7%D0%BB%D0%BE%D0%BC%20%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B0%3A%20%D1%87%D1%82%D0%BE%20%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B2%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%2024%20%D1%87%D0%B0%D1%81%D0%B0%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D1%83%20%D0%BF%D0%BE%D0%B4%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+<h2 id="faq">Частые вопросы</h2>
+<h3>Выключать ли взломанный сервер сразу?</h3>
+<p>Лучше сначала отрезать его от сети и снять снимок диска. Выключение стирает память, где могли остаться следы, а изоляция сети останавливает ущерб и сохраняет улики. Если сервер рассылает спам и вы не можете отрезать сеть, выключайте, это тоже допустимо.</p>
+<h3>Как отличить взлом от обычной нагрузки?</h3>
+<p>Нагрузка без причины, незнакомые процессы и ключи, исходящий трафик, письма от хостера о жалобах и входы в нерабочее время вместе дают картину. Один признак ещё не доказательство, но повод проверить остальные.</p>
+<h3>Можно ли просто почистить и работать дальше?</h3>
+<p>Если у атакующего были права администратора, нет. Вы не узнаете наверняка, что осталось. Переустановка из чистого образа с данными из копии до взлома надёжнее.</p>
+<h3>Нужно ли уведомлять Роскомнадзор, если данные могли и не утечь?</h3>
+<p>Закон говорит об инциденте, повлёкшем нарушение прав субъектов: неправомерная или случайная передача данных, доступ к ним. Граница в спорных случаях проходит по фактам, поэтому решайте такие вопросы с юристом и не откладывайте: срок считается с момента выявления инцидента.</p>
+<h3>Сколько стоит восстановление после взлома сервера?</h3>
+<p>Зависит от числа сервисов и состояния копий. Для одного сервера с понятным составом ориентир по моему прайсу начинается от 24 000 ₽ при допущении 8 часов по 3 000 ₽. Точную сумму называю после просмотра сервера.</p>
+
+<h2 id="vyvody">Что запомнить про взлом сервера</h2>
+<p>В первые сутки порядок такой: изолировать, снять снимок, сохранить журналы, сменить ключи, поднять сервис на чистой системе, уведомить регулятора, если были персональные данные. Решающей оказывается копия вне сервера: от неё зависело, сколько данных мне удалось вернуть.</p>
+<p>Если у вас нет уверенности, что на вашем сервере вход закрыт, копии лежат вне сервера, а журналы вынесены наружу, оставьте заявку на технический аудит. Я назову срок и сумму после короткого разговора.</p>
+
+                    </div>
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+<div class="blog-services-offer">
+  <div class="blog-services-offer-eyebrow">Обсудим вашу задачу</div>
+  <h3 class="blog-services-offer-title">Что я делаю для бизнеса</h3>
+  <p class="blog-services-offer-lead">Напишите одной фразой, что нужно. Отвечу, что подойдёт, сколько займёт и сколько стоит. Сообщение уже подготовлено.</p>
+  <ul class="blog-services-offer-list"><li><i class="ph-fill ph-plugs-connected"></i> <span>Связка учёта, CRM, сайта и мессенджеров</span></li><li><i class="ph-fill ph-robot"></i> <span>Боты и ИИ-помощники для рутины</span></li><li><i class="ph-fill ph-code"></i> <span>Сайты, боты и системы под задачу</span></li><li><i class="ph-fill ph-shield-check"></i> <span>Защита данных и доступов</span></li></ul>
+  <div class="blog-services-offer-ctas">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%92%D0%B7%D0%BB%D0%BE%D0%BC%20%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B0%3A%20%D1%87%D1%82%D0%BE%20%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%20%D0%B2%20%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%2024%20%D1%87%D0%B0%D1%81%D0%B0%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83." target="_blank" rel="noopener" class="blog-services-offer-cta">
+      <i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Написать в Telegram
+    </a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="blog-services-offer-cta blog-services-offer-cta-max">
+      <i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> Написать в MAX
+    </a>
+    <a href="https://chimitdorzhi.tech/services/cybersecurity/" class="blog-services-offer-cta blog-services-offer-cta-max"><i class="ph ph-arrow-right" aria-hidden="true"></i> Проверить защиту серверов</a>
+  </div>
+</div>
+                    <div class="blog-cta-card">
+                        <div class="blog-cta-card-body">
+                            <h3>Бесплатно: чек-лист «Готов ли ваш бизнес к 152-ФЗ»</h3>
+                            <p>12 пунктов, которые проверяют готовность за час: данные, согласия, уведомление в РКН, локализация, защита. Отметьте, что уже сделано, и увидите дыры, за которые сейчас штрафуют.</p>
+                        </div>
+                        <div class="blog-cta-card-actions">
+                            <a href="/checklist-152-fz/" class="btn btn-accent"><i class="ph-fill ph-clipboard-text" aria-hidden="true"></i> Открыть чек-лист</a>
+                        </div>
+                    </div>
+                    <section class="blog-related">
+  <h2>Читайте также</h2>
+  <div class="blog-grid"><a class="blog-card" href="/blog/vzlomali-sayt-chto-delat-2026/" data-category="security" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-shield-warning"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Безопасность</span>
+  <h3>Взломали сайт: что делать и как найти вирус</h3>
+  <p>Пошаговый план, если взломали сайт: как найти и удалить вирус, закрыть дыру, восстановить из бэкапа и защититься на будущее.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 22 июля 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/utechki-pd-24-chasa-2026/" data-category="legal" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-warning-octagon"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Право и compliance</span>
+  <h3>Утечки персональных данных: что делать в первые 24 часа</h3>
+  <p>Что делать в первые 60 минут, 4 часа, 24 часа и 72 часа после обнаружения утечки ПД. Уведомление РКН, информирование клиентов, штрафы 2026 до 500 млн ₽.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 20 мая 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 19 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/plan-na-sluchay-utechki-dannyh-2026/" data-category="security" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-warning"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Безопасность</span>
+  <h3>Что делать при утечке данных: план реагирования для бизнеса</h3>
+  <p>Утечка данных — вопрос «когда», а не «если». Разбираю план реагирования по шагам: что сделать в первые часы, кого уведомить и как снизить риск заранее. Без паники и без юридических выдумок.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 23 июня 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 9 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/rezervnye-kopii-vazhnee-chem-kazhetsya-2026/" data-category="expert" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-floppy-disk"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Экспертный блог</span>
+  <h3>Почему резервные копии важнее, чем кажется — пока не потерял</h3>
+  <p>О бэкапах вспоминают на следующий день после того, как всё потеряли. Разбираю, почему резервные копии — это страховка бизнеса, как делать их правильно по правилу 3-2-1 и почему непроверенный бэкап не считается.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 25 июня 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 9 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a></div>
+</section>
+                    
+                    <section class="blog-subscribe">
+  <div class="blog-subscribe-body">
+    <strong>Пишу о разработке, ИИ и законах для бизнеса</strong>
+    <p>Разборы, кейсы и практика — без воды. Выходит регулярно, читать 3–5 минут.</p>
+  </div>
+  <div class="blog-subscribe-actions">
+    <a href="https://t.me/chimitdorzhi_studio" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/channel_chimitdorzhi" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-broadcast" aria-hidden="true"></i> MAX</a>
+  </div>
+</section>
+                    
+                    
+                    
+                    
+                    
+                    <a class="blog-offer-cta" href="/predlozheniya/">
+                        <span class="blog-offer-cta-body">
+                            <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">474 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">474 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">474 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">474 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 474 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
+                        </span>
+                        <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
+                    </a>
+                </article>
+
+                <aside class="blog-toc" aria-label="Оглавление">
+  <h2><i class="ph ph-list-bullets" aria-hidden="true"></i> Содержание</h2>
+  <ol><li><a href="#priznaki"><span class="blog-toc-num">01</span> Признаки взлома сервера</a></li>
+<li><a href="#pervyy-chas"><span class="blog-toc-num">02</span> Первый час: изолировать, не выключать, снять копию</a></li>
+<li><a href="#klyuchi-i-paroli"><span class="blog-toc-num">03</span> Смена ключей и паролей</a></li>
+<li><a href="#zhurnaly"><span class="blog-toc-num">04</span> Журналы: сохранить и найти точку входа</a></li>
+<li><a href="#chistka-ili-pereustanovka"><span class="blog-toc-num">05</span> Чистить или переустанавливать</a></li>
+<li><a href="#uvedomlenie"><span class="blog-toc-num">06</span> Уведомления: Роскомнадзор, клиенты, 152-ФЗ</a></li>
+<li><a href="#posle-vzloma"><span class="blog-toc-num">07</span> Что проверить после взлома и план по времени</a></li>
+<li><a href="#kak-ya-rabotayu"><span class="blog-toc-num">08</span> Как я работаю и что нужно от вас</a></li>
+<li><a href="#faq"><span class="blog-toc-num">09</span> Частые вопросы</a></li>
+<li><a href="#vyvody"><span class="blog-toc-num">10</span> Что запомнить про взлом сервера</a></li></ol>
+</aside>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+    <div class="container footer-inner">
+        <div class="footer-cta">
+            <span class="section-label" data-i18n="footer.label">КОНТАКТ</span>
+            <h2 data-i18n="footer.h1">ЕСТЬ ЗАДАЧА?</h2>
+            <h2 class="text-gradient" data-i18n="footer.h2">ДАВАЙТЕ РЕШИМ.</h2>
+            <div class="footer-actions">
+                <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+                <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+                <a href="mailto:chimitdorzhi26@gmail.com" class="btn btn-ghost">chimitdorzhi26@gmail.com</a>
+                <a href="tel:+971563369591" class="btn btn-ghost"><i class="ph ph-phone" aria-hidden="true"></i> +971 56 336 9591</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 <span data-i18n="footer.copy">Дарижапов Чимитдоржи. Все права защищены.</span></p>
+            <div class="footer-legal">
+                <p class="footer-legal-name" data-i18n="footer.legal_name">RA Standard - F.Z.E</p>
+                <p class="footer-legal-details">
+                    <span data-i18n="footer.legal_licence">Лицензия 57033</span><span> · </span><span data-i18n="footer.legal_authority">Free Zones Authority of Ajman</span>
+                </p>
+                <p class="footer-legal-details" data-i18n="footer.legal_address">Эмират Аджман, ОАЭ</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about/" class="footer-policy-link">Об авторе</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/cases/" class="footer-policy-link">Кейсы</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/slovar/" class="footer-policy-link">Словарь терминов</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/privacy_policy.html" class="footer-policy-link" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/oferta.html" class="footer-policy-link" data-i18n="footer.oferta">Публичная оферта</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/terms.html" class="footer-policy-link" data-i18n="footer.terms">Пользовательское соглашение</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/accessibility/" class="footer-policy-link" data-i18n="footer.a11y">Доступность</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="/i18n.js?v=44" defer></script>
+<script src="/services-i18n.js?v=44" defer></script>
+<script src="/script.js?v=41" defer></script>
+<script src="/search-widget.js?v=1" defer></script>
+    <script>
+    (function(){
+      var bar=document.getElementById('readingProgress');
+      var art=document.querySelector('.blog-article');
+      if(!bar||!art)return;
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){bar.style.display='none';return;}
+      function upd(){
+        var r=art.getBoundingClientRect();
+        var total=art.offsetHeight-window.innerHeight;
+        var passed=Math.min(Math.max(-r.top,0),total);
+        bar.style.width=(total>0?(passed/total*100):0)+'%';
+      }
+      window.addEventListener('scroll',upd,{passive:true});
+      window.addEventListener('resize',upd,{passive:true});
+      upd();
+    })();
+    </script>
+    <script>
+    (function(){
+      var toc=document.querySelector('.blog-toc');
+      if(!toc)return;
+      var links=[].slice.call(toc.querySelectorAll('a[href^="#"]'));
+      if(!links.length)return;
+      var map={};
+      var targets=links.map(function(l){
+        var id=l.getAttribute('href').slice(1);
+        var el=document.getElementById(id);
+        if(el)map[id]=l;
+        return el;
+      }).filter(Boolean);
+      if(!targets.length)return;
+      var current=null;
+      function setActive(id){
+        if(current===id)return;
+        current=id;
+        links.forEach(function(l){l.classList.remove('active');});
+        if(map[id])map[id].classList.add('active');
+      }
+      var obs=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting)setActive(e.target.id);
+        });
+      },{rootMargin:'-20% 0px -70% 0px',threshold:0});
+      targets.forEach(function(t){obs.observe(t);});
+    })();
+    </script>
+</body>
+</html>
