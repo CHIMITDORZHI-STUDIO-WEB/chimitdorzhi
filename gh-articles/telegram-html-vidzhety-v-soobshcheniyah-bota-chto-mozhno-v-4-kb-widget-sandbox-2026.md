@@ -63,6 +63,8 @@ POST /bot&lt;token&gt;/sendWidget
 
 Когда нужен ввод, большие данные или карта, берите [Mini App](/blog/magazin-v-telegram-mini-app-2026/). Хранилище состояния для ботов и мини-приложений удобно держать в [PocketBase](/blog/pocketbase-svoy-bekend-v-odnom-fayle-dlya-botov-i-mini-prilozheniy-2026/). Как выбирать между Telegram, MAX и VK, я разбирал в [отдельной статье](/blog/chatbot-telegram-max-vk-2026/).
 
+Ориентиры по стоимости работ есть на странице [цен](/ceny/), точную сумму и срок называю после короткого описания задачи.
+
 ## Частые вопросы
 
 ### Виджет заменит Mini App?

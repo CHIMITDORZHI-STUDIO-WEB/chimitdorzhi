@@ -134,6 +134,8 @@ canonical: https://chimitdorzhi.tech/blog/korporativnyy-ai-assistent-na-svoih-da
 
 **Ставка на зарубежную модель с персональными данными.** Это и юридический риск, и риск утечки. Для чувствительных данных — только локальный или российский контур.
 
+Продолжение темы: [ИИ-поиск по данным компании без утечек: разбор PipesHub](/blog/pipeshub-kontekstnyj-sloj-znanij-kompanii-dlya-ii-agentov-s-pravami-dostupa-2026/) и [MindsHub: установка и настройка ИИ-помощника на своём сервере](/blog/mindshub-ii-agent-na-svoem-servere-dlya-pochty-diska-i-baz-ustanovka-i-nastrojka-2026/). В разборах есть ограничения проектов и что входит в установку и настройку под ключ.
+
 ## Частые вопросы
 
 ### Чем приватный RAG отличается от обычного чат-бота с AI?

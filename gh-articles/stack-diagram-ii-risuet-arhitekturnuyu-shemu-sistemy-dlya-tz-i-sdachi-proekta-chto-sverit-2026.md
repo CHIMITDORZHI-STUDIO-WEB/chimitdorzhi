@@ -67,6 +67,8 @@ canonical: https://chimitdorzhi.tech/blog/stack-diagram-ii-risuet-arhitekturnuyu
 
 - Положите схему и протокол сверки в приложение к ТЗ или акту передачи. Про остальное прочтите в статьях [про граф знаний по чужому коду при передаче проекта](/blog/understand-anything-graf-znaniy-po-chuzhomu-kodu-i-dokumentacii-peredacha-proekta-2026/) и [про доступы и документацию](/blog/kak-ne-stat-zalozhnikom-podryadchika-dostupy-repozitoriy-dokumentaciya-2026/).
 
+Ориентиры по стоимости работ есть на странице [цен](/ceny/), точную сумму и срок называю после короткого описания задачи.
+
 ## Частые вопросы
 
 ### Схема по описанию считается документацией проекта?

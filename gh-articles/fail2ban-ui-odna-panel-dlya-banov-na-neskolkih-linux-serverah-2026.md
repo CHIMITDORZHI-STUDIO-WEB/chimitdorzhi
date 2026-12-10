@@ -57,6 +57,8 @@ CrowdSec по его README (лицензия MIT) читает те же лог
 
 Правила для любой панели, которая запускает команды на сервере, те же, что в разборе [веб-панели для cron](/blog/cronmaster-veb-interfeys-dlya-zadaniy-cron-na-servere-2026/). Fail2Ban, правила, закрытую панель и уведомления я настраиваю в рамках [услуги по кибербезопасности](/services/cybersecurity/).
 
+Продолжение темы: [Shirudo и Auto XDP: установка и настройка защиты Linux на eBPF](/blog/shirudo-i-auto-xdp-zashchita-linux-servera-na-ebpf-ustanovka-i-nastrojka-2026/) и [vps-audit: что проверяет скрипт для VPS и чего не видит](/blog/vps-audit-skript-proverki-bezopasnosti-vps-chto-proveryaet-i-chego-ne-vidit-2026/). В разборах есть ограничения проектов и что входит в установку и настройку под ключ.
+
 ## Частые вопросы
 
 ### Заменяет ли панель Fail2Ban?
