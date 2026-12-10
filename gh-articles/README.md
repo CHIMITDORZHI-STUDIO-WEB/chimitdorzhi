@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2880**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2890**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1772,6 +1772,7 @@
 
 ## Право и 152-ФЗ
 
+- [ai-legal-claude: установка и настройка ИИ-проверки договоров](./ai-legal-claude-ii-proverka-dogovorov-i-yuridicheskih-dokumentov-na-svoem-servere-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ai-legal-claude-ii-proverka-dogovorov-i-yuridicheskih-dokumentov-na-svoem-servere-ustanovka-i-nastrojka-2026/)
 - [Screenpipe: запись экрана, чтобы найти рутину, и границы 152-ФЗ](./screenpipe-zapis-raboty-na-kompyuterah-kompanii-chtoby-najti-chto-avtomatizirovat-152-fz-i-granicy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/screenpipe-zapis-raboty-na-kompyuterah-kompanii-chtoby-najti-chto-avtomatizirovat-152-fz-i-granicy-2026/)
 - [Сайт автошколы: что обязательно по закону об образовании в 2026](./sayt-avtoshkoly-svedeniya-ob-obrazovatelnoy-organizacii-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-avtoshkoly-svedeniya-ob-obrazovatelnoy-organizacii-2026/)
 - [Сайт фитнес-клуба по закону: оферта, абонемент, возврат денег](./sayt-fitnes-kluba-abonement-oferta-vozvrat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-fitnes-kluba-abonement-oferta-vozvrat-2026/)
@@ -2069,6 +2070,15 @@
 
 ## Разработка
 
+- [TREK: установка и настройка планировщика поездок для агентства](./trek-svoj-planirovshchik-puteshestvij-dlya-turagentstva-i-semi-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/trek-svoj-planirovshchik-puteshestvij-dlya-turagentstva-i-semi-ustanovka-i-nastrojka-2026/)
+- [Arcane: установка и настройка веб-панели Docker для VPS](./arcane-veb-panel-upravleniya-docker-na-vps-ustanovka-i-nastrojka-bezopasnost-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/arcane-veb-panel-upravleniya-docker-na-vps-ustanovka-i-nastrojka-bezopasnost-2026/)
+- [Project NOMAD: установка и настройка сервера знаний без интернета](./project-nomad-avtonomnyj-server-znanij-dlya-obektov-bez-interneta-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/project-nomad-avtonomnyj-server-znanij-dlya-obektov-bez-interneta-ustanovka-i-nastrojka-2026/)
+- [Neko: установка и настройка виртуального браузера для команды](./neko-svoj-virtualnyj-brauzer-v-docker-dlya-komandy-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/neko-svoj-virtualnyj-brauzer-v-docker-dlya-komandy-ustanovka-i-nastrojka-2026/)
+- [Maestro: установка и настройка автотестов для приложения и сайта](./maestro-avtotesty-mobilnogo-prilozheniya-i-sajta-pered-sdachej-vnedrenie-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/maestro-avtotesty-mobilnogo-prilozheniya-i-sajta-pered-sdachej-vnedrenie-i-nastrojka-2026/)
+- [MindsHub: установка и настройка ИИ-помощника на своём сервере](./mindshub-ii-agent-na-svoem-servere-dlya-pochty-diska-i-baz-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/mindshub-ii-agent-na-svoem-servere-dlya-pochty-diska-i-baz-ustanovka-i-nastrojka-2026/)
+- [SmarterRouter: установка и настройка шлюза ИИ-моделей для офиса](./smarterrouter-shlyuz-lokalnyh-ii-modelej-ollama-v-ofise-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/smarterrouter-shlyuz-lokalnyh-ii-modelej-ollama-v-ofise-ustanovka-i-nastrojka-2026/)
+- [wormsign: установка и настройка проверки пакетов npm и PyPI](./wormsign-proverka-zavisimostej-proekta-na-vredonosnye-pakety-npm-i-pypi-vnedrenie-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/wormsign-proverka-zavisimostej-proekta-na-vredonosnye-pakety-npm-i-pypi-vnedrenie-i-nastrojka-2026/)
+- [netboot.xyz: установка и настройка загрузки ОС по сети для офиса](./netboot-xyz-ustanovka-os-po-seti-na-mnogo-kompyuterov-ofisa-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/netboot-xyz-ustanovka-os-po-seti-na-mnogo-kompyuterov-ofisa-nastrojka-2026/)
 - [NetBird: установка и настройка сети для офиса и удалёнки](./netbird-ustanovka-i-nastrojka-zashchishchyonnoj-seti-dlya-ofisa-i-udalyonki-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/netbird-ustanovka-i-nastrojka-zashchishchyonnoj-seti-dlya-ofisa-i-udalyonki-pod-klyuch-2026/)
 - [Centrifugo: установка и настройка живых уведомлений на сайте](./centrifugo-ustanovka-i-nastrojka-realtime-uvedomlenij-statusa-zakaza-i-chata-na-sajte-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/centrifugo-ustanovka-i-nastrojka-realtime-uvedomlenij-statusa-zakaza-i-chata-na-sajte-2026/)
 - [CrossDesk: установка и настройка своего сервера удалённого доступа](./crossdesk-svoj-server-udalyonnogo-dostupa-k-kompyuteram-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crossdesk-svoj-server-udalyonnogo-dostupa-k-kompyuteram-ustanovka-i-nastrojka-2026/)
