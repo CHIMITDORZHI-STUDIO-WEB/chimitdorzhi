@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2860**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2870**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1340,6 +1340,9 @@
 
 ## Отрасли
 
+- [Сайт и CRM для юрфирмы по банкротству физлиц: заявки и этапы](./sayt-i-crm-dlya-yurfirmy-po-bankrotstvu-fizlic-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-i-crm-dlya-yurfirmy-po-bankrotstvu-fizlic-2026/)
+- [Каркасные дома под ключ: сайт, калькулятор и CRM по этапам стройки](./karkasnye-doma-pod-klyuch-sayt-kalkulyator-crm-po-etapam-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/karkasnye-doma-pod-klyuch-sayt-kalkulyator-crm-po-etapam-2026/)
+- [Кадастр и геодезия: заявки, выезды и учёт работ в CRM и боте](./kadastr-i-geodeziya-zayavki-vyezdy-uchet-rabot-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kadastr-i-geodeziya-zayavki-vyezdy-uchet-rabot-2027/)
 - [Зарплата водителям в Битрикс24: ставки, рейсы и путевые листы](./zarplata-voditelyam-v-bitrix24-stavki-reysy-putevye-listy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zarplata-voditelyam-v-bitrix24-stavki-reysy-putevye-listy-2027/)
 - [Путевые листы 4-С и 4-П из трекера: проверки перед печатью](./putevye-listy-4-s-4-p-proverki-pered-pechatyu-iz-trekera-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/putevye-listy-4-s-4-p-proverki-pered-pechatyu-iz-trekera-2027/)
 - [Склад и ТСД для магазина на Wildberries (Вайлдберриз) и Ozon (Озон)](./sklad-i-tsd-dlya-magazina-na-wildberries-i-ozon-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sklad-i-tsd-dlya-magazina-na-wildberries-i-ozon-2027/)
@@ -2066,6 +2069,10 @@
 
 ## Разработка
 
+- [Внутренний ИИ-помощник для сотрудников: регламенты, 1С, CRM](./vnutrenniy-ii-pomoshchnik-dlya-sotrudnikov-reglamenty-1s-crm-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnutrenniy-ii-pomoshchnik-dlya-sotrudnikov-reglamenty-1s-crm-2027/)
+- [Яндекс Маркет: подключение продавца, FBS, FBY, DBS и остатки из 1С](./yandeks-market-podklyuchenie-prodavca-ostatki-iz-1s-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandeks-market-podklyuchenie-prodavca-ostatki-iz-1s-2026/)
+- [Регулярные платежи на сайте: подписка, абонемент, автоплатёж](./regulyarnye-platezhi-na-sayte-podpiska-abonement-avtoplatezh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/regulyarnye-platezhi-na-sayte-podpiska-abonement-avtoplatezh-2026/)
+- [Вертикальное монгольское письмо на сайте: шрифты, центровка, пиксели](./vertikalnoe-mongolskoe-pismo-na-sayte-shrifty-centrovka-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vertikalnoe-mongolskoe-pismo-na-sayte-shrifty-centrovka-2027/)
 - [Из amoCRM (амоЦРМ) или Excel (Эксель) в Битрикс24: перенос без потерь](./perenos-iz-amocrm-i-excel-v-bitrix24-bez-poter-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perenos-iz-amocrm-i-excel-v-bitrix24-bez-poter-2027/)
 - [Акт сверки в 1С: причины расхождений и где ИИ помогает и ошибается](./prichiny-rashozhdeniy-akt-sverki-1s-ii-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prichiny-rashozhdeniy-akt-sverki-1s-ii-2026/)
 - [Telegram (Телеграм) бот для заказов в МойСклад (MoySklad) по шагам](./telegram-bot-zakazy-v-moysklad-poshagovo-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/telegram-bot-zakazy-v-moysklad-poshagovo-2027/)
@@ -2623,6 +2630,7 @@
 
 ## Финансы
 
+- [Учёт для ИП без бухгалтера: доходы, чеки, налоги](./uchet-dlya-ip-bez-buhgaltera-dohody-cheki-nalogi-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-dlya-ip-bez-buhgaltera-dohody-cheki-nalogi-2027/)
 - [ЕНС с 1 сентября 2026: уведомление на год и зачёт с УКЭП](./ens-s-1-sentyabrya-2026-zachet-za-tretih-lic-ukep-uvedomlenie-na-god-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ens-s-1-sentyabrya-2026-zachet-za-tretih-lic-ukep-uvedomlenie-na-god-2026/)
 - [Сколько стоит 1С в 2026: ИТС, лицензии, облако, что обязательно](./skolko-stoit-1s-its-licenzii-chto-obyazatelno-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/skolko-stoit-1s-its-licenzii-chto-obyazatelno-2026/)
 - [Реестр эквайринга не сходится с выпиской в 1С БП: как сверить](./sverka-reestrov-ekvayringa-sberbank-alfa-v-1s-bp-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sverka-reestrov-ekvayringa-sberbank-alfa-v-1s-bp-2026/)
@@ -2688,6 +2696,8 @@
 
 ## Экспертное
 
+- [Как внедрить ИИ в команде без саботажа: обучение на один день](./vnedrenie-ii-v-komande-bez-sabotazha-obuchenie-na-odin-den-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnedrenie-ii-v-komande-bez-sabotazha-obuchenie-na-odin-den-2027/)
+- [Личный ИИ-агент предпринимателя: что делегировать, а что нет](./lichnyy-ii-agent-predprinimatelya-chto-delegirovat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/lichnyy-ii-agent-predprinimatelya-chto-delegirovat-2027/)
 - [Своя система вместо Битрикс24 (Bitrix24) и 5 подписок: когда дешевле](./svoya-sistema-vmesto-bitrix24-i-podpisok-raschet-5-let-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoya-sistema-vmesto-bitrix24-i-podpisok-raschet-5-let-2027/)
 - [Персональные данные в ОАЭ (PDPL): переписка с клиентами, бот и CRM](./pdpl-oae-perepiska-s-klientami-bot-crm-personalnye-dannye-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/pdpl-oae-perepiska-s-klientami-bot-crm-personalnye-dannye-2026/)
 - [Технический ИТ-аудит для малого бизнеса: что проверяют и сколько стоит](./tehnicheskiy-it-audit-malogo-biznesa-chto-proveryaem-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/tehnicheskiy-it-audit-malogo-biznesa-chto-proveryaem-skolko-stoit-2027/)
