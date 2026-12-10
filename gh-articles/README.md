@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2890**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2900**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -37,6 +37,7 @@
 
 ## AI для разработчиков
 
+- [T-Pro и T-Lite на своём сервере: железо, лицензия, задачи](./t-pro-i-t-lite-nejroseti-t-banka-na-servere-kompanii-zhelezo-licenziya-zadachi-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/t-pro-i-t-lite-nejroseti-t-banka-na-servere-kompanii-zhelezo-licenziya-zadachi-2026/)
 - [Как проверить прогнозную модель на истории и не обмануть себя](./proverka-prognoznoy-modeli-na-istorii-bektest-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/proverka-prognoznoy-modeli-na-istorii-bektest-2026/)
 - [Распознавание старинных и редких письменностей по фото](./raspoznavanie-starinnyh-pismennostey-po-foto-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspoznavanie-starinnyh-pismennostey-po-foto-2026/)
 - [Бот отправляет данные клиентов в нейросеть: как их обезличить](./obezlichivanie-dannyh-pered-otpravkoy-v-neyroset-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obezlichivanie-dannyh-pered-otpravkoy-v-neyroset-2026/)
@@ -1152,6 +1153,7 @@
 
 ## Киберспорт
 
+- [Как заработать на своём сервере майнкрафт честно и по правилам](./svoj-minecraft-server-kak-zarabatyvat-chestno-i-po-pravilam-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoj-minecraft-server-kak-zarabatyvat-chestno-i-po-pravilam-2026/)
 - [Спонсорство в киберспорте: как бренду зайти и не слить бюджет](./sponsorstvo-v-kibersporte-gayd-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sponsorstvo-v-kibersporte-gayd-2026/)
 - [Бизнес на приватном сервере GTA/CS/Minecraft: юнит-экономика, донат-система, риски с правообладателями](./biznes-privatnyy-server-gta-cs-minecraft-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/biznes-privatnyy-server-gta-cs-minecraft-2027/)
 - [Хостинг игровых серверов как SaaS-бизнес: аналог Pterodactyl-платформ «под ключ»](./hosting-igrovyh-serverov-saas-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/hosting-igrovyh-serverov-saas-2027/)
@@ -1340,6 +1342,8 @@
 
 ## Отрасли
 
+- [Контроль температуры в рефрижераторе онлайн: датчик, трекер, сервер](./kontrol-temperatury-v-refrizheratore-datchiki-treker-i-svoj-server-vmesto-abonentki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kontrol-temperatury-v-refrizheratore-datchiki-treker-i-svoj-server-vmesto-abonentki-2026/)
+- [Сайт рода: как создать родословную онлайн для семьи и землячества](./sajt-roda-i-rodoslovnaya-onlajn-dlya-semi-i-zemlyachestva-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sajt-roda-i-rodoslovnaya-onlajn-dlya-semi-i-zemlyachestva-2026/)
 - [Сайт и CRM для юрфирмы по банкротству физлиц: заявки и этапы](./sayt-i-crm-dlya-yurfirmy-po-bankrotstvu-fizlic-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-i-crm-dlya-yurfirmy-po-bankrotstvu-fizlic-2026/)
 - [Каркасные дома под ключ: сайт, калькулятор и CRM по этапам стройки](./karkasnye-doma-pod-klyuch-sayt-kalkulyator-crm-po-etapam-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/karkasnye-doma-pod-klyuch-sayt-kalkulyator-crm-po-etapam-2026/)
 - [Кадастр и геодезия: заявки, выезды и учёт работ в CRM и боте](./kadastr-i-geodeziya-zayavki-vyezdy-uchet-rabot-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kadastr-i-geodeziya-zayavki-vyezdy-uchet-rabot-2027/)
@@ -2070,6 +2074,12 @@
 
 ## Разработка
 
+- [Аудит Битрикс24: портал превратился в хаос, как навести порядок](./bitrix24-prevratilsya-v-haos-audit-i-navedenie-poryadka-v-portale-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-prevratilsya-v-haos-audit-i-navedenie-poryadka-v-portale-2026/)
+- [Бот-модератор для группы Telegram: как убрать спам, ботов и ссылки](./bot-moderator-dlya-telegram-gruppy-spam-boty-ssylki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-moderator-dlya-telegram-gruppy-spam-boty-ssylki-2026/)
+- [Ошибка 409 в API Wildberries FBS: почему теряются заказы](./oshibka-409-v-api-wildberries-fbs-pochemu-teryayutsya-zakazy-i-kak-pochinit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oshibka-409-v-api-wildberries-fbs-pochemu-teryayutsya-zakazy-i-kak-pochinit-2026/)
+- [Хостинг удалил сервер: что делать, чтобы не остаться без сайта и бота](./hosting-poteryal-server-kak-biznesu-ne-ostatsya-bez-sajta-i-bota-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/hosting-poteryal-server-kak-biznesu-ne-ostatsya-bez-sajta-i-bota-2026/)
+- [Биржа мастеров для своего города: как сделать сервис поиска мастеров](./svoya-birzha-masterov-dlya-goroda-santehniki-elektriki-remont-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoya-birzha-masterov-dlya-goroda-santehniki-elektriki-remont-2026/)
+- [Бот для учреждения в MAX и на сайте: что требуется и как подключить](./bot-dlya-uchrezhdeniya-na-sajte-i-v-max-chto-trebuetsya-i-kak-podklyuchit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-dlya-uchrezhdeniya-na-sajte-i-v-max-chto-trebuetsya-i-kak-podklyuchit-2026/)
 - [TREK: установка и настройка планировщика поездок для агентства](./trek-svoj-planirovshchik-puteshestvij-dlya-turagentstva-i-semi-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/trek-svoj-planirovshchik-puteshestvij-dlya-turagentstva-i-semi-ustanovka-i-nastrojka-2026/)
 - [Arcane: установка и настройка веб-панели Docker для VPS](./arcane-veb-panel-upravleniya-docker-na-vps-ustanovka-i-nastrojka-bezopasnost-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/arcane-veb-panel-upravleniya-docker-na-vps-ustanovka-i-nastrojka-bezopasnost-2026/)
 - [Project NOMAD: установка и настройка сервера знаний без интернета](./project-nomad-avtonomnyj-server-znanij-dlya-obektov-bez-interneta-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/project-nomad-avtonomnyj-server-znanij-dlya-obektov-bez-interneta-ustanovka-i-nastrojka-2026/)
