@@ -1,0 +1,37 @@
+// Rosetta (rexion-ai): дообучение Inkling 2 Mini для декомпиляции бинарных файлов.
+// Факты и лицензия сверены по карточке на Hugging Face на 10.12.2026.
+module.exports = [
+  {
+    id: 'rosetta',
+    name: 'Rosetta (декомпилятор бинарников)',
+    developer: 'rexion-ai (Rahul Chandelkar)', country: 'не указана',
+    modality: ['code', 'cyber', 'reasoning'],
+    first: '2026-12', latest: '2026-12',
+    sizes: 'адаптер LoRA 1,4 ГБ к Inkling 2 Mini (26,4B, 3,4B активных)',
+    license: 'Apache 2.0',
+    commercial: 'yes',
+    hardware: ['gpu'],
+    ru: 'na',
+    industries: ['security', 'dev'],
+    ollama: false,
+    cpu: false,
+    summary: 'Модель, которая по готовому машинному коду восстанавливает исходный код на C: работает в связке с бесплатным декомпилятором Ghidra 12.2, берёт его черновой результат и переписывает в читаемый и работающий. Это адаптер LoRA (ранг 32, 1,4 ГБ) к Inkling 2 Mini, а не отдельная модель: базу придётся скачать у Thinking Machines. Обучена с подкреплением в четыре этапа; награду давала проверка поведением: восстановленную функцию и исходный бинарник запускают в изолированной песочнице на одних и тех же входах (дифференциальный фаззинг, AddressSanitizer), поэтому смысл сохраняется, даже если программа падает. По замерам автора, на 454 ранее не виденных бинарниках (строгая проверка фаззингом) верно восстановлено 91,41% за один проход и 95,59% при трёх попытках исправления с обратной связью от бинарника, на тех же весах. Для сравнения в таблице карточки модель SK2Decompile-6.7B даёт 50,44%. Открыты веса, 5908 обучающих примеров и 10 проверочных наборов, статья и код проверки. Цифры по тестам автора, независимой проверки нет. Законность разбора чужих программ зависит от лицензии на них и от страны.',
+    tasks: ['восстановление исходников из старых программ, у которых исходный код потерян', 'разбор подозрительных программ и поиск уязвимостей', 'исследования декомпиляции и проверка корректности восстановленного кода'],
+    where: ['информационная безопасность и анализ вредоносного кода', 'поддержка устаревшего программного обеспечения', 'исследовательские группы'],
+    versions: [['Rosetta (адаптер LoRA)', '2026-12']],
+    hf: 'https://huggingface.co/rexion-ai/rosetta',
+    github: 'https://github.com/HACKE-RC/rosetta',
+    alternatives: ['inkling', 'qwen-coder', 'nemotron'],
+    source: 'https://huggingface.co/rexion-ai/rosetta',
+    verified: true,
+    en: {
+      summary: "A model that recovers C source code from compiled machine code: it works together with the free Ghidra 12.2 decompiler, takes its rough output and rewrites it into readable, working code. It is a LoRA adapter (rank 32, 1.4 GB) on Inkling 2 Mini, not a standalone model: you download the base from Thinking Machines. It was trained with reinforcement learning in four stages; the reward came from checking behavior: the recovered function and the original binary are run in an isolated sandbox on the same inputs (differential fuzzing, AddressSanitizer), so the meaning is preserved even if the program crashes. By the author's measurements, on 454 previously unseen binaries (strict fuzz check) it recovers 91.41% correctly in one pass and 95.59% with three repair attempts guided by feedback from the binary, with the same weights. For comparison, SK2Decompile-6.7B scores 50.44% in the card's table. The weights, 5,908 training examples and 10 evaluation sets, the paper and the verification code are open. The figures are the author's own, with no independent check. Whether it is legal to analyze someone else's program depends on its license and on the country.",
+      tasks: ['recovering source from old programs whose source code is lost', 'analyzing suspicious programs and finding vulnerabilities', 'research on decompilation and checking the correctness of recovered code'],
+      where: ['information security and malware analysis', 'maintaining legacy software', 'research groups'],
+      license: 'Apache 2.0',
+      sizes: 'LoRA adapter of 1.4 GB on Inkling 2 Mini (26.4B, 3.4B active)',
+      developer: 'rexion-ai (Rahul Chandelkar)',
+      country: 'not stated',
+    },
+  },
+];
