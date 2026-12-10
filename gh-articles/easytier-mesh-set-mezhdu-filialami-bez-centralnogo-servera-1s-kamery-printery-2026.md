@@ -71,6 +71,8 @@ TUN-интерфейс требует прав администратора. Р�
 
 Включите Secure Mode, закрепите ключ узла, задайте каждой точке свой диапазон адресов и закройте всё ACL, кроме порта 1С и принтеров. Настрою и проверю в рамках [защищённого удалённого доступа](/services/secure-remote-access/).
 
+Продолжение темы: [NetBird: установка и настройка сети для офиса и удалёнки](/blog/netbird-ustanovka-i-nastrojka-zashchishchyonnoj-seti-dlya-ofisa-i-udalyonki-pod-klyuch-2026/) и [steer на OpenWrt: что идёт в туннель филиала, что напрямую](/blog/steer-marshrutizaciya-po-pravilam-na-openwrt-kakoj-trafik-v-tunnel-a-kakoj-napryamuyu-2026/). В разборах есть ограничения проектов и что входит в установку и настройку под ключ.
+
 ## Частые вопросы
 
 ### Нужен ли белый IP в филиалах?

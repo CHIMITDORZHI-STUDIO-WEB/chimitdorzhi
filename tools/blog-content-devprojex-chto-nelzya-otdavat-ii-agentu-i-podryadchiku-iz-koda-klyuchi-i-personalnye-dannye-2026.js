@@ -60,6 +60,8 @@ module.exports = `
 
 <p>Четвёртое. Если ключ мог попасть в чат, считайте его скомпрометированным и перевыпустите. Правила выдачи контекста и доступов для команды я настраиваю в рамках <a href="/services/cybersecurity/">услуги по кибербезопасности</a>.</p>
 
+<p>Продолжение темы: <a href="/blog/wormsign-proverka-zavisimostej-proekta-na-vredonosnye-pakety-npm-i-pypi-vnedrenie-i-nastrojka-2026/">wormsign: установка и настройка проверки пакетов npm и PyPI</a> и <a href="/blog/openbao-hranilishche-sekretov-dlya-servisov-botov-i-ii-agentov-ustanovka-i-nastrojka-2026/">OpenBao: установка и настройка хранилища секретов под ключ</a>. В разборах есть ограничения проектов и что входит в установку и настройку под ключ.</p>
+
 <h2 id="faq">Частые вопросы</h2>
 
 <h3>Достаточно ли включить маскирование, чтобы отдавать код подрядчику?</h3>
