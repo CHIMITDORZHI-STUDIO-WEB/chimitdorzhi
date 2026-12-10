@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2870**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2880**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2069,6 +2069,16 @@
 
 ## Разработка
 
+- [NetBird: установка и настройка сети для офиса и удалёнки](./netbird-ustanovka-i-nastrojka-zashchishchyonnoj-seti-dlya-ofisa-i-udalyonki-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/netbird-ustanovka-i-nastrojka-zashchishchyonnoj-seti-dlya-ofisa-i-udalyonki-pod-klyuch-2026/)
+- [Centrifugo: установка и настройка живых уведомлений на сайте](./centrifugo-ustanovka-i-nastrojka-realtime-uvedomlenij-statusa-zakaza-i-chata-na-sajte-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/centrifugo-ustanovka-i-nastrojka-realtime-uvedomlenij-statusa-zakaza-i-chata-na-sajte-2026/)
+- [CrossDesk: установка и настройка своего сервера удалённого доступа](./crossdesk-svoj-server-udalyonnogo-dostupa-k-kompyuteram-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crossdesk-svoj-server-udalyonnogo-dostupa-k-kompyuteram-ustanovka-i-nastrojka-2026/)
+- [CLI-Anything: установка и настройка ИИ-агента для программ без API](./cli-anything-ii-agent-upravlyaet-programmami-bez-api-vnedrenie-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/cli-anything-ii-agent-upravlyaet-programmami-bez-api-vnedrenie-i-nastrojka-2026/)
+- [Shirudo и Auto XDP: установка и настройка защиты Linux на eBPF](./shirudo-i-auto-xdp-zashchita-linux-servera-na-ebpf-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/shirudo-i-auto-xdp-zashchita-linux-servera-na-ebpf-ustanovka-i-nastrojka-2026/)
+- [OpenBao: установка и настройка хранилища секретов под ключ](./openbao-hranilishche-sekretov-dlya-servisov-botov-i-ii-agentov-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/openbao-hranilishche-sekretov-dlya-servisov-botov-i-ii-agentov-ustanovka-i-nastrojka-2026/)
+- [ARTEX, BugHunter, VulnDog: настройка ИИ-проверки сайта](./ii-proverka-sajta-na-uyazvimosti-artex-bughunter-i-vulndog-kak-zakazat-bezopasno-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-proverka-sajta-na-uyazvimosti-artex-bughunter-i-vulndog-kak-zakazat-bezopasno-2026/)
+- [ownCloud Infinite Scale: установка, настройка и сравнение с Nextcloud](./owncloud-infinite-scale-svoj-fajlovyj-server-ustanovka-i-nastrojka-sravnenie-s-nextcloud-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/owncloud-infinite-scale-svoj-fajlovyj-server-ustanovka-i-nastrojka-sravnenie-s-nextcloud-2026/)
+- [planTo3D: внедрение и настройка 3D-плана помещения на сайт](./planto3d-plan-pomeshcheniya-v-3d-model-dlya-sajta-remonta-i-prodazhi-vnedrenie-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/planto3d-plan-pomeshcheniya-v-3d-model-dlya-sajta-remonta-i-prodazhi-vnedrenie-i-nastrojka-2026/)
+- [Пульт на Zabbix: установка и настройка Community-версии](./zabbix-pult-community-rossijskij-monitoring-ustanovka-i-nastrojka-chto-vhodit-v-besplatnuyu-versiyu-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zabbix-pult-community-rossijskij-monitoring-ustanovka-i-nastrojka-chto-vhodit-v-besplatnuyu-versiyu-2026/)
 - [Внутренний ИИ-помощник для сотрудников: регламенты, 1С, CRM](./vnutrenniy-ii-pomoshchnik-dlya-sotrudnikov-reglamenty-1s-crm-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnutrenniy-ii-pomoshchnik-dlya-sotrudnikov-reglamenty-1s-crm-2027/)
 - [Яндекс Маркет: подключение продавца, FBS, FBY, DBS и остатки из 1С](./yandeks-market-podklyuchenie-prodavca-ostatki-iz-1s-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandeks-market-podklyuchenie-prodavca-ostatki-iz-1s-2026/)
 - [Регулярные платежи на сайте: подписка, абонемент, автоплатёж](./regulyarnye-platezhi-na-sayte-podpiska-abonement-avtoplatezh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/regulyarnye-platezhi-na-sayte-podpiska-abonement-avtoplatezh-2026/)
