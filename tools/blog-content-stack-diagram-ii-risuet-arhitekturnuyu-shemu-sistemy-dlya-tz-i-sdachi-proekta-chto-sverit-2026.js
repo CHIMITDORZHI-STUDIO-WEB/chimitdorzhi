@@ -56,6 +56,8 @@ module.exports = `
   <li>Положите схему и протокол сверки в приложение к ТЗ или акту передачи. Про остальное прочтите в статьях <a href="/blog/understand-anything-graf-znaniy-po-chuzhomu-kodu-i-dokumentacii-peredacha-proekta-2026/">про граф знаний по чужому коду при передаче проекта</a> и <a href="/blog/kak-ne-stat-zalozhnikom-podryadchika-dostupy-repozitoriy-dokumentaciya-2026/">про доступы и документацию</a>.</li>
 </ol>
 
+<p>Ориентиры по стоимости работ есть на странице <a href="/ceny/">цен</a>, точную сумму и срок называю после короткого описания задачи.</p>
+
 <h2 id="faq">Частые вопросы</h2>
 
 <h3>Схема по описанию считается документацией проекта?</h3>

@@ -55,6 +55,8 @@ module.exports = `
 
 <p>Когда нужен ввод, большие данные или карта, берите <a href="/blog/magazin-v-telegram-mini-app-2026/">Mini App</a>. Хранилище состояния для ботов и мини-приложений удобно держать в <a href="/blog/pocketbase-svoy-bekend-v-odnom-fayle-dlya-botov-i-mini-prilozheniy-2026/">PocketBase</a>. Как выбирать между Telegram, MAX и VK, я разбирал в <a href="/blog/chatbot-telegram-max-vk-2026/">отдельной статье</a>.</p>
 
+<p>Ориентиры по стоимости работ есть на странице <a href="/ceny/">цен</a>, точную сумму и срок называю после короткого описания задачи.</p>
+
 <h2 id="faq">Частые вопросы</h2>
 
 <h3>Виджет заменит Mini App?</h3>

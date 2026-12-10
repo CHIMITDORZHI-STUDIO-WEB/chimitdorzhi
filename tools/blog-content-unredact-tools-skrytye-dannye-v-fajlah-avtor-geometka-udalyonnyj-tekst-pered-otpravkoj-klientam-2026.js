@@ -64,6 +64,8 @@ module.exports = `
 
 <p>Смежное: <a href="/blog/presidio-obezlichivanie-personalnyh-dannyh-2026/">Presidio</a> ищет персональные данные в самом тексте, а <a href="/blog/vert-konverter-faylov-bez-zagruzki-na-chuzhie-servery-250-formatov-2026/">VERT</a> конвертирует файлы без загрузки на чужие серверы.</p>
 
+<p>Ориентиры по стоимости работ есть на странице <a href="/ceny/">цен</a>, точную сумму и срок называю после короткого описания задачи.</p>
+
 <h2 id="faq">Частые вопросы</h2>
 
 <h3>Достаточно ли закрасить текст чёрным прямоугольником в PDF?</h3>

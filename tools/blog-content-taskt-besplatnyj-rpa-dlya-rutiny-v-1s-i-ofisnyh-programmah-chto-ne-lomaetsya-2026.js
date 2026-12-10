@@ -63,6 +63,8 @@ module.exports = `
 <li><strong>Сравните.</strong> OpenRPA: MPL-2.0, Windows, последний тегированный выпуск 1.4.57.13 от 03.06.2025, репозиторий обновлялся 09.11.2026. pywinauto: библиотека Python, BSD-3-Clause, win32 и UI Automation, выпуск 1.0.0b1 от 15.10.2026, авторы называют проект хобби. Простой повтор делает <a href="/blog/crossmacro-zapis-i-povtor-deystviy-mishi-i-klaviatury-2026/">CrossMacro</a>. Их я сверял по README и GitHub, не запускал.</li>
 </ul>
 
+<p>Ориентиры по стоимости работ есть на странице <a href="/ceny/">цен</a>, точную сумму и срок называю после короткого описания задачи.</p>
+
 <h2 id="faq">Частые вопросы</h2>
 
 <h3>Какую версию брать, оригинал или uob?</h3>
