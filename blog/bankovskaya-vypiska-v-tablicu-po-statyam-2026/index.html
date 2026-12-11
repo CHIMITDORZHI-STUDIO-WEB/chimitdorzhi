@@ -445,7 +445,7 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 <h2 id="vypiska">С чего начинается: выгрузка выписки</h2>
 <p>Почти любой банк умеет выгружать выписку в стандартном формате обмена с учётными программами или в таблицу. Такой файл удобен: у каждого платежа есть дата, сумма, контрагент, его ИНН и назначение платежа.</p>
 <p>Скрипт читает этот файл, а не скриншоты и не распечатки. Если счетов в разных банках несколько, выписки можно загружать все вместе. Скрипт сложит их в одну таблицу и пометит, с какого счёта пришла строка.</p>
-<p>Выгрузку можно делать руками раз в месяц или раз в неделю. Если банк даёт доступ к выписке по API, её можно забирать автоматически. Это зависит от банка и тарифа, проверяем на старте.</p>
+<p>Выгрузку можно делать руками раз в месяц или раз в неделю. Если банк даёт доступ к выписке по API, её можно забирать автоматически. Это зависит от банка и тарифа, проверяем на старте. Если выписку удобнее получать сразу в 1С без файлов, посмотрите статью <a href="/blog/1s-direktbank-vypiski-i-platezhki-bez-vygruzki-faylov-2026/">про прямой обмен 1С с банком</a>.</p>
 
 <h2 id="pravila">Правила разнесения по статьям</h2>
 <p>Каждая строка выписки проходит через набор правил. Первое и самое надёжное — контрагент. Платёж арендодателю всегда идёт в аренду. Платёж поставщику сырья всегда в закупки. Контрагента скрипт узнаёт по ИНН, а не по названию, потому что название пишут по-разному.</p>
@@ -478,7 +478,6 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 <p>На выходе таблица: статьи по строкам, месяцы по столбцам. Видно, сколько ушло на каждую статью в каждом месяце и как это менялось. Отдельно поступления и отдельно выплаты.</p>
 <p>Это управленческий взгляд на деньги. Он нужен собственнику, чтобы принимать решения. Он не заменяет бухгалтерский учёт и налоговую отчётность. Как правильно отражать операции в учёте, решает ваш бухгалтер. Как выстроить управленку целиком, я писал в статье <a href="/blog/upravlencheskiy-uchet-malyy-biznes-2026/">управленческий учёт для малого бизнеса</a>.</p>
 
-<div class="blog-callout blog-callout-info blog-read-next"><i class="ph-fill ph-book-open" aria-hidden="true"></i><div><strong>Читайте дальше по теме</strong><ul><li><a href="/blog/sverka-dvuh-tablic-skriptom-2026/">Сверка двух таблиц или выписки с учётом: скрипт находит расхождения за минуты</a></li><li><a href="/blog/sverka-reestrov-ekvayringa-sberbank-alfa-v-1s-bp-2026/">Реестр эквайринга не сходится с выпиской в 1С БП: как сверить</a></li></ul></div></div>
 <h2 id="kak-vyglyadit">Как это выглядит, когда настроено</h2>
 <p>В начале месяца бухгалтер или помощник выгружает выписку и кладёт файл в папку. Через минуту в таблице появляется новый месяц. Почти все строки уже разложены по статьям.</p>
 <p>На листе неразнесённого десяток платежей. Помощник проставляет статьи и добавляет двух новых поставщиков в словарь. В следующем месяце они разнесутся сами.</p>
@@ -555,6 +554,30 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
   <div class="blog-card-meta">
     <span><i class="ph ph-calendar" aria-hidden="true"></i> 18 сентября 2026</span>
     <span><i class="ph ph-clock" aria-hidden="true"></i> 5 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/sverka-dvuh-tablic-skriptom-2026/" data-category="finance" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-arrows-left-right"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Финансы</span>
+  <h3>Сверка двух таблиц или выписки с учётом: скрипт находит расхождения за минуты</h3>
+  <p>Ручная сверка двух таблиц — часы работы и пропущенные ошибки. Разбираю, как скрипт сопоставляет записи, по какому ключу и что обычно находится при первой сверке.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 19 сентября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 5 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/1s-direktbank-vypiski-i-platezhki-bez-vygruzki-faylov-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-bank"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>1С:ДиректБанк (DirectBank): выписки и платёжки без выгрузки файлов</h3>
+  <p>Прямой обмен 1С с банком убирает ручную загрузку выписок и выгрузку платёжек. Разбираю, как он устроен, какие банки поддерживают ДиректБанк по списку 1С, как подключить, кто подписывает, где ломается и когда честнее остаться на файле.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 11 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 10 мин</span>
   </div>
   <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
 </a></div>
