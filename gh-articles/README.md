@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2904**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2913**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1345,6 +1345,11 @@
 ## Отрасли
 
 - [Оцифровать архив газеты: распознавание, поиск по годам, публикация](./ocifrovka-arhiva-gazety-raspoznavanie-poisk-po-godam-publikaciya-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ocifrovka-arhiva-gazety-raspoznavanie-poisk-po-godam-publikaciya-2026/)
+- [Ответственное хранение: учёт паллет, оплата по дням и кабинет клиента](./sklad-otvetstvennogo-hraneniya-uchet-pallet-oplata-po-dnyam-kabinet-klienta-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sklad-otvetstvennogo-hraneniya-uchet-pallet-oplata-po-dnyam-kabinet-klienta-2026/)
+- [Доступ в бокс без охранника: замки, PIN-коды, камеры и журнал входов](./dostup-v-boks-bez-ohrannika-elektronnye-zamki-pin-kody-zhurnal-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dostup-v-boks-bez-ohrannika-elektronnye-zamki-pin-kody-zhurnal-2026/)
+- [Должники на складе хранения: автосписание, блокировка доступа и договор](./dolzhniki-na-sklade-hraneniya-avtospisanie-blokirovka-dostupa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dolzhniki-na-sklade-hraneniya-avtospisanie-blokirovka-dostupa-2026/)
+- [Контейнерная площадка для хранения: карта мест, учёт и оплата](./konteynernaya-ploshchadka-arenda-konteynerov-dlya-hraneniya-karta-uchet-oplata-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/konteynernaya-ploshchadka-arenda-konteynerov-dlya-hraneniya-karta-uchet-oplata-2026/)
+- [Приём вещей на хранение с описью и фото: сезонное и при переезде](./priem-veshchey-na-hranenie-s-opisyu-i-foto-sezonnye-veshchi-pereezd-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/priem-veshchey-na-hranenie-s-opisyu-i-foto-sezonnye-veshchi-pereezd-2026/)
 - [Контроль температуры в рефрижераторе онлайн: датчик, трекер, сервер](./kontrol-temperatury-v-refrizheratore-datchiki-treker-i-svoj-server-vmesto-abonentki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kontrol-temperatury-v-refrizheratore-datchiki-treker-i-svoj-server-vmesto-abonentki-2026/)
 - [Сайт рода: как создать родословную онлайн для семьи и землячества](./sajt-roda-i-rodoslovnaya-onlajn-dlya-semi-i-zemlyachestva-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sajt-roda-i-rodoslovnaya-onlajn-dlya-semi-i-zemlyachestva-2026/)
 - [Сайт и CRM для юрфирмы по банкротству физлиц: заявки и этапы](./sayt-i-crm-dlya-yurfirmy-po-bankrotstvu-fizlic-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-i-crm-dlya-yurfirmy-po-bankrotstvu-fizlic-2026/)
@@ -1914,6 +1919,8 @@
 
 ## Продажи
 
+- [Оценка после услуги (CSAT): рейтинг мастеров и точек для собственника](./ocenka-posle-uslugi-csat-reyting-masterov-i-filialov-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ocenka-posle-uslugi-csat-reyting-masterov-i-filialov-2026/)
+- [Обратная связь B2B-клиентов после этапа: недовольство до разрыва](./obratnaya-svyaz-b2b-klientov-posle-etapa-signaly-ottoka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obratnaya-svyaz-b2b-klientov-posle-etapa-signaly-ottoka-2026/)
 - [Битрикс24 в Новосибирске и Омске: с чего начать, как выбрать исполнителя](./bitrix24-novosibirsk-omsk-s-chego-nachat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-novosibirsk-omsk-s-chego-nachat-2027/)
 - [Сайт по подписке или конструктор: что входит и чем отличается](./lite-sayt-po-podpiske-ili-konstruktor-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/lite-sayt-po-podpiske-ili-konstruktor-2026/)
 - [Что проверить у интегратора перед оплатой: чек-лист заказчика](./chek-list-integratora-pered-oplatoy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chek-list-integratora-pered-oplatoy-2026/)
@@ -2078,6 +2085,7 @@
 ## Разработка
 
 - [Бот сломался после обновления: стенд, копия и откат за минуты](./kak-obnovlyat-rabotayushchiy-bot-i-ne-lomat-ego-klientam-stend-kopiya-otkat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-obnovlyat-rabotayushchiy-bot-i-ne-lomat-ego-klientam-stend-kopiya-otkat-2026/)
+- [Опрос сотрудников через бота: eNPS и честная анонимность](./opros-sotrudnikov-enps-cherez-bota-anonimnost-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/opros-sotrudnikov-enps-cherez-bota-anonimnost-2026/)
 - [Аудит Битрикс24: портал превратился в хаос, как навести порядок](./bitrix24-prevratilsya-v-haos-audit-i-navedenie-poryadka-v-portale-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-prevratilsya-v-haos-audit-i-navedenie-poryadka-v-portale-2026/)
 - [Бот-модератор для группы Telegram: как убрать спам, ботов и ссылки](./bot-moderator-dlya-telegram-gruppy-spam-boty-ssylki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-moderator-dlya-telegram-gruppy-spam-boty-ssylki-2026/)
 - [Ошибка 409 в API Wildberries FBS: почему теряются заказы](./oshibka-409-v-api-wildberries-fbs-pochemu-teryayutsya-zakazy-i-kak-pochinit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oshibka-409-v-api-wildberries-fbs-pochemu-teryayutsya-zakazy-i-kak-pochinit-2026/)
@@ -2730,6 +2738,7 @@
 
 ## Экспертное
 
+- [Агрегаторы нейросетей с одним API: дешевле ли, риски, 152-ФЗ](./agregatory-ii-modeley-edinyy-api-riski-152-fz-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/agregatory-ii-modeley-edinyy-api-riski-152-fz-2026/)
 - [Как внедрить ИИ в команде без саботажа: обучение на один день](./vnedrenie-ii-v-komande-bez-sabotazha-obuchenie-na-odin-den-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnedrenie-ii-v-komande-bez-sabotazha-obuchenie-na-odin-den-2027/)
 - [Личный ИИ-агент предпринимателя: что делегировать, а что нет](./lichnyy-ii-agent-predprinimatelya-chto-delegirovat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/lichnyy-ii-agent-predprinimatelya-chto-delegirovat-2027/)
 - [Своя система вместо Битрикс24 (Bitrix24) и 5 подписок: когда дешевле](./svoya-sistema-vmesto-bitrix24-i-podpisok-raschet-5-let-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoya-sistema-vmesto-bitrix24-i-podpisok-raschet-5-let-2027/)
