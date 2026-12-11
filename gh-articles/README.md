@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2933**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2937**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -379,6 +379,8 @@
 
 ## Open-source и свой сервер
 
+- [WooCommerce: установка и настройка интернет-магазина под ключ](./woocommerce-internet-magazin-na-wordpress-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/woocommerce-internet-magazin-na-wordpress-ustanovka-i-nastrojka-pod-klyuch-2026/)
+- [Proxmox для офиса: установка и настройка сервера и копий под ключ](./proxmox-server-dlya-ofisa-virtualizaciya-i-rezervnye-kopii-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/proxmox-server-dlya-ofisa-virtualizaciya-i-rezervnye-kopii-ustanovka-i-nastrojka-pod-klyuch-2026/)
 - [Монтаж видео через Claude Code по папке: что остаётся человеку](./video-use-montazh-video-cherez-claude-code-po-papke-s-ishodnikami-chto-ostaetsya-cheloveku-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/video-use-montazh-video-cherez-claude-code-po-papke-s-ishodnikami-chto-ostaetsya-cheloveku-2026/)
 - [Nemotron 3.5 Transcribe: расшифровка звонков на своём сервере](./nemotron-3-5-transcribe-rasshifrovka-zvonkov-i-sovescheniy-na-svoem-servere-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nemotron-3-5-transcribe-rasshifrovka-zvonkov-i-sovescheniy-na-svoem-servere-2026/)
 - [Zammad: общая почта и мессенджеры в одну очередь обращений](./zammad-edinaya-sluzhba-podderzhki-iz-pochty-chata-i-sotsetey-na-svoem-servere-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zammad-edinaya-sluzhba-podderzhki-iz-pochty-chata-i-sotsetey-na-svoem-servere-2026/)
@@ -2089,6 +2091,8 @@
 
 ## Разработка
 
+- [OPNsense: установка и настройка фаервола и VPN для офиса под ключ](./opnsense-shlyuz-i-fayrvol-dlya-ofisa-vpn-dlya-filialov-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/opnsense-shlyuz-i-fayrvol-dlya-ofisa-vpn-dlya-filialov-ustanovka-i-nastrojka-pod-klyuch-2026/)
+- [AnythingLLM: установка и настройка ИИ по документам компании](./anythingllm-ii-po-dokumentam-kompanii-na-svoem-servere-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/anythingllm-ii-po-dokumentam-kompanii-na-svoem-servere-ustanovka-i-nastrojka-pod-klyuch-2026/)
 - [Бот сломался после обновления: стенд, копия и откат за минуты](./kak-obnovlyat-rabotayushchiy-bot-i-ne-lomat-ego-klientam-stend-kopiya-otkat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-obnovlyat-rabotayushchiy-bot-i-ne-lomat-ego-klientam-stend-kopiya-otkat-2026/)
 - [Опрос сотрудников через бота: eNPS и честная анонимность](./opros-sotrudnikov-enps-cherez-bota-anonimnost-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/opros-sotrudnikov-enps-cherez-bota-anonimnost-2026/)
 - [Камера отключилась или архив не пишется: оповещение в мессенджер](./kamera-otklyuchilas-arhiv-ne-pishetsya-opoveshchenie-v-messendzher-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kamera-otklyuchilas-arhiv-ne-pishetsya-opoveshchenie-v-messendzher-2026/)
