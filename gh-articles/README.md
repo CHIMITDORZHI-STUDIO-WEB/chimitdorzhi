@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2900**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2904**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -37,6 +37,8 @@
 
 ## AI для разработчиков
 
+- [Как обучить ИИ-агента под свою компанию: правила, правки, база ответов](./kak-obuchit-ii-agenta-pod-svoyu-kompaniyu-pravila-pravki-vladelca-baza-otvetov-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-obuchit-ii-agenta-pod-svoyu-kompaniyu-pravila-pravki-vladelca-baza-otvetov-2026/)
+- [ИИ-бот поддержки отвечает неправильно: как сделать, чтобы он не врал](./ii-bot-podderzhki-bez-vydumok-ne-znayu-vopros-sohranili-i-popolnenie-bazy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-bot-podderzhki-bez-vydumok-ne-znayu-vopros-sohranili-i-popolnenie-bazy-2026/)
 - [T-Pro и T-Lite на своём сервере: железо, лицензия, задачи](./t-pro-i-t-lite-nejroseti-t-banka-na-servere-kompanii-zhelezo-licenziya-zadachi-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/t-pro-i-t-lite-nejroseti-t-banka-na-servere-kompanii-zhelezo-licenziya-zadachi-2026/)
 - [Как проверить прогнозную модель на истории и не обмануть себя](./proverka-prognoznoy-modeli-na-istorii-bektest-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/proverka-prognoznoy-modeli-na-istorii-bektest-2026/)
 - [Распознавание старинных и редких письменностей по фото](./raspoznavanie-starinnyh-pismennostey-po-foto-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspoznavanie-starinnyh-pismennostey-po-foto-2026/)
@@ -1342,6 +1344,7 @@
 
 ## Отрасли
 
+- [Оцифровать архив газеты: распознавание, поиск по годам, публикация](./ocifrovka-arhiva-gazety-raspoznavanie-poisk-po-godam-publikaciya-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ocifrovka-arhiva-gazety-raspoznavanie-poisk-po-godam-publikaciya-2026/)
 - [Контроль температуры в рефрижераторе онлайн: датчик, трекер, сервер](./kontrol-temperatury-v-refrizheratore-datchiki-treker-i-svoj-server-vmesto-abonentki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kontrol-temperatury-v-refrizheratore-datchiki-treker-i-svoj-server-vmesto-abonentki-2026/)
 - [Сайт рода: как создать родословную онлайн для семьи и землячества](./sajt-roda-i-rodoslovnaya-onlajn-dlya-semi-i-zemlyachestva-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sajt-roda-i-rodoslovnaya-onlajn-dlya-semi-i-zemlyachestva-2026/)
 - [Сайт и CRM для юрфирмы по банкротству физлиц: заявки и этапы](./sayt-i-crm-dlya-yurfirmy-po-bankrotstvu-fizlic-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-i-crm-dlya-yurfirmy-po-bankrotstvu-fizlic-2026/)
@@ -2074,6 +2077,7 @@
 
 ## Разработка
 
+- [Бот сломался после обновления: стенд, копия и откат за минуты](./kak-obnovlyat-rabotayushchiy-bot-i-ne-lomat-ego-klientam-stend-kopiya-otkat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-obnovlyat-rabotayushchiy-bot-i-ne-lomat-ego-klientam-stend-kopiya-otkat-2026/)
 - [Аудит Битрикс24: портал превратился в хаос, как навести порядок](./bitrix24-prevratilsya-v-haos-audit-i-navedenie-poryadka-v-portale-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-prevratilsya-v-haos-audit-i-navedenie-poryadka-v-portale-2026/)
 - [Бот-модератор для группы Telegram: как убрать спам, ботов и ссылки](./bot-moderator-dlya-telegram-gruppy-spam-boty-ssylki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-moderator-dlya-telegram-gruppy-spam-boty-ssylki-2026/)
 - [Ошибка 409 в API Wildberries FBS: почему теряются заказы](./oshibka-409-v-api-wildberries-fbs-pochemu-teryayutsya-zakazy-i-kak-pochinit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oshibka-409-v-api-wildberries-fbs-pochemu-teryayutsya-zakazy-i-kak-pochinit-2026/)
