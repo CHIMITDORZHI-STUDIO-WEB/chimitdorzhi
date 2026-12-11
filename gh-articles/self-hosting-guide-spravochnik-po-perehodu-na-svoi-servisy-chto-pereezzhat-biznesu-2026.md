@@ -69,6 +69,8 @@ canonical: https://chimitdorzhi.tech/blog/self-hosting-guide-spravochnik-po-pere
 
 - Две недели работайте в двух системах, потом отключайте платную. Остальное переносите по одному сервису.
 
+Все мои разборы открытых программ собраны по задачам бизнеса на [карте разборов](/blog/open-source-dlya-biznesa-karta-razborov-po-zadacham-oktyabr-2026/), там у каждого проекта указано главное ограничение.
+
 ## Частые вопросы
 
 ### Self-Hosting-Guide можно установить как программу?

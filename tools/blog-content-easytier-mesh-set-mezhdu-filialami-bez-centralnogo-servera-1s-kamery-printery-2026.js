@@ -63,6 +63,8 @@ module.exports = `
 
 <p>Включите Secure Mode, закрепите ключ узла, задайте каждой точке свой диапазон адресов и закройте всё ACL, кроме порта 1С и принтеров. Настрою и проверю в рамках <a href="/services/secure-remote-access/">защищённого удалённого доступа</a>.</p>
 
+<p>Продолжение темы: <a href="/blog/netbird-ustanovka-i-nastrojka-zashchishchyonnoj-seti-dlya-ofisa-i-udalyonki-pod-klyuch-2026/">NetBird: установка и настройка сети для офиса и удалёнки</a> и <a href="/blog/steer-marshrutizaciya-po-pravilam-na-openwrt-kakoj-trafik-v-tunnel-a-kakoj-napryamuyu-2026/">steer на OpenWrt: что идёт в туннель филиала, что напрямую</a>. В разборах есть ограничения проектов и что входит в установку и настройку под ключ.</p>
+
 <h2 id="faq">Частые вопросы</h2>
 
 <h3>Нужен ли белый IP в филиалах?</h3>

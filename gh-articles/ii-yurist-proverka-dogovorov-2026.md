@@ -61,6 +61,8 @@ canonical: https://chimitdorzhi.tech/blog/ii-yurist-proverka-dogovorov-2026/
 
 Определите порог для живого юриста: например, все договоры дороже определённой суммы или со сроком больше года уходят человеку, остальное проверяет ИИ.
 
+Продолжение темы: [ai-legal-claude: установка и настройка ИИ-проверки договоров](/blog/ai-legal-claude-ii-proverka-dogovorov-i-yuridicheskih-dokumentov-na-svoem-servere-ustanovka-i-nastrojka-2026/). В разборе есть ограничения проекта и что входит в установку и настройку под ключ.
+
 ## Частые вопросы
 
 ### ИИ заменит мне юриста?

@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSH только по ключу: закрыть пароль без потери доступа</title>
+    <meta name="description" content="Как перевести SSH на вход по ключу: создание ключа, проверка во второй сессии, отключение пароля, откат через консоль хостера, fail2ban и Windows.">
+    <meta name="keywords" content="SSH, ключ, безопасность, fail2ban, VPS, OpenSSH">
+    <meta name="author" content="Дарижапов Чимитдоржи">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="canonical" href="https://chimitdorzhi.tech/blog/ssh-tolko-po-klyuchu-kak-zakryt-parol-i-ne-poteryat-dostup-2026/">
+    <link rel="alternate" hreflang="ru" href="https://chimitdorzhi.tech/blog/ssh-tolko-po-klyuchu-kak-zakryt-parol-i-ne-poteryat-dostup-2026/">
+    <link rel="alternate" hreflang="x-default" href="https://chimitdorzhi.tech/blog/ssh-tolko-po-klyuchu-kak-zakryt-parol-i-ne-poteryat-dostup-2026/">
+    <link rel="alternate" type="application/rss+xml" title="Блог Чимитдоржи Дарижапова" href="https://chimitdorzhi.tech/blog/feed.xml">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chimitdorzhi.tech/blog/ssh-tolko-po-klyuchu-kak-zakryt-parol-i-ne-poteryat-dostup-2026/">
+    <meta property="og:title" content="SSH только по ключу: закрыть пароль без потери доступа">
+    <meta property="og:description" content="Как перевести SSH на вход по ключу: создание ключа, проверка во второй сессии, отключение пароля, откат через консоль хостера, fail2ban и Windows.">
+    <meta property="og:image" content="https://chimitdorzhi.tech/blog/ssh-tolko-po-klyuchu-kak-zakryt-parol-i-ne-poteryat-dostup-2026/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="CHIMITDORZHI.TECH">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SSH только по ключу: закрыть пароль без потери доступа">
+    <meta name="twitter:description" content="Как перевести SSH на вход по ключу: создание ключа, проверка во второй сессии, отключение пароля, откат через консоль хостера, fail2ban и Windows.">
+    <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/ssh-tolko-po-klyuchu-kak-zakryt-parol-i-ne-poteryat-dostup-2026/cover.jpg">
+
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+    <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/phosphor/fill.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/phosphor/regular.css">
+        <link rel="stylesheet" href="/assets/phosphor/fill.css">
+    </noscript>
+    <link rel="stylesheet" href="/style.css?v=79">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "SSH только по ключу: как закрыть пароль и не потерять доступ",
+  "description": "Как перевести SSH на вход по ключу: создание ключа, проверка во второй сессии, отключение пароля, откат через консоль хостера, fail2ban и Windows.",
+  "image": "https://chimitdorzhi.tech/blog/ssh-tolko-po-klyuchu-kak-zakryt-parol-i-ne-poteryat-dostup-2026/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://chimitdorzhi.tech/#person",
+    "name": "Чимитдоржи Дарижапов",
+    "url": "https://chimitdorzhi.tech/about/",
+    "jobTitle": "IT-предприниматель, AI/ML-эксперт, специалист по 152-ФЗ",
+    "sameAs": [
+      "https://t.me/chimitdorzhi",
+      "https://t.me/chimitdorzhi_studio",
+      "https://max.ru/channel_chimitdorzhi",
+      "https://vk.com/chimitdorzhi",
+      "https://www.youtube.com/@chimitdorzhi_studio",
+      "https://github.com/chimitdorzhi",
+      "https://chimitdorzhi.tech/about/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Vanderbilt University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "MongoDB Inc."
+        }
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://chimitdorzhi.tech/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://chimitdorzhi.tech/#website"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chimitdorzhi.tech/blog/ssh-tolko-po-klyuchu-kak-zakryt-parol-i-ne-poteryat-dostup-2026/"
+  },
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-10",
+  "keywords": "SSH, ключ, безопасность, fail2ban, VPS, OpenSSH",
+  "articleSection": "Разработка",
+  "inLanguage": "ru",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-lead",
+      ".blog-tldr"
+    ]
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://chimitdorzhi.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://chimitdorzhi.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "SSH только по ключу: как закрыть пароль и не потерять доступ",
+      "item": "https://chimitdorzhi.tech/blog/ssh-tolko-po-klyuchu-kak-zakryt-parol-i-ne-poteryat-dostup-2026/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Что будет, если я закрою пароль и потеряю ключ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Вы войдёте через консоль хостера, добавите новый ключ и продолжите работу. Поэтому первым делом проверьте, что консоль у вас открывается и пароль для неё записан."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Нужно ли закрывать вход root?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Для малого бизнеса достаточно значения prohibit-password: root входит только по ключу. Полный запрет входа root (значение no) требует отдельного пользователя с правами администратора, это хорошо, но сначала настройте и проверьте его."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли оставить пароль, но поставить fail2ban?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Можно, это снижает риск, но слабый пароль остаётся слабым. Ключ на практике надёжнее, и это дешевле в обслуживании. Fail2ban лучше ставить поверх ключей."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ключ на флешке или в менеджере паролей?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Закрытый ключ нужно хранить в защищённом виде: с паролем на ключ, в менеджере паролей или на устройстве, которое вы контролируете. Файл ключа без пароля в общей папке или в мессенджере хранить нельзя."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как проверить, что пароль действительно закрыт?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Выполните вход с отключённым ключом и включённым паролем, команда указана выше. Ответ Permission denied (publickey) означает, что сервер не принимает пароль. Для полной картины сверьте вывод sshd -T."
+      }
+    }
+  ]
+}
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+var inject=function(){for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)};
+var go=function(){('requestIdleCallback' in window)?requestIdleCallback(inject,{timeout:5000}):setTimeout(inject,3000)};var run=function(){var c=null;try{c=JSON.parse(localStorage.getItem('cookieConsent'))}catch(_){}if(c&&c.analytics){go()}else{m.addEventListener('cookieConsent',function(ev){if(ev.detail&&ev.detail.analytics)go()})}};
+(e.readyState==='complete')?run():m.addEventListener('load',run);})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<!-- Цели Метрики: клики по контактам и услугам -->
+<script type="text/javascript">
+(function(){
+  var GOALS = [
+    { re: /t\.me\//i,                     goal: 'tg_click' },
+    { re: /max\.ru\//i,                    goal: 'max_click' },
+    { re: /audit\.chimitdorzhi\.tech/i,    goal: 'audit_click' },
+    { re: /chimitdorzhi\.tech\/services\//i, goal: 'service_click' },
+    { re: /chimitdorzhi\.tech\/predlozheniya\//i, goal: 'offer_click' }
+  ];
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
+    for (var i = 0; i < GOALS.length; i++) {
+      if (GOALS[i].re.test(href)) {
+        try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+</head>
+<body class="wx-read">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+
+    <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo">CHIMITDORZHI<span class="logo-dot">.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" data-i18n="nav.home">Главная</a></li>
+            <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+            <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+            <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+            <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+            <li class="nav-dropdown">
+                <a href="/cases/" class="nav-dropdown-toggle"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i></a>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-label" data-i18n="nav.proj.label">Наши продукты</div>
+                    <a href="https://gerel.space" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title">Gerel.space</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/universe_buryat/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/arey/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.arey">AREY</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </li>
+            <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-search-btn js-search-open" type="button" aria-label="Поиск по сайту"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+            <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Выбор языка">
+                <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+                <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+                <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">
+                <i class="ph ph-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://t.me/chimitdorzhi" target="_blank" class="btn btn-accent nav-cta" data-i18n="nav.cta">СВЯЗАТЬСЯ</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="/" data-i18n="nav.home">Главная</a></li>
+        <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+        <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+        <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+        <li class="mobile-has-submenu">
+            <details>
+                <summary aria-label="Проекты — развернуть"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down" aria-hidden="true"></i></summary>
+                <ul class="mobile-submenu">
+                    <li>
+                        <a href="https://gerel.space" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title">Gerel.space</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/universe_buryat/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/arey/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.arey">AREY</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                    </li>
+                </ul>
+            </details>
+        </li>
+        <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+    </ul>
+    <div class="mobile-controls">
+        <div class="mobile-lang-switcher" role="group" aria-label="Выбор языка">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+            <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle" aria-label="Переключить тему" aria-pressed="false">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-modal-backdrop js-search-close"></div>
+  <div class="search-modal-box">
+    <div class="search-modal-bar">
+      <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+      <input id="navSearchInput" type="search" placeholder="Поиск по статьям и предложениям…" autocomplete="off" aria-label="Поиск по сайту">
+      <button class="search-modal-close js-search-close" type="button" aria-label="Закрыть поиск"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="search-modal-results" id="navSearchResults"></div>
+  </div>
+</div>
+<style>
+.nav-search-btn{background:none;border:none;cursor:pointer;color:var(--text);font-size:1.2rem;padding:8px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;transition:color .2s;}
+.nav-search-btn:hover{color:var(--accent);}
+.search-modal{position:fixed;inset:0;z-index:10010;}
+.search-modal[hidden]{display:none;}
+.search-modal-backdrop{position:absolute;inset:0;background:rgba(10,12,16,.55);}
+.search-modal-box{position:relative;max-width:680px;margin:8vh auto 0;background:var(--bg-card);border:1.5px solid var(--border);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.3);overflow:hidden;}
+.search-modal-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--border);}
+.search-modal-bar i{color:var(--text-secondary);font-size:1.3rem;}
+.search-modal-bar input{flex:1;border:none;background:none;color:var(--text);font-family:inherit;font-size:1.05rem;outline:none;}
+.search-modal-close{background:none;border:none;color:var(--text-secondary);font-size:1.1rem;cursor:pointer;padding:4px 8px;line-height:1;}
+.search-modal-results{max-height:60vh;overflow:auto;}
+.search-modal-results .search-item{display:block;padding:12px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);}
+.search-modal-results .search-item:last-child{border-bottom:none;}
+.search-modal-results .search-item:hover{background:var(--bg-card-hover);}
+.search-modal-results .search-kind{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);}
+.search-modal-results .search-t{display:block;font-weight:700;font-size:.98rem;line-height:1.3;margin-top:1px;}
+.search-modal-results .search-d{display:block;color:var(--text-secondary);font-size:.85rem;line-height:1.4;margin-top:2px;}
+.search-modal-results .search-empty{padding:16px;color:var(--text-secondary);}
+@media(max-width:600px){.search-modal-box{margin:0;border-radius:0;height:100%;max-width:none;}.search-modal-results{max-height:calc(100vh - 62px);}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('searchModal');if(!modal)return;
+  var inp=document.getElementById('navSearchInput'),box=document.getElementById('navSearchResults');
+  var idx=null,loading=false,pending=null;
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function load(cb){if(idx)return cb();if(loading){pending=cb;return;}loading=true;fetch('/search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;cb();if(pending){var p=pending;pending=null;p();}}).catch(function(){});}
+  function render(q){var t=q.trim().toLowerCase();if(t.length<2){box.innerHTML='<div class="search-empty">Введите минимум 2 символа</div>';return;}var w=t.split(/\s+/);var res=idx.filter(function(it){var hay=(it.t+' '+it.d+' '+(it.g||'')+' '+(it.c||'')).toLowerCase();return w.every(function(x){return hay.indexOf(x)>=0;});});var n=res.length;res=res.slice(0,20);if(!n){box.innerHTML='<div class="search-empty">Ничего не найдено</div>';return;}box.innerHTML=res.map(function(it){return '<a class="search-item" href="'+it.u+'"><span class="search-kind">'+esc(it.k)+(it.c?' · '+esc(it.c):'')+'</span><span class="search-t">'+esc(it.t)+'</span><span class="search-d">'+esc(it.d).slice(0,110)+'</span></a>';}).join('')+(n>20?'<div class="search-empty">+ ещё '+(n-20)+' — уточните запрос</div>':'');}
+  function open(){modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){inp.focus();},30);load(function(){render(inp.value);});}
+  function close(){modal.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){if(e.target.closest('.js-search-open')){e.preventDefault();open();}else if(e.target.closest('.js-search-close')){close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)close();});
+  var deb;inp.addEventListener('input',function(){clearTimeout(deb);var q=inp.value;deb=setTimeout(function(){load(function(){render(q);});},110);});
+})();
+</script>
+
+    <main id="main" class="blog-article-wrap">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <a href="/">Главная</a>
+                <span class="breadcrumbs-sep">›</span>
+                <a href="/blog/">Блог</a>
+                <span class="breadcrumbs-sep">›</span>
+                <span aria-current="page">SSH только по ключу: как закрыть пароль и не потерять доступ</span>
+            </nav>
+
+            <div class="blog-article-layout">
+                <article class="blog-article">
+                    <div class="blog-meta">
+                        <a class="blog-meta-cat" href="/blog/category/development/"><i class="ph ph-bookmark" aria-hidden="true"></i> Разработка</a>
+                        <span><i class="ph ph-clock" aria-hidden="true"></i> 10 мин чтения</span>
+                        <time datetime="2026-12-08"><i class="ph ph-calendar" aria-hidden="true"></i> 8 декабря 2026</time>
+                    </div>
+
+                    <h1 class="blog-h1">SSH только по ключу: как закрыть пароль и не потерять доступ</h1>
+
+                    <p class="blog-lead">Закрыть вход по паролю в SSH можно за час и так, чтобы не запереть себя. Порядок действий, безопасные команды, ловушка с файлами хостера и откат через консоль, с опытом закрытия пароля на нескольких серверах.</p>
+
+                    <div class="blog-tags"><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>SSH</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>ключ</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>безопасность</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>fail2ban</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>VPS</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>OpenSSH</span></div>
+
+                    <div class="blog-body">
+                        
+<div class="blog-tldr"><h3>Коротко (TL;DR)</h3><ul>
+<li>Порядок один и не меняется: создать ключ, добавить его на сервер, открыть вторую сессию и проверить вход по ключу, только после этого отключать пароль. Первую сессию не закрывают, пока вторая не подтвердила, что всё работает.</li>
+<li>На современных системах настройки лучше класть в отдельный файл с именем, который читается первым, и проверять итог командой sshd -T. Иначе чужой файл из образа хостера может вернуть пароль обратно.</li>
+<li>Запасной вход при ошибке есть у каждого хостера: консоль в панели. Проверьте, что вы в неё заходите, до начала работ. Потерю ключа это тоже лечит.</li>
+</ul></div>
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю автоматизацию под ваш процесс: от 60 000 ₽, точную стоимость называю после разговора.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%ABSSH%20%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%BF%D0%BE%20%D0%BA%D0%BB%D1%8E%D1%87%D1%83%3A%20%D0%BA%D0%B0%D0%BA%20%D0%B7%D0%B0%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%BF%D0%B0%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B8%20%D0%BD%D0%B5%20%D0%BF%D0%BE%D1%82%D0%B5%D1%80%D1%8F%D1%82%D1%8C%20%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D1%83%20%D0%BF%D0%BE%D0%B4%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+
+
+<p>На одном из моих серверов за сутки шло около 8 800 попыток подобрать пароль к SSH. Успешных входов по паролю за предыдущие 30 дней не было, все входы шли по ключу, а fail2ban не стоял. Я закрыл вход по паролю там 21 ноября. 8 декабря после аудита ещё на двух серверах сделал то же самое. Ниже порядок, который я использую, с проверенными командами и местами, где можно запереть себя снаружи. Статья для владельца бизнеса с VPS и для администратора, который открывает SSH в интернет.</p>
+<div class="blog-callout blog-callout-warn">
+  <i class="ph-fill ph-warning"></i>
+  <div>
+    <strong>Главное правило.</strong> Сначала откройте вторую сессию и проверьте вход по ключу, потом закрывайте пароль. Первое окно с терминалом не закрывайте, пока второе не подтвердило, что вход по ключу работает.
+  </div>
+</div>
+
+<h2 id="podgotovka">Что подготовить до начала</h2>
+<ul>
+<li><strong>Консоль хостера.</strong> В панели почти у каждого провайдера есть веб-консоль или VNC. Она работает независимо от SSH. Зайдите в неё и убедитесь, что у вас есть пароль пользователя, под которым входите. Это ваш аварийный выход.</li>
+<li><strong>Копия настроек.</strong> Перед правками скопируйте каталог /etc/ssh. Откат займёт минуту.</li>
+<li><strong>Два входа.</strong> Откройте минимум два окна терминала на сервер. В одном работаете, второе остаётся страховкой.</li>
+<li><strong>Пароль root в менеджере паролей.</strong> Он понадобится для консоли. Как хранить пароли, я разбирал <a href="/blog/menedzher-paroley-vazhnee-antivirusa-2026/">в статье про менеджер паролей</a>.</li>
+</ul>
+<pre class="blog-code"><code># копия настроек SSH на сервере
+sudo cp -a /etc/ssh /root/backup-ssh-перед-правкой</code></pre>
+
+<h2 id="sozdanie-klyucha">Создание ключа</h2>
+<p>На своём компьютере, не на сервере. Команда одинакова для Linux, macOS и Windows (PowerShell с установленным клиентом OpenSSH):</p>
+<pre class="blog-code"><code>ssh-keygen -t ed25519 -C "ноутбук-офис"</code></pre>
+<p>Ed25519 имеет фиксированную длину, параметр размера для него не нужен. Комментарий после -C просто метка, чтобы потом понять, чей это ключ. Программа спросит пароль для защиты закрытого ключа, лучше его задать: тогда украденный файл ключа сам по себе бесполезен. Создадутся два файла: закрытый (без расширения) и открытый (с расширением pub). Закрытый ключ равен паролю: не отправляйте его в мессенджеры, в почту и в тикеты, и не копируйте на сервер. Открытый ключ можно показывать кому угодно, он будет лежать на сервере.</p>
+
+<h2 id="dobavlenie-na-server">Добавление ключа на сервер</h2>
+<p>На Linux и macOS есть команда, которая делает всё сама:</p>
+<pre class="blog-code"><code>ssh-copy-id -i ~/.ssh/id_ed25519.pub пользователь@сервер</code></pre>
+<p>В Windows ssh-copy-id нет. Самый надёжный путь без хитростей: передать файл копированием и дописать его на сервере.</p>
+<pre class="blog-code"><code># на Windows, в PowerShell
+scp $env:USERPROFILE/.ssh/id_ed25519.pub пользователь@сервер:/tmp/key.pub
+
+# на сервере
+mkdir -p ~/.ssh &amp;&amp; chmod 700 ~/.ssh
+cat /tmp/key.pub &gt;&gt; ~/.ssh/authorized_keys
+chmod 600 ~/.ssh/authorized_keys
+rm /tmp/key.pub</code></pre>
+<p>Многие панели хостеров позволяют вписать открытый ключ прямо в интерфейсе при создании сервера. Права на каталог и файл важны: если они слишком широкие, сервер может отказаться читать ключ.</p>
+
+<h2 id="proverka">Проверка во второй сессии</h2>
+<p>Откройте новое окно терминала и войдите по ключу, явно указав файл:</p>
+<pre class="blog-code"><code>ssh -i ~/.ssh/id_ed25519 пользователь@сервер</code></pre>
+<p>Если вход прошёл без запроса пароля пользователя (запрос пароля к самому ключу, если вы его задали, нормален), ключ работает. Если сервер просит пароль учётной записи, что-то не так: неверный файл, права или не тот пользователь. В этом случае пароль закрывать рано. Исправьте и повторите проверку, а первая сессия всё это время остаётся открытой.</p>
+
+<h2 id="otklyuchenie-parolya">Отключение пароля</h2>
+<p>Из справочника OpenSSH: параметр PasswordAuthentication по умолчанию включён, параметр KbdInteractiveAuthentication тоже, а старое название ChallengeResponseAuthentication считается устаревшим синонимом. Значение prohibit-password у PermitRootLogin запрещает root вход по паролю. Отключать надо оба способа ввода пароля.</p>
+<p>Принцип «побеждает первое найденное значение»: для каждого параметра sshd берёт то, что прочитал первым. В современных дистрибутивах основной файл подключает каталог sshd_config.d, и файлы оттуда читаются по алфавиту. Хостеры и cloud-init кладут туда свои файлы, и один из таких файлов, 50-cloud-init.conf, на некоторых образах содержит PasswordAuthentication yes. Если ваш файл называется 99-что-то.conf, пароль вернётся. Поэтому имя берут с нулём в начале.</p>
+<pre class="blog-code"><code># проверьте, что основной файл подключает каталог
+# (строка Include должна стоять выше любых своих PasswordAuthentication)
+grep -n Include /etc/ssh/sshd_config
+
+# создайте файл, который читается первым
+sudo tee /etc/ssh/sshd_config.d/00-keys-only.conf &gt; /dev/null &lt;&lt;'EOF'
+PasswordAuthentication no
+KbdInteractiveAuthentication no
+PermitRootLogin prohibit-password
+EOF
+
+# проверка синтаксиса, ничего не применяет
+sudo sshd -t
+
+# что sshd на самом деле будет использовать
+sudo sshd -T | grep -iE "passwordauthentication|kbdinteractiveauthentication|permitrootlogin"</code></pre>
+<p>Только после этого применяем и сразу идём проверять:</p>
+<pre class="blog-code"><code>sudo systemctl reload ssh      # на некоторых системах служба называется sshd</code></pre>
+<p>Если команда grep Include ничего не показала, у вас старая система без поддержки подключаемого каталога, и параметры надо менять прямо в основном файле. Открытая сессия при перечитывании настроек обычно остаётся, но проверять это не стоит, поэтому и нужна вторая.</p>
+<p>Теперь проверьте обе стороны. Вход по ключу в новом окне должен работать. А вход по паролю должен не работать, и это проверяется явным запретом ключа:</p>
+<pre class="blog-code"><code>ssh -o PreferredAuthentications=password -o PubkeyAuthentication=no пользователь@сервер</code></pre>
+<p>Ожидаемый ответ: Permission denied (publickey). Именно такой результат я видел на своих серверах после смены. Если сервер принял пароль, где-то остался другой файл с PasswordAuthentication yes, ищите его по выводу sshd -T и по каталогу sshd_config.d.</p>
+
+<h2 id="poterya-klyucha">Потеря ключа и откат через консоль</h2>
+<p>Закрытый вход по паролю в SSH не отключает вход через консоль хостера. Благодаря этому потеря ключа обходится без катастрофы.</p>
+<ol>
+<li><strong>Ключ потерян или украден.</strong> Зайдите через консоль хостера, создайте новый ключ на чистом компьютере, добавьте его в authorized_keys, удалите старый.</li>
+<li><strong>Ошибка в настройках, SSH не пускает.</strong> Консоль хостера, там удалите файл 00-keys-only.conf или восстановите каталог из копии и выполните reload службы. У меня именно так записан откат: удалить файл и перечитать конфигурацию.</li>
+<li><strong>Заранее заведите второй ключ.</strong> Резервный ключ с другого компьютера или хранимый в менеджере паролей. На одном из моих серверов в authorized_keys лежат два ключа.</li>
+<li><strong>Чужие служебные ключи не трогайте.</strong> На одном из серверов среди ключей был служебный ключ панели хостера старого образца (RSA 1024). Его я не трогал: через него работает доступ из панели. Проверяйте, кому принадлежит ключ, прежде чем удалять.</li>
+</ol>
+
+<h2 id="fail2ban">fail2ban и что ещё имеет смысл</h2>
+<p>Fail2ban читает журналы и по числу неудачных входов блокирует адрес правилом файрвола на заданное время. После отключения пароля он перестаёт быть защитой, потому что перебор паролей уже ничего не даёт, но убирает шум из журнала и нагрузку. На своих серверах я его не ставил: основную работу сделал запрет пароля. Если ставите, добавьте в параметр ignoreip свой адрес, иначе можно заблокировать самого себя при серии неудачных попыток. Для нескольких серверов удобна панель, о ней у меня есть <a href="/blog/fail2ban-ui-odna-panel-dlya-banov-na-neskolkih-linux-serverah-2026/">отдельная статья</a>. Смена порта только снижает шум в журнале.</p>
+<p>Общую настройку нового сервера описывает <a href="/blog/kak-nastroit-vps-s-nulya-2026/">гайд по VPS с нуля</a>, а список из 47 пунктов для сайта и сервера есть <a href="/blog/chek-list-bezopasnosti-sayta-47-punktov/">здесь</a>. Для проверки уже настроенных серверов можно прогнать скрипт <a href="/blog/vps-audit-skript-proverki-bezopasnosti-vps-chto-proveryaet-i-chego-ne-vidit-2026/">vps-audit</a>: я так и сделал, перед запуском прочитав его целиком, и после закрытия пароля на двух серверах из пяти проверил результат вручную. Остальные замечания, обновления, лишние открытые порты и заполненность диска, остались открытыми: закрытие пароля решило только один пункт.</p>
+
+<h2 id="windows">Windows и встроенный OpenSSH</h2>
+<p>На Windows 10 и 11 есть клиент OpenSSH. Согласно документации Microsoft, ssh-keygen по умолчанию создаёт ключ Ed25519, закрытый ключ хранится в профиле пользователя в каталоге .ssh, а служба ssh-agent по умолчанию отключена. Чтобы не вводить пароль ключа каждый раз, её включают в PowerShell от имени администратора:</p>
+<pre class="blog-code"><code>Get-Service ssh-agent | Set-Service -StartupType Automatic
+Start-Service ssh-agent
+ssh-add $env:USERPROFILE/.ssh/id_ed25519</code></pre>
+<p>Практический нюанс из моей работы. 8 декабря команда ssh из Git Bash вдруг стала выдавать Connection timed out ко всем серверам при открытом порту, а встроенный клиент Windows подключался нормально. Если у вас то же самое, попробуйте клиент из каталога System32/OpenSSH. Причину таймаута в Git Bash я не выяснял.</p>
+<p>Если сам сервер работает на Windows, для учётных записей администраторов открытые ключи лежат не в профиле, а в файле administrators_authorized_keys в каталоге ProgramData/ssh, и права на него должны быть только у администраторов и системы (это указано в той же документации Microsoft).</p>
+
+<h2 id="kak-ya-rabotayu">Как я работаю и что нужно от вас</h2>
+<p>Для меня это короткая плановая работа. Захожу на сервер, проверяю текущие настройки и журнал входов (были ли успешные входы по паролю), делаю копию настроек, настраиваю ключи для людей и служб, проверяю по порядку выше, фиксирую откат. После этого передаю вам короткий отчёт: кто и с каким ключом входит, где лежит откат.</p>
+<p>От вас нужны доступ к серверу (пока по паролю или по панели хостера), доступ к консоли в панели, список людей и служб, которые заходят на сервер. Хостинг оплачивается напрямую поставщику. Ориентир по моему прайсу, итог после технического аудита:</p>
+<div class="blog-table"><table>
+<thead><tr><th>Вариант</th><th>Из чего складывается</th><th>Сумма</th></tr></thead>
+<tbody>
+<tr><td>Один сервер, закрыть пароль и настроить ключи</td><td>Разработка по часам от 3 000 ₽/час, допущение 2 часа</td><td>от 6 000 ₽ (2 × 3 000)</td></tr>
+<tr><td>Несколько серверов, доступы, копии, защита</td><td>IT-инфраструктура</td><td>от 40 000 ₽, срок от 1 недели</td></tr>
+<tr><td>Проверка серверов и план исправлений</td><td>Технический аудит</td><td>от 50 000 ₽, срок от 1 недели</td></tr>
+<tr><td>Постоянный присмотр за серверами и компьютерами</td><td>Приходящий администратор</td><td>от 10 000 ₽/мес</td></tr>
+</tbody>
+</table></div>
+<p>Два часа допущение для простого случая: без нескольких пользователей, без Windows-серверов и без нестандартных образов. Если хотите начать с проверки, оставьте заявку на <a href="/services/it-infrastructure/">настройку IT-инфраструктуры</a> или технический аудит.</p>
+
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю автоматизацию под ваш процесс: от 60 000 ₽, точную стоимость называю после разговора.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%ABSSH%20%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%BF%D0%BE%20%D0%BA%D0%BB%D1%8E%D1%87%D1%83%3A%20%D0%BA%D0%B0%D0%BA%20%D0%B7%D0%B0%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%BF%D0%B0%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B8%20%D0%BD%D0%B5%20%D0%BF%D0%BE%D1%82%D0%B5%D1%80%D1%8F%D1%82%D1%8C%20%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D1%83%20%D0%BF%D0%BE%D0%B4%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+<h2 id="faq">Частые вопросы</h2>
+<h3>Что будет, если я закрою пароль и потеряю ключ?</h3>
+<p>Вы войдёте через консоль хостера, добавите новый ключ и продолжите работу. Поэтому первым делом проверьте, что консоль у вас открывается и пароль для неё записан.</p>
+<h3>Нужно ли закрывать вход root?</h3>
+<p>Для малого бизнеса достаточно значения prohibit-password: root входит только по ключу. Полный запрет входа root (значение no) требует отдельного пользователя с правами администратора, это хорошо, но сначала настройте и проверьте его.</p>
+<h3>Можно ли оставить пароль, но поставить fail2ban?</h3>
+<p>Можно, это снижает риск, но слабый пароль остаётся слабым. Ключ на практике надёжнее, и это дешевле в обслуживании. Fail2ban лучше ставить поверх ключей.</p>
+<h3>Ключ на флешке или в менеджере паролей?</h3>
+<p>Закрытый ключ нужно хранить в защищённом виде: с паролем на ключ, в менеджере паролей или на устройстве, которое вы контролируете. Файл ключа без пароля в общей папке или в мессенджере хранить нельзя.</p>
+<h3>Как проверить, что пароль действительно закрыт?</h3>
+<p>Выполните вход с отключённым ключом и включённым паролем, команда указана выше. Ответ Permission denied (publickey) означает, что сервер не принимает пароль. Для полной картины сверьте вывод sshd -T.</p>
+
+<h2 id="vyvody">Что запомнить про вход по ключу</h2>
+<p>Порядок: ключ, проверка во второй сессии, файл с нулём в имени, проверка sshd -t и sshd -T, перечитывание настроек, повторная проверка обеих сторон. Откат через консоль хостера один и тот же при любой ошибке, поэтому его нужно проверить до начала.</p>
+<p>Если серверов больше двух, и вы не уверены, на каком из них вход по паролю ещё открыт, напишите мне. Я пройду серверы, проверю, составлю короткий отчёт и назову срок и сумму после технического аудита.</p>
+
+                    </div>
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+<div class="blog-services-offer">
+  <div class="blog-services-offer-eyebrow">Обсудим вашу задачу</div>
+  <h3 class="blog-services-offer-title">Что я делаю для бизнеса</h3>
+  <p class="blog-services-offer-lead">Напишите одной фразой, что нужно. Отвечу, что подойдёт, сколько займёт и сколько стоит. Сообщение уже подготовлено.</p>
+  <ul class="blog-services-offer-list"><li><i class="ph-fill ph-plugs-connected"></i> <span>Связка учёта, CRM, сайта и мессенджеров</span></li><li><i class="ph-fill ph-robot"></i> <span>Боты и ИИ-помощники для рутины</span></li><li><i class="ph-fill ph-code"></i> <span>Сайты, боты и системы под задачу</span></li><li><i class="ph-fill ph-shield-check"></i> <span>Защита данных и доступов</span></li></ul>
+  <div class="blog-services-offer-ctas">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%ABSSH%20%D1%82%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D0%BF%D0%BE%20%D0%BA%D0%BB%D1%8E%D1%87%D1%83%3A%20%D0%BA%D0%B0%D0%BA%20%D0%B7%D0%B0%D0%BA%D1%80%D1%8B%D1%82%D1%8C%20%D0%BF%D0%B0%D1%80%D0%BE%D0%BB%D1%8C%20%D0%B8%20%D0%BD%D0%B5%20%D0%BF%D0%BE%D1%82%D0%B5%D1%80%D1%8F%D1%82%D1%8C%20%D0%B4%D0%BE%D1%81%D1%82%D1%83%D0%BF%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83." target="_blank" rel="noopener" class="blog-services-offer-cta">
+      <i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Написать в Telegram
+    </a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="blog-services-offer-cta blog-services-offer-cta-max">
+      <i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> Написать в MAX
+    </a>
+    <a href="https://chimitdorzhi.tech/services/it-infrastructure/" class="blog-services-offer-cta blog-services-offer-cta-max"><i class="ph ph-arrow-right" aria-hidden="true"></i> Настроить безопасный доступ к серверам</a>
+  </div>
+</div>
+                    
+                    <section class="blog-related">
+  <h2>Читайте также</h2>
+  <div class="blog-grid"><a class="blog-card" href="/blog/kak-nastroit-vps-s-nulya-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-terminal-window"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Как настроить VPS с нуля: пошаговый гайд для нетехнического владельца</h3>
+  <p>Свой сервер пугает многих: кажется, что там сплошные чёрные консоли и риск всё сломать одной командой. На деле настройка VPS с нуля укладывается в понятную последовательность шагов, которую можно пройти один раз и потом просто поддерживать.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 20 июля 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 5 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/svoy-vps-dlya-razrabotchika-2026/" data-category="development" data-clicks="46">
+  <span class="blog-card-popular"><i class="ph-fill ph-fire" aria-hidden="true"></i> Популярное</span>
+  <div class="blog-card-icon"><i class="ph-fill ph-hard-drives"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Свой VPS для разработчика в 2026: Selectel vs RuVDS vs Timeweb vs Yandex Cloud — реальное сравнение</h3>
+  <p>Реальный опыт инженера, пять лет живущего на Selectel + RuVDS + Yandex Cloud. Цены 2026, плюсы и минусы провайдеров, таблица сравнения 14 параметров, пошаговая настройка VPS за 30 минут с bash-скриптами, топ-15 self-hosted приложений и расчёт ROI.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 21 мая 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 25 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/chek-list-bezopasnosti-sayta-47-punktov/" data-category="security" data-clicks="1">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-shield-check"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Безопасность</span>
+  <h3>Чек-лист безопасности сайта: 47 пунктов от практика — что проверить за час</h3>
+  <p>47 пунктов проверки безопасности за час без специального ПО. HTTPS, OWASP Top 10, утечки, инфраструктура. С командами и инструкциями. Закрывает 80% типовых брешей.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 20 мая 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 20 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/fail2ban-ui-odna-panel-dlya-banov-na-neskolkih-linux-serverah-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-prohibit"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Fail2Ban UI: одна панель для банов на нескольких серверах и её риски</h3>
+  <p>Fail2Ban UI это веб-панель над обычным Fail2Ban для нескольких Linux-серверов: блокировки, поиск и разбан IP, jail и фильтры, уведомления. Разобрал лицензию AGPL-3.0, три способа подключения хостов, вход только через OIDC и почему панель нельзя выставлять в интернет.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 18 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a></div>
+</section>
+                    
+                    <section class="blog-subscribe">
+  <div class="blog-subscribe-body">
+    <strong>Пишу о разработке, ИИ и законах для бизнеса</strong>
+    <p>Разборы, кейсы и практика — без воды. Выходит регулярно, читать 3–5 минут.</p>
+  </div>
+  <div class="blog-subscribe-actions">
+    <a href="https://t.me/chimitdorzhi_studio" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/channel_chimitdorzhi" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-broadcast" aria-hidden="true"></i> MAX</a>
+  </div>
+</section>
+                    
+                    
+                    
+                    
+                    
+                    <a class="blog-offer-cta" href="/predlozheniya/">
+                        <span class="blog-offer-cta-body">
+                            <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">474 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">474 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">474 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">474 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 474 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
+                        </span>
+                        <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
+                    </a>
+                </article>
+
+                <aside class="blog-toc" aria-label="Оглавление">
+  <h2><i class="ph ph-list-bullets" aria-hidden="true"></i> Содержание</h2>
+  <ol><li><a href="#podgotovka"><span class="blog-toc-num">01</span> Что подготовить до начала</a></li>
+<li><a href="#sozdanie-klyucha"><span class="blog-toc-num">02</span> Создание ключа</a></li>
+<li><a href="#dobavlenie-na-server"><span class="blog-toc-num">03</span> Добавление ключа на сервер</a></li>
+<li><a href="#proverka"><span class="blog-toc-num">04</span> Проверка во второй сессии</a></li>
+<li><a href="#otklyuchenie-parolya"><span class="blog-toc-num">05</span> Отключение пароля</a></li>
+<li><a href="#poterya-klyucha"><span class="blog-toc-num">06</span> Потеря ключа и откат через консоль</a></li>
+<li><a href="#fail2ban"><span class="blog-toc-num">07</span> fail2ban и что ещё имеет смысл</a></li>
+<li><a href="#windows"><span class="blog-toc-num">08</span> Windows и встроенный OpenSSH</a></li>
+<li><a href="#kak-ya-rabotayu"><span class="blog-toc-num">09</span> Как я работаю и что нужно от вас</a></li>
+<li><a href="#faq"><span class="blog-toc-num">10</span> Частые вопросы</a></li>
+<li><a href="#vyvody"><span class="blog-toc-num">11</span> Что запомнить про вход по ключу</a></li></ol>
+</aside>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+    <div class="container footer-inner">
+        <div class="footer-cta">
+            <span class="section-label" data-i18n="footer.label">КОНТАКТ</span>
+            <h2 data-i18n="footer.h1">ЕСТЬ ЗАДАЧА?</h2>
+            <h2 class="text-gradient" data-i18n="footer.h2">ДАВАЙТЕ РЕШИМ.</h2>
+            <div class="footer-actions">
+                <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+                <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+                <a href="mailto:chimitdorzhi26@gmail.com" class="btn btn-ghost">chimitdorzhi26@gmail.com</a>
+                <a href="tel:+971563369591" class="btn btn-ghost"><i class="ph ph-phone" aria-hidden="true"></i> +971 56 336 9591</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 <span data-i18n="footer.copy">Дарижапов Чимитдоржи. Все права защищены.</span></p>
+            <div class="footer-legal">
+                <p class="footer-legal-name" data-i18n="footer.legal_name">RA Standard - F.Z.E</p>
+                <p class="footer-legal-details">
+                    <span data-i18n="footer.legal_licence">Лицензия 57033</span><span> · </span><span data-i18n="footer.legal_authority">Free Zones Authority of Ajman</span>
+                </p>
+                <p class="footer-legal-details" data-i18n="footer.legal_address">Эмират Аджман, ОАЭ</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about/" class="footer-policy-link">Об авторе</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/cases/" class="footer-policy-link">Кейсы</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/slovar/" class="footer-policy-link">Словарь терминов</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/privacy_policy.html" class="footer-policy-link" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/oferta.html" class="footer-policy-link" data-i18n="footer.oferta">Публичная оферта</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/terms.html" class="footer-policy-link" data-i18n="footer.terms">Пользовательское соглашение</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/accessibility/" class="footer-policy-link" data-i18n="footer.a11y">Доступность</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="/i18n.js?v=44" defer></script>
+<script src="/services-i18n.js?v=44" defer></script>
+<script src="/script.js?v=41" defer></script>
+<script src="/search-widget.js?v=1" defer></script>
+    <script>
+    (function(){
+      var bar=document.getElementById('readingProgress');
+      var art=document.querySelector('.blog-article');
+      if(!bar||!art)return;
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){bar.style.display='none';return;}
+      function upd(){
+        var r=art.getBoundingClientRect();
+        var total=art.offsetHeight-window.innerHeight;
+        var passed=Math.min(Math.max(-r.top,0),total);
+        bar.style.width=(total>0?(passed/total*100):0)+'%';
+      }
+      window.addEventListener('scroll',upd,{passive:true});
+      window.addEventListener('resize',upd,{passive:true});
+      upd();
+    })();
+    </script>
+    <script>
+    (function(){
+      var toc=document.querySelector('.blog-toc');
+      if(!toc)return;
+      var links=[].slice.call(toc.querySelectorAll('a[href^="#"]'));
+      if(!links.length)return;
+      var map={};
+      var targets=links.map(function(l){
+        var id=l.getAttribute('href').slice(1);
+        var el=document.getElementById(id);
+        if(el)map[id]=l;
+        return el;
+      }).filter(Boolean);
+      if(!targets.length)return;
+      var current=null;
+      function setActive(id){
+        if(current===id)return;
+        current=id;
+        links.forEach(function(l){l.classList.remove('active');});
+        if(map[id])map[id].classList.add('active');
+      }
+      var obs=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting)setActive(e.target.id);
+        });
+      },{rootMargin:'-20% 0px -70% 0px',threshold:0});
+      targets.forEach(function(t){obs.observe(t);});
+    })();
+    </script>
+</body>
+</html>
