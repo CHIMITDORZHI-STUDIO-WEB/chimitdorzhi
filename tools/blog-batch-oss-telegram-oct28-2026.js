@@ -12,7 +12,7 @@ module.exports = [
   E({ slug: "open-source-dlya-biznesa-karta-razborov-po-zadacham-oktyabr-2026", category: "opensource", heroIcon: "ph-fill ph-compass", ctaInternal: { url: "https://chimitdorzhi.tech/services/devops/", label: "Подобрать и развернуть open source под вашу задачу" },
     title: "Open source для бизнеса: карта разборов по задачам",
     metaTitle: "Open source для бизнеса: карта разборов 2026 по задачам",
-    metaDescription: "Карта разборов open source за октябрь 2026: 67 проектов по задачам бизнеса, главное ограничение каждого и таблица лицензий, которые меняют выбор.",
+    metaDescription: "Карта разборов open source за октябрь, ноябрь и декабрь 2026: 112 проектов по задачам бизнеса и таблица лицензий, которые меняют выбор.",
     excerpt: "Карта из девяти групп: ИИ-агенты, документы, знания, продажи, сайт, сеть, мониторинг, медиа и модели. Для каждого проекта одна строка и ссылка на разбор, плюс таблица лицензий.",
     tags: ["open source","карта разборов","self-hosted","выбор решения"],
     toc: [

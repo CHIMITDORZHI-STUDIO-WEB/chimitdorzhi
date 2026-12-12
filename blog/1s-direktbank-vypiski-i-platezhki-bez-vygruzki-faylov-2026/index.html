@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1С:ДиректБанк (DirectBank): обмен с банком без файлов</title>
+    <meta name="description" content="Как работает 1С:ДиректБанк: какие банки есть в списке 1С, подключение и подпись платёжек, типичные ошибки и когда обмен файлом разумнее. Сроки и цена настройки.">
+    <meta name="keywords" content="1С, ДиректБанк, банковская выписка, платёжные поручения, Бухгалтерия">
+    <meta name="author" content="Дарижапов Чимитдоржи">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="canonical" href="https://chimitdorzhi.tech/blog/1s-direktbank-vypiski-i-platezhki-bez-vygruzki-faylov-2026/">
+    <link rel="alternate" hreflang="ru" href="https://chimitdorzhi.tech/blog/1s-direktbank-vypiski-i-platezhki-bez-vygruzki-faylov-2026/">
+    <link rel="alternate" hreflang="x-default" href="https://chimitdorzhi.tech/blog/1s-direktbank-vypiski-i-platezhki-bez-vygruzki-faylov-2026/">
+    <link rel="alternate" type="application/rss+xml" title="Блог Чимитдоржи Дарижапова" href="https://chimitdorzhi.tech/blog/feed.xml">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chimitdorzhi.tech/blog/1s-direktbank-vypiski-i-platezhki-bez-vygruzki-faylov-2026/">
+    <meta property="og:title" content="1С:ДиректБанк (DirectBank): обмен с банком без файлов">
+    <meta property="og:description" content="Как работает 1С:ДиректБанк: какие банки есть в списке 1С, подключение и подпись платёжек, типичные ошибки и когда обмен файлом разумнее. Сроки и цена настройки.">
+    <meta property="og:image" content="https://chimitdorzhi.tech/blog/1s-direktbank-vypiski-i-platezhki-bez-vygruzki-faylov-2026/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="CHIMITDORZHI.TECH">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="1С:ДиректБанк (DirectBank): обмен с банком без файлов">
+    <meta name="twitter:description" content="Как работает 1С:ДиректБанк: какие банки есть в списке 1С, подключение и подпись платёжек, типичные ошибки и когда обмен файлом разумнее. Сроки и цена настройки.">
+    <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/1s-direktbank-vypiski-i-platezhki-bez-vygruzki-faylov-2026/cover.jpg">
+
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+    <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/phosphor/fill.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/phosphor/regular.css">
+        <link rel="stylesheet" href="/assets/phosphor/fill.css">
+    </noscript>
+    <link rel="stylesheet" href="/style.css?v=79">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "1С:ДиректБанк (DirectBank): выписки и платёжки без выгрузки файлов",
+  "description": "Как работает 1С:ДиректБанк: какие банки есть в списке 1С, подключение и подпись платёжек, типичные ошибки и когда обмен файлом разумнее. Сроки и цена настройки.",
+  "image": "https://chimitdorzhi.tech/blog/1s-direktbank-vypiski-i-platezhki-bez-vygruzki-faylov-2026/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://chimitdorzhi.tech/#person",
+    "name": "Чимитдоржи Дарижапов",
+    "url": "https://chimitdorzhi.tech/about/",
+    "jobTitle": "IT-предприниматель, AI/ML-эксперт, специалист по 152-ФЗ",
+    "sameAs": [
+      "https://t.me/chimitdorzhi",
+      "https://t.me/chimitdorzhi_studio",
+      "https://max.ru/channel_chimitdorzhi",
+      "https://vk.com/chimitdorzhi",
+      "https://www.youtube.com/@chimitdorzhi_studio",
+      "https://github.com/chimitdorzhi",
+      "https://chimitdorzhi.tech/about/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Vanderbilt University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "MongoDB Inc."
+        }
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://chimitdorzhi.tech/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://chimitdorzhi.tech/#website"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chimitdorzhi.tech/blog/1s-direktbank-vypiski-i-platezhki-bez-vygruzki-faylov-2026/"
+  },
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "keywords": "1С, ДиректБанк, банковская выписка, платёжные поручения, Бухгалтерия",
+  "articleSection": "Разработка",
+  "inLanguage": "ru",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-lead",
+      ".blog-tldr"
+    ]
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://chimitdorzhi.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://chimitdorzhi.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "1С:ДиректБанк (DirectBank): выписки и платёжки без выгрузки файлов",
+      "item": "https://chimitdorzhi.tech/blog/1s-direktbank-vypiski-i-platezhki-bez-vygruzki-faylov-2026/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Нужен ли договор ИТС, чтобы пользоваться ДиректБанком?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Отдельной платы за сервис 1С не берёт, а партнёры 1С перечисляют его среди сервисов, доступных с подпиской ИТС. Явного запрета работать без ИТС я в открытых источниках не нашёл. Обновления конфигурации без ИТС получить сложнее, а без них обмен со временем перестаёт работать. Свои условия уточните у партнёра 1С."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли подключить несколько банков в одной базе?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да, настройка делается на каждый счёт и организацию. Банки с разной технологией подписи настраиваются по отдельности, и на каждом компьютере должны стоять нужные компоненты."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Работает ли ДиректБанк в облачной 1С?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Обмен с банками в облачных вариантах 1С тоже встречается, но набор банков и способы подписи у конкретного облака я бы проверил до переезда, общего ответа тут нет. Сравнение облака и своего сервера есть в статье про 1С в облаке или на своём сервере."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Безопасно ли, что 1С сама отправляет платежи?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Платёж уходит только после подтверждения подписантом, программа без него ничего не отправит. Риски другие: общий компьютер, где сохранён токен, и права в 1С, выданные всем подряд. Их закрывают настройкой ролей и правилами хранения ключей."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько времени экономит прямой обмен?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Зависит от числа платежей. При паре платёжек в неделю почти нисколько. При десятках в день исчезает ручная загрузка файлов и риск загрузить выписку дважды. Точнее можно сказать после того, как посмотрю ваш поток платежей."
+      }
+    }
+  ]
+}
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+var inject=function(){for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)};
+var go=function(){('requestIdleCallback' in window)?requestIdleCallback(inject,{timeout:5000}):setTimeout(inject,3000)};var run=function(){var c=null;try{c=JSON.parse(localStorage.getItem('cookieConsent'))}catch(_){}if(c&&c.analytics){go()}else{m.addEventListener('cookieConsent',function(ev){if(ev.detail&&ev.detail.analytics)go()})}};
+(e.readyState==='complete')?run():m.addEventListener('load',run);})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<!-- Цели Метрики: клики по контактам и услугам -->
+<script type="text/javascript">
+(function(){
+  var GOALS = [
+    { re: /t\.me\//i,                     goal: 'tg_click' },
+    { re: /max\.ru\//i,                    goal: 'max_click' },
+    { re: /audit\.chimitdorzhi\.tech/i,    goal: 'audit_click' },
+    { re: /chimitdorzhi\.tech\/services\//i, goal: 'service_click' },
+    { re: /chimitdorzhi\.tech\/predlozheniya\//i, goal: 'offer_click' }
+  ];
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
+    for (var i = 0; i < GOALS.length; i++) {
+      if (GOALS[i].re.test(href)) {
+        try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+</head>
+<body class="wx-read">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+
+    <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo">CHIMITDORZHI<span class="logo-dot">.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" data-i18n="nav.home">Главная</a></li>
+            <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+            <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+            <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+            <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+            <li class="nav-dropdown">
+                <a href="/cases/" class="nav-dropdown-toggle"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i></a>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-label" data-i18n="nav.proj.label">Наши продукты</div>
+                    <a href="https://gerel.space" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title">Gerel.space</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/universe_buryat/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/arey/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.arey">AREY</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </li>
+            <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-search-btn js-search-open" type="button" aria-label="Поиск по сайту"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+            <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Выбор языка">
+                <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+                <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+                <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">
+                <i class="ph ph-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://t.me/chimitdorzhi" target="_blank" class="btn btn-accent nav-cta" data-i18n="nav.cta">СВЯЗАТЬСЯ</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="/" data-i18n="nav.home">Главная</a></li>
+        <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+        <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+        <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+        <li class="mobile-has-submenu">
+            <details>
+                <summary aria-label="Проекты — развернуть"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down" aria-hidden="true"></i></summary>
+                <ul class="mobile-submenu">
+                    <li>
+                        <a href="https://gerel.space" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title">Gerel.space</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/universe_buryat/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/arey/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.arey">AREY</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                    </li>
+                </ul>
+            </details>
+        </li>
+        <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+    </ul>
+    <div class="mobile-controls">
+        <div class="mobile-lang-switcher" role="group" aria-label="Выбор языка">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+            <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle" aria-label="Переключить тему" aria-pressed="false">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-modal-backdrop js-search-close"></div>
+  <div class="search-modal-box">
+    <div class="search-modal-bar">
+      <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+      <input id="navSearchInput" type="search" placeholder="Поиск по статьям и предложениям…" autocomplete="off" aria-label="Поиск по сайту">
+      <button class="search-modal-close js-search-close" type="button" aria-label="Закрыть поиск"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="search-modal-results" id="navSearchResults"></div>
+  </div>
+</div>
+<style>
+.nav-search-btn{background:none;border:none;cursor:pointer;color:var(--text);font-size:1.2rem;padding:8px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;transition:color .2s;}
+.nav-search-btn:hover{color:var(--accent);}
+.search-modal{position:fixed;inset:0;z-index:10010;}
+.search-modal[hidden]{display:none;}
+.search-modal-backdrop{position:absolute;inset:0;background:rgba(10,12,16,.55);}
+.search-modal-box{position:relative;max-width:680px;margin:8vh auto 0;background:var(--bg-card);border:1.5px solid var(--border);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.3);overflow:hidden;}
+.search-modal-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--border);}
+.search-modal-bar i{color:var(--text-secondary);font-size:1.3rem;}
+.search-modal-bar input{flex:1;border:none;background:none;color:var(--text);font-family:inherit;font-size:1.05rem;outline:none;}
+.search-modal-close{background:none;border:none;color:var(--text-secondary);font-size:1.1rem;cursor:pointer;padding:4px 8px;line-height:1;}
+.search-modal-results{max-height:60vh;overflow:auto;}
+.search-modal-results .search-item{display:block;padding:12px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);}
+.search-modal-results .search-item:last-child{border-bottom:none;}
+.search-modal-results .search-item:hover{background:var(--bg-card-hover);}
+.search-modal-results .search-kind{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);}
+.search-modal-results .search-t{display:block;font-weight:700;font-size:.98rem;line-height:1.3;margin-top:1px;}
+.search-modal-results .search-d{display:block;color:var(--text-secondary);font-size:.85rem;line-height:1.4;margin-top:2px;}
+.search-modal-results .search-empty{padding:16px;color:var(--text-secondary);}
+@media(max-width:600px){.search-modal-box{margin:0;border-radius:0;height:100%;max-width:none;}.search-modal-results{max-height:calc(100vh - 62px);}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('searchModal');if(!modal)return;
+  var inp=document.getElementById('navSearchInput'),box=document.getElementById('navSearchResults');
+  var idx=null,loading=false,pending=null;
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function load(cb){if(idx)return cb();if(loading){pending=cb;return;}loading=true;fetch('/search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;cb();if(pending){var p=pending;pending=null;p();}}).catch(function(){});}
+  function render(q){var t=q.trim().toLowerCase();if(t.length<2){box.innerHTML='<div class="search-empty">Введите минимум 2 символа</div>';return;}var w=t.split(/\s+/);var res=idx.filter(function(it){var hay=(it.t+' '+it.d+' '+(it.g||'')+' '+(it.c||'')).toLowerCase();return w.every(function(x){return hay.indexOf(x)>=0;});});var n=res.length;res=res.slice(0,20);if(!n){box.innerHTML='<div class="search-empty">Ничего не найдено</div>';return;}box.innerHTML=res.map(function(it){return '<a class="search-item" href="'+it.u+'"><span class="search-kind">'+esc(it.k)+(it.c?' · '+esc(it.c):'')+'</span><span class="search-t">'+esc(it.t)+'</span><span class="search-d">'+esc(it.d).slice(0,110)+'</span></a>';}).join('')+(n>20?'<div class="search-empty">+ ещё '+(n-20)+' — уточните запрос</div>':'');}
+  function open(){modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){inp.focus();},30);load(function(){render(inp.value);});}
+  function close(){modal.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){if(e.target.closest('.js-search-open')){e.preventDefault();open();}else if(e.target.closest('.js-search-close')){close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)close();});
+  var deb;inp.addEventListener('input',function(){clearTimeout(deb);var q=inp.value;deb=setTimeout(function(){load(function(){render(q);});},110);});
+})();
+</script>
+
+    <main id="main" class="blog-article-wrap">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <a href="/">Главная</a>
+                <span class="breadcrumbs-sep">›</span>
+                <a href="/blog/">Блог</a>
+                <span class="breadcrumbs-sep">›</span>
+                <span aria-current="page">1С:ДиректБанк (DirectBank): выписки и платёжки без выгрузки файлов</span>
+            </nav>
+
+            <div class="blog-article-layout">
+                <article class="blog-article">
+                    <div class="blog-meta">
+                        <a class="blog-meta-cat" href="/blog/category/development/"><i class="ph ph-bookmark" aria-hidden="true"></i> Разработка</a>
+                        <span><i class="ph ph-clock" aria-hidden="true"></i> 10 мин чтения</span>
+                        <time datetime="2026-12-11"><i class="ph ph-calendar" aria-hidden="true"></i> 11 декабря 2026</time>
+                    </div>
+
+                    <h1 class="blog-h1">1С:ДиректБанк (DirectBank): выписки и платёжки без выгрузки файлов</h1>
+
+                    <p class="blog-lead">Прямой обмен 1С с банком убирает ручную загрузку выписок и выгрузку платёжек. Разбираю, как он устроен, какие банки поддерживают ДиректБанк по списку 1С, как подключить, кто подписывает, где ломается и когда честнее остаться на файле.</p>
+
+                    <div class="blog-tags"><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>1С</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>ДиректБанк</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>банковская выписка</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>платёжные поручения</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>Бухгалтерия</span></div>
+
+                    <div class="blog-body">
+                        
+<div class="blog-tldr"><h3>Коротко (TL;DR)</h3><ul>
+<li>1С:ДиректБанк связывает программу 1С с банком напрямую: выписка приходит в базу по кнопке или по расписанию, платёжка уходит в банк без файлов 1c_to_kl.txt и kl_to_1c.txt.</li>
+<li>В списке 1С (данные банков на 14 ноября 2025 года) рублёвые платёжки так отправляют в 46 банков, валютные только в 4, автоматическую выписку по расписанию дают 7. Свой банк сверяйте на странице 1С и в самом банке.</li>
+<li>Настройка делается удалённо, при свежей версии конфигурации от одного дня. Платёжки подтверждает тот, у кого право подписи в банке, поэтому директора нужно позвать заранее.</li>
+</ul></div>
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю связку 1С с сайтом, CRM и ботом: от 40 000 ₽, точную стоимость называю после разговора. Кейс: <a href="/blog/servis-desk-1c-telegram-max-keys-2026/" data-goal="article_offer_case">Сервис Деск на 1С: задачи, учёт времени и боты в Telegram и MAX</a>.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB1%D0%A1%3A%D0%94%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%91%D0%B0%D0%BD%D0%BA%20(DirectBank)%3A%20%D0%B2%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B8%20%D0%B8%20%D0%BF%D0%BB%D0%B0%D1%82%D1%91%D0%B6%D0%BA%D0%B8%20%D0%B1%D0%B5%D0%B7%20%D0%B2%D1%8B%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8%20%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E%20%D1%81%201%D0%A1." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+
+
+<p>Бухгалтер, который каждое утро скачивает выписку из интернет-банка, ищет файл в «Загрузках» и грузит его в 1С, тратит на это минут десять. Платёжки в обратную сторону ещё дольше: выгрузить, зайти в банк, загрузить, подписать, потом проверить, что всё ушло. За месяц набегает несколько часов, а ошибки случаются как раз в эти минуты: загрузили не тот файл, забыли вчерашнюю выписку, отправили платёжку дважды.</p>
+<p>1С:ДиректБанк убирает файлы из этой цепочки. Ниже разберу, как он устроен, какие банки его поддерживают, как подключить, кто подписывает и где обычно ломается. В конце сравнение с обменом через файл, потому что иногда он честнее.</p>
+
+<h2 id="kak-rabotaet">Как устроен прямой обмен 1С с банком</h2>
+<p>ДиректБанк встроен в типовые конфигурации 1С, где ведут деньги: Бухгалтерию, УНФ, Управление торговлей, Комплексную автоматизацию и ERP. Отдельную программу ставить не нужно. Программа 1С по защищённому каналу обращается к серверу банка и забирает выписку или передаёт подписанную платёжку. Банковский клиент на компьютере для этого не нужен, хотя доступ в интернет-банк у вас остаётся.</p>
+<p>Что меняется в работе бухгалтера:</p>
+<ul>
+<li>Выписку за нужный период запрашивают прямо из списка банковских выписок. У части банков её можно получать по расписанию, тогда утром она уже в базе.</li>
+<li>Платёжное поручение создают в 1С, отправляют кнопкой, а статус («принято», «исполнено», «отклонено») возвращается обратно в документ.</li>
+<li>Загруженная выписка создаёт документы поступления и списания. Дальше их разносят по договорам и счетам, как и раньше.</li>
+</ul>
+<p>Сам сервис, по описанию 1С и банков-партнёров, дополнительной платы со стороны 1С не требует. Дистанционное обслуживание оплачивается по тарифам банка, и банк может попросить отдельное заявление или дополнительное соглашение. Эти условия уточняйте у своего менеджера.</p>
+
+<h2 id="banki">Какие банки поддерживают ДиректБанк</h2>
+<p>Список ведёт сама 1С на странице <a href="https://v8.1c.ru/tekhnologii/obmen-dannymi-i-integratsiya/realizovannye-resheniya/directbank-pryamoy-obmen-s-bankom/spisok-bankov-podderzhivayushchikh-tekhnologiyu-directbank/" target="_blank" rel="noopener">«Список банков, поддерживающих технологию DirectBank»</a>. Я смотрел её 11 декабря 2026 года, сам перечень там составлен по данным банков на 14 ноября 2025 года. Возможности у банков разные, поэтому сверяйте строку таблицы со своей задачей.</p>
+<div class="blog-table"><table>
+<thead><tr><th>Что нужно</th><th>Сколько банков в списке 1С</th><th>Примеры из списка</th></tr></thead>
+<tbody>
+<tr><td>Рублёвые платёжки и выписки напрямую</td><td>36</td><td>Сбербанк, ВТБ, Альфа-Банк, Т-Банк, Точка, Совкомбанк, Промсвязьбанк</td></tr>
+<tr><td>Рублёвые платёжки через компоненту поставщика банковской системы</td><td>10</td><td>Банк «Россия», Абсолют Банк, Примсоцбанк</td></tr>
+<tr><td>Зарплатные реестры</td><td>9</td><td>ВТБ, Альфа-Банк, Т-Банк, Сбербанк, Совкомбанк</td></tr>
+<tr><td>Валютные платёжки и выписки</td><td>4</td><td>Банк Открытие, Авангард, Росбанк, Точка</td></tr>
+<tr><td>Выписка по расписанию</td><td>7</td><td>Т-Банк, Райффайзенбанк, Альфа-Банк, Точка, ОЗОН Банк</td></tr>
+</tbody></table></div>
+<p>Две оговорки из того же списка. У Промсвязьбанка и Авангарда платёж нужно дополнительно подтвердить на стороне банка. У десяти банков из второй строки обмен идёт через внешнюю компоненту, и её ставят на каждый компьютер, с которого работают. Если вашего банка нет, 1С советует спросить в банке: подключения добавляются. Для Сбербанка в 2026 году сменилась технология обмена, подробно об этом в статье <a href="/blog/vypiska-sberbanka-v-1s-ne-gruzitsya-sber-api-2026/">про выписку Сбербанка и Sber API</a>.</p>
+
+<h2 id="podklyuchenie">Подключение по шагам и кто подписывает</h2>
+<p>Порядок у банков похожий, отличаются названия пунктов и способ подтверждения. Сроки ниже из моей оценки для одной организации и одного счёта при свежей версии конфигурации.</p>
+<ol>
+<li><strong>Проверка версии и банка, полдня.</strong> Смотрю номер релиза конфигурации, есть ли банк в списке и что он поддерживает. Если версия старая, сначала обновление на копии базы, это отдельный этап.</li>
+<li><strong>Заявление в банке, от одного до нескольких дней.</strong> Это делает ваша сторона: в интернет-банке подключают сервис <a href="https://chimitdorzhi.tech/services/business-automation/" class="blog-inline-link">обмена с 1С</a> или подписывают допсоглашение. У части банков заявку подписывает только руководитель.</li>
+<li><strong>Настройка в 1С, час-два.</strong> В карточке организации у банковского счёта или из списка выписок запускается помощник подключения. В него вводят логин и код из SMS, файл настроек от банка или выбирают сертификат.</li>
+<li><strong>Пробный обмен, в тот же день.</strong> Запрашиваем выписку за прошлую неделю, сравниваем остаток с интернет-банком, отправляем одну небольшую платёжку и ждём статус.</li>
+<li><strong>Правила разнесения, от часа.</strong> Настраиваем, как программа ищет контрагента и договор, создавать ли ненайденных контрагентов автоматически и проводить ли документы сразу.</li>
+</ol>
+<h3>Чем подписывают платёжки</h3>
+<p>Зависит от банка. Встречаются три варианта: одноразовый код по SMS на телефон подписанта, электронная подпись с криптопровайдером на компьютере и аппаратный токен. Правило одно: подписать платёжку может только тот, кому банк дал право подписи. Обычно это руководитель. Бухгалтер готовит и отправляет, директор подтверждает кодом. Заранее решите, что будет, когда директор в отпуске или вне зоны связи: второе право подписи оформляется в банке, программа тут ничего не обойдёт.</p>
+
+<h2 id="oshibki">Типичные ошибки и что с ними делать</h2>
+<p>Почти все обращения по ДиректБанку сводятся к нескольким причинам. Проверяйте сверху вниз.</p>
+<ul>
+<li><strong>Устаревшая конфигурация.</strong> Банк меняет протокол, а база не обновлялась год. Обмен перестаёт работать без понятной ошибки. Решение одно: обновить конфигурацию, предварительно сделав копию (как это организовать, в статье <a href="/blog/rezervnoe-kopirovanie-1c-2026/">про резервное копирование 1С</a>).</li>
+<li><strong>Истёк сертификат.</strong> Сертификаты для обмена с банком живут ограниченный срок: у Сбербанка, по описанию на ИТС, меньше года. Поставьте напоминание за месяц.</li>
+<li><strong>Сервис не включён в банке.</strong> Настройка в 1С сделана, а в интернет-банке услуга не подключена или заявку не подписал руководитель.</li>
+<li><strong>Не та организация или не тот счёт.</strong> В базе несколько юрлиц, настройка сделана на одно, выписку запрашивают по другому.</li>
+<li><strong>Работает у одного пользователя.</strong> Внешняя компонента, криптопровайдер или сертификат стоят только на компьютере главбуха, у второго бухгалтера обмен не идёт. Сюда же права в 1С: про то, как их выдавать без лишнего, есть отдельный разбор <a href="/blog/prava-dostupa-v-1c-utechka-bazy-2026/">о правах доступа в 1С</a>.</li>
+<li><strong>Дубли контрагентов.</strong> Включили автоматическое создание ненайденных контрагентов, и программа завела второго «ООО Ромашка» с другим написанием. Чистить потом дольше, чем один раз настроить поиск по ИНН.</li>
+<li><strong>Платежи не разносятся.</strong> Выписка загрузилась, а поступления висят без договора. Это уже вопрос правил разнесения. Как довести разнесение оплат до автомата, я разбирал в статье <a href="/blog/oplaty-sami-raznosyatsya-v-1c-2026/">про автоматическую разноску оплат</a>.</li>
+</ul>
+<p>Отдельно про файрвол и прокси. Если в офисе интернет идёт через фильтр, программе нужен доступ к адресам банка. Это решает тот, кто отвечает за сеть, по списку от банка.</p>
+
+<h2 id="fayl">Когда честнее остаться на обмене файлом</h2>
+<p>Обмен файлом формата 1CClientBankExchange никто не отменял, и иногда он разумнее. Сравнение по практическим признакам:</p>
+<div class="blog-table"><table>
+<thead><tr><th>Ситуация</th><th>ДиректБанк</th><th>Файл из интернет-банка</th></tr></thead>
+<tbody>
+<tr><td>Банк есть в списке, конфигурация типовая и свежая</td><td>Подходит, экономит время каждый день</td><td>Работает, но вручную</td></tr>
+<tr><td>Банка нет в списке</td><td>Недоступен</td><td>Единственный штатный путь</td></tr>
+<tr><td>Валютный счёт в банке без валютного ДиректБанка</td><td>Только рублёвая часть</td><td>Валюту грузят файлом</td></tr>
+<tr><td>Сильно доработанная или очень старая конфигурация</td><td>Сначала обновление, это деньги и время</td><td>Можно жить, пока решаете вопрос с обновлением</td></tr>
+<tr><td>Политика безопасности запрещает программе ходить во внешнюю сеть</td><td>Нужно согласование</td><td>Подходит</td></tr>
+<tr><td>Платежей несколько в месяц</td><td>Выгода маленькая</td><td>Вполне достаточно</td></tr>
+</tbody></table></div>
+<p>Если выписку потом ещё раскладывают по статьям для управленческого отчёта, это можно автоматизировать и при обмене файлом: пример в статье <a href="/blog/bankovskaya-vypiska-v-tablicu-po-statyam-2026/">о выписке в таблицу по статьям</a>. Для <a href="https://chimitdorzhi.tech/services/web-development/" class="blog-inline-link">эквайринга</a>, где банк присылает реестры отдельно, есть свой разбор <a href="/blog/sverka-reestrov-ekvayringa-sberbank-alfa-v-1s-bp-2026/">о сверке реестров эквайринга в 1С</a>.</p>
+
+<h2 id="byudzhet">Сколько стоит настройка</h2>
+<p>Отдельной позиции «подключить ДиректБанк» в моём прайсе нет, это работа по часам. Ниже пример для двух сценариев. Часы условные, точное число назову после того, как посмотрю базу.</p>
+<div class="blog-table"><table>
+<thead><tr><th>Позиция</th><th>Расчёт</th><th>Сумма</th></tr></thead>
+<tbody>
+<tr><td>Настройка обмена: одна организация, один банк из списка (разработка по часам, от 3 000 ₽/час)</td><td>3 ч × 3 000 ₽</td><td>от 9 000 ₽</td></tr>
+<tr><td>Обработка под нетиповую загрузку или правила разнесения в расширении (доработка 1С, от 2 700 ₽/час)</td><td>8 ч × 2 700 ₽</td><td>от 21 600 ₽</td></tr>
+<tr><td><strong>Сценарий А:</strong> банк в списке, версия свежая</td><td>9 000 ₽</td><td><strong>от 9 000 ₽</strong></td></tr>
+<tr><td><strong>Сценарий Б:</strong> плюс обработка</td><td>9 000 + 21 600 ₽</td><td><strong>от 30 600 ₽</strong></td></tr>
+<tr><td>Сопровождение: обновления, продление сертификатов, разбор сбоев (по желанию)</td><td>помесячно</td><td>от 15 000 ₽/мес</td></tr>
+<tr><td>Дистанционное обслуживание в банке</td><td colspan="2">оплачивается напрямую банку по его тарифу</td></tr>
+</tbody></table></div>
+<p>Это ориентир по моему прайсу, итог после технического аудита. Обновление конфигурации, если оно нужно, считается отдельно: у доработанной базы оно может стоить больше самой настройки. Если хотите понять сумму для своей базы, оставьте заявку на странице <a href="/predlozheniya/integraciya-sistem/">связки 1С с другими системами</a>: я посмотрю версию, банк и доработки и пришлю состав работ со сметой.</p>
+
+<h2 id="kak-rabotayu">Как я работаю и что нужно от вас</h2>
+<p>Готового проекта именно по подключению ДиректБанка в моём портфолио нет, такие настройки делаю по запросу. Близкое из того, что я делал: для бухгалтерии на 1С собирал ИИ-помощника, который через стандартный интерфейс OData находит неопознанные платежи, оплаты без договора и без закрывающих документов, это описано в <a href="/blog/ii-buhgalter-1s-stend-foruma-keys-2026/">кейсе ИИ-бухгалтера</a>. Для бухгалтерской фирмы за рубежом делал разбор банковских выписок и сопоставление оплат со счетами по сумме, номеру счёта в назначении платежа и реквизитам плательщика. Из этих работ я знаю, на чём спотыкается разнесение.</p>
+<p>Удалённо делается всё, что внутри 1С: проверка версии, обновление на копии, настройка помощника, правила разнесения, обработки. Подключаюсь через программу <a href="https://chimitdorzhi.tech/services/secure-remote-access/" class="blog-inline-link">удалённого доступ</a>а, которую вы согласуете.</p>
+<p>На месте нужен человек с правом подписи. Ему не надо разбираться в 1С: по моей инструкции он подаёт заявку в интернет-банке, принимает SMS-код или вставляет токен, когда я скажу. Обычно это 15-20 минут его времени.</p>
+<p>От вас нужно:</p>
+<ul>
+<li>номер версии конфигурации (Справка, О программе) и есть ли доработки;</li>
+<li>банк и счета, которые подключаем, и нужны ли валюта и зарплатные реестры;</li>
+<li>кто подписывает платежи и как с ним связаться в день настройки;</li>
+<li>согласие на свежую копию базы перед любыми изменениями.</li>
+</ul>
+<p>Если обслуживанием 1С у вас занимается франчайзи, договоримся, кто что делает, чтобы не мешать друг другу. Как такое разделение обычно устроено, написал в статье <a href="/blog/franchayzi-1c-i-vneshniy-razrabotchik-2026/">о франчайзи и внешнем разработчике</a>. Если связок у компании много (банк, эквайринг, сайт, маркетплейсы), разумнее начать с технического аудита: он покажет, что работает, что держится на ручном труде и что чинить первым. Заявку на разбор можно оставить на странице <a href="/predlozheniya/integraciya-sistem/">связки 1С, банка, сайта и CRM</a>, в ответ пришлю план и смету.</p>
+
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю связку 1С с сайтом, CRM и ботом: от 40 000 ₽, точную стоимость называю после разговора. Кейс: <a href="/blog/servis-desk-1c-telegram-max-keys-2026/" data-goal="article_offer_case">Сервис Деск на 1С: задачи, учёт времени и боты в Telegram и MAX</a>.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB1%D0%A1%3A%D0%94%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%91%D0%B0%D0%BD%D0%BA%20(DirectBank)%3A%20%D0%B2%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B8%20%D0%B8%20%D0%BF%D0%BB%D0%B0%D1%82%D1%91%D0%B6%D0%BA%D0%B8%20%D0%B1%D0%B5%D0%B7%20%D0%B2%D1%8B%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8%20%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E%20%D1%81%201%D0%A1." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+<h2 id="faq">Частые вопросы</h2>
+<h3>Нужен ли договор ИТС, чтобы пользоваться ДиректБанком?</h3>
+<p>Отдельной платы за сервис 1С не берёт, а партнёры 1С перечисляют его среди сервисов, доступных с подпиской ИТС. Явного запрета работать без ИТС я в открытых источниках не нашёл. Обновления конфигурации без ИТС получить сложнее, а без них обмен со временем перестаёт работать. Свои условия уточните у партнёра 1С.</p>
+<h3>Можно ли подключить несколько банков в одной базе?</h3>
+<p>Да, настройка делается на каждый счёт и организацию. Банки с разной технологией подписи настраиваются по отдельности, и на каждом компьютере должны стоять нужные компоненты.</p>
+<h3>Работает ли ДиректБанк в облачной 1С?</h3>
+<p>Обмен с банками в облачных вариантах 1С тоже встречается, но набор банков и способы подписи у конкретного облака я бы проверил до переезда, общего ответа тут нет. Сравнение облака и своего сервера есть в статье <a href="/blog/1c-v-oblake-ili-na-svoem-servere-2026/">про 1С в облаке или на своём сервере</a>.</p>
+<h3>Безопасно ли, что 1С сама отправляет платежи?</h3>
+<p>Платёж уходит только после подтверждения подписантом, программа без него ничего не отправит. Риски другие: общий компьютер, где сохранён токен, и права в 1С, выданные всем подряд. Их закрывают настройкой ролей и правилами хранения ключей.</p>
+<h3>Сколько времени экономит прямой обмен?</h3>
+<p>Зависит от числа платежей. При паре платёжек в неделю почти нисколько. При десятках в день исчезает ручная загрузка файлов и риск загрузить выписку дважды. Точнее можно сказать после того, как посмотрю ваш поток платежей.</p>
+
+<h2 id="vyvody">Что сделать на этой неделе</h2>
+<p>Откройте страницу 1С со списком банков и проверьте, что ваш банк умеет нужное: рубли, валюту, зарплатные реестры, выписку по расписанию. Выпишите номер версии конфигурации и узнайте в банке, подключена ли у вас услуга обмена с 1С и кто подписывает заявку.</p>
+<p>Если банк в списке и база свежая, настройка займёт день. Если нет, начните с обновления или оставайтесь на файле, пока не решите вопрос. Хотите, чтобы я посмотрел вашу базу и прислал смету? Оставьте заявку на странице <a href="/predlozheniya/integraciya-sistem/">связки 1С с банком и другими системами</a>, в ответ получите разбор задачи и состав работ с суммой.</p>
+
+                    </div>
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+<div class="blog-services-offer">
+  <div class="blog-services-offer-eyebrow">Обсудим вашу задачу</div>
+  <h3 class="blog-services-offer-title">Что я делаю для бизнеса</h3>
+  <p class="blog-services-offer-lead">Напишите одной фразой, что нужно. Отвечу, что подойдёт, сколько займёт и сколько стоит. Сообщение уже подготовлено.</p>
+  <ul class="blog-services-offer-list"><li><i class="ph-fill ph-plugs-connected"></i> <span>Связка 1С с банком, ЭДО, сайтом и CRM</span></li><li><i class="ph-fill ph-file-text"></i> <span>ЭДО, электронная подпись и МЧД в 1С</span></li><li><i class="ph-fill ph-code"></i> <span>Доработки 1С расширениями без снятия с поддержки</span></li><li><i class="ph-fill ph-shield-check"></i> <span>Технический аудит учёта и доступов</span></li></ul>
+  <div class="blog-services-offer-ctas">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB1%D0%A1%3A%D0%94%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%91%D0%B0%D0%BD%D0%BA%20(DirectBank)%3A%20%D0%B2%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B8%20%D0%B8%20%D0%BF%D0%BB%D0%B0%D1%82%D1%91%D0%B6%D0%BA%D0%B8%20%D0%B1%D0%B5%D0%B7%20%D0%B2%D1%8B%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8%20%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83." target="_blank" rel="noopener" class="blog-services-offer-cta">
+      <i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Написать в Telegram
+    </a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="blog-services-offer-cta blog-services-offer-cta-max">
+      <i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> Написать в MAX
+    </a>
+    <a href="https://chimitdorzhi.tech/predlozheniya/integraciya-sistem/" class="blog-services-offer-cta blog-services-offer-cta-max"><i class="ph ph-arrow-right" aria-hidden="true"></i> Связка 1С с банком: разбор задачи и смета</a>
+  </div>
+</div>
+                    
+                    <section class="blog-related">
+  <h2>Читайте также</h2>
+  <div class="blog-grid"><a class="blog-card" href="/blog/vypiska-sberbanka-v-1s-ne-gruzitsya-sber-api-2026/" data-category="finance" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-bank"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Финансы</span>
+  <h3>Выписка Сбербанка в 1С не грузится: Sber API вместо УПШ</h3>
+  <p>С 15 мая 2026 Сбербанк поэтапно отключает старый канал УПШ, а 1С:ДиректБанк работает через Sber API. Разбираем, какие версии конфигураций поддерживают новый обмен, кто подаёт заявку и что делать, если в вашей конфигурации поддержки ещё нет.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 2 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/oplaty-sami-raznosyatsya-v-1c-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-bank"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Оплаты сами разносятся в 1С: выписка из банка, СБП и счёт со ссылкой на оплату</h3>
+  <p>Бухгалтер каждое утро сопоставляет платежи со счетами вручную. Показываю, как выписка приходит сама, а ссылка на оплату избавляет от неправильных назначений платежа.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 18 сентября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 5 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/bankovskaya-vypiska-v-tablicu-po-statyam-2026/" data-category="finance" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-bank"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Финансы</span>
+  <h3>Банковская выписка в таблицу по статьям расходов: без ручной разметки</h3>
+  <p>Разметка выписки по статьям вручную отнимает вечер каждый месяц. Показываю, как правила разносят платежи сами и что остаётся проверить человеку.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 19 сентября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 5 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/sverka-reestrov-ekvayringa-sberbank-alfa-v-1s-bp-2026/" data-category="finance" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-scales"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Финансы</span>
+  <h3>Реестр эквайринга не сходится с выпиской в 1С БП: как сверить</h3>
+  <p>Реестр банка, безнал по кассе и поступление на счёт показывают три разные суммы. Разбираем, как устроен учёт эквайринга в 1С БП 3.0, как сверить всё за 15 минут, шесть типичных причин расхождений и что в сверке автоматизируется.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 3 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a></div>
+</section>
+                    
+                    <section class="blog-subscribe">
+  <div class="blog-subscribe-body">
+    <strong>Пишу о разработке, ИИ и законах для бизнеса</strong>
+    <p>Разборы, кейсы и практика — без воды. Выходит регулярно, читать 3–5 минут.</p>
+  </div>
+  <div class="blog-subscribe-actions">
+    <a href="https://t.me/chimitdorzhi_studio" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/channel_chimitdorzhi" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-broadcast" aria-hidden="true"></i> MAX</a>
+  </div>
+</section>
+                    
+                    
+                    
+                    
+                    
+                    <a class="blog-offer-cta" href="/predlozheniya/">
+                        <span class="blog-offer-cta-body">
+                            <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">474 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">474 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">474 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">474 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 474 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
+                        </span>
+                        <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
+                    </a>
+                </article>
+
+                <aside class="blog-toc" aria-label="Оглавление">
+  <h2><i class="ph ph-list-bullets" aria-hidden="true"></i> Содержание</h2>
+  <ol><li><a href="#kak-rabotaet"><span class="blog-toc-num">01</span> Как устроен прямой обмен 1С с банком</a></li>
+<li><a href="#banki"><span class="blog-toc-num">02</span> Какие банки поддерживают ДиректБанк</a></li>
+<li><a href="#podklyuchenie"><span class="blog-toc-num">03</span> Подключение по шагам и кто подписывает</a></li>
+<li><a href="#oshibki"><span class="blog-toc-num">04</span> Типичные ошибки и что с ними делать</a></li>
+<li><a href="#fayl"><span class="blog-toc-num">05</span> Когда честнее остаться на обмене файлом</a></li>
+<li><a href="#byudzhet"><span class="blog-toc-num">06</span> Сколько стоит настройка</a></li>
+<li><a href="#kak-rabotayu"><span class="blog-toc-num">07</span> Как я работаю и что нужно от вас</a></li>
+<li><a href="#faq"><span class="blog-toc-num">08</span> Частые вопросы</a></li>
+<li><a href="#vyvody"><span class="blog-toc-num">09</span> Что сделать на этой неделе</a></li></ol>
+</aside>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+    <div class="container footer-inner">
+        <div class="footer-cta">
+            <span class="section-label" data-i18n="footer.label">КОНТАКТ</span>
+            <h2 data-i18n="footer.h1">ЕСТЬ ЗАДАЧА?</h2>
+            <h2 class="text-gradient" data-i18n="footer.h2">ДАВАЙТЕ РЕШИМ.</h2>
+            <div class="footer-actions">
+                <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+                <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+                <a href="mailto:chimitdorzhi26@gmail.com" class="btn btn-ghost">chimitdorzhi26@gmail.com</a>
+                <a href="tel:+971563369591" class="btn btn-ghost"><i class="ph ph-phone" aria-hidden="true"></i> +971 56 336 9591</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 <span data-i18n="footer.copy">Дарижапов Чимитдоржи. Все права защищены.</span></p>
+            <div class="footer-legal">
+                <p class="footer-legal-name" data-i18n="footer.legal_name">RA Standard - F.Z.E</p>
+                <p class="footer-legal-details">
+                    <span data-i18n="footer.legal_licence">Лицензия 57033</span><span> · </span><span data-i18n="footer.legal_authority">Free Zones Authority of Ajman</span>
+                </p>
+                <p class="footer-legal-details" data-i18n="footer.legal_address">Эмират Аджман, ОАЭ</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about/" class="footer-policy-link">Об авторе</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/cases/" class="footer-policy-link">Кейсы</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/slovar/" class="footer-policy-link">Словарь терминов</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/privacy_policy.html" class="footer-policy-link" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/oferta.html" class="footer-policy-link" data-i18n="footer.oferta">Публичная оферта</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/terms.html" class="footer-policy-link" data-i18n="footer.terms">Пользовательское соглашение</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/accessibility/" class="footer-policy-link" data-i18n="footer.a11y">Доступность</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="/i18n.js?v=44" defer></script>
+<script src="/services-i18n.js?v=44" defer></script>
+<script src="/script.js?v=41" defer></script>
+<script src="/search-widget.js?v=1" defer></script>
+    <script>
+    (function(){
+      var bar=document.getElementById('readingProgress');
+      var art=document.querySelector('.blog-article');
+      if(!bar||!art)return;
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){bar.style.display='none';return;}
+      function upd(){
+        var r=art.getBoundingClientRect();
+        var total=art.offsetHeight-window.innerHeight;
+        var passed=Math.min(Math.max(-r.top,0),total);
+        bar.style.width=(total>0?(passed/total*100):0)+'%';
+      }
+      window.addEventListener('scroll',upd,{passive:true});
+      window.addEventListener('resize',upd,{passive:true});
+      upd();
+    })();
+    </script>
+    <script>
+    (function(){
+      var toc=document.querySelector('.blog-toc');
+      if(!toc)return;
+      var links=[].slice.call(toc.querySelectorAll('a[href^="#"]'));
+      if(!links.length)return;
+      var map={};
+      var targets=links.map(function(l){
+        var id=l.getAttribute('href').slice(1);
+        var el=document.getElementById(id);
+        if(el)map[id]=l;
+        return el;
+      }).filter(Boolean);
+      if(!targets.length)return;
+      var current=null;
+      function setActive(id){
+        if(current===id)return;
+        current=id;
+        links.forEach(function(l){l.classList.remove('active');});
+        if(map[id])map[id].classList.add('active');
+      }
+      var obs=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting)setActive(e.target.id);
+        });
+      },{rootMargin:'-20% 0px -70% 0px',threshold:0});
+      targets.forEach(function(t){obs.observe(t);});
+    })();
+    </script>
+</body>
+</html>

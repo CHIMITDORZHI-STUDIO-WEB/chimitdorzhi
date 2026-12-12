@@ -73,6 +73,8 @@ canonical: https://chimitdorzhi.tech/blog/starsift-kak-proverit-chto-u-open-sour
 
 Такую проверку (звёзды, возраст, авторы, лицензия, последние коммиты, задачи) я делаю до установки на ваш сервер в рамках [внедрения open-source под ключ](/predlozheniya/open-source-pod-klyuch/), а сторонний взгляд на уже выбранный стек даёт [технический IT-аудит](/services/it-audit/).
 
+Все мои разборы открытых программ собраны по задачам бизнеса на [карте разборов](/blog/open-source-dlya-biznesa-karta-razborov-po-zadacham-oktyabr-2026/), там у каждого проекта указано главное ограничение.
+
 ## Частые вопросы
 
 ### Можно ли проверить закрытый репозиторий?

@@ -49,6 +49,8 @@ module.exports = `
 
 <p>Правила для любой панели, которая запускает команды на сервере, те же, что в разборе <a href="/blog/cronmaster-veb-interfeys-dlya-zadaniy-cron-na-servere-2026/">веб-панели для cron</a>. Fail2Ban, правила, закрытую панель и уведомления я настраиваю в рамках <a href="/services/cybersecurity/">услуги по кибербезопасности</a>.</p>
 
+<p>Продолжение темы: <a href="/blog/shirudo-i-auto-xdp-zashchita-linux-servera-na-ebpf-ustanovka-i-nastrojka-2026/">Shirudo и Auto XDP: установка и настройка защиты Linux на eBPF</a> и <a href="/blog/vps-audit-skript-proverki-bezopasnosti-vps-chto-proveryaet-i-chego-ne-vidit-2026/">vps-audit: что проверяет скрипт для VPS и чего не видит</a>. В разборах есть ограничения проектов и что входит в установку и настройку под ключ.</p>
+
 <h2 id="faq">Частые вопросы</h2>
 
 <h3>Заменяет ли панель Fail2Ban?</h3>

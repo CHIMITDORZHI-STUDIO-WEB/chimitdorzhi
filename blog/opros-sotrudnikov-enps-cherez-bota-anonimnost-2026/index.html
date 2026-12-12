@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Опрос сотрудников eNPS через бота: анонимность и порог</title>
+    <meta name="description" content="Как провести опрос сотрудников через бота: формула eNPS, анонимность в базе, порог группы 5 ответов, частота, вопросы, разбор итогов, 152-ФЗ и бюджет.">
+    <meta name="keywords" content="eNPS, опрос сотрудников, анонимность, боты, 152-ФЗ">
+    <meta name="author" content="Дарижапов Чимитдоржи">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="canonical" href="https://chimitdorzhi.tech/blog/opros-sotrudnikov-enps-cherez-bota-anonimnost-2026/">
+    <link rel="alternate" hreflang="ru" href="https://chimitdorzhi.tech/blog/opros-sotrudnikov-enps-cherez-bota-anonimnost-2026/">
+    <link rel="alternate" hreflang="x-default" href="https://chimitdorzhi.tech/blog/opros-sotrudnikov-enps-cherez-bota-anonimnost-2026/">
+    <link rel="alternate" type="application/rss+xml" title="Блог Чимитдоржи Дарижапова" href="https://chimitdorzhi.tech/blog/feed.xml">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chimitdorzhi.tech/blog/opros-sotrudnikov-enps-cherez-bota-anonimnost-2026/">
+    <meta property="og:title" content="Опрос сотрудников eNPS через бота: анонимность и порог">
+    <meta property="og:description" content="Как провести опрос сотрудников через бота: формула eNPS, анонимность в базе, порог группы 5 ответов, частота, вопросы, разбор итогов, 152-ФЗ и бюджет.">
+    <meta property="og:image" content="https://chimitdorzhi.tech/blog/opros-sotrudnikov-enps-cherez-bota-anonimnost-2026/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="CHIMITDORZHI.TECH">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Опрос сотрудников eNPS через бота: анонимность и порог">
+    <meta name="twitter:description" content="Как провести опрос сотрудников через бота: формула eNPS, анонимность в базе, порог группы 5 ответов, частота, вопросы, разбор итогов, 152-ФЗ и бюджет.">
+    <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/opros-sotrudnikov-enps-cherez-bota-anonimnost-2026/cover.jpg">
+
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+    <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/phosphor/fill.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/phosphor/regular.css">
+        <link rel="stylesheet" href="/assets/phosphor/fill.css">
+    </noscript>
+    <link rel="stylesheet" href="/style.css?v=79">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Опрос сотрудников через бота: eNPS и честная анонимность",
+  "description": "Как провести опрос сотрудников через бота: формула eNPS, анонимность в базе, порог группы 5 ответов, частота, вопросы, разбор итогов, 152-ФЗ и бюджет.",
+  "image": "https://chimitdorzhi.tech/blog/opros-sotrudnikov-enps-cherez-bota-anonimnost-2026/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://chimitdorzhi.tech/#person",
+    "name": "Чимитдоржи Дарижапов",
+    "url": "https://chimitdorzhi.tech/about/",
+    "jobTitle": "IT-предприниматель, AI/ML-эксперт, специалист по 152-ФЗ",
+    "sameAs": [
+      "https://t.me/chimitdorzhi",
+      "https://t.me/chimitdorzhi_studio",
+      "https://max.ru/channel_chimitdorzhi",
+      "https://vk.com/chimitdorzhi",
+      "https://www.youtube.com/@chimitdorzhi_studio",
+      "https://github.com/chimitdorzhi",
+      "https://chimitdorzhi.tech/about/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Vanderbilt University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "MongoDB Inc."
+        }
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://chimitdorzhi.tech/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://chimitdorzhi.tech/#website"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chimitdorzhi.tech/blog/opros-sotrudnikov-enps-cherez-bota-anonimnost-2026/"
+  },
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "keywords": "eNPS, опрос сотрудников, анонимность, боты, 152-ФЗ",
+  "articleSection": "Разработка",
+  "inLanguage": "ru",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-lead",
+      ".blog-tldr"
+    ]
+  },
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://chimitdorzhi.tech/slovar/#152-fz",
+      "name": "152-ФЗ"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://chimitdorzhi.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://chimitdorzhi.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Опрос сотрудников через бота: eNPS и честная анонимность",
+      "item": "https://chimitdorzhi.tech/blog/opros-sotrudnikov-enps-cherez-bota-anonimnost-2026/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Сколько сотрудников нужно, чтобы eNPS имел смысл?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Цифру по компании можно считать от пяти-шести ответов, но в команде до 15 человек каждый голос двигает её на 6-7 пунктов. Для маленьких команд я бы смотрел на утверждения 1-5 и комментарии, а eNPS вёл как дополнительную цифру."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли сделать опрос полностью анонимным в Telegram?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "От работодателя можно, если бот не хранит связь между человеком и ответом и отчёт соблюдает порог. От самого мессенджера нет: платформа видит факт переписки с ботом. Если это критично, используйте веб-форму на своём сервере без входа."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как проверить, что подрядчик действительно не хранит, кто что ответил?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Попросите показать структуру таблиц и журналов сервера. В таблице ответов не должно быть идентификатора сотрудника и точного времени. Это можно проверить за полчаса, и я показываю это сам при сдаче."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Что делать, если eNPS отрицательный?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Сначала посмотреть, где он отрицательный и какое утверждение 1-5 хуже всего. Обычно причина одна-две: график, деньги, конкретный руководитель. Взять одну, сделать заметное изменение за месяц и замерить снова."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Нужно ли согласие сотрудника на участие в опросе?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Участие должно быть добровольным, и правила хранения стоит описать заранее. Если опрос собирает данные сверх нужного для трудовых отношений, нужно отдельное согласие, оформленное отдельным документом. Точный текст согласуйте с юристом."
+      }
+    }
+  ]
+}
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+var inject=function(){for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)};
+var go=function(){('requestIdleCallback' in window)?requestIdleCallback(inject,{timeout:5000}):setTimeout(inject,3000)};var run=function(){var c=null;try{c=JSON.parse(localStorage.getItem('cookieConsent'))}catch(_){}if(c&&c.analytics){go()}else{m.addEventListener('cookieConsent',function(ev){if(ev.detail&&ev.detail.analytics)go()})}};
+(e.readyState==='complete')?run():m.addEventListener('load',run);})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<!-- Цели Метрики: клики по контактам и услугам -->
+<script type="text/javascript">
+(function(){
+  var GOALS = [
+    { re: /t\.me\//i,                     goal: 'tg_click' },
+    { re: /max\.ru\//i,                    goal: 'max_click' },
+    { re: /audit\.chimitdorzhi\.tech/i,    goal: 'audit_click' },
+    { re: /chimitdorzhi\.tech\/services\//i, goal: 'service_click' },
+    { re: /chimitdorzhi\.tech\/predlozheniya\//i, goal: 'offer_click' }
+  ];
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
+    for (var i = 0; i < GOALS.length; i++) {
+      if (GOALS[i].re.test(href)) {
+        try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+</head>
+<body class="wx-read">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+
+    <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo">CHIMITDORZHI<span class="logo-dot">.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" data-i18n="nav.home">Главная</a></li>
+            <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+            <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+            <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+            <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+            <li class="nav-dropdown">
+                <a href="/cases/" class="nav-dropdown-toggle"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i></a>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-label" data-i18n="nav.proj.label">Наши продукты</div>
+                    <a href="https://gerel.space" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title">Gerel.space</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/universe_buryat/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/arey/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.arey">AREY</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </li>
+            <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-search-btn js-search-open" type="button" aria-label="Поиск по сайту"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+            <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Выбор языка">
+                <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+                <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+                <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">
+                <i class="ph ph-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://t.me/chimitdorzhi" target="_blank" class="btn btn-accent nav-cta" data-i18n="nav.cta">СВЯЗАТЬСЯ</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="/" data-i18n="nav.home">Главная</a></li>
+        <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+        <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+        <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+        <li class="mobile-has-submenu">
+            <details>
+                <summary aria-label="Проекты — развернуть"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down" aria-hidden="true"></i></summary>
+                <ul class="mobile-submenu">
+                    <li>
+                        <a href="https://gerel.space" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title">Gerel.space</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/universe_buryat/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/arey/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.arey">AREY</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                    </li>
+                </ul>
+            </details>
+        </li>
+        <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+    </ul>
+    <div class="mobile-controls">
+        <div class="mobile-lang-switcher" role="group" aria-label="Выбор языка">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+            <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle" aria-label="Переключить тему" aria-pressed="false">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-modal-backdrop js-search-close"></div>
+  <div class="search-modal-box">
+    <div class="search-modal-bar">
+      <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+      <input id="navSearchInput" type="search" placeholder="Поиск по статьям и предложениям…" autocomplete="off" aria-label="Поиск по сайту">
+      <button class="search-modal-close js-search-close" type="button" aria-label="Закрыть поиск"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="search-modal-results" id="navSearchResults"></div>
+  </div>
+</div>
+<style>
+.nav-search-btn{background:none;border:none;cursor:pointer;color:var(--text);font-size:1.2rem;padding:8px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;transition:color .2s;}
+.nav-search-btn:hover{color:var(--accent);}
+.search-modal{position:fixed;inset:0;z-index:10010;}
+.search-modal[hidden]{display:none;}
+.search-modal-backdrop{position:absolute;inset:0;background:rgba(10,12,16,.55);}
+.search-modal-box{position:relative;max-width:680px;margin:8vh auto 0;background:var(--bg-card);border:1.5px solid var(--border);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.3);overflow:hidden;}
+.search-modal-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--border);}
+.search-modal-bar i{color:var(--text-secondary);font-size:1.3rem;}
+.search-modal-bar input{flex:1;border:none;background:none;color:var(--text);font-family:inherit;font-size:1.05rem;outline:none;}
+.search-modal-close{background:none;border:none;color:var(--text-secondary);font-size:1.1rem;cursor:pointer;padding:4px 8px;line-height:1;}
+.search-modal-results{max-height:60vh;overflow:auto;}
+.search-modal-results .search-item{display:block;padding:12px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);}
+.search-modal-results .search-item:last-child{border-bottom:none;}
+.search-modal-results .search-item:hover{background:var(--bg-card-hover);}
+.search-modal-results .search-kind{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);}
+.search-modal-results .search-t{display:block;font-weight:700;font-size:.98rem;line-height:1.3;margin-top:1px;}
+.search-modal-results .search-d{display:block;color:var(--text-secondary);font-size:.85rem;line-height:1.4;margin-top:2px;}
+.search-modal-results .search-empty{padding:16px;color:var(--text-secondary);}
+@media(max-width:600px){.search-modal-box{margin:0;border-radius:0;height:100%;max-width:none;}.search-modal-results{max-height:calc(100vh - 62px);}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('searchModal');if(!modal)return;
+  var inp=document.getElementById('navSearchInput'),box=document.getElementById('navSearchResults');
+  var idx=null,loading=false,pending=null;
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function load(cb){if(idx)return cb();if(loading){pending=cb;return;}loading=true;fetch('/search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;cb();if(pending){var p=pending;pending=null;p();}}).catch(function(){});}
+  function render(q){var t=q.trim().toLowerCase();if(t.length<2){box.innerHTML='<div class="search-empty">Введите минимум 2 символа</div>';return;}var w=t.split(/\s+/);var res=idx.filter(function(it){var hay=(it.t+' '+it.d+' '+(it.g||'')+' '+(it.c||'')).toLowerCase();return w.every(function(x){return hay.indexOf(x)>=0;});});var n=res.length;res=res.slice(0,20);if(!n){box.innerHTML='<div class="search-empty">Ничего не найдено</div>';return;}box.innerHTML=res.map(function(it){return '<a class="search-item" href="'+it.u+'"><span class="search-kind">'+esc(it.k)+(it.c?' · '+esc(it.c):'')+'</span><span class="search-t">'+esc(it.t)+'</span><span class="search-d">'+esc(it.d).slice(0,110)+'</span></a>';}).join('')+(n>20?'<div class="search-empty">+ ещё '+(n-20)+' — уточните запрос</div>':'');}
+  function open(){modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){inp.focus();},30);load(function(){render(inp.value);});}
+  function close(){modal.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){if(e.target.closest('.js-search-open')){e.preventDefault();open();}else if(e.target.closest('.js-search-close')){close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)close();});
+  var deb;inp.addEventListener('input',function(){clearTimeout(deb);var q=inp.value;deb=setTimeout(function(){load(function(){render(q);});},110);});
+})();
+</script>
+
+    <main id="main" class="blog-article-wrap">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <a href="/">Главная</a>
+                <span class="breadcrumbs-sep">›</span>
+                <a href="/blog/">Блог</a>
+                <span class="breadcrumbs-sep">›</span>
+                <span aria-current="page">Опрос сотрудников через бота: eNPS и честная анонимность</span>
+            </nav>
+
+            <div class="blog-article-layout">
+                <article class="blog-article">
+                    <div class="blog-meta">
+                        <a class="blog-meta-cat" href="/blog/category/development/"><i class="ph ph-bookmark" aria-hidden="true"></i> Разработка</a>
+                        <span><i class="ph ph-clock" aria-hidden="true"></i> 10 мин чтения</span>
+                        <time datetime="2026-12-11"><i class="ph ph-calendar" aria-hidden="true"></i> 11 декабря 2026</time>
+                    </div>
+
+                    <h1 class="blog-h1">Опрос сотрудников через бота: eNPS и честная анонимность</h1>
+
+                    <p class="blog-lead">eNPS считается по одному вопросу, а вся работа вокруг него. Разбираю, как устроить анонимность в базе бота, почему порог группы пять ответов, как часто спрашивать, что делать с итогами и что говорят 152-ФЗ и ТК РФ.</p>
+
+                    <div class="blog-tags"><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>eNPS</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>опрос сотрудников</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>анонимность</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>боты</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>152-ФЗ</span></div>
+
+                    <div class="blog-body">
+                        
+<div class="blog-tldr"><h3>Коротко (TL;DR)</h3><ul>
+<li>eNPS считается по одному вопросу: «Насколько вероятно, что вы порекомендуете компанию как место работы?» по шкале 0-10. Доля ответивших 9-10 минус доля ответивших 0-6, результат от -100 до +100.</li>
+<li>Анонимность в боте держится на устройстве базы: список «кому отправили и кто ответил» хранится отдельно от ответов, ответы лежат без идентификатора, а отчёт по группе меньше пяти человек не показывается.</li>
+<li>Опрос работает, если через две недели команда видит итоги и одно-два изменения. Бот-опрос под ключ у меня от 30 000 ₽, с выгрузкой подразделений из 1С от 70 000 ₽.</li>
+</ul></div>
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю бота в Telegram под ваш процесс: от 30 000 ₽, точную стоимость называю после разговора. Кейс: <a href="/blog/bot-i-crm-dlya-marketingovogo-agentstva-telegram-keys-2026/" data-goal="article_offer_case">Бот и мини-приложение CRM для маркетингового агентства</a>.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9E%D0%BF%D1%80%D0%BE%D1%81%20%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D0%B1%D0%BE%D1%82%D0%B0%3A%20eNPS%20%D0%B8%20%D1%87%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B0%D0%BD%D0%BE%D0%BD%D0%B8%D0%BC%D0%BD%D0%BE%D1%81%D1%82%D1%8C%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B1%D0%BE%D1%82%D0%B0%20%D0%B2%20Telegram." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/development/telegram-bots/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+
+
+<p>Руководитель запускает опрос в общем чате, получает 40% ответов, средняя оценка 8 из 10, все довольны. Через месяц уходят двое сильных людей, и в разговоре выясняется, что опросу никто не поверил: «так там же видно, кто что написал». Эта статья про то, как устроить опрос сотрудников через бота в Telegram или MAX так, чтобы люди отвечали честно: как считается eNPS, как технически спрятать автора, какой порог группы ставить в отчёте, как часто спрашивать и что делать с цифрой. Про канал, куда сотрудник пишет сам и в любой момент, у меня есть отдельная статья про <a href="/blog/anonimnaya-obratnaya-svyaz-sotrudnikov-2026/">анонимную обратную связь сотрудников</a>. Здесь речь о регулярном опросе с цифрой, которую можно сравнивать квартал к кварталу.</p>
+
+<h2 id="chto-takoe-enps">Что такое eNPS и как он считается</h2>
+<p>eNPS это перенос клиентского индекса NPS на сотрудников. Методику NPS придумали в Bain &amp; Company вместе с Фредом Райхельдом, подробно про клиентскую версию я писал в статье про <a href="/blog/nps-indeks-loyalnosti-2026/">индекс лояльности NPS</a>. Для сотрудников вопрос звучит так: «Насколько вероятно, что вы порекомендуете нашу компанию знакомому как место работы?» Шкала от 0 до 10.</p>
+<p>Ответы делятся на три группы. 9-10 это сторонники, 7-8 нейтральные, 0-6 критики. Формула: доля сторонников минус доля критиков, нейтральные в счёт не идут. Пример: из 40 ответов 16 сторонников (40%), 14 нейтральных и 10 критиков (25%). eNPS = 40 - 25 = 15.</p>
+<p>Одна цифра без контекста мало что говорит. Сравнивать себя с «нормой по рынку» я не советую: опубликованные ориентиры сильно расходятся по отраслям и методикам. Смысл появляется во втором и третьем замере, когда видно движение и видно, в каком отделе оно произошло.</p>
+
+<h2 id="anonimnost">Как устроить честную анонимность технически</h2>
+<p>Мессенджер передаёт боту идентификатор каждого, кто ему пишет. Значит, анонимность зависит от того, как бот хранит данные. Я делаю так.</p>
+<ol>
+<li><strong>Две таблицы, которые не связаны.</strong> В первой список приглашений: кому отправлен опрос и ответил ли он. Это нужно, чтобы напомнить тем, кто не ответил. Во второй сами ответы: оценка, текст, код подразделения. Идентификатора сотрудника во второй таблице нет, и связать строки между таблицами нечем.</li>
+<li><strong>Время без минут.</strong> В ответе хранится только дата или номер недели. Если сохранять точное время, его легко сопоставить с отметкой «ответил» в первой таблице.</li>
+<li><strong>Запись пачкой.</strong> Ответы попадают в таблицу в перемешанном порядке раз в несколько часов. Так порядок строк не повторяет порядок, в котором люди отвечали.</li>
+<li><strong>Журналы сервера без содержимого.</strong> Технические логи не пишут текст сообщений. Это проверяется отдельно, по умолчанию многие библиотеки ботов пишут в журнал всё подряд.</li>
+<li><strong>Порог группы в отчёте.</strong> Об этом подробно в следующем разделе.</li>
+</ol>
+<p>Честная оговорка, которую стоит написать сотрудникам прямо в приглашении. Анонимность здесь от работодателя: руководитель и тот, кто обслуживает сервер, не могут узнать, кто что ответил. Сам мессенджер видит, что человек переписывался с ботом, и сообщения ботам в Telegram не защищены сквозным шифрованием. Если для вашей команды это важно, вместо диалога в боте можно дать ссылку на веб-форму на вашем сервере без входа. Анонимность выше, но пропадают напоминания конкретным людям и защита от повторных ответов.</p>
+<p>Похожий принцип минимума данных я применял в <a href="/blog/crm-logistiki-istochniki-zayavok-keys-2026/">CRM для логистической компании</a>: менеджер видит только свои заявки, а в уведомлениях в Telegram нет имён и телефонов. Готового проекта именно по опросам сотрудников в моём портфолио нет, такой бот я делаю по запросу, на тех же приёмах.</p>
+
+<h2 id="porog">Порог минимальной группы: почему пять</h2>
+<p>Самая частая утечка анонимности происходит в отчёте. Если в отделе три человека и в отчёте видно «отдел доставки: eNPS -33, комментарий про график», руководитель отдела догадается, кто писал. Поэтому отчёт по группе показывается только тогда, когда в ней набралось минимум N ответов.</p>
+<p>Какое N ставить. Я проверил документацию крупных сервисов опросов сотрудников (декабрь 2026): у Qualtrics порог по умолчанию 5 для оценок и комментариев, у 15Five по умолчанию 5 с возможностью снизить до 3-4, у Lattice по умолчанию 5 и минимум 3. Я ставлю 5 и ниже не опускаю.</p>
+<p>Один порог не спасает от вычитания. Пример: в компании 30 ответов, отчёт показывает продажи (12) и склад (14), остальные 4 спрятаны. Но вычесть из общего итога продажи и склад может любой, и спрятанная группа из четырёх человек проявится. Поэтому мелкие группы я объединяю в «прочие» заранее, ещё на этапе приглашений, а фильтры в отчёте ограничиваю: нельзя сочетать отдел, стаж и должность так, чтобы в выборке осталось меньше пяти ответов.</p>
+<p>С открытыми комментариями сложнее. Стиль письма выдаёт автора в маленькой команде лучше любой цифры. Комментарии показываю только по группам от пяти человек и без привязки к подразделению, если подразделение маленькое. По желанию можно пересказывать комментарии моделью на вашем сервере: смысл остаётся, характерные словечки уходят.</p>
+
+<h2 id="voprosy-chastota">Какие вопросы задавать и как часто</h2>
+<p>Опрос должен проходиться за две минуты на телефоне. Мой базовый набор:</p>
+<ul>
+<li>вопрос eNPS по шкале 0-10;</li>
+<li>«Что одно стоит изменить в первую очередь?» свободным текстом;</li>
+<li>четыре-пять утверждений по шкале 1-5: «Я понимаю, за что получаю деньги», «График составляют заранее», «Руководитель слышит, когда я говорю о проблеме», «У меня есть всё нужное для работы», «Я вижу, куда могу вырасти»;</li>
+<li>подразделение, если оно не подставляется из списка приглашений.</li>
+</ul>
+<p>Стаж, возраст и должность я не спрашиваю. Каждый такой вопрос дробит группы и приближает их к порогу. Если очень нужен разрез по стажу, лучше две крупные корзины: «до года» и «больше года».</p>
+<p>Частота. Полный опрос с eNPS раз в квартал или раз в полгода. Между ними, если команда готова, короткий пульс из одного-двух вопросов раз в месяц. Спрашивать чаще, чем вы успеваете что-то менять, не стоит: люди быстро замечают, что ответы уходят в пустоту, и перестают отвечать. Механику коротких опросов в мессенджере я описывал в статье про <a href="/blog/oprosy-v-max-dlya-biznesa-2026/">опросы в MAX для бизнеса</a>, а лёгкие опросы и реакции в каналах разобраны в статье про <a href="/blog/vovlechennost-v-max-2027/">вовлечённость в MAX</a>. Для eNPS встроенный опрос канала не подходит: нужна своя логика хранения и порог группы.</p>
+
+<h2 id="razbor">Разбор результатов и что делать с итогами</h2>
+<p>Отчёт я собираю на одну страницу: eNPS по компании и по группам от пяти ответов, сравнение с прошлым замером, средние по утверждениям 1-5, доля ответивших и сгруппированные по темам комментарии. Читать его стоит в таком порядке.</p>
+<ol>
+<li><strong>Доля ответивших.</strong> Если ответила треть, цифра описывает ту треть, которая захотела ответить. Низкая доля сама по себе сигнал недоверия к опросу.</li>
+<li><strong>Движение относительно прошлого раза.</strong> Падение в одном отделе важнее абсолютного значения по компании.</li>
+<li><strong>Утверждение с худшим средним.</strong> Обычно это и есть ответ на вопрос «почему такой eNPS».</li>
+<li><strong>Темы комментариев.</strong> Что повторяется у трёх и более людей.</li>
+</ol>
+<p>Дальше правило двух недель. За это время команда получает короткую заметку: сколько ответили, какая цифра, что повторялось, какие одно-два изменения берём, кто за них отвечает и к какой дате. И что не берём и почему. Как говорить о неприятном так, чтобы люди продолжали говорить, есть в статье о том, <a href="/blog/kak-davat-obratnuyu-svyaz-2026/">как давать обратную связь</a>.</p>
+<p>Чего делать нельзя: искать авторов критических комментариев и обсуждать «кто это написал» на планёрке. Один такой случай, и следующий опрос даст 9 из 10 при половине команды на выходе. Причины, по которым люди уходят в сфере услуг, я разбирал отдельно в статье <a href="/blog/pochemu-uhodyat-sotrudniki-v-uslugah-2026/">почему уходят сотрудники</a>, eNPS помогает увидеть их раньше заявления.</p>
+
+<h2 id="152-fz">152-ФЗ и данные сотрудников</h2>
+<p>Здесь я осторожен и итоговые формулировки советую сверить с юристом. Что проверил по первоисточникам (КонсультантПлюс, редакция 152-ФЗ от 26.07.2026, декабрь 2026):</p>
+<ul>
+<li><strong>Персональные данные</strong> по статье 3 закона это любая информация, относящаяся к прямо или косвенно определённому или определяемому человеку. Ответ «склад, ночная смена, стаж 3 года» в маленькой компании указывает на конкретного человека, значит, это персональные данные.</li>
+<li><strong>Обезличивание</strong> по той же статье означает, что без дополнительной информации нельзя определить, чьи это данные. Моя схема с двумя несвязанными таблицами и порогом группы как раз про это. Но если дополнительная информация где-то хранится, данные остаются персональными.</li>
+<li><strong>Статья 86 ТК РФ</strong> перечисляет цели, ради которых работодатель обрабатывает данные работника, и в пункте 6 запрещает принимать решения, затрагивающие интересы работника, только на основании автоматизированной обработки. Результаты опроса не должны становиться основанием для решений о конкретных людях. При честной анонимности это и технически невозможно.</li>
+<li><strong>Согласие.</strong> С 1 сентября 2025 года <a href="https://audit.chimitdorzhi.tech/" class="blog-inline-link">согласие на обработку персональных данных</a> оформляется отдельно от других документов (изменения 156-ФЗ в часть 1 статьи 9). Если опрос собирает что-то сверх нужного для трудовых отношений, текст согласия готовьте отдельным документом.</li>
+</ul>
+<p>Участие в опросе добровольное, и об этом стоит написать в первом же сообщении бота вместе с тем, что видит руководитель и что видит администратор сервера. Про границы <a href="https://chimitdorzhi.tech/services/hr-team-management/" class="blog-inline-link">контроля сотрудников</a> есть отдельная статья: <a href="/blog/programma-kontrolya-sotrudnikov-152fz-2026/">программа контроля сотрудников и 152-ФЗ</a>.</p>
+
+<h2 id="byudzhet">Сроки и бюджет</h2>
+<div class="blog-table"><table>
+<thead><tr><th>Вариант</th><th>Что входит</th><th>Позиции прайса</th><th>Ориентир</th></tr></thead>
+<tbody>
+<tr><td>Базовый</td><td>Бот в Telegram или MAX, приглашения по списку, напоминания, две несвязанные таблицы, порог 5, отчёт в таблицу</td><td>Бот в мессенджере от 30 000 ₽</td><td>от 30 000 ₽, от 1 недели</td></tr>
+<tr><td>Со списком из 1С</td><td>То же плюс подразделения и состав команды подтягиваются из 1С, мелкие группы объединяются автоматически</td><td>30 000 + «1С и сайт, CRM, бот» от 40 000 ₽</td><td>от 70 000 ₽</td></tr>
+<tr><td>С разбором комментариев</td><td>Плюс темы комментариев и пересказ моделью на вашем сервере</td><td>70 000 + «Разбор и классификация текстов» от 80 000 ₽</td><td>от 150 000 ₽</td></tr>
+</tbody>
+</table></div>
+<p>Ежемесячно: сервер от 500 ₽ для базового бота, для варианта с моделью дополнительно от 3 000 ₽ в месяц по моему прайсу. Это ориентир по моему прайсу, итог после технического аудита: он зависит от того, где сейчас живёт список сотрудников, сколько подразделений и нужен ли разбор текстов.</p>
+<p>Если хотите понять, какой вариант нужен именно вам, оставьте заявку на странице <a href="/predlozheniya/nps-obratnaya-svyaz/">опросов NPS и обратной связи</a>: я разберу вашу структуру команды и пришлю смету по позициям.</p>
+
+<h2 id="kak-ya-rabotayu">Как я работаю и что нужно от вас</h2>
+<ol>
+<li><strong>Разговор, 1-2 дня.</strong> Сколько людей, какие подразделения, где список сотрудников, в каком мессенджере команда. Сразу видно, какие группы меньше пяти человек и что с ними делать.</li>
+<li><strong>Вопросы и текст приглашения, 1-2 дня.</strong> Согласуем вопросы и короткое объяснение для сотрудников: что видит руководитель, что видит администратор, что видит мессенджер.</li>
+<li><strong>Сборка и проверка, от 1 недели.</strong> Проверяю на тестовых участниках, что по базе нельзя связать человека и ответ, а отчёт не показывает мелкие группы ни напрямую, ни вычитанием.</li>
+<li><strong>Первый замер, 1-2 недели.</strong> Приглашения, два напоминания, закрытие опроса, отчёт.</li>
+<li><strong>Разбор итогов.</strong> Помогаю собрать заметку для команды. Решения принимаете вы.</li>
+</ol>
+<p>От вас нужны список сотрудников с подразделениями (или доступ к 1С), человек, который отвечает за итоги, и готовность через две недели рассказать команде, что меняется. Без последнего пункта я честно советую опрос не запускать.</p>
+
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю бота в Telegram под ваш процесс: от 30 000 ₽, точную стоимость называю после разговора. Кейс: <a href="/blog/bot-i-crm-dlya-marketingovogo-agentstva-telegram-keys-2026/" data-goal="article_offer_case">Бот и мини-приложение CRM для маркетингового агентства</a>.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9E%D0%BF%D1%80%D0%BE%D1%81%20%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D0%B1%D0%BE%D1%82%D0%B0%3A%20eNPS%20%D0%B8%20%D1%87%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B0%D0%BD%D0%BE%D0%BD%D0%B8%D0%BC%D0%BD%D0%BE%D1%81%D1%82%D1%8C%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B1%D0%BE%D1%82%D0%B0%20%D0%B2%20Telegram." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/development/telegram-bots/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+<h2 id="faq">Частые вопросы</h2>
+<h3>Сколько сотрудников нужно, чтобы eNPS имел смысл?</h3>
+<p>Цифру по компании можно считать от пяти-шести ответов, но в команде до 15 человек каждый голос двигает её на 6-7 пунктов. Для маленьких команд я бы смотрел на утверждения 1-5 и комментарии, а eNPS вёл как дополнительную цифру.</p>
+<h3>Можно ли сделать опрос полностью анонимным в Telegram?</h3>
+<p>От работодателя можно, если бот не хранит связь между человеком и ответом и отчёт соблюдает порог. От самого мессенджера нет: платформа видит факт переписки с ботом. Если это критично, используйте веб-форму на своём сервере без входа.</p>
+<h3>Как проверить, что подрядчик действительно не хранит, кто что ответил?</h3>
+<p>Попросите показать структуру таблиц и журналов сервера. В таблице ответов не должно быть идентификатора сотрудника и точного времени. Это можно проверить за полчаса, и я показываю это сам при сдаче.</p>
+<h3>Что делать, если eNPS отрицательный?</h3>
+<p>Сначала посмотреть, где он отрицательный и какое утверждение 1-5 хуже всего. Обычно причина одна-две: график, деньги, конкретный руководитель. Взять одну, сделать заметное изменение за месяц и замерить снова.</p>
+<h3>Нужно ли согласие сотрудника на участие в опросе?</h3>
+<p>Участие должно быть добровольным, и правила хранения стоит описать заранее. Если опрос собирает данные сверх нужного для трудовых отношений, нужно отдельное согласие, оформленное отдельным документом. Точный текст согласуйте с юристом.</p>
+
+<h2 id="vyvody">Что запомнить про опрос сотрудников</h2>
+<p>eNPS это один вопрос и простая формула, вся работа вокруг него. Анонимность обеспечивает устройство базы: приглашения отдельно от ответов, время без минут, порог пять ответов на группу и защита от вычитания в отчёте. Спрашивайте раз в квартал, отвечайте команде через две недели и не ищите авторов.</p>
+<p>Если нужен такой бот под вашу команду, оставьте заявку на странице <a href="/predlozheniya/nps-obratnaya-svyaz/">NPS и сбора обратной связи</a>. Я посмотрю, где живёт список сотрудников и какие группы получатся, и пришлю смету с вариантами.</p>
+
+                    </div>
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+<div class="blog-services-offer">
+  <div class="blog-services-offer-eyebrow">Обсудим вашу задачу</div>
+  <h3 class="blog-services-offer-title">Что я делаю для бизнеса</h3>
+  <p class="blog-services-offer-lead">Напишите одной фразой, что нужно. Отвечу, что подойдёт, сколько займёт и сколько стоит. Сообщение уже подготовлено.</p>
+  <ul class="blog-services-offer-list"><li><i class="ph-fill ph-robot"></i> <span>Боты для опросов и обратной связи в Telegram и MAX</span></li><li><i class="ph-fill ph-plugs-connected"></i> <span>Связка бота с CRM, записью и 1С</span></li><li><i class="ph-fill ph-chart-bar"></i> <span>Отчёты и дашборды собственнику</span></li><li><i class="ph-fill ph-shield-check"></i> <span>Защита данных и 152-ФЗ</span></li></ul>
+  <div class="blog-services-offer-ctas">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9E%D0%BF%D1%80%D0%BE%D1%81%20%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%20%D1%87%D0%B5%D1%80%D0%B5%D0%B7%20%D0%B1%D0%BE%D1%82%D0%B0%3A%20eNPS%20%D0%B8%20%D1%87%D0%B5%D1%81%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B0%D0%BD%D0%BE%D0%BD%D0%B8%D0%BC%D0%BD%D0%BE%D1%81%D1%82%D1%8C%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83." target="_blank" rel="noopener" class="blog-services-offer-cta">
+      <i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Написать в Telegram
+    </a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="blog-services-offer-cta blog-services-offer-cta-max">
+      <i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> Написать в MAX
+    </a>
+    <a href="https://chimitdorzhi.tech/predlozheniya/nps-obratnaya-svyaz/" class="blog-services-offer-cta blog-services-offer-cta-max"><i class="ph ph-arrow-right" aria-hidden="true"></i> Оставить заявку на опрос сотрудников</a>
+  </div>
+</div>
+                    <div class="blog-cta-card">
+                        <div class="blog-cta-card-body">
+                            <h3>Бесплатно: чек-лист «Готов ли ваш бизнес к 152-ФЗ»</h3>
+                            <p>12 пунктов, которые проверяют готовность за час: данные, согласия, уведомление в РКН, локализация, защита. Отметьте, что уже сделано, и увидите дыры, за которые сейчас штрафуют.</p>
+                        </div>
+                        <div class="blog-cta-card-actions">
+                            <a href="/checklist-152-fz/" class="btn btn-accent"><i class="ph-fill ph-clipboard-text" aria-hidden="true"></i> Открыть чек-лист</a>
+                        </div>
+                    </div>
+                    <section class="blog-related">
+  <h2>Читайте также</h2>
+  <div class="blog-grid"><a class="blog-card" href="/blog/anonimnaya-obratnaya-svyaz-sotrudnikov-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-eye-slash"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Сотрудники молчат, а потом уходят: анонимный канал в мессенджере</h3>
+  <p>Сотрудники редко говорят руководителю о проблемах в лицо и приносят заявление, когда поздно. Анонимный бот в Telegram или MAX помогает услышать их раньше. Разбираю, что он реально скрывает, почему в малой команде автора вычисляют по стилю и почему без ответов руководителя канал умирает.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 30 сентября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/nps-indeks-loyalnosti-2026/" data-category="biznes-krugozor" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-thumbs-up"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Бизнес-кругозор</span>
+  <h3>NPS: индекс лояльности клиентов простыми словами</h3>
+  <p>NPS измеряет, готовы ли клиенты вас рекомендовать, одним вопросом. Разбираю формулу с примером расчёта и главное — что делать с результатом, а не просто его измерять.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 17 июня 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 8 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/oprosy-v-max-dlya-biznesa-2026/" data-category="marketing" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-chart-bar-horizontal"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Маркетинг и контент</span>
+  <h3>Опросы в MAX: как собирать мнение аудитории и лиды</h3>
+  <p>В MAX заработали опросы — быстрый способ узнать мнение аудитории и оживить канал. Для бизнеса это ещё и мягкий сбор заявок и идей для контента. Разбираю, как использовать опросы в MAX и какие вопросы реально работают.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 26 августа 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/pochemu-uhodyat-sotrudniki-v-uslugah-2026/" data-category="industries" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-user-minus"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Отрасли</span>
+  <h3>Почему уходят сотрудники в сфере услуг и чем это лечится</h3>
+  <p>Мастера уходят не только из-за денег. Разбираю настоящие причины и что настроить, чтобы работа была понятной, а клиенты оставались у компании.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 20 сентября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 6 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a></div>
+</section>
+                    
+                    <section class="blog-subscribe">
+  <div class="blog-subscribe-body">
+    <strong>Пишу о разработке, ИИ и законах для бизнеса</strong>
+    <p>Разборы, кейсы и практика — без воды. Выходит регулярно, читать 3–5 минут.</p>
+  </div>
+  <div class="blog-subscribe-actions">
+    <a href="https://t.me/chimitdorzhi_studio" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/channel_chimitdorzhi" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-broadcast" aria-hidden="true"></i> MAX</a>
+  </div>
+</section>
+                    
+                    
+                    
+                    
+                    
+                    <a class="blog-offer-cta" href="/predlozheniya/">
+                        <span class="blog-offer-cta-body">
+                            <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">474 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">474 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">474 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">474 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 474 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
+                        </span>
+                        <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
+                    </a>
+                </article>
+
+                <aside class="blog-toc" aria-label="Оглавление">
+  <h2><i class="ph ph-list-bullets" aria-hidden="true"></i> Содержание</h2>
+  <ol><li><a href="#chto-takoe-enps"><span class="blog-toc-num">01</span> Что такое eNPS и как он считается</a></li>
+<li><a href="#anonimnost"><span class="blog-toc-num">02</span> Как устроить честную анонимность технически</a></li>
+<li><a href="#porog"><span class="blog-toc-num">03</span> Порог минимальной группы: почему пять</a></li>
+<li><a href="#voprosy-chastota"><span class="blog-toc-num">04</span> Какие вопросы задавать и как часто</a></li>
+<li><a href="#razbor"><span class="blog-toc-num">05</span> Разбор результатов и что делать с итогами</a></li>
+<li><a href="#152-fz"><span class="blog-toc-num">06</span> 152-ФЗ и данные сотрудников</a></li>
+<li><a href="#byudzhet"><span class="blog-toc-num">07</span> Сроки и бюджет</a></li>
+<li><a href="#kak-ya-rabotayu"><span class="blog-toc-num">08</span> Как я работаю и что нужно от вас</a></li>
+<li><a href="#faq"><span class="blog-toc-num">09</span> Частые вопросы</a></li>
+<li><a href="#vyvody"><span class="blog-toc-num">10</span> Что запомнить про опрос сотрудников</a></li></ol>
+</aside>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+    <div class="container footer-inner">
+        <div class="footer-cta">
+            <span class="section-label" data-i18n="footer.label">КОНТАКТ</span>
+            <h2 data-i18n="footer.h1">ЕСТЬ ЗАДАЧА?</h2>
+            <h2 class="text-gradient" data-i18n="footer.h2">ДАВАЙТЕ РЕШИМ.</h2>
+            <div class="footer-actions">
+                <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+                <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+                <a href="mailto:chimitdorzhi26@gmail.com" class="btn btn-ghost">chimitdorzhi26@gmail.com</a>
+                <a href="tel:+971563369591" class="btn btn-ghost"><i class="ph ph-phone" aria-hidden="true"></i> +971 56 336 9591</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 <span data-i18n="footer.copy">Дарижапов Чимитдоржи. Все права защищены.</span></p>
+            <div class="footer-legal">
+                <p class="footer-legal-name" data-i18n="footer.legal_name">RA Standard - F.Z.E</p>
+                <p class="footer-legal-details">
+                    <span data-i18n="footer.legal_licence">Лицензия 57033</span><span> · </span><span data-i18n="footer.legal_authority">Free Zones Authority of Ajman</span>
+                </p>
+                <p class="footer-legal-details" data-i18n="footer.legal_address">Эмират Аджман, ОАЭ</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about/" class="footer-policy-link">Об авторе</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/cases/" class="footer-policy-link">Кейсы</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/slovar/" class="footer-policy-link">Словарь терминов</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/privacy_policy.html" class="footer-policy-link" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/oferta.html" class="footer-policy-link" data-i18n="footer.oferta">Публичная оферта</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/terms.html" class="footer-policy-link" data-i18n="footer.terms">Пользовательское соглашение</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/accessibility/" class="footer-policy-link" data-i18n="footer.a11y">Доступность</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="/i18n.js?v=44" defer></script>
+<script src="/services-i18n.js?v=44" defer></script>
+<script src="/script.js?v=41" defer></script>
+<script src="/search-widget.js?v=1" defer></script>
+    <script>
+    (function(){
+      var bar=document.getElementById('readingProgress');
+      var art=document.querySelector('.blog-article');
+      if(!bar||!art)return;
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){bar.style.display='none';return;}
+      function upd(){
+        var r=art.getBoundingClientRect();
+        var total=art.offsetHeight-window.innerHeight;
+        var passed=Math.min(Math.max(-r.top,0),total);
+        bar.style.width=(total>0?(passed/total*100):0)+'%';
+      }
+      window.addEventListener('scroll',upd,{passive:true});
+      window.addEventListener('resize',upd,{passive:true});
+      upd();
+    })();
+    </script>
+    <script>
+    (function(){
+      var toc=document.querySelector('.blog-toc');
+      if(!toc)return;
+      var links=[].slice.call(toc.querySelectorAll('a[href^="#"]'));
+      if(!links.length)return;
+      var map={};
+      var targets=links.map(function(l){
+        var id=l.getAttribute('href').slice(1);
+        var el=document.getElementById(id);
+        if(el)map[id]=l;
+        return el;
+      }).filter(Boolean);
+      if(!targets.length)return;
+      var current=null;
+      function setActive(id){
+        if(current===id)return;
+        current=id;
+        links.forEach(function(l){l.classList.remove('active');});
+        if(map[id])map[id].classList.add('active');
+      }
+      var obs=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting)setActive(e.target.id);
+        });
+      },{rootMargin:'-20% 0px -70% 0px',threshold:0});
+      targets.forEach(function(t){obs.observe(t);});
+    })();
+    </script>
+</body>
+</html>

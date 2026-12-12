@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1С:ЗУП: ошибки в больничных и отпускных, настройка удалённо</title>
+    <meta name="description" content="Почему 1С:ЗУП неверно считает больничные и отпускные: средний заработок, виды расчёта, СЭДО с СФР после перехода на ЕЦП, кадровые документы и обмен с БП.">
+    <meta name="keywords" content="1С:ЗУП, больничные, отпускные, СЭДО, СФР, расчёт зарплаты">
+    <meta name="author" content="Дарижапов Чимитдоржи">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="canonical" href="https://chimitdorzhi.tech/blog/1s-zup-bolnichnye-otpuska-oshibki-rascheta-udalenno-2026/">
+    <link rel="alternate" hreflang="ru" href="https://chimitdorzhi.tech/blog/1s-zup-bolnichnye-otpuska-oshibki-rascheta-udalenno-2026/">
+    <link rel="alternate" hreflang="x-default" href="https://chimitdorzhi.tech/blog/1s-zup-bolnichnye-otpuska-oshibki-rascheta-udalenno-2026/">
+    <link rel="alternate" type="application/rss+xml" title="Блог Чимитдоржи Дарижапова" href="https://chimitdorzhi.tech/blog/feed.xml">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chimitdorzhi.tech/blog/1s-zup-bolnichnye-otpuska-oshibki-rascheta-udalenno-2026/">
+    <meta property="og:title" content="1С:ЗУП: ошибки в больничных и отпускных, настройка удалённо">
+    <meta property="og:description" content="Почему 1С:ЗУП неверно считает больничные и отпускные: средний заработок, виды расчёта, СЭДО с СФР после перехода на ЕЦП, кадровые документы и обмен с БП.">
+    <meta property="og:image" content="https://chimitdorzhi.tech/blog/1s-zup-bolnichnye-otpuska-oshibki-rascheta-udalenno-2026/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="CHIMITDORZHI.TECH">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="1С:ЗУП: ошибки в больничных и отпускных, настройка удалённо">
+    <meta name="twitter:description" content="Почему 1С:ЗУП неверно считает больничные и отпускные: средний заработок, виды расчёта, СЭДО с СФР после перехода на ЕЦП, кадровые документы и обмен с БП.">
+    <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/1s-zup-bolnichnye-otpuska-oshibki-rascheta-udalenno-2026/cover.jpg">
+
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+    <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/phosphor/fill.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/phosphor/regular.css">
+        <link rel="stylesheet" href="/assets/phosphor/fill.css">
+    </noscript>
+    <link rel="stylesheet" href="/style.css?v=79">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "1С:ЗУП: больничные, отпуска и ошибки расчёта, что настроить удалённо",
+  "description": "Почему 1С:ЗУП неверно считает больничные и отпускные: средний заработок, виды расчёта, СЭДО с СФР после перехода на ЕЦП, кадровые документы и обмен с БП.",
+  "image": "https://chimitdorzhi.tech/blog/1s-zup-bolnichnye-otpuska-oshibki-rascheta-udalenno-2026/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://chimitdorzhi.tech/#person",
+    "name": "Чимитдоржи Дарижапов",
+    "url": "https://chimitdorzhi.tech/about/",
+    "jobTitle": "IT-предприниматель, AI/ML-эксперт, специалист по 152-ФЗ",
+    "sameAs": [
+      "https://t.me/chimitdorzhi",
+      "https://t.me/chimitdorzhi_studio",
+      "https://max.ru/channel_chimitdorzhi",
+      "https://vk.com/chimitdorzhi",
+      "https://www.youtube.com/@chimitdorzhi_studio",
+      "https://github.com/chimitdorzhi",
+      "https://chimitdorzhi.tech/about/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Vanderbilt University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "MongoDB Inc."
+        }
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://chimitdorzhi.tech/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://chimitdorzhi.tech/#website"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chimitdorzhi.tech/blog/1s-zup-bolnichnye-otpuska-oshibki-rascheta-udalenno-2026/"
+  },
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "keywords": "1С:ЗУП, больничные, отпускные, СЭДО, СФР, расчёт зарплаты",
+  "articleSection": "Разработка",
+  "inLanguage": "ru",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-lead",
+      ".blog-tldr"
+    ]
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://chimitdorzhi.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://chimitdorzhi.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "1С:ЗУП: больничные, отпуска и ошибки расчёта, что настроить удалённо",
+      "item": "https://chimitdorzhi.tech/blog/1s-zup-bolnichnye-otpuska-oshibki-rascheta-udalenno-2026/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Можно ли пересчитать больничный, если ошибку нашли через полгода?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да, в ЗУП есть механизм исправления и перерасчёта. Часть пособия, которую платит СФР, корректируется через обмен с фондом. Порядок действий согласуйте с бухгалтером, программа покажет суммы."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Обязательно ли обновлять ЗУП ради СЭДО?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Если релиз старше того, что поддерживает новый формат СФР, да. Иначе ответы на запросы фонда не будут приниматься. Обновление делайте на копии и сверяйте ведомость до и после."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли считать зарплату в Бухгалтерии без ЗУП?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Для небольшого штата с простыми окладами в Бухгалтерии есть свой расчёт зарплаты. Когда появляются сложные графики, сдельщина и много больничных, обычно переходят на ЗУП. Решение зависит от штата и схемы оплаты."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько времени занимает разбор?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Одна понятная ошибка в среднем заработке находится за час-два. Запущенная база с годами ручных правок требует нескольких дней. Точнее скажу после первого просмотра."
+      }
+    }
+  ]
+}
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+var inject=function(){for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)};
+var go=function(){('requestIdleCallback' in window)?requestIdleCallback(inject,{timeout:5000}):setTimeout(inject,3000)};var run=function(){var c=null;try{c=JSON.parse(localStorage.getItem('cookieConsent'))}catch(_){}if(c&&c.analytics){go()}else{m.addEventListener('cookieConsent',function(ev){if(ev.detail&&ev.detail.analytics)go()})}};
+(e.readyState==='complete')?run():m.addEventListener('load',run);})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<!-- Цели Метрики: клики по контактам и услугам -->
+<script type="text/javascript">
+(function(){
+  var GOALS = [
+    { re: /t\.me\//i,                     goal: 'tg_click' },
+    { re: /max\.ru\//i,                    goal: 'max_click' },
+    { re: /audit\.chimitdorzhi\.tech/i,    goal: 'audit_click' },
+    { re: /chimitdorzhi\.tech\/services\//i, goal: 'service_click' },
+    { re: /chimitdorzhi\.tech\/predlozheniya\//i, goal: 'offer_click' }
+  ];
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
+    for (var i = 0; i < GOALS.length; i++) {
+      if (GOALS[i].re.test(href)) {
+        try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+</head>
+<body class="wx-read">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+
+    <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo">CHIMITDORZHI<span class="logo-dot">.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" data-i18n="nav.home">Главная</a></li>
+            <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+            <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+            <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+            <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+            <li class="nav-dropdown">
+                <a href="/cases/" class="nav-dropdown-toggle"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i></a>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-label" data-i18n="nav.proj.label">Наши продукты</div>
+                    <a href="https://gerel.space" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title">Gerel.space</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/universe_buryat/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/arey/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.arey">AREY</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </li>
+            <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-search-btn js-search-open" type="button" aria-label="Поиск по сайту"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+            <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Выбор языка">
+                <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+                <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+                <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">
+                <i class="ph ph-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://t.me/chimitdorzhi" target="_blank" class="btn btn-accent nav-cta" data-i18n="nav.cta">СВЯЗАТЬСЯ</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="/" data-i18n="nav.home">Главная</a></li>
+        <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+        <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+        <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+        <li class="mobile-has-submenu">
+            <details>
+                <summary aria-label="Проекты — развернуть"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down" aria-hidden="true"></i></summary>
+                <ul class="mobile-submenu">
+                    <li>
+                        <a href="https://gerel.space" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title">Gerel.space</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/universe_buryat/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/arey/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.arey">AREY</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                    </li>
+                </ul>
+            </details>
+        </li>
+        <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+    </ul>
+    <div class="mobile-controls">
+        <div class="mobile-lang-switcher" role="group" aria-label="Выбор языка">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+            <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle" aria-label="Переключить тему" aria-pressed="false">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-modal-backdrop js-search-close"></div>
+  <div class="search-modal-box">
+    <div class="search-modal-bar">
+      <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+      <input id="navSearchInput" type="search" placeholder="Поиск по статьям и предложениям…" autocomplete="off" aria-label="Поиск по сайту">
+      <button class="search-modal-close js-search-close" type="button" aria-label="Закрыть поиск"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="search-modal-results" id="navSearchResults"></div>
+  </div>
+</div>
+<style>
+.nav-search-btn{background:none;border:none;cursor:pointer;color:var(--text);font-size:1.2rem;padding:8px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;transition:color .2s;}
+.nav-search-btn:hover{color:var(--accent);}
+.search-modal{position:fixed;inset:0;z-index:10010;}
+.search-modal[hidden]{display:none;}
+.search-modal-backdrop{position:absolute;inset:0;background:rgba(10,12,16,.55);}
+.search-modal-box{position:relative;max-width:680px;margin:8vh auto 0;background:var(--bg-card);border:1.5px solid var(--border);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.3);overflow:hidden;}
+.search-modal-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--border);}
+.search-modal-bar i{color:var(--text-secondary);font-size:1.3rem;}
+.search-modal-bar input{flex:1;border:none;background:none;color:var(--text);font-family:inherit;font-size:1.05rem;outline:none;}
+.search-modal-close{background:none;border:none;color:var(--text-secondary);font-size:1.1rem;cursor:pointer;padding:4px 8px;line-height:1;}
+.search-modal-results{max-height:60vh;overflow:auto;}
+.search-modal-results .search-item{display:block;padding:12px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);}
+.search-modal-results .search-item:last-child{border-bottom:none;}
+.search-modal-results .search-item:hover{background:var(--bg-card-hover);}
+.search-modal-results .search-kind{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);}
+.search-modal-results .search-t{display:block;font-weight:700;font-size:.98rem;line-height:1.3;margin-top:1px;}
+.search-modal-results .search-d{display:block;color:var(--text-secondary);font-size:.85rem;line-height:1.4;margin-top:2px;}
+.search-modal-results .search-empty{padding:16px;color:var(--text-secondary);}
+@media(max-width:600px){.search-modal-box{margin:0;border-radius:0;height:100%;max-width:none;}.search-modal-results{max-height:calc(100vh - 62px);}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('searchModal');if(!modal)return;
+  var inp=document.getElementById('navSearchInput'),box=document.getElementById('navSearchResults');
+  var idx=null,loading=false,pending=null;
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function load(cb){if(idx)return cb();if(loading){pending=cb;return;}loading=true;fetch('/search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;cb();if(pending){var p=pending;pending=null;p();}}).catch(function(){});}
+  function render(q){var t=q.trim().toLowerCase();if(t.length<2){box.innerHTML='<div class="search-empty">Введите минимум 2 символа</div>';return;}var w=t.split(/\s+/);var res=idx.filter(function(it){var hay=(it.t+' '+it.d+' '+(it.g||'')+' '+(it.c||'')).toLowerCase();return w.every(function(x){return hay.indexOf(x)>=0;});});var n=res.length;res=res.slice(0,20);if(!n){box.innerHTML='<div class="search-empty">Ничего не найдено</div>';return;}box.innerHTML=res.map(function(it){return '<a class="search-item" href="'+it.u+'"><span class="search-kind">'+esc(it.k)+(it.c?' · '+esc(it.c):'')+'</span><span class="search-t">'+esc(it.t)+'</span><span class="search-d">'+esc(it.d).slice(0,110)+'</span></a>';}).join('')+(n>20?'<div class="search-empty">+ ещё '+(n-20)+' — уточните запрос</div>':'');}
+  function open(){modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){inp.focus();},30);load(function(){render(inp.value);});}
+  function close(){modal.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){if(e.target.closest('.js-search-open')){e.preventDefault();open();}else if(e.target.closest('.js-search-close')){close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)close();});
+  var deb;inp.addEventListener('input',function(){clearTimeout(deb);var q=inp.value;deb=setTimeout(function(){load(function(){render(q);});},110);});
+})();
+</script>
+
+    <main id="main" class="blog-article-wrap">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <a href="/">Главная</a>
+                <span class="breadcrumbs-sep">›</span>
+                <a href="/blog/">Блог</a>
+                <span class="breadcrumbs-sep">›</span>
+                <span aria-current="page">1С:ЗУП: больничные, отпуска и ошибки расчёта, что настроить удалённо</span>
+            </nav>
+
+            <div class="blog-article-layout">
+                <article class="blog-article">
+                    <div class="blog-meta">
+                        <a class="blog-meta-cat" href="/blog/category/development/"><i class="ph ph-bookmark" aria-hidden="true"></i> Разработка</a>
+                        <span><i class="ph ph-clock" aria-hidden="true"></i> 11 мин чтения</span>
+                        <time datetime="2026-12-11"><i class="ph ph-calendar" aria-hidden="true"></i> 11 декабря 2026</time>
+                    </div>
+
+                    <h1 class="blog-h1">1С:ЗУП: больничные, отпуска и ошибки расчёта, что настроить удалённо</h1>
+
+                    <p class="blog-lead">Где 1С:ЗУП ошибается в больничных и отпускных: средний заработок, настройка начислений, кадровые документы задним числом. Что изменилось в СЭДО с СФР осенью 2026 года, как связан обмен с Бухгалтерией и что из этого чинится удалённо.</p>
+
+                    <div class="blog-tags"><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>1С:ЗУП</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>больничные</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>отпускные</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>СЭДО</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>СФР</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>расчёт зарплаты</span></div>
+
+                    <div class="blog-body">
+                        
+<div class="blog-tldr"><h3>Коротко (TL;DR)</h3><ul>
+<li>Большинство ошибок в больничных и отпускных в 1С:ЗУП идут из трёх мест: средний заработок (не те начисления в базе, нет данных с прошлого места), настройка видов расчёта и кадровые документы, проведённые задним числом.</li>
+<li>Обмен с Социальным фондом (СФР) по-прежнему называется СЭДО, но с 19-21 сентября 2026 года он переведён на платформу ГИС ЕЦП. По разбору Бухэксперт8 новый формат понимает только релиз ЗУП 3.1.38.92 и новее, на старом приходит ошибка 2210.</li>
+<li>Почти всё это настраивается удалённо. На месте нужен человек, который вставит носитель с подписью и подтвердит отправку в СФР. Ориентир по прайсу ниже, итог после технического аудита.</li>
+</ul></div>
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю связку 1С с сайтом, CRM и ботом: от 40 000 ₽, точную стоимость называю после разговора. Кейс: <a href="/blog/servis-desk-1c-telegram-max-keys-2026/" data-goal="article_offer_case">Сервис Деск на 1С: задачи, учёт времени и боты в Telegram и MAX</a>.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB1%D0%A1%3A%D0%97%D0%A3%D0%9F%3A%20%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%2C%20%D0%BE%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%20%D0%B8%20%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B8%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%2C%20%D1%87%D1%82%D0%BE%20%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C%20%D1%83%D0%B4%D0%B0%D0%BB%D1%91%D0%BD%D0%BD%D0%BE%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E%20%D1%81%201%D0%A1." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+
+
+<p>Кадровик приходит с вопросом «почему у Ивановой больничный меньше, чем в прошлом году, хотя зарплата выросла». Или сотрудник показывает свой расчёт отпускных на калькуляторе, и он расходится с программой на пару тысяч. Или СФР перестал присылать запросы по больничным, а в ЗУП висят неотправленные ответы. Всё это типичные обращения по 1С:Зарплате и управлению персоналом, и почти всегда причина в настройке: программа считает ровно то, что ей задали.</p>
+<p>Разберу, где ЗУП ошибается чаще всего, что проверить самому и что можно поправить удалённо. Одна оговорка сразу: как начислять по закону, решает ваш бухгалтер-расчётчик или аудитор. Я отвечаю за то, чтобы программа считала по той методике, которую он утвердил.</p>
+
+<h2 id="simptomy">Где ЗУП ошибается чаще всего</h2>
+<div class="blog-table"><table>
+<thead><tr><th>Симптом</th><th>Где искать причину</th><th>Удалённо?</th></tr></thead>
+<tbody>
+<tr><td>Больничный меньше ожидаемого</td><td>Заработок за прошлые годы, данные с прежнего места работы, замена лет</td><td>Да</td></tr>
+<tr><td>Отпускные не сходятся с ручным расчётом</td><td>Какие начисления входят в базу среднего, премии за период, отработанные дни</td><td>Да</td></tr>
+<tr><td>Пересчёт прошлого месяца без видимой причины</td><td>Кадровый документ или исправление, проведённые задним числом</td><td>Да</td></tr>
+<tr><td>Запросы СФР не приходят, ответы не уходят</td><td>Версия ЗУП, сертификаты, статус обмена СЭДО</td><td>Да, кроме носителя подписи</td></tr>
+<tr><td>Зарплата не дошла в Бухгалтерию</td><td>Обмен ЗУП и БП, регистрация документов, способы отражения</td><td>Да</td></tr>
+<tr><td>Премия не попала в НДФЛ или взносы правильно</td><td>Настройка начисления: код дохода, вид дохода для взносов</td><td>Да, после согласования с бухгалтером</td></tr>
+</tbody></table></div>
+
+<h2 id="sredniy">Средний заработок: почему больничный и отпускные не сходятся</h2>
+<p>Больничное пособие считается из заработка за два предыдущих календарных года. Первые три дня болезни оплачивает работодатель, дальше пособие платит СФР напрямую сотруднику. Если в одном или обоих годах сотрудник был в декрете или в отпуске по уходу за ребёнком, по его заявлению эти годы можно заменить более ранними. Отпускные считаются из среднего заработка за 12 месяцев до отпуска.</p>
+<p>Что в ЗУП обычно идёт не так:</p>
+<ul>
+<li><strong>Нет заработка с прежнего места.</strong> Сотрудник пришёл в прошлом году, справку о заработке не принесли или не внесли. Программа считает пособие только из того, что заработано у вас. Проверяется в данных для расчёта среднего заработка по сотруднику.</li>
+<li><strong>Начисление не входит в базу.</strong> Завели новую премию или доплату, а галочку учёта в среднем заработке не поставили. Отпускные получаются ниже. Обратная ошибка тоже бывает: в базу попадает разовая выплата, которая туда входить не должна.</li>
+<li><strong>Годовая или квартальная премия.</strong> Для отпускных важен период, за который начислена премия. Если в начислении он не указан, программа учтёт её неправильно.</li>
+<li><strong>Документы введены не в том порядке.</strong> Отпуск провели раньше, чем начислили премию за прошлый месяц. Средний не пересчитался, и разницу никто не увидел.</li>
+<li><strong>Ручная правка суммы.</strong> Кто-то исправил сумму в документе руками, и при следующем перерасчёте она вернулась или, наоборот, застряла. Ручные исправления полезно периодически искать отчётом.</li>
+</ul>
+<p>Совет на будущее: когда в организации появляется новое начисление, его настройку согласует бухгалтер, а заводит тот, кто понимает ЗУП. Половина историй «программа считает неправильно» начинается с начисления, которое завели копированием старого.</p>
+
+<h2 id="sedo">Обмен с СФР через СЭДО после перехода на ЕЦП</h2>
+<p>Фонд с 2023 года называется Социальный фонд России, а система обмена с работодателями по пособиям по-прежнему называется СЭДО. Через неё приходят запросы на сведения для расчёта пособий и данные для оплаты первых трёх дней больничного, а уходят ответы и сообщения о страховых случаях.</p>
+<p>Что изменилось осенью 2026 года. СФР перевёл обмен по пособиям с прежней системы на ГИС ЕЦП (единая централизованная цифровая платформа в социальной сфере). По материалам ppt.ru и Бухэксперт8:</p>
+<ul>
+<li>с 10:00 мск 19 сентября до 10:00 21 сентября 2026 года отправлять документы через СЭДО было нельзя, обмен возобновился в новом формате;</li>
+<li>новые типы сообщений, по разбору Бухэксперт8 от 21.09.2026, обрабатывает релиз ЗУП 3.1.38.92, патчи к старым релизам новый формат не включают;</li>
+<li>сообщение в старом формате после 21 сентября возвращается протоколом с ошибкой 2210;</li>
+<li>на старые входящие запросы, на которые не ответили до 18 сентября, отвечать не нужно, только на новые.</li>
+</ul>
+<p>Если у вас СЭДО затих, проверяйте по порядку: номер релиза ЗУП, установлены ли сертификаты СФР и Казначейства 2026 года (о них пишут пользователи на форумах), действует ли сертификат подписи и есть ли в нём нужные атрибуты. С 1 сентября 2026 года СФР не принимает отчёты с сертификатом без атрибута «Согласование ключей», об этом подробно в статье <a href="/blog/sfr-otklonil-otchet-atribut-soglasovanie-klyuchey-sertifikat-2026/">о сертификате и отказе СФР</a>. Если сообщения не приходят ни в одну программу, проблема чаще на стороне фонда, тогда стоит посмотреть объявления СФР о технических работах. Сроки подписей нескольких юрлиц удобно держать в <a href="/blog/reestr-ecp-mchd-i-srokov-dlya-buhfirmy-bot-napominalka-2026/">реестре ЭЦП и МЧД с напоминаниями</a>.</p>
+
+<h2 id="vidy-rascheta">Настройка видов расчёта</h2>
+<p>Начисления и удержания в ЗУП описаны в справочниках. В карточке начисления задают формулу и показатели, по каким дням и часам оно считается, входит ли в средний заработок для отпуска и больничного, какой у него код дохода для НДФЛ и вид дохода для взносов, как оно отражается в бухучёте.</p>
+<p>Что я проверяю в первую очередь:</p>
+<ol>
+<li>Нет ли изменённых типовых начислений. Если поправили формулу типового оклада, при обновлении это может вернуться назад или сломаться. Свои правила лучше держать в отдельных начислениях.</li>
+<li>Совпадают ли настройки учёта в среднем заработке с методикой бухгалтера.</li>
+<li>Есть ли у премий период, за который они начислены, и правильная периодичность.</li>
+<li>Не задвоены ли начисления: две «надбавки за стаж», одна из которых осталась от старой схемы.</li>
+<li>Как начисления связаны со статьями затрат и способами отражения: от этого зависит, что придёт в Бухгалтерию.</li>
+</ol>
+<p>Если нужна своя логика, которую типовая формула не тянет (сдельщина по объёмам, проценты от выручки, бонусы по KPI из CRM), её делают расширением или загрузкой показателей, не трогая конфигурацию. Как это устроено, рассказано в статье <a href="/blog/dorabotki-1c-cherez-rasshireniya-2026/">о доработках через расширения</a>. Похожие задачи по расчёту от выработки я разбирал для мастеров салона в статье <a href="/blog/raschet-zarplaty-masterov-po-uslugam-2026/">о зарплате мастеров по услугам</a> и для водителей в статье <a href="/blog/zarplata-voditelyam-v-bitrix24-stavki-reysy-putevye-listy-2027/">о зарплате водителям по рейсам</a>.</p>
+
+<h2 id="kadry-i-obmen">Кадровые документы и обмен с Бухгалтерией</h2>
+<p>Кадровые документы в ЗУП управляют расчётом. Приём задаёт оклад и график, перевод меняет их с даты, увольнение запускает компенсацию за отпуск. Если перевод провели задним числом, программа пересчитает прошлые месяцы, и в ведомости появятся доплаты или долги, которых никто не ждал. Сведения о приёме, переводе и увольнении к тому же уходят в СФР в составе отчёта ЕФС-1, поэтому исправление кадрового документа часто тянет за собой корректировку отчёта.</p>
+<p>Правило простое: кадровые документы проводятся в день события, ошибки исправляются документом-исправлением. Перепроводить старый документ с новой датой не стоит. Если вы переходите на кадровый ЭДО, порядок подписи описан в статье <a href="/blog/kedo-kadrovyy-edo-perehod-2026/">про КЭДО</a>.</p>
+<p>Обмен с Бухгалтерией отдельная тема. Зарплата из ЗУП приходит в БП документом отражения зарплаты в учёте. Если после обновления одной из баз зарплата перестала доходить, начните со статьи <a href="/blog/obmen-zup-i-buhgalteriya-posle-obnovleniya-kd2-rib-2026/">об обмене ЗУП и Бухгалтерии после обновления</a>: там разобрано, чем отличаются симптомы и что проверять на копиях баз. Повторять это здесь не буду. Добавлю одно: перед любым обновлением ЗУП сделайте копию, как в статье <a href="/blog/rezervnoe-kopirovanie-1c-2026/">о резервном копировании 1С</a>, а после обновления сравните одну ведомость до и после.</p>
+
+<h2 id="byudzhet">Сколько стоит разбор и настройка</h2>
+<p>Отдельной позиции «ЗУП» в моём прайсе нет. Разбор ошибок, обновление и настройка начислений считаются по часам, длинная поддержка помесячно. Часы в примере условные.</p>
+<div class="blog-table"><table>
+<thead><tr><th>Позиция</th><th>Расчёт</th><th>Сумма</th></tr></thead>
+<tbody>
+<tr><td>Разбор ошибок расчёта и правка начислений (разработка по часам, от 3 000 ₽/час)</td><td>6 ч × 3 000 ₽</td><td>от 18 000 ₽</td></tr>
+<tr><td>Обновление ЗУП на копии, проверка СЭДО и обмена с БП (разработка по часам)</td><td>4 ч × 3 000 ₽</td><td>от 12 000 ₽</td></tr>
+<tr><td>Своё начисление расширением, например процент от выручки (доработка 1С, от 2 700 ₽/час)</td><td>8 ч × 2 700 ₽</td><td>от 21 600 ₽</td></tr>
+<tr><td><strong>Разбор и обновление</strong></td><td>18 000 + 12 000 ₽</td><td><strong>от 30 000 ₽</strong></td></tr>
+<tr><td><strong>Плюс своё начисление</strong></td><td>30 000 + 21 600 ₽</td><td><strong>от 51 600 ₽</strong></td></tr>
+<tr><td>Сопровождение 1С: обновления, мелкие правки, разбор сбоев</td><td>помесячно</td><td>от 15 000 ₽/мес</td></tr>
+<tr><td>ИТС и лицензии 1С</td><td colspan="2">оплачиваются напрямую партнёру 1С</td></tr>
+</tbody></table></div>
+<p>Это ориентир по моему прайсу, итог после технического аудита. Что из ИТС обязательно, а без чего можно жить, разобрано в статье <a href="/blog/skolko-stoit-1s-its-licenzii-chto-obyazatelno-2026/">о стоимости 1С, ИТС и лицензий</a>. Если хотите разбор своей базы, оставьте заявку на странице <a href="/services/it-audit/">технического аудита</a>: опишите симптом и версию ЗУП, в ответ пришлю план работ и смету.</p>
+
+<h2 id="kak-rabotayu">Как я работаю и что нужно от вас</h2>
+<p>Готового проекта по 1С:ЗУП в моём портфолио нет, такие задачи беру по запросу. Близкое из моей работы: расширения и проверки для 1С:Бухгалтерии в рамках ИИ-бухгалтера, в том числе проверка авансов и НДС по методике, которую прислал бухгалтер партнёра, и подключение к базам 1С через стандартный интерфейс OData. Методику расчёта я не придумываю: её формулирует ваш бухгалтер, я перевожу её в настройку программы и показываю результат на копии.</p>
+<p>Удалённо делается почти всё: разбор начислений и среднего заработка, обновление на копии, настройка видов расчёта, проверка обмена с Бухгалтерией и статусов СЭДО. Работаю на копии базы, в рабочую переношу после того, как бухгалтер сверил несколько расчётов.</p>
+<p>На месте нужен ваш кадровик или бухгалтер в двух случаях: вставить носитель с подписью, когда отправляем сообщения в СФР, и подтвердить расчёты по своим сотрудникам. Технических знаний от него не нужно, всё по короткой инструкции.</p>
+<p>От вас нужно:</p>
+<ul>
+<li>версия ЗУП и Бухгалтерии, есть ли доработки и кто их делал;</li>
+<li>два-три конкретных примера ошибки: сотрудник, месяц, какую сумму ожидали;</li>
+<li>методика расчёта по спорным начислениям от бухгалтера;</li>
+<li>доступ к копии базы и, при необходимости, роль только на чтение для разбора. Как выдавать доступ внешним людям без риска, написано в статье <a href="/blog/prava-dostupa-v-1c-utechka-bazy-2026/">о правах доступа в 1С</a>.</li>
+</ul>
+<p>Если ЗУП у вас только одна из нескольких проблемных систем, разумнее заказать <a href="/services/it-audit/">технический аудит</a> целиком: он покажет, где теряются деньги и время, и что чинить первым.</p>
+
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю связку 1С с сайтом, CRM и ботом: от 40 000 ₽, точную стоимость называю после разговора. Кейс: <a href="/blog/servis-desk-1c-telegram-max-keys-2026/" data-goal="article_offer_case">Сервис Деск на 1С: задачи, учёт времени и боты в Telegram и MAX</a>.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB1%D0%A1%3A%D0%97%D0%A3%D0%9F%3A%20%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%2C%20%D0%BE%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%20%D0%B8%20%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B8%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%2C%20%D1%87%D1%82%D0%BE%20%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C%20%D1%83%D0%B4%D0%B0%D0%BB%D1%91%D0%BD%D0%BD%D0%BE%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E%20%D1%81%201%D0%A1." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+<h2 id="faq">Частые вопросы</h2>
+<h3>Можно ли пересчитать больничный, если ошибку нашли через полгода?</h3>
+<p>Да, в ЗУП есть механизм исправления и перерасчёта. Часть пособия, которую платит СФР, корректируется через обмен с фондом. Порядок действий согласуйте с бухгалтером, программа покажет суммы.</p>
+<h3>Обязательно ли обновлять ЗУП ради СЭДО?</h3>
+<p>Если релиз старше того, что поддерживает новый формат СФР, да. Иначе ответы на запросы фонда не будут приниматься. Обновление делайте на копии и сверяйте ведомость до и после.</p>
+<h3>Можно ли считать зарплату в Бухгалтерии без ЗУП?</h3>
+<p>Для небольшого штата с простыми окладами в Бухгалтерии есть свой расчёт зарплаты. Когда появляются сложные графики, сдельщина и много больничных, обычно переходят на ЗУП. Решение зависит от штата и схемы оплаты.</p>
+<h3>Сколько времени занимает разбор?</h3>
+<p>Одна понятная ошибка в среднем заработке находится за час-два. Запущенная база с годами ручных правок требует нескольких дней. Точнее скажу после первого просмотра.</p>
+
+<h2 id="vyvody">Что проверить на этой неделе</h2>
+<p>Посмотрите номер релиза ЗУП и сравните с 3.1.38.92. Проверьте, есть ли неотправленные ответы на запросы СФР и действует ли сертификат подписи с нужными атрибутами. Возьмите одного сотрудника с расхождением и сверьте данные для среднего заработка: есть ли заработок с прежнего места и все ли премии попали в базу.</p>
+<p>Если найдёте больше, чем готовы разбирать сами, оставьте заявку на странице <a href="/services/it-audit/">технического аудита</a>. Посмотрю базу и пришлю, что именно сломано, что исправлять первым и сколько это стоит.</p>
+
+                    </div>
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+<div class="blog-services-offer">
+  <div class="blog-services-offer-eyebrow">Обсудим вашу задачу</div>
+  <h3 class="blog-services-offer-title">Что я делаю для бизнеса</h3>
+  <p class="blog-services-offer-lead">Напишите одной фразой, что нужно. Отвечу, что подойдёт, сколько займёт и сколько стоит. Сообщение уже подготовлено.</p>
+  <ul class="blog-services-offer-list"><li><i class="ph-fill ph-plugs-connected"></i> <span>Связка 1С с банком, ЭДО, сайтом и CRM</span></li><li><i class="ph-fill ph-file-text"></i> <span>ЭДО, электронная подпись и МЧД в 1С</span></li><li><i class="ph-fill ph-code"></i> <span>Доработки 1С расширениями без снятия с поддержки</span></li><li><i class="ph-fill ph-shield-check"></i> <span>Технический аудит учёта и доступов</span></li></ul>
+  <div class="blog-services-offer-ctas">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB1%D0%A1%3A%D0%97%D0%A3%D0%9F%3A%20%D0%B1%D0%BE%D0%BB%D1%8C%D0%BD%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%2C%20%D0%BE%D1%82%D0%BF%D1%83%D1%81%D0%BA%D0%B0%20%D0%B8%20%D0%BE%D1%88%D0%B8%D0%B1%D0%BA%D0%B8%20%D1%80%D0%B0%D1%81%D1%87%D1%91%D1%82%D0%B0%2C%20%D1%87%D1%82%D0%BE%20%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D1%8C%20%D1%83%D0%B4%D0%B0%D0%BB%D1%91%D0%BD%D0%BD%D0%BE%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83." target="_blank" rel="noopener" class="blog-services-offer-cta">
+      <i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Написать в Telegram
+    </a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="blog-services-offer-cta blog-services-offer-cta-max">
+      <i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> Написать в MAX
+    </a>
+    <a href="https://chimitdorzhi.tech/services/it-audit/" class="blog-services-offer-cta blog-services-offer-cta-max"><i class="ph ph-arrow-right" aria-hidden="true"></i> Заказать разбор ЗУП и технический аудит</a>
+  </div>
+</div>
+                    
+                    <section class="blog-related">
+  <h2>Читайте также</h2>
+  <div class="blog-grid"><a class="blog-card" href="/blog/obmen-zup-i-buhgalteriya-posle-obnovleniya-kd2-rib-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-arrows-left-right"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Обмен ЗУП и Бухгалтерии сломался после обновления: КД 2 и РИБ</h3>
+  <p>После обновления ЗУП или Бухгалтерии одни не могут загрузить доработанные правила обмена из файла, у других документы не регистрируются к обмену. Разбираем, чем КД 2 отличается от КД 3 и РИБ, что подтверждено документацией, как проверить свой случай на копии и что отдать исполнителю.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 3 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/sfr-otklonil-otchet-atribut-soglasovanie-klyuchey-sertifikat-2026/" data-category="finance" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-certificate"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Финансы</span>
+  <h3>СФР отклонил отчёт: проверяем «Согласование ключей» в КЭП</h3>
+  <p>СФР принимает отчётность только с сертификатом КЭП, где в поле «Использование ключа» есть три значения, и подпись может быть действующей, а отчёт не пройдёт. Разбираем, как проверить свой сертификат, какие под риском, как перевыпустить и не забыть переподключить ключ в программе.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 3 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/kedo-kadrovyy-edo-perehod-2026/" data-category="legal" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-file-text"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Право и compliance</span>
+  <h3>КЭДО: кадровый электронный документооборот — как перейти с бумаги в 2026</h3>
+  <p>КЭДО убирает бумажную кадровую рутину и позволяет нанимать удалённо. Разбираю, что это, что мешает перейти и как подключить под ключ — с электронными подписями и согласием работников.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 17 июня 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 10 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/raschet-zarplaty-masterov-po-uslugam-2026/" data-category="industries" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-coins"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Отрасли</span>
+  <h3>Зарплата мастеров считается сама, и никто не спорит про проценты</h3>
+  <p>Администратор раз в месяц считает проценты мастеров в Excel, а потом разбирает споры «меня обсчитали». Рассказываю, как система берёт сделанные услуги из записи, считает по вашим правилам и показывает мастеру заработок в реальном времени. Налоги и оформление остаются за бухгалтером.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 2 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a></div>
+</section>
+                    
+                    <section class="blog-subscribe">
+  <div class="blog-subscribe-body">
+    <strong>Пишу о разработке, ИИ и законах для бизнеса</strong>
+    <p>Разборы, кейсы и практика — без воды. Выходит регулярно, читать 3–5 минут.</p>
+  </div>
+  <div class="blog-subscribe-actions">
+    <a href="https://t.me/chimitdorzhi_studio" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/channel_chimitdorzhi" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-broadcast" aria-hidden="true"></i> MAX</a>
+  </div>
+</section>
+                    
+                    
+                    
+                    
+                    
+                    <a class="blog-offer-cta" href="/predlozheniya/">
+                        <span class="blog-offer-cta-body">
+                            <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">474 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">474 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">474 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">474 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 474 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
+                        </span>
+                        <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
+                    </a>
+                </article>
+
+                <aside class="blog-toc" aria-label="Оглавление">
+  <h2><i class="ph ph-list-bullets" aria-hidden="true"></i> Содержание</h2>
+  <ol><li><a href="#simptomy"><span class="blog-toc-num">01</span> Где ЗУП ошибается чаще всего</a></li>
+<li><a href="#sredniy"><span class="blog-toc-num">02</span> Средний заработок: почему больничный и отпускные не сходятся</a></li>
+<li><a href="#sedo"><span class="blog-toc-num">03</span> Обмен с СФР через СЭДО после перехода на ЕЦП</a></li>
+<li><a href="#vidy-rascheta"><span class="blog-toc-num">04</span> Настройка видов расчёта</a></li>
+<li><a href="#kadry-i-obmen"><span class="blog-toc-num">05</span> Кадровые документы и обмен с Бухгалтерией</a></li>
+<li><a href="#byudzhet"><span class="blog-toc-num">06</span> Сколько стоит разбор и настройка</a></li>
+<li><a href="#kak-rabotayu"><span class="blog-toc-num">07</span> Как я работаю и что нужно от вас</a></li>
+<li><a href="#faq"><span class="blog-toc-num">08</span> Частые вопросы</a></li>
+<li><a href="#vyvody"><span class="blog-toc-num">09</span> Что проверить на этой неделе</a></li></ol>
+</aside>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+    <div class="container footer-inner">
+        <div class="footer-cta">
+            <span class="section-label" data-i18n="footer.label">КОНТАКТ</span>
+            <h2 data-i18n="footer.h1">ЕСТЬ ЗАДАЧА?</h2>
+            <h2 class="text-gradient" data-i18n="footer.h2">ДАВАЙТЕ РЕШИМ.</h2>
+            <div class="footer-actions">
+                <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+                <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+                <a href="mailto:chimitdorzhi26@gmail.com" class="btn btn-ghost">chimitdorzhi26@gmail.com</a>
+                <a href="tel:+971563369591" class="btn btn-ghost"><i class="ph ph-phone" aria-hidden="true"></i> +971 56 336 9591</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 <span data-i18n="footer.copy">Дарижапов Чимитдоржи. Все права защищены.</span></p>
+            <div class="footer-legal">
+                <p class="footer-legal-name" data-i18n="footer.legal_name">RA Standard - F.Z.E</p>
+                <p class="footer-legal-details">
+                    <span data-i18n="footer.legal_licence">Лицензия 57033</span><span> · </span><span data-i18n="footer.legal_authority">Free Zones Authority of Ajman</span>
+                </p>
+                <p class="footer-legal-details" data-i18n="footer.legal_address">Эмират Аджман, ОАЭ</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about/" class="footer-policy-link">Об авторе</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/cases/" class="footer-policy-link">Кейсы</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/slovar/" class="footer-policy-link">Словарь терминов</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/privacy_policy.html" class="footer-policy-link" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/oferta.html" class="footer-policy-link" data-i18n="footer.oferta">Публичная оферта</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/terms.html" class="footer-policy-link" data-i18n="footer.terms">Пользовательское соглашение</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/accessibility/" class="footer-policy-link" data-i18n="footer.a11y">Доступность</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="/i18n.js?v=44" defer></script>
+<script src="/services-i18n.js?v=44" defer></script>
+<script src="/script.js?v=41" defer></script>
+<script src="/search-widget.js?v=1" defer></script>
+    <script>
+    (function(){
+      var bar=document.getElementById('readingProgress');
+      var art=document.querySelector('.blog-article');
+      if(!bar||!art)return;
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){bar.style.display='none';return;}
+      function upd(){
+        var r=art.getBoundingClientRect();
+        var total=art.offsetHeight-window.innerHeight;
+        var passed=Math.min(Math.max(-r.top,0),total);
+        bar.style.width=(total>0?(passed/total*100):0)+'%';
+      }
+      window.addEventListener('scroll',upd,{passive:true});
+      window.addEventListener('resize',upd,{passive:true});
+      upd();
+    })();
+    </script>
+    <script>
+    (function(){
+      var toc=document.querySelector('.blog-toc');
+      if(!toc)return;
+      var links=[].slice.call(toc.querySelectorAll('a[href^="#"]'));
+      if(!links.length)return;
+      var map={};
+      var targets=links.map(function(l){
+        var id=l.getAttribute('href').slice(1);
+        var el=document.getElementById(id);
+        if(el)map[id]=l;
+        return el;
+      }).filter(Boolean);
+      if(!targets.length)return;
+      var current=null;
+      function setActive(id){
+        if(current===id)return;
+        current=id;
+        links.forEach(function(l){l.classList.remove('active');});
+        if(map[id])map[id].classList.add('active');
+      }
+      var obs=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting)setActive(e.target.id);
+        });
+      },{rootMargin:'-20% 0px -70% 0px',threshold:0});
+      targets.forEach(function(t){obs.observe(t);});
+    })();
+    </script>
+</body>
+</html>

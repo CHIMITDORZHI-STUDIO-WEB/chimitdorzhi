@@ -59,6 +59,8 @@ Z.ai выпустила GLM-5.3 14 августа 2026 года, а веса м�
 
 Если на форме заявок уже много мусора от ботов, есть отдельный разбор: [защита формы и Cloudflare](/blog/zashchita-formy-ot-botov-cloudflare-2026/). А для самостоятельной проверки подойдёт [чек-лист безопасности сайта из 47 пунктов](/blog/chek-list-bezopasnosti-sayta-47-punktov/).
 
+Продолжение темы: [ARTEX, BugHunter, VulnDog: настройка ИИ-проверки сайта](/blog/ii-proverka-sajta-na-uyazvimosti-artex-bughunter-i-vulndog-kak-zakazat-bezopasno-2026/) и [wormsign: установка и настройка проверки пакетов npm и PyPI](/blog/wormsign-proverka-zavisimostej-proekta-na-vredonosnye-pakety-npm-i-pypi-vnedrenie-i-nastrojka-2026/). В разборах есть ограничения проектов и что входит в установку и настройку под ключ.
+
 ## Частые вопросы
 
 ### Надо ли срочно паниковать из-за GLM-5.3?
