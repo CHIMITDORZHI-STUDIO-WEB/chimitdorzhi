@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chimitdorzhi Studio — боты, сайты и ИИ для бизнеса</title>
+<meta name="description" content="Бесплатный разбор вашего бизнеса: что можно отдать боту и ИИ. Живые примеры работ, презентация и цены.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6f7fb">
+<link rel="icon" href="/favicon.svg?v=5" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Manrope;src:url(/assets/fonts/manrope-cyrillic.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Manrope;src:url(/assets/fonts/manrope-latin.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{
+  --bg:#f6f7fb; --card:#ffffff; --ink:#12142b; --ink-2:#474b66; --ink-3:#6b6f88;
+  --line:#e3e5ef; --brand:#1e4fd6; --brand-ink:#ffffff; --brand-hover:#173fb0; --brand-soft:#eaf0ff;
+  --err:#b42318; --ok:#127a3e; --ok-soft:#e8f6ee;
+  --r:16px; --r-lg:22px; --sp:16px; --t:.18s;
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:480px;margin:0 auto;padding:28px 18px 40px}
+svg{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:10px}
+
+.top{display:flex;align-items:center;gap:12px}
+.logo{width:44px;height:44px;border-radius:12px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;font-size:18px;letter-spacing:-.02em}
+.top b{display:block;font-size:16px;font-weight:800}
+.top span{font-size:13px;color:var(--ink-3)}
+h1{font-size:40px;line-height:1.08;letter-spacing:-.03em;font-weight:800;margin:26px 0 12px}
+.lead-txt{font-size:17px;color:var(--ink-2)}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:20px;margin-top:22px}
+.card h2{font-size:21px;line-height:1.25;letter-spacing:-.01em;font-weight:800}
+.card .sub{font-size:15px;color:var(--ink-2);margin-top:6px}
+.badge{display:inline-block;background:var(--brand-soft);color:var(--brand);font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+
+form{margin-top:16px;display:grid;gap:12px}
+label.f{display:grid;gap:6px;font-size:14px;font-weight:700}
+input[type=text],input[type=tel],select,textarea{font:inherit;font-size:16px;width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);transition:border-color var(--t)}
+textarea{min-height:84px;resize:vertical}
+input:hover,select:hover,textarea:hover{border-color:#c9cde0}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.is-error input,.is-error select{border-color:var(--err)}
+.err{color:var(--err);font-size:13px;font-weight:600}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--ink-2);font-weight:500}
+.consent input{width:20px;height:20px;margin-top:1px;accent-color:var(--brand);flex:none}
+.consent.is-error{color:var(--err)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:54px;padding:14px 18px;border-radius:14px;border:0;font:inherit;font-size:17px;font-weight:800;cursor:pointer;text-decoration:none;transition:background var(--t),transform var(--t),border-color var(--t)}
+.btn-main{background:var(--brand);color:var(--brand-ink)}
+.btn-main:hover{background:var(--brand-hover)}
+.btn-main:active{transform:scale(.985)}
+.btn-main:disabled{opacity:.6;cursor:progress}
+.btn-line{background:var(--card);color:var(--ink);border:1.5px solid var(--line);justify-content:flex-start;font-size:16px}
+.btn-line:hover{border-color:var(--brand);color:var(--brand)}
+.btn-line:active{transform:scale(.985)}
+.btn-line .arr{margin-left:auto;color:var(--ink-3)}
+.stack{display:grid;gap:10px;margin-top:14px}
+.status{font-size:14px;font-weight:600}
+.status.bad{color:var(--err)}
+.sent{display:none;background:var(--ok-soft);color:var(--ok);border-radius:14px;padding:16px;font-weight:700;margin-top:14px}
+.sent p{font-weight:500;color:var(--ink-2);margin-top:4px}
+.is-sent form{display:none}
+.is-sent .sent{display:block}
+.spin{width:18px;height:18px;border:2.5px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:s .7s linear infinite;display:none}
+.is-loading .spin{display:block}
+@keyframes s{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.sec{font-size:13px;font-weight:800;color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em;margin:30px 0 4px}
+.cases{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.case{min-width:0;overflow-wrap:anywhere;display:block;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px;text-decoration:none;transition:border-color var(--t),transform var(--t)}
+.case:hover{border-color:var(--brand)}
+.case:active{transform:scale(.98)}
+.case b{display:block;font-size:15px;line-height:1.25}
+.case span{display:block;font-size:13px;color:var(--ink-3);margin-top:4px}
+.case i{display:block;font-style:normal;font-size:12px;color:var(--brand);font-weight:700;margin-top:8px}
+@media (max-width:340px){.cases{grid-template-columns:1fr}h1{font-size:34px}}
+.foot{margin-top:30px;font-size:13px;color:var(--ink-3);text-align:center}
+.foot a{color:var(--ink-2)}
+</style>
+<script>
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="top">
+    <div class="logo" aria-hidden="true">CS</div>
+    <div><b>Chimitdorzhi Studio</b><span>IT-отдел для бизнеса</span></div>
+  </header>
+
+  <h1>Берём рутину бизнеса на себя</h1>
+  <p class="lead-txt">Боты, сайты, CRM и ИИ-помощники для малого и среднего бизнеса. Делаем под ваши задачи и сопровождаем после запуска.</p>
+
+  <section class="card" id="razbor" aria-labelledby="razbor-h">
+    <span class="badge">Бесплатно</span>
+    <h2 id="razbor-h">Разбор вашего бизнеса</h2>
+    <p class="sub">Расскажите, что отнимает больше всего времени. Покажем, что можно отдать боту и ИИ, и сколько это стоит.</p>
+
+    <form id="lf" novalidate action="https://ai.chimitdorzhi.tech/api/site-lead">
+      <label class="f" id="w-name">Как вас зовут
+        <input type="text" name="name" autocomplete="name" required aria-describedby="e-name">
+        <span class="err" id="e-name" hidden>Напишите имя</span>
+      </label>
+      <label class="f">Сфера бизнеса
+        <select name="sphere">
+          <option value="">Выберите</option>
+          <option>Кафе, доставка еды</option>
+          <option>Салон, клиника, запись к специалисту</option>
+          <option>Магазин, торговля</option>
+          <option>Такси, транспорт, логистика</option>
+          <option>Стройка, ремонт, производство</option>
+          <option>Недвижимость, аренда</option>
+          <option>Обучение, курсы, эксперт</option>
+          <option>Другое</option>
+        </select>
+      </label>
+      <label class="f">Что отнимает больше всего времени
+        <textarea name="pain" placeholder="Например: отвечаем на одни и те же вопросы, записи в тетради, теряем заявки"></textarea>
+      </label>
+      <label class="f" id="w-contact">Телефон или ник в MAX / Telegram
+        <input type="tel" name="contact" autocomplete="tel" required aria-describedby="e-contact">
+        <span class="err" id="e-contact" hidden>Оставьте телефон, чтобы мы могли связаться</span>
+      </label>
+      <div class="hp" aria-hidden="true"><label>Сайт <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <label class="consent" id="w-consent">
+        <input type="checkbox" name="consent" aria-describedby="e-consent">
+        <span>Согласен на обработку персональных данных по <a href="/privacy_policy.html" target="_blank" rel="noopener">политике конфиденциальности</a></span>
+      </label>
+      <span class="err" id="e-consent" hidden>Нужно согласие, иначе мы не сможем принять заявку</span>
+      <button class="btn btn-main" type="submit"><span class="spin" aria-hidden="true"></span><span class="bt">Получить разбор</span></button>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+    <div class="sent" role="status">Заявка отправлена
+      <p>Свяжемся с вами в течение дня. Если удобнее сразу, позвоните или напишите — кнопки ниже.</p>
+    </div>
+  </section>
+
+  <p class="sec">Связаться</p>
+  <div class="stack">
+    <a class="btn btn-line" href="tel:+79911149287" data-goal="go_call">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Позвонить менеджеру <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+    <a class="btn btn-line" href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" data-goal="go_tg">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg>
+      Написать в Telegram <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+    <a class="btn btn-line" href="/go/Chimitdorzhi_Studio.pdf" target="_blank" rel="noopener" data-goal="go_pdf">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+      Презентация и цены, PDF <svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+  </div>
+
+  <p class="sec">Что мы сделали</p>
+  <p class="sub" style="color:var(--ink-2);font-size:15px">Живые проекты, можно открыть прямо сейчас.</p>
+  <div class="cases">
+    <a class="case" href="https://orda75.ru" target="_blank" rel="noopener"><b>Кафе</b><span>Заказ, оплата, админка, бот с розыгрышами</span><i>orda75.ru</i></a>
+    <a class="case" href="https://medved75.ru" target="_blank" rel="noopener"><b>Такси</b><span>Заказ поездки онлайн</span><i>medved75.ru</i></a>
+    <a class="case" href="https://voloshchuk-spb.ru/app" target="_blank" rel="noopener"><b>Запись к врачу</b><span>Онлайн-запись и напоминания</span><i>voloshchuk-spb.ru</i></a>
+    <a class="case" href="https://bistroavto.ru" target="_blank" rel="noopener"><b>Авто из Китая</b><span>Каталог, расчёт цены, ИИ-подбор</span><i>bistroavto.ru</i></a>
+    <a class="case" href="https://obedy.45-15-185-75.sslip.io/order" target="_blank" rel="noopener"><b>Доставка обедов</b><span>Заказы, курьеры, кабинет офиса</span><i>демо</i></a>
+    <a class="case" href="https://teplovik-aga.ru" target="_blank" rel="noopener"><b>Теплоснабжение</b><span>Сайт и кабинет заявок на подключение</span><i>teplovik-aga.ru</i></a>
+    <a class="case" href="https://altanug.space" target="_blank" rel="noopener"><b>Семейная соцсеть</b><span>Родовое древо, лента, поиск родных</span><i>altanug.space</i></a>
+    <a class="case" href="https://amarsain.ru" target="_blank" rel="noopener"><b>Театр</b><span>Афиша и сайт учреждения</span><i>amarsain.ru</i></a>
+  </div>
+
+  <p class="foot">Chimitdorzhi Studio · часть международного агентства <a href="https://angeldreams.global" target="_blank" rel="noopener">AngelDreams</a><br><a href="https://chimitdorzhi.tech">chimitdorzhi.tech</a></p>
+</main>
+
+<script>
+(function(){
+  var from = (new URLSearchParams(location.search).get('from') || 'qr').replace(/[^\w-]/g,'').slice(0,40);
+  function goal(n){ try{ if(window.ym) ym(109281884,'reachGoal',n,{from:from}); }catch(e){} }
+  goal('go_open');
+  [].forEach.call(document.querySelectorAll('[data-goal]'),function(a){ a.addEventListener('click',function(){ goal(a.getAttribute('data-goal')); }); });
+
+  var form = document.getElementById('lf'), card = document.getElementById('razbor');
+  var st = form.querySelector('.status'), btn = form.querySelector('button'), bt = btn.querySelector('.bt');
+  var F = function(n){ return form.elements[n]; };
+  function mark(wrapId, errId, bad){
+    document.getElementById(errId).hidden = !bad;
+    document.getElementById(wrapId).classList.toggle('is-error', bad);
+    return bad;
+  }
+  form.addEventListener('input', function(e){
+    if(e.target.name==='name') mark('w-name','e-name',false);
+    if(e.target.name==='contact') mark('w-contact','e-contact',false);
+  });
+  form.addEventListener('change', function(e){ if(e.target.name==='consent' && e.target.checked) mark('w-consent','e-consent',false); });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(form.classList.contains('is-loading')) return;
+    st.className='status'; st.textContent='';
+    var bad = [
+      mark('w-name','e-name', F('name').value.trim().length<2) && F('name'),
+      mark('w-contact','e-contact', F('contact').value.trim().length<5) && F('contact'),
+      mark('w-consent','e-consent', !F('consent').checked) && F('consent')
+    ].filter(Boolean);
+    if(bad.length){ bad[0].focus(); return; }
+    var msg = [];
+    if(F('sphere').value) msg.push('Сфера: '+F('sphere').value);
+    if(F('pain').value.trim()) msg.push('Что отнимает время: '+F('pain').value.trim());
+    msg.push('Хочет бесплатный разбор.');
+    form.classList.add('is-loading'); btn.disabled=true; bt.textContent='Отправляю…';
+    fetch(form.action,{method:'POST',headers:{'Content-Type':'text/plain;charset=UTF-8'},
+      body:JSON.stringify({name:F('name').value,contact:F('contact').value,message:msg.join('\n'),
+        website:F('website').value,consent:true,source:'Таплинк /go, метка: '+from,page:location.href})})
+    .then(function(r){ if(!r.ok) throw 0; card.classList.add('is-sent'); goal('go_lead'); })
+    .catch(function(){
+      st.className='status bad';
+      st.textContent='Не получилось отправить. Позвоните или напишите в Telegram — кнопки ниже.';
+    })
+    .then(function(){ form.classList.remove('is-loading'); btn.disabled=false; bt.textContent='Получить разбор'; });
+  });
+})();
+</script>
+</body>
+</html>

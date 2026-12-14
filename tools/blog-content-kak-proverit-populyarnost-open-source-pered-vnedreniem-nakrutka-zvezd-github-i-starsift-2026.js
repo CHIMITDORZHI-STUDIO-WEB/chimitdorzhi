@@ -71,6 +71,8 @@ module.exports = `
 
 <p>Раз в квартал смотрите дату последнего коммита у того, что уже внедрено. Подборка решений есть в <a href="/blog/katalog-open-source-resheniy-dlya-biznesa-2026/">каталоге open source</a>, а проверку выбранного проекта и внедрение я делаю в рамках <a href="/predlozheniya/open-source-pod-klyuch/">предложения «Open source под ключ»</a>.</p>
 
+<p>Все мои разборы открытых программ собраны по задачам бизнеса на <a href="/blog/open-source-dlya-biznesa-karta-razborov-po-zadacham-oktyabr-2026/">карте разборов</a>, там у каждого проекта указано главное ограничение.</p>
+
 <h2 id="faq">Частые вопросы</h2>
 
 <h3>Нужно ли платить за starsift?</h3>

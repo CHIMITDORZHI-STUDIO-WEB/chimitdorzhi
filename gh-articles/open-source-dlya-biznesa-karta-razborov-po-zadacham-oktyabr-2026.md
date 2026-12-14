@@ -1,6 +1,6 @@
 ---
 title: "Open source для бизнеса: карта разборов по задачам"
-description: "Карта разборов open source за октябрь 2026: 67 проектов по задачам бизнеса, главное ограничение каждого и таблица лицензий, которые меняют выбор."
+description: "Карта разборов open source за октябрь, ноябрь и декабрь 2026: 112 проектов по задачам бизнеса и таблица лицензий, которые меняют выбор."
 date: 2026-10-28
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/open-source-dlya-biznesa-karta-razborov-po-zadacham-oktyabr-2026/
@@ -11,7 +11,7 @@ canonical: https://chimitdorzhi.tech/blog/open-source-dlya-biznesa-karta-razboro
 >
 ### Коротко (TL;DR)
 
-- Это карта подробных разборов open source за октябрь 2026: девять групп по задачам бизнеса и одна фраза про главное ограничение каждого проекта.
+- Это карта подробных разборов open source за октябрь, ноябрь и декабрь 2026: девять групп по задачам бизнеса и одна фраза про главное ограничение каждого проекта.
 
 - Ставить всё подряд не нужно: берите одну задачу, читайте разбор и смотрите три вещи, лицензию, что уходит наружу и что я не проверял.
 
@@ -19,7 +19,7 @@ canonical: https://chimitdorzhi.tech/blog/open-source-dlya-biznesa-karta-razboro
 
 ## Как пользоваться картой
 
-За октябрь я разобрал больше сотни открытых проектов, которые могут пригодиться малому и среднему бизнесу. Каждый разбор построен одинаково: что за проект, какая лицензия, что работает на вашем сервере, что уходит наружу, что я не запускал сам и где нужен человек. Эта страница нужна, чтобы не листать список подряд, а идти от своей задачи.
+С октября по декабрь 2026 года я разобрал больше сотни открытых проектов, которые могут пригодиться малому и среднему бизнесу. Каждый разбор построен одинаково: что за проект, какая лицензия, что работает на вашем сервере, что уходит наружу, что я не запускал сам и где нужен человек. Эта страница нужна, чтобы не листать список подряд, а идти от своей задачи.
 
 Ниже девять групп и таблица про лицензии: именно они чаще всего меняют решение. Если вы выбираете между двумя проектами, начните с таблицы.
 
@@ -47,6 +47,24 @@ canonical: https://chimitdorzhi.tech/blog/open-source-dlya-biznesa-karta-razboro
 
 - [HAPI](/blog/hapi-upravlenie-ii-agentom-kodirovaniya-s-telefona-i-cherez-telegram-2026/): агент пишет код, а вы подтверждаете с телефона.
 
+- [Mercury](/blog/mercury-lichnyj-ii-agent-s-razresheniyami-i-dnevnym-byudzhetom-tokenov-v-telegram-2026/): личный агент в Telegram с правилами, лимит токенов проверяется только перед сообщением.
+
+- [Agent Autoloop](/blog/agent-autoloop-avtonomnyj-ii-agent-zovyot-cheloveka-tolko-po-delu-kuda-uhodyat-kartochki-2026/): агент зовёт человека карточкой, но правила это только текст промпта и лимита бюджета нет.
+
+- [Super Agent от DeepSeek](/blog/deepseek-super-agent-prototip-zadachi-iz-github-v-pr-mozhno-li-puskat-v-repozitorij-2026/): исследовательский прототип без песочницы, работает с полным доступом пользователя.
+
+- [Pomerado](/blog/pomerado-sajt-bez-api-v-integraciyu-dlya-ii-agenta-loginy-dvuhfaktorka-i-riski-2026/): сайт без API в интеграцию для агента, проекту шесть недель.
+
+- [CLI-Anything](/blog/cli-anything-ii-agent-upravlyaet-programmami-bez-api-vnedrenie-i-nastrojka-2026/): агент управляет программами без API, нужен открытый код программы.
+
+- [taskt](/blog/taskt-besplatnyj-rpa-dlya-rutiny-v-1s-i-ofisnyh-programmah-chto-ne-lomaetsya-2026/): бесплатный RPA для Windows, оригинал заброшен, жив форк одного разработчика.
+
+- [Screenpipe](/blog/screenpipe-zapis-raboty-na-kompyuterah-kompanii-chtoby-najti-chto-avtomatizirovat-152-fz-i-granicy-2026/): запись работы на компьютерах ради поиска рутины, лицензия не открытая.
+
+- [Backend Skills](/blog/backendskills-navyki-dlya-ii-agenta-protiv-oshibok-bekenda-chto-trebovat-ot-studii-2026/): навыки агента против ошибок бэкенда, замер авторов только на двух моделях.
+
+- [MindsHub](/blog/mindshub-ii-agent-na-svoem-servere-dlya-pochty-diska-i-baz-ustanovka-i-nastrojka-2026/): ИИ-агент для почты, диска и баз, у частей проекта разные лицензии.
+
 ## Документы, сканы и файлы
 
 Про всё, где бумага и вложения превращаются в данные и не должны уходить на чужие серверы.
@@ -67,6 +85,14 @@ canonical: https://chimitdorzhi.tech/blog/open-source-dlya-biznesa-karta-razboro
 
 - [ripgrep-all](/blog/ripgrep-all-poisk-po-soderzhimomu-pdf-word-arhivov-i-baz-v-papke-kompanii-2026/): поиск внутри PDF, Word и архивов в папке без сервера.
 
+- [MinerU](/blog/mineru-skany-i-dokumenty-v-tekst-i-tablicy-dlya-poiska-i-ii-licenziya-i-zhelezo-2026/): сканы и документы в текст и таблицы, Apache 2.0 с дополнительными условиями.
+
+- [PageIndex](/blog/pageindex-ii-poisk-po-dogovoram-i-otchetam-derevom-razdelov-vmesto-vektornoj-bazy-proverka-zayavlenij-2026/): поиск по договорам деревом разделов, замер авторов на английских отчётах.
+
+- [unredact.tools](/blog/unredact-tools-skrytye-dannye-v-fajlah-avtor-geometka-udalyonnyj-tekst-pered-otpravkoj-klientam-2026/): скрытые данные в файлах перед отправкой, файла лицензии нет.
+
+- [Ai-legal-claude](/blog/ai-legal-claude-ii-proverka-dogovorov-i-yuridicheskih-dokumentov-na-svoem-servere-ustanovka-i-nastrojka-2026/): ИИ-проверка договоров на американском праве, юриста не заменяет.
+
 ## Знания, офис и таблицы
 
 Замены облачным офисам и заметкам, где важны шифрование и право на выход.
@@ -82,6 +108,14 @@ canonical: https://chimitdorzhi.tech/blog/open-source-dlya-biznesa-karta-razboro
 - [Fileverse dSheets](/blog/fileverse-dsheets-zashifrovannye-sovmestnye-tablicy-vmesto-google-sheets-2026/): зашифрованные совместные таблицы вместо Google Sheets.
 
 - [SilverBullet](/blog/silverbullet-vika-iz-markdown-faylov-s-zaprosami-i-lua-na-svoem-servere-2026/): вики из файлов, которая отвечает на запросы.
+
+- [PipesHub](/blog/pipeshub-kontekstnyj-sloj-znanij-kompanii-dlya-ii-agentov-s-pravami-dostupa-2026/): знания компании для агентов с правами доступа, российских коннекторов нет.
+
+- [Wekan](/blog/wekan-svoy-kanban-vmesto-trello-i-jira-ustanovka-import-dosok-i-prava-2026/): свой канбан вместо Trello и Jira, за 2026 год закрыто много уязвимостей.
+
+- [ownCloud Infinite Scale](/blog/owncloud-infinite-scale-svoj-fajlovyj-server-ustanovka-i-nastrojka-sravnenie-s-nextcloud-2026/): свой файловый сервер, приложений меньше, чем у Nextcloud.
+
+- [Project N.O.M.A.D.](/blog/project-nomad-avtonomnyj-server-znanij-dlya-obektov-bez-interneta-ustanovka-i-nastrojka-2026/): сервер знаний без интернета: Википедия, книги, карты, локальный ИИ.
 
 ## Клиенты, продажи и магазин
 
@@ -103,6 +137,12 @@ canonical: https://chimitdorzhi.tech/blog/open-source-dlya-biznesa-karta-razboro
 
 - [check-if-email-exists](/blog/check-if-email-exists-chistka-bazy-rassylki-2026/): чистка базы рассылки от мёртвых адресов.
 
+- [Ever Gauzy](/blog/ever-gauzy-platforma-dlya-agentstva-vremya-proekty-crm-i-scheta-chto-v-otkrytoj-chasti-2026/): время, проекты, CRM и счета для агентства, часть функций в платных лицензиях.
+
+- [Kept](/blog/kept-inventarizaciya-oborudovaniya-i-instrumenta-s-qr-kodami-i-ii-na-svoem-servere-2026/): инвентаризация оборудования с QR-кодами, проект молодой и без русского.
+
+- [TREK](/blog/trek-svoj-planirovshchik-puteshestvij-dlya-turagentstva-i-semi-ustanovka-i-nastrojka-2026/): планировщик поездок для турагентства и семьи, лицензия AGPL-3.0.
+
 ## Сайт и бэкенд
 
 Основа для сайта, формы и мини-приложения, а также проверка перед рекламой.
@@ -118,6 +158,18 @@ canonical: https://chimitdorzhi.tech/blog/open-source-dlya-biznesa-karta-razboro
 - [JMeter](/blog/jmeter-nagruzochnoe-testirovanie-sayta-pered-reklamoy-2026/): выдержит ли сайт день рекламы.
 
 - [PocketBase](/blog/pocketbase-bekend-v-odnom-fayle-dlya-mvp-i-pwa-2026/): бэкенд в одном файле для MVP и PWA и его подвохи.
+
+- [Centrifugo](/blog/centrifugo-ustanovka-i-nastrojka-realtime-uvedomlenij-statusa-zakaza-i-chata-na-sajte-2026/): статус заказа, чат и уведомления без перезагрузки страницы.
+
+- [HTML-виджеты Telegram](/blog/telegram-html-vidzhety-v-soobshcheniyah-bota-chto-mozhno-v-4-kb-widget-sandbox-2026/): виджет в сообщении бота до 4 КБ, пока только в личном чате.
+
+- [Mimesis](/blog/mimesis-vydumannye-dannye-dlya-testovogo-stenda-vmesto-zhivoj-bazy-klientov-2026/): выдуманные данные для тестового стенда, ИНН и СНИЛС придётся добавлять самим.
+
+- [Maestro](/blog/maestro-avtotesty-mobilnogo-prilozheniya-i-sajta-pered-sdachej-vnedrenie-i-nastrojka-2026/): автотесты приложения и сайта перед сдачей, облако платное.
+
+- [Craft Anything](/blog/craft-anything-vossozdanie-saytov-i-prilozhenij-s-ii-gde-granica-zakona-i-zdravogo-smysla-2026/): воссоздание сайтов и программ с ИИ и где проходит граница закона.
+
+- [Stack Diagram](/blog/stack-diagram-ii-risuet-arhitekturnuyu-shemu-sistemy-dlya-tz-i-sdachi-proekta-chto-sverit-2026/): схема архитектуры по описанию, которую надо сверять с реальностью.
 
 ## Сеть, доступы и защита
 
@@ -139,6 +191,26 @@ canonical: https://chimitdorzhi.tech/blog/open-source-dlya-biznesa-karta-razboro
 
 - [just-the-browser](/blog/just-the-browser-otklyuchit-ii-telemetriyu-i-reklamu-v-chrome-edge-firefox-brave-cherez-politiki-2026/): убрать ИИ и телеметрию из браузеров офиса через политики.
 
+- [get-the-hacker](/blog/get-the-hacker-obnaruzhenie-atak-na-wi-fi-kafe-oteli-i-ofisa-passivnyj-datchik-2026/): пассивный датчик атак на Wi-Fi, проект создан в конце октября.
+
+- [NetBird](/blog/netbird-ustanovka-i-nastrojka-zashchishchyonnoj-seti-dlya-ofisa-i-udalyonki-pod-klyuch-2026/): сеть для офиса и удалёнки, серверные части под AGPL-3.0.
+
+- [CrossDesk](/blog/crossdesk-svoj-server-udalyonnogo-dostupa-k-kompyuteram-ustanovka-i-nastrojka-2026/): свой сервер удалённого доступа, независимых аудитов безопасности нет.
+
+- [Neko](/blog/neko-svoj-virtualnyj-brauzer-v-docker-dlya-komandy-ustanovka-i-nastrojka-2026/): виртуальный браузер в Docker для команды, журнала действий в сеансе нет.
+
+- [steer](/blog/steer-marshrutizaciya-po-pravilam-na-openwrt-kakoj-trafik-v-tunnel-a-kakoj-napryamuyu-2026/): маршрутизация по правилам на OpenWrt, молодой проект одного автора.
+
+- [OpenBao](/blog/openbao-hranilishche-sekretov-dlya-servisov-botov-i-ii-agentov-ustanovka-i-nastrojka-2026/): хранилище секретов для сервисов и агентов, сложнее менеджера паролей.
+
+- [Bytebase](/blog/bytebase-kto-menyaet-bazu-dannyh-soglasovanie-izmeneniy-maskirovanie-i-zhurnal-dostupa-2026/): согласование изменений и журнал доступа к базам, главное только в Enterprise.
+
+- [ARTEX, BugHunter и VulnDog](/blog/ii-proverka-sajta-na-uyazvimosti-artex-bughunter-i-vulndog-kak-zakazat-bezopasno-2026/): ИИ-проверка своего сайта на уязвимости, только с разрешения владельца.
+
+- [wormsign](/blog/wormsign-proverka-zavisimostej-proekta-na-vredonosnye-pakety-npm-i-pypi-vnedrenie-i-nastrojka-2026/): проверка зависимостей на вредоносные пакеты, один автор и база OSV.
+
+- [Shirudo и Auto XDP](/blog/shirudo-i-auto-xdp-zashchita-linux-servera-na-ebpf-ustanovka-i-nastrojka-2026/): защита Linux на eBPF, Shirudo пока не ставится на обычный VPS.
+
 ## Мониторинг и сервер
 
 Когда нужно узнать о проблеме раньше клиента.
@@ -156,6 +228,16 @@ canonical: https://chimitdorzhi.tech/blog/open-source-dlya-biznesa-karta-razboro
 - [Wallos](/blog/wallos-uchet-podpisok-i-raskhodov-na-servisy-na-svoem-servere-2026/): учёт подписок и забытых автопродлений.
 
 - [RustFS](/blog/rustfs-s3-hranilishche-na-svoem-servere-vzamen-minio-2026/): своё S3-хранилище вместо MinIO.
+
+- [Бэкап базы в Telegram](/blog/telegram-db-backup-rezervnye-kopii-bazy-bota-v-telegram-kogda-eto-opasno-2026/): когда так делать опасно: пароль по умолчанию и нет проверки восстановления.
+
+- [vps-audit](/blog/vps-audit-skript-proverki-bezopasnosti-vps-chto-proveryaet-i-chego-ne-vidit-2026/): скрипт проверки VPS, который не учитывает Docker.
+
+- [Arcane](/blog/arcane-veb-panel-upravleniya-docker-na-vps-ustanovka-i-nastrojka-bezopasnost-2026/): панель Docker в браузере, доступ к ней равен доступу к серверу.
+
+- [«Пульт» Community](/blog/zabbix-pult-community-rossijskij-monitoring-ustanovka-i-nastrojka-chto-vhodit-v-besplatnuyu-versiyu-2026/): российский мониторинг на базе Zabbix, условия бесплатной версии надо проверять.
+
+- [netboot.xyz](/blog/netboot-xyz-ustanovka-os-po-seti-na-mnogo-kompyuterov-ofisa-nastrojka-2026/): установка ОС по сети на много компьютеров офиса.
 
 ## Звук, видео и изображения
 
@@ -175,6 +257,10 @@ canonical: https://chimitdorzhi.tech/blog/open-source-dlya-biznesa-karta-razboro
 
 - [Drama 3](/blog/fish-audio-drama-3-otkrytaya-model-ozvuchki-licenziya-po-vyruchke-2026/): открытая модель озвучки, бесплатно до 500 тысяч долларов выручки.
 
+- [Stable Diffusion WebUI](/blog/stable-diffusion-webui-svoya-generaciya-kartinok-dlya-kartochek-tovarov-licenzii-i-riski-2026/): генерация картинок для карточек, AGPL и отдельные лицензии моделей.
+
+- [planTo3D](/blog/planto3d-plan-pomeshcheniya-v-3d-model-dlya-sajta-remonta-i-prodazhi-vnedrenie-i-nastrojka-2026/): план помещения в 3D на сайте, на входе только векторный PDF.
+
 ## Модели, железо и проверка проектов
 
 Свой ИИ в офисе упирается в железо и лицензию, а выбор проекта в честную проверку популярности.
@@ -192,6 +278,10 @@ canonical: https://chimitdorzhi.tech/blog/open-source-dlya-biznesa-karta-razboro
 - [YOLOv5](/blog/yolov5-raspoznavanie-obektov-v-magazine-i-na-sklade-licenziya-agpl-i-kogda-nuzhna-platnaya-2026/): лицензия AGPL и когда нужна платная.
 
 - [Накрутка звёзд на GitHub](/blog/kak-proverit-populyarnost-open-source-pered-vnedreniem-nakrutka-zvezd-github-i-starsift-2026/): как проверить проект до внедрения.
+
+- [one-api](/blog/one-api-svoy-shlyuz-k-ii-modelyam-klyuchi-limity-i-zhurnal-rashodov-2026/): шлюз к ИИ-моделям с ключами и лимитами, ключи хранятся без шифрования.
+
+- [SmarterRouter](/blog/smarterrouter-shlyuz-lokalnyh-ii-modelej-ollama-v-ofise-ustanovka-i-nastrojka-2026/): шлюз локальных моделей, маршруты без ключей и общий кэш ответов.
 
 ## Где лицензия меняет решение
 

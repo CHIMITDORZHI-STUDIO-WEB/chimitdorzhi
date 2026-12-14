@@ -1,12 +1,12 @@
 module.exports = `
 <div class="blog-tldr"><h3>Коротко (TL;DR)</h3><ul>
-<li>Это карта подробных разборов open source за октябрь 2026: девять групп по задачам бизнеса и одна фраза про главное ограничение каждого проекта.</li>
+<li>Это карта подробных разборов open source за октябрь, ноябрь и декабрь 2026: девять групп по задачам бизнеса и одна фраза про главное ограничение каждого проекта.</li>
 <li>Ставить всё подряд не нужно: берите одну задачу, читайте разбор и смотрите три вещи, лицензию, что уходит наружу и что я не проверял.</li>
 <li>Если хотите, чтобы выбор и установку сделал я, выберите группу и напишите кодовое слово из конца страницы.</li>
 </ul></div>
 
 <h2 id="kak-chitat">Как пользоваться картой</h2>
-<p>За октябрь я разобрал больше сотни открытых проектов, которые могут пригодиться малому и среднему бизнесу. Каждый разбор построен одинаково: что за проект, какая лицензия, что работает на вашем сервере, что уходит наружу, что я не запускал сам и где нужен человек. Эта страница нужна, чтобы не листать список подряд, а идти от своей задачи.</p>
+<p>С октября по декабрь 2026 года я разобрал больше сотни открытых проектов, которые могут пригодиться малому и среднему бизнесу. Каждый разбор построен одинаково: что за проект, какая лицензия, что работает на вашем сервере, что уходит наружу, что я не запускал сам и где нужен человек. Эта страница нужна, чтобы не листать список подряд, а идти от своей задачи.</p>
 <p>Ниже девять групп и таблица про лицензии: именно они чаще всего меняют решение. Если вы выбираете между двумя проектами, начните с таблицы.</p>
 
 <h2 id="ii-agenty">ИИ-агенты: что им разрешать</h2>
@@ -22,6 +22,15 @@ module.exports = `
 <li><a href="/blog/no-mistakes-avtoproverka-koda-pered-otpravkoy-chto-trebovat-ot-studii-2026/">no-mistakes</a>: чек-лист заказчика: как понять, что студия проверяет код до сдачи.</li>
 <li><a href="/blog/paperclip-kompaniya-iz-ii-agentov-2026/">Paperclip</a>: компания из агентов и место человека в ней.</li>
 <li><a href="/blog/hapi-upravlenie-ii-agentom-kodirovaniya-s-telefona-i-cherez-telegram-2026/">HAPI</a>: агент пишет код, а вы подтверждаете с телефона.</li>
+<li><a href="/blog/mercury-lichnyj-ii-agent-s-razresheniyami-i-dnevnym-byudzhetom-tokenov-v-telegram-2026/">Mercury</a>: личный агент в Telegram с правилами, лимит токенов проверяется только перед сообщением.</li>
+<li><a href="/blog/agent-autoloop-avtonomnyj-ii-agent-zovyot-cheloveka-tolko-po-delu-kuda-uhodyat-kartochki-2026/">Agent Autoloop</a>: агент зовёт человека карточкой, но правила это только текст промпта и лимита бюджета нет.</li>
+<li><a href="/blog/deepseek-super-agent-prototip-zadachi-iz-github-v-pr-mozhno-li-puskat-v-repozitorij-2026/">Super Agent от DeepSeek</a>: исследовательский прототип без песочницы, работает с полным доступом пользователя.</li>
+<li><a href="/blog/pomerado-sajt-bez-api-v-integraciyu-dlya-ii-agenta-loginy-dvuhfaktorka-i-riski-2026/">Pomerado</a>: сайт без API в интеграцию для агента, проекту шесть недель.</li>
+<li><a href="/blog/cli-anything-ii-agent-upravlyaet-programmami-bez-api-vnedrenie-i-nastrojka-2026/">CLI-Anything</a>: агент управляет программами без API, нужен открытый код программы.</li>
+<li><a href="/blog/taskt-besplatnyj-rpa-dlya-rutiny-v-1s-i-ofisnyh-programmah-chto-ne-lomaetsya-2026/">taskt</a>: бесплатный RPA для Windows, оригинал заброшен, жив форк одного разработчика.</li>
+<li><a href="/blog/screenpipe-zapis-raboty-na-kompyuterah-kompanii-chtoby-najti-chto-avtomatizirovat-152-fz-i-granicy-2026/">Screenpipe</a>: запись работы на компьютерах ради поиска рутины, лицензия не открытая.</li>
+<li><a href="/blog/backendskills-navyki-dlya-ii-agenta-protiv-oshibok-bekenda-chto-trebovat-ot-studii-2026/">Backend Skills</a>: навыки агента против ошибок бэкенда, замер авторов только на двух моделях.</li>
+<li><a href="/blog/mindshub-ii-agent-na-svoem-servere-dlya-pochty-diska-i-baz-ustanovka-i-nastrojka-2026/">MindsHub</a>: ИИ-агент для почты, диска и баз, у частей проекта разные лицензии.</li>
 </ul>
 
 <h2 id="dokumenty">Документы, сканы и файлы</h2>
@@ -35,6 +44,10 @@ module.exports = `
 <li><a href="/blog/hoodik-svoe-zashifrovannoe-oblako-dlya-dokumentov-klientov-2026/">Hoodik</a>: своё зашифрованное облако для документов клиентов.</li>
 <li><a href="/blog/clamav-proverka-faylov-ot-klientov-na-sayte-i-v-pochte-chego-antivirus-ne-zamenit-2026/">ClamAV</a>: проверка файлов с сайта и почты, но не замена антивирусу.</li>
 <li><a href="/blog/ripgrep-all-poisk-po-soderzhimomu-pdf-word-arhivov-i-baz-v-papke-kompanii-2026/">ripgrep-all</a>: поиск внутри PDF, Word и архивов в папке без сервера.</li>
+<li><a href="/blog/mineru-skany-i-dokumenty-v-tekst-i-tablicy-dlya-poiska-i-ii-licenziya-i-zhelezo-2026/">MinerU</a>: сканы и документы в текст и таблицы, Apache 2.0 с дополнительными условиями.</li>
+<li><a href="/blog/pageindex-ii-poisk-po-dogovoram-i-otchetam-derevom-razdelov-vmesto-vektornoj-bazy-proverka-zayavlenij-2026/">PageIndex</a>: поиск по договорам деревом разделов, замер авторов на английских отчётах.</li>
+<li><a href="/blog/unredact-tools-skrytye-dannye-v-fajlah-avtor-geometka-udalyonnyj-tekst-pered-otpravkoj-klientam-2026/">unredact.tools</a>: скрытые данные в файлах перед отправкой, файла лицензии нет.</li>
+<li><a href="/blog/ai-legal-claude-ii-proverka-dogovorov-i-yuridicheskih-dokumentov-na-svoem-servere-ustanovka-i-nastrojka-2026/">Ai-legal-claude</a>: ИИ-проверка договоров на американском праве, юриста не заменяет.</li>
 </ul>
 
 <h2 id="znaniya">Знания, офис и таблицы</h2>
@@ -46,6 +59,10 @@ module.exports = `
 <li><a href="/blog/grist-tablicy-s-tipami-i-formulami-na-python-vmesto-excel-haosa-2026/">Grist</a>: таблицы с типами и формулами на Python вместо Excel-хаоса.</li>
 <li><a href="/blog/fileverse-dsheets-zashifrovannye-sovmestnye-tablicy-vmesto-google-sheets-2026/">Fileverse dSheets</a>: зашифрованные совместные таблицы вместо Google Sheets.</li>
 <li><a href="/blog/silverbullet-vika-iz-markdown-faylov-s-zaprosami-i-lua-na-svoem-servere-2026/">SilverBullet</a>: вики из файлов, которая отвечает на запросы.</li>
+<li><a href="/blog/pipeshub-kontekstnyj-sloj-znanij-kompanii-dlya-ii-agentov-s-pravami-dostupa-2026/">PipesHub</a>: знания компании для агентов с правами доступа, российских коннекторов нет.</li>
+<li><a href="/blog/wekan-svoy-kanban-vmesto-trello-i-jira-ustanovka-import-dosok-i-prava-2026/">Wekan</a>: свой канбан вместо Trello и Jira, за 2026 год закрыто много уязвимостей.</li>
+<li><a href="/blog/owncloud-infinite-scale-svoj-fajlovyj-server-ustanovka-i-nastrojka-sravnenie-s-nextcloud-2026/">ownCloud Infinite Scale</a>: свой файловый сервер, приложений меньше, чем у Nextcloud.</li>
+<li><a href="/blog/project-nomad-avtonomnyj-server-znanij-dlya-obektov-bez-interneta-ustanovka-i-nastrojka-2026/">Project N.O.M.A.D.</a>: сервер знаний без интернета: Википедия, книги, карты, локальный ИИ.</li>
 </ul>
 
 <h2 id="klienty">Клиенты, продажи и магазин</h2>
@@ -59,6 +76,9 @@ module.exports = `
 <li><a href="/blog/lago-billing-podpisok-i-oplaty-po-potrebleniyu-na-svoem-servere-2026/">Lago</a>: биллинг по подписке и по расходу.</li>
 <li><a href="/blog/usesend-svoy-servis-pisem-o-zakazakh-i-rassylok-2026/">useSend</a>: письма о заказах и рассылки поверх AWS SES.</li>
 <li><a href="/blog/check-if-email-exists-chistka-bazy-rassylki-2026/">check-if-email-exists</a>: чистка базы рассылки от мёртвых адресов.</li>
+<li><a href="/blog/ever-gauzy-platforma-dlya-agentstva-vremya-proekty-crm-i-scheta-chto-v-otkrytoj-chasti-2026/">Ever Gauzy</a>: время, проекты, CRM и счета для агентства, часть функций в платных лицензиях.</li>
+<li><a href="/blog/kept-inventarizaciya-oborudovaniya-i-instrumenta-s-qr-kodami-i-ii-na-svoem-servere-2026/">Kept</a>: инвентаризация оборудования с QR-кодами, проект молодой и без русского.</li>
+<li><a href="/blog/trek-svoj-planirovshchik-puteshestvij-dlya-turagentstva-i-semi-ustanovka-i-nastrojka-2026/">TREK</a>: планировщик поездок для турагентства и семьи, лицензия AGPL-3.0.</li>
 </ul>
 
 <h2 id="sayt">Сайт и бэкенд</h2>
@@ -70,6 +90,12 @@ module.exports = `
 <li><a href="/blog/caddy-vebserver-s-avtomaticheskim-https-dlya-saytov-i-sistem-2026/">Caddy</a>: HTTPS сам, без ручных сертификатов.</li>
 <li><a href="/blog/jmeter-nagruzochnoe-testirovanie-sayta-pered-reklamoy-2026/">JMeter</a>: выдержит ли сайт день рекламы.</li>
 <li><a href="/blog/pocketbase-bekend-v-odnom-fayle-dlya-mvp-i-pwa-2026/">PocketBase</a>: бэкенд в одном файле для MVP и PWA и его подвохи.</li>
+<li><a href="/blog/centrifugo-ustanovka-i-nastrojka-realtime-uvedomlenij-statusa-zakaza-i-chata-na-sajte-2026/">Centrifugo</a>: статус заказа, чат и уведомления без перезагрузки страницы.</li>
+<li><a href="/blog/telegram-html-vidzhety-v-soobshcheniyah-bota-chto-mozhno-v-4-kb-widget-sandbox-2026/">HTML-виджеты Telegram</a>: виджет в сообщении бота до 4 КБ, пока только в личном чате.</li>
+<li><a href="/blog/mimesis-vydumannye-dannye-dlya-testovogo-stenda-vmesto-zhivoj-bazy-klientov-2026/">Mimesis</a>: выдуманные данные для тестового стенда, ИНН и СНИЛС придётся добавлять самим.</li>
+<li><a href="/blog/maestro-avtotesty-mobilnogo-prilozheniya-i-sajta-pered-sdachej-vnedrenie-i-nastrojka-2026/">Maestro</a>: автотесты приложения и сайта перед сдачей, облако платное.</li>
+<li><a href="/blog/craft-anything-vossozdanie-saytov-i-prilozhenij-s-ii-gde-granica-zakona-i-zdravogo-smysla-2026/">Craft Anything</a>: воссоздание сайтов и программ с ИИ и где проходит граница закона.</li>
+<li><a href="/blog/stack-diagram-ii-risuet-arhitekturnuyu-shemu-sistemy-dlya-tz-i-sdachi-proekta-chto-sverit-2026/">Stack Diagram</a>: схема архитектуры по описанию, которую надо сверять с реальностью.</li>
 </ul>
 
 <h2 id="seti">Сеть, доступы и защита</h2>
@@ -83,6 +109,16 @@ module.exports = `
 <li><a href="/blog/howdy-vhod-v-linux-po-licu-biometriya-i-152-fz-na-rabochem-noutbuke-2026/">Howdy</a>: вход в Linux по лицу и 152-ФЗ.</li>
 <li><a href="/blog/easytier-mesh-set-mezhdu-filialami-bez-centralnogo-servera-1s-kamery-printery-2026/">EasyTier</a>: сеть между филиалами без сервера для 1С и камер.</li>
 <li><a href="/blog/just-the-browser-otklyuchit-ii-telemetriyu-i-reklamu-v-chrome-edge-firefox-brave-cherez-politiki-2026/">just-the-browser</a>: убрать ИИ и телеметрию из браузеров офиса через политики.</li>
+<li><a href="/blog/get-the-hacker-obnaruzhenie-atak-na-wi-fi-kafe-oteli-i-ofisa-passivnyj-datchik-2026/">get-the-hacker</a>: пассивный датчик атак на Wi-Fi, проект создан в конце октября.</li>
+<li><a href="/blog/netbird-ustanovka-i-nastrojka-zashchishchyonnoj-seti-dlya-ofisa-i-udalyonki-pod-klyuch-2026/">NetBird</a>: сеть для офиса и удалёнки, серверные части под AGPL-3.0.</li>
+<li><a href="/blog/crossdesk-svoj-server-udalyonnogo-dostupa-k-kompyuteram-ustanovka-i-nastrojka-2026/">CrossDesk</a>: свой сервер удалённого доступа, независимых аудитов безопасности нет.</li>
+<li><a href="/blog/neko-svoj-virtualnyj-brauzer-v-docker-dlya-komandy-ustanovka-i-nastrojka-2026/">Neko</a>: виртуальный браузер в Docker для команды, журнала действий в сеансе нет.</li>
+<li><a href="/blog/steer-marshrutizaciya-po-pravilam-na-openwrt-kakoj-trafik-v-tunnel-a-kakoj-napryamuyu-2026/">steer</a>: маршрутизация по правилам на OpenWrt, молодой проект одного автора.</li>
+<li><a href="/blog/openbao-hranilishche-sekretov-dlya-servisov-botov-i-ii-agentov-ustanovka-i-nastrojka-2026/">OpenBao</a>: хранилище секретов для сервисов и агентов, сложнее менеджера паролей.</li>
+<li><a href="/blog/bytebase-kto-menyaet-bazu-dannyh-soglasovanie-izmeneniy-maskirovanie-i-zhurnal-dostupa-2026/">Bytebase</a>: согласование изменений и журнал доступа к базам, главное только в Enterprise.</li>
+<li><a href="/blog/ii-proverka-sajta-na-uyazvimosti-artex-bughunter-i-vulndog-kak-zakazat-bezopasno-2026/">ARTEX, BugHunter и VulnDog</a>: ИИ-проверка своего сайта на уязвимости, только с разрешения владельца.</li>
+<li><a href="/blog/wormsign-proverka-zavisimostej-proekta-na-vredonosnye-pakety-npm-i-pypi-vnedrenie-i-nastrojka-2026/">wormsign</a>: проверка зависимостей на вредоносные пакеты, один автор и база OSV.</li>
+<li><a href="/blog/shirudo-i-auto-xdp-zashchita-linux-servera-na-ebpf-ustanovka-i-nastrojka-2026/">Shirudo и Auto XDP</a>: защита Linux на eBPF, Shirudo пока не ставится на обычный VPS.</li>
 </ul>
 
 <h2 id="monitoring">Мониторинг и сервер</h2>
@@ -95,6 +131,11 @@ module.exports = `
 <li><a href="/blog/apprise-uvedomleniya-iz-lyuboy-sistemy-v-telegram-i-drugie-kanaly-2026/">Apprise</a>: уведомления из любой системы в Telegram и другие каналы.</li>
 <li><a href="/blog/wallos-uchet-podpisok-i-raskhodov-na-servisy-na-svoem-servere-2026/">Wallos</a>: учёт подписок и забытых автопродлений.</li>
 <li><a href="/blog/rustfs-s3-hranilishche-na-svoem-servere-vzamen-minio-2026/">RustFS</a>: своё S3-хранилище вместо MinIO.</li>
+<li><a href="/blog/telegram-db-backup-rezervnye-kopii-bazy-bota-v-telegram-kogda-eto-opasno-2026/">Бэкап базы в Telegram</a>: когда так делать опасно: пароль по умолчанию и нет проверки восстановления.</li>
+<li><a href="/blog/vps-audit-skript-proverki-bezopasnosti-vps-chto-proveryaet-i-chego-ne-vidit-2026/">vps-audit</a>: скрипт проверки VPS, который не учитывает Docker.</li>
+<li><a href="/blog/arcane-veb-panel-upravleniya-docker-na-vps-ustanovka-i-nastrojka-bezopasnost-2026/">Arcane</a>: панель Docker в браузере, доступ к ней равен доступу к серверу.</li>
+<li><a href="/blog/zabbix-pult-community-rossijskij-monitoring-ustanovka-i-nastrojka-chto-vhodit-v-besplatnuyu-versiyu-2026/">«Пульт» Community</a>: российский мониторинг на базе Zabbix, условия бесплатной версии надо проверять.</li>
+<li><a href="/blog/netboot-xyz-ustanovka-os-po-seti-na-mnogo-kompyuterov-ofisa-nastrojka-2026/">netboot.xyz</a>: установка ОС по сети на много компьютеров офиса.</li>
 </ul>
 
 <h2 id="media">Звук, видео и изображения</h2>
@@ -107,6 +148,8 @@ module.exports = `
 <li><a href="/blog/openscreen-zapis-ekrana-video-instrukciya-dlya-sotrudnikov-i-klientov-2026/">OpenScreen</a>: видеоинструкции с экрана для команды и клиентов.</li>
 <li><a href="/blog/vert-konverter-faylov-bez-zagruzki-na-chuzhie-servery-250-formatov-2026/">VERT</a>: конвертер файлов без загрузки на чужие серверы.</li>
 <li><a href="/blog/fish-audio-drama-3-otkrytaya-model-ozvuchki-licenziya-po-vyruchke-2026/">Drama 3</a>: открытая модель озвучки, бесплатно до 500 тысяч долларов выручки.</li>
+<li><a href="/blog/stable-diffusion-webui-svoya-generaciya-kartinok-dlya-kartochek-tovarov-licenzii-i-riski-2026/">Stable Diffusion WebUI</a>: генерация картинок для карточек, AGPL и отдельные лицензии моделей.</li>
+<li><a href="/blog/planto3d-plan-pomeshcheniya-v-3d-model-dlya-sajta-remonta-i-prodazhi-vnedrenie-i-nastrojka-2026/">planTo3D</a>: план помещения в 3D на сайте, на входе только векторный PDF.</li>
 </ul>
 
 <h2 id="modeli">Модели, железо и проверка проектов</h2>
@@ -119,6 +162,8 @@ module.exports = `
 <li><a href="/blog/surrealdb-odna-baza-vmesto-neskolkih-dokumenty-grafy-vektory-licenziya-2026/">SurrealDB</a>: одна база вместо трёх, но с лицензией BSL.</li>
 <li><a href="/blog/yolov5-raspoznavanie-obektov-v-magazine-i-na-sklade-licenziya-agpl-i-kogda-nuzhna-platnaya-2026/">YOLOv5</a>: лицензия AGPL и когда нужна платная.</li>
 <li><a href="/blog/kak-proverit-populyarnost-open-source-pered-vnedreniem-nakrutka-zvezd-github-i-starsift-2026/">Накрутка звёзд на GitHub</a>: как проверить проект до внедрения.</li>
+<li><a href="/blog/one-api-svoy-shlyuz-k-ii-modelyam-klyuchi-limity-i-zhurnal-rashodov-2026/">one-api</a>: шлюз к ИИ-моделям с ключами и лимитами, ключи хранятся без шифрования.</li>
+<li><a href="/blog/smarterrouter-shlyuz-lokalnyh-ii-modelej-ollama-v-ofise-ustanovka-i-nastrojka-2026/">SmarterRouter</a>: шлюз локальных моделей, маршруты без ключей и общий кэш ответов.</li>
 </ul>
 
 <h2 id="licenzii">Где лицензия меняет решение</h2>

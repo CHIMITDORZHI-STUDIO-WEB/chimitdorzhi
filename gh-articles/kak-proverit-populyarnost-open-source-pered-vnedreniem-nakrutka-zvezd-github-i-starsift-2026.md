@@ -79,6 +79,8 @@ canonical: https://chimitdorzhi.tech/blog/kak-proverit-populyarnost-open-source-
 
 Раз в квартал смотрите дату последнего коммита у того, что уже внедрено. Подборка решений есть в [каталоге open source](/blog/katalog-open-source-resheniy-dlya-biznesa-2026/), а проверку выбранного проекта и внедрение я делаю в рамках [предложения «Open source под ключ»](/predlozheniya/open-source-pod-klyuch/).
 
+Все мои разборы открытых программ собраны по задачам бизнеса на [карте разборов](/blog/open-source-dlya-biznesa-karta-razborov-po-zadacham-oktyabr-2026/), там у каждого проекта указано главное ограничение.
+
 ## Частые вопросы
 
 ### Нужно ли платить за starsift?

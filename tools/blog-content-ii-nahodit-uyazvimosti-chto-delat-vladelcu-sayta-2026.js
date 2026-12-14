@@ -51,6 +51,8 @@ module.exports = `
 
 <p>Если на форме заявок уже много мусора от ботов, есть отдельный разбор: <a href="/blog/zashchita-formy-ot-botov-cloudflare-2026/">защита формы и Cloudflare</a>. А для самостоятельной проверки подойдёт <a href="/blog/chek-list-bezopasnosti-sayta-47-punktov/">чек-лист безопасности сайта из 47 пунктов</a>.</p>
 
+<p>Продолжение темы: <a href="/blog/ii-proverka-sajta-na-uyazvimosti-artex-bughunter-i-vulndog-kak-zakazat-bezopasno-2026/">ARTEX, BugHunter, VulnDog: настройка ИИ-проверки сайта</a> и <a href="/blog/wormsign-proverka-zavisimostej-proekta-na-vredonosnye-pakety-npm-i-pypi-vnedrenie-i-nastrojka-2026/">wormsign: установка и настройка проверки пакетов npm и PyPI</a>. В разборах есть ограничения проектов и что входит в установку и настройку под ключ.</p>
+
 <h2 id="faq">Частые вопросы</h2>
 
 <h3>Надо ли срочно паниковать из-за GLM-5.3?</h3>

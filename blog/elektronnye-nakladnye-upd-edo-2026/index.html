@@ -27,10 +27,10 @@
     <meta name="twitter:description" content="Электронные накладные и УПД: как перейти на ЭДО в торговле, что нужно из ЭЦП и оператора, как связать с 1С и не сверять документы вручную.">
     <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/elektronnye-nakladnye-upd-edo-2026/cover.png">
 
-    <link rel="icon" href="/favicon.svg?v=5" type="image/svg+xml">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=5">
-    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=5">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=5">
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
     <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
@@ -92,7 +92,7 @@
     "@id": "https://chimitdorzhi.tech/blog/elektronnye-nakladnye-upd-edo-2026/"
   },
   "datePublished": "2026-07-22",
-  "dateModified": "2026-11-09",
+  "dateModified": "2026-12-13",
   "keywords": "ЭДО, УПД, торговля, документооборот",
   "articleSection": "Отрасли",
   "inLanguage": "ru",
@@ -229,6 +229,8 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
     if (!a) return;
     var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
     for (var i = 0; i < GOALS.length; i++) {
       if (GOALS[i].re.test(href)) {
         try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
@@ -291,14 +293,6 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
                             <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
                         </span>
                         <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
-                    </a>
-                    <a href="/mwrlife/" class="nav-dropdown-item">
-                        <span class="nav-dropdown-icon nav-dropdown-icon--mwr"><img src="/assets/mwrlife/mwr-life.png" alt="MWR Life" loading="lazy"></span>
-                        <span class="nav-dropdown-text">
-                            <span class="nav-dropdown-title">MWR Life</span>
-                            <span class="nav-dropdown-desc">Travel-клуб и партнёрка</span>
-                        </span>
-                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
                     </a>
                 </div>
             </li>
@@ -370,13 +364,6 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
                         </a>
                     </li>
                     <li>
-                        <a href="/mwrlife/" class="mobile-sub-item">
-                            <span class="nav-dropdown-icon nav-dropdown-icon--mwr"><img src="/assets/mwrlife/mwr-life.png" alt="MWR Life" loading="lazy"></span>
-                            <span class="mobile-sub-text">
-                                <span class="mobile-sub-title">MWR Life</span>
-                                <span class="mobile-sub-desc">Travel-клуб и партнёрка</span>
-                            </span>
-                        </a>
                     </li>
                 </ul>
             </details>
@@ -578,7 +565,7 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 <h2 id="integraciya">Связка с 1С</h2>
 <p>Главная ценность появляется, когда ЭДО не живёт отдельным окном, а встроен в вашу учётную систему. Без интеграции сотрудник всё равно вручную переносит данные из электронного документа в 1С — и смысл автоматизации теряется. С правильной настройкой всё иначе: входящий УПД автоматически превращается в документ поступления, реквизиты, номенклатура и суммы подставляются сами, документ можно проверить и провести в один клик.</p>
 <p>Так же работает и в обратную сторону: реализация из 1С выгружается контрагенту как электронный УПД без повторного набора. Добавляется автоматическая сверка — система сама сопоставляет позиции и подсвечивает расхождения. Это и есть тот участок, где мы помогаем: настраиваем обмен с оператором, подключаем его к вашей 1С, отлаживаем автосоздание и проведение документов, чтобы бухгалтерия и склад перестали дублировать работу.</p>
-<p>Самая недооценённая часть интеграции — сопоставление номенклатуры. У вас товар называется «Кабель ВВГнг 3х2,5», у поставщика — «Кабель силовой ВВГ-нг(А) 3*2.5». Для человека это одно и то же, для программы — две разные позиции. Поэтому в нормальной настройке заводится таблица соответствий: один раз сопоставили — дальше документы разбираются автоматически. Без этого шага автоматизация работает первые три документа, а потом кладовщик снова начинает всё вбивать руками.</p>
+<p>Самая недооценённая часть интеграции — сопоставление номенклатуры. У вас товар называется «Кабель ВВГнг 3х2,5», у поставщика — «Кабель силовой ВВГ-нг(А) 3*2.5». Для человека это одно и то же, для программы — две разные позиции. Поэтому в нормальной настройке заводится таблица соответствий: один раз сопоставили — дальше документы разбираются автоматически. Без этого шага автоматизация работает первые три документа, а потом кладовщик снова начинает всё вбивать руками. Какой модуль выбрать для 1С, как настроить сопоставление и что оператор обязан сделать по роумингу, я разобрал в статье <a href="/blog/edo-v-1s-diadok-sbis-1s-edo-rouming-2026/">про ЭДО в 1С: Диадок, СБИС и 1С-ЭДО</a>.</p>
 <p>Второй важный момент — сценарий расхождений. Приехало не то количество, битая упаковка, пересорт. Процесс должен предусматривать, что делать: подписать с расхождениями, отказать в подписании, запросить корректировку. Это настраивается и в учётной системе, и в регламенте. Если интеграция затрагивает не только 1С, но и сайт, склад или маркетплейсы, логика та же, что в разборе про <a href="/blog/integraciya-sayta-s-1c-2026/">интеграцию сайта с 1С</a>: сначала договариваемся о правилах обмена, потом пишем код.</p>
 
 <h2 id="oshibki">Частые ошибки при переходе</h2>
@@ -658,39 +645,39 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
   </div>
   <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
 </a>
-<a class="blog-card" href="/blog/konfigurator-poshiva-formy-mercha-2026/" data-category="industries" data-clicks="0">
+<a class="blog-card" href="/blog/edo-v-1s-diadok-sbis-1s-edo-rouming-2026/" data-category="development" data-clicks="0">
   
-  <div class="blog-card-icon"><i class="ph-fill ph-t-shirt"></i></div>
-  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Отрасли</span>
-  <h3>Конфигуратор пошива формы и мерча: цена за партию до звонка</h3>
-  <p>Клиент швейного производства выбирает изделие, ткань, размерный ряд, тираж и тип нанесения и сразу видит цену за штуку и за партию. Разбираю, как конфигуратор снимает с менеджера ручной расчёт КП, отсекает несерьёзные запросы и приводит клиентов с понятным бюджетом.</p>
+  <div class="blog-card-icon"><i class="ph-fill ph-signature"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>ЭДО в 1С: Диадок, СБИС (Saby), 1С-ЭДО и роуминг между операторами</h3>
+  <p>Три способа подключить ЭДО к 1С и как выбрать, кто и чем подписывает, что оператор обязан сделать по роумингу по приказу ФНС, как настроить входящие с сопоставлением номенклатуры и какие ошибки встречаются после запуска.</p>
   <div class="blog-card-meta">
-    <span><i class="ph ph-calendar" aria-hidden="true"></i> 27 сентября 2026</span>
-    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 11 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 11 мин</span>
   </div>
   <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
 </a>
-<a class="blog-card" href="/blog/kalkulyator-okleyki-avto-detailing-2026/" data-category="industries" data-clicks="0">
+<a class="blog-card" href="/blog/sistema-upravleniya-obshchezhitiem-i-hostelom-2026/" data-category="industries" data-clicks="0">
   
-  <div class="blog-card-icon"><i class="ph-fill ph-calculator"></i></div>
+  <div class="blog-card-icon"><i class="ph-fill ph-buildings"></i></div>
   <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Отрасли</span>
-  <h3>Калькулятор оклейки авто: клиент считает цену и записывается сам</h3>
-  <p>В детейлинг-студию пишут с одним вопросом: сколько стоит оклеить мою машину. Калькулятор на сайте даёт клиенту выбрать модель, зоны, тип плёнки и допы, показывает вилку и собирает заявку. Разбираю, почему расчёт всегда индивидуальный, где это экономит время администратора и что важно заложить в вилку до осмотра.</p>
+  <h3>Система управления общежитием и хостелом: места, договоры, оплата</h3>
+  <p>Что входит в систему управления общежитием или хостелом: план мест, заселение и выселение, договоры, начисления и онлайн-оплата, долги, пропуск, заявки и отчёты. Разбираю правовые моменты, опыт общежития на две сотни мест, сроки и цены от.</p>
   <div class="blog-card-meta">
-    <span><i class="ph ph-calendar" aria-hidden="true"></i> 27 сентября 2026</span>
-    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 16 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 8 мин</span>
   </div>
   <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
 </a>
-<a class="blog-card" href="/blog/kalkulyator-shumoizolyacii-avto-2026/" data-category="industries" data-clicks="0">
+<a class="blog-card" href="/blog/novogodnie-korporativy-banket-bron-depozit-restoran-2026/" data-category="industries" data-clicks="0">
   
-  <div class="blog-card-icon"><i class="ph-fill ph-calculator"></i></div>
+  <div class="blog-card-icon"><i class="ph-fill ph-confetti"></i></div>
   <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Отрасли</span>
-  <h3>Калькулятор шумоизоляции авто: клиент считает сам и записывается</h3>
-  <p>Вопрос «сколько стоит шумка на мою машину» съедает полдня менеджера и часто не заканчивается записью. Калькулятор переносит расчёт на сайт: клиент собирает комплектацию, видит честную вилку и срок, оставляет заявку на осмотр. Точную цену по-прежнему называет мастер после разборки.</p>
+  <h3>Организация корпоративов в ресторане: онлайн-бронь банкета и депозит</h3>
+  <p>Декабрьские корпоративы продаются в октябре. Разбираю, как ресторану принимать заявки на банкеты без двух компаний на одну дату: календарь залов, калькулятор, бронь с депозитом, договор для юрлица, меню и число гостей по ссылке, и что с возвратом и чеками.</p>
   <div class="blog-card-meta">
-    <span><i class="ph ph-calendar" aria-hidden="true"></i> 27 сентября 2026</span>
-    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 10 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 8 мин</span>
   </div>
   <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
 </a></div>
@@ -714,7 +701,7 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
                     <a class="blog-offer-cta" href="/predlozheniya/">
                         <span class="blog-offer-cta-body">
                             <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
-                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">451 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">451 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">451 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">451 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 451 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">474 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">474 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">474 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">474 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 474 бэлэн IT шийдэл</span></span>
                             <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
                         </span>
                         <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
