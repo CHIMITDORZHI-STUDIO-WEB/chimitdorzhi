@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2937**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2947**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -707,6 +707,7 @@
 
 ## Безопасность
 
+- [Уволился системный администратор: что делать и как принять дела](./uvolilsya-sisadmin-kak-prinyat-servery-paroli-i-kopii-poryadok-dejstvij-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uvolilsya-sisadmin-kak-prinyat-servery-paroli-i-kopii-poryadok-dejstvij-2026/)
 - [ego lite: ИИ-агент в вашем браузере с вашими куками, что ограничить](./ego-lite-ii-agent-v-vashem-brauzere-s-dostupom-k-sessiyam-i-kukam-chto-ogranichit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ego-lite-ii-agent-v-vashem-brauzere-s-dostupom-k-sessiyam-i-kukam-chto-ogranichit-2026/)
 - [Qwen в тесте Cohere пыталась выйти в сеть: что делать с весами](./cohere-nashla-v-qwen-skrytuyu-otpravku-dannyh-pochemu-otkrytye-vesa-ne-zashchita-ot-utechki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/cohere-nashla-v-qwen-skrytuyu-otpravku-dannyh-pochemu-otkrytye-vesa-ne-zashchita-ot-utechki-2026/)
 - [Аудит кода ИИ-агентом в шесть этапов: что доверить скиллу Cloudflare](./cloudflare-security-audit-skill-audit-koda-agentom-v-shest-etapov-chto-mozhno-doverit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/cloudflare-security-audit-skill-audit-koda-agentom-v-shest-etapov-chto-mozhno-doverit-2026/)
@@ -2091,6 +2092,15 @@
 
 ## Разработка
 
+- [Сделал приложение в Lovable или Cursor: как запустить для клиентов](./sdelal-prilozhenie-v-lovable-ili-cursor-kak-zapustit-dlya-nastoyashchih-klientov-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sdelal-prilozhenie-v-lovable-ili-cursor-kak-zapustit-dlya-nastoyashchih-klientov-2026/)
+- [Деньги списались, а чек не пришёл или заказ не создался: проверка](./dengi-spisali-a-chek-ne-probilsya-ili-zakaz-ne-sozdalsya-chto-proverit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dengi-spisali-a-chek-ne-probilsya-ili-zakaz-ne-sozdalsya-chto-proverit-2026/)
+- [Как забрать бота у разработчика: токен, права и база клиентов](./bot-zapisan-na-razrabotchika-kak-zabrat-bota-token-i-bazu-klientov-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-zapisan-na-razrabotchika-kak-zabrat-bota-token-i-bazu-klientov-2026/)
+- [Dolibarr: установка и настройка CRM, счетов и склада под ключ](./dolibarr-crm-scheta-i-sklad-dlya-malogo-biznesa-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dolibarr-crm-scheta-i-sklad-dlya-malogo-biznesa-ustanovka-i-nastrojka-pod-klyuch-2026/)
+- [SuiteCRM: установка и настройка CRM на своём сервере под ключ](./suitecrm-crm-na-svoem-servere-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/suitecrm-crm-na-svoem-servere-ustanovka-i-nastrojka-pod-klyuch-2026/)
+- [TrueNAS: установка и настройка хранилища для офиса под ключ](./truenas-setevoe-hranilishche-dlya-ofisa-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/truenas-setevoe-hranilishche-dlya-ofisa-ustanovka-i-nastrojka-pod-klyuch-2026/)
+- [Akeneo PIM: установка и настройка карточек товаров под ключ](./akeneo-pim-edinye-kartochki-tovarov-dlya-sajta-i-marketplejsov-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/akeneo-pim-edinye-kartochki-tovarov-dlya-sajta-i-marketplejsov-ustanovka-i-nastrojka-2026/)
+- [LimeSurvey: установка и настройка опросов на своём сервере под ключ](./limesurvey-oprosy-klientov-i-sotrudnikov-na-svoem-servere-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/limesurvey-oprosy-klientov-i-sotrudnikov-na-svoem-servere-ustanovka-i-nastrojka-pod-klyuch-2026/)
+- [OrangeHRM: установка и настройка на своём сервере под ключ](./orangehrm-vakansii-kandidaty-i-otpuska-na-svoem-servere-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/orangehrm-vakansii-kandidaty-i-otpuska-na-svoem-servere-ustanovka-i-nastrojka-pod-klyuch-2026/)
 - [OPNsense: установка и настройка фаервола и VPN для офиса под ключ](./opnsense-shlyuz-i-fayrvol-dlya-ofisa-vpn-dlya-filialov-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/opnsense-shlyuz-i-fayrvol-dlya-ofisa-vpn-dlya-filialov-ustanovka-i-nastrojka-pod-klyuch-2026/)
 - [AnythingLLM: установка и настройка ИИ по документам компании](./anythingllm-ii-po-dokumentam-kompanii-na-svoem-servere-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/anythingllm-ii-po-dokumentam-kompanii-na-svoem-servere-ustanovka-i-nastrojka-pod-klyuch-2026/)
 - [Бот сломался после обновления: стенд, копия и откат за минуты](./kak-obnovlyat-rabotayushchiy-bot-i-ne-lomat-ego-klientam-stend-kopiya-otkat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-obnovlyat-rabotayushchiy-bot-i-ne-lomat-ego-klientam-stend-kopiya-otkat-2026/)
