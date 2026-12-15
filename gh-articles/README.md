@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2961**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2965**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -393,6 +393,7 @@
 
 ## Open-source и свой сервер
 
+- [WinBoat (ВинБоут): офис уходит на Linux, а пара Windows-программ остаётся](./winboat-windows-programmy-v-linux-kogda-ofis-uhodit-s-windows-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/winboat-windows-programmy-v-linux-kogda-ofis-uhodit-s-windows-2026/)
 - [WooCommerce: установка и настройка интернет-магазина под ключ](./woocommerce-internet-magazin-na-wordpress-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/woocommerce-internet-magazin-na-wordpress-ustanovka-i-nastrojka-pod-klyuch-2026/)
 - [Proxmox для офиса: установка и настройка сервера и копий под ключ](./proxmox-server-dlya-ofisa-virtualizaciya-i-rezervnye-kopii-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/proxmox-server-dlya-ofisa-virtualizaciya-i-rezervnye-kopii-ustanovka-i-nastrojka-pod-klyuch-2026/)
 - [Монтаж видео через Claude Code по папке: что остаётся человеку](./video-use-montazh-video-cherez-claude-code-po-papke-s-ishodnikami-chto-ostaetsya-cheloveku-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/video-use-montazh-video-cherez-claude-code-po-papke-s-ishodnikami-chto-ostaetsya-cheloveku-2026/)
@@ -722,6 +723,7 @@
 ## Безопасность
 
 - [Уволился системный администратор: что делать и как принять дела](./uvolilsya-sisadmin-kak-prinyat-servery-paroli-i-kopii-poryadok-dejstvij-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uvolilsya-sisadmin-kak-prinyat-servery-paroli-i-kopii-poryadok-dejstvij-2026/)
+- [Атаки ИИ-агентов на серверы малого бизнеса: приманки и правила обнаружения](./ataki-ii-agentov-na-servery-primanki-i-pravila-obnaruzheniya-dlya-malogo-biznesa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ataki-ii-agentov-na-servery-primanki-i-pravila-obnaruzheniya-dlya-malogo-biznesa-2026/)
 - [ego lite: ИИ-агент в вашем браузере с вашими куками, что ограничить](./ego-lite-ii-agent-v-vashem-brauzere-s-dostupom-k-sessiyam-i-kukam-chto-ogranichit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ego-lite-ii-agent-v-vashem-brauzere-s-dostupom-k-sessiyam-i-kukam-chto-ogranichit-2026/)
 - [Qwen в тесте Cohere пыталась выйти в сеть: что делать с весами](./cohere-nashla-v-qwen-skrytuyu-otpravku-dannyh-pochemu-otkrytye-vesa-ne-zashchita-ot-utechki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/cohere-nashla-v-qwen-skrytuyu-otpravku-dannyh-pochemu-otkrytye-vesa-ne-zashchita-ot-utechki-2026/)
 - [Аудит кода ИИ-агентом в шесть этапов: что доверить скиллу Cloudflare](./cloudflare-security-audit-skill-audit-koda-agentom-v-shest-etapov-chto-mozhno-doverit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/cloudflare-security-audit-skill-audit-koda-agentom-v-shest-etapov-chto-mozhno-doverit-2026/)
@@ -1804,6 +1806,8 @@
 
 ## Право и 152-ФЗ
 
+- [Маркировка посуды и товаров для уборки с 2027 года: что сделать магазину и производителю](./markirovka-posudy-i-tovarov-dlya-uborki-s-2027-chto-sdelat-magazinu-i-proizvoditelyu-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/markirovka-posudy-i-tovarov-dlya-uborki-s-2027-chto-sdelat-magazinu-i-proizvoditelyu-2026/)
+- [Новые реквизиты чека с 1 марта 2027 и отмена ФФД 1.05 и 1.1: что проверить интернет-магазину](./novye-rekvizity-cheka-s-1-marta-2027-i-otmena-ffd-105-11-chto-proverit-internet-magazinu-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/novye-rekvizity-cheka-s-1-marta-2027-i-otmena-ffd-105-11-chto-proverit-internet-magazinu-2026/)
 - [ai-legal-claude: установка и настройка ИИ-проверки договоров](./ai-legal-claude-ii-proverka-dogovorov-i-yuridicheskih-dokumentov-na-svoem-servere-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ai-legal-claude-ii-proverka-dogovorov-i-yuridicheskih-dokumentov-na-svoem-servere-ustanovka-i-nastrojka-2026/)
 - [Screenpipe: запись экрана, чтобы найти рутину, и границы 152-ФЗ](./screenpipe-zapis-raboty-na-kompyuterah-kompanii-chtoby-najti-chto-avtomatizirovat-152-fz-i-granicy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/screenpipe-zapis-raboty-na-kompyuterah-kompanii-chtoby-najti-chto-avtomatizirovat-152-fz-i-granicy-2026/)
 - [Сайт автошколы: что обязательно по закону об образовании в 2026](./sayt-avtoshkoly-svedeniya-ob-obrazovatelnoy-organizacii-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-avtoshkoly-svedeniya-ob-obrazovatelnoy-organizacii-2026/)
@@ -2831,7 +2835,7 @@
 - [Harness² от Google: агент сам правит инструкции, а вы держите откат](./google-harness2-ii-agent-sam-uluchshaet-svoi-instrukcii-versii-konfiguracii-i-otkat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/google-harness2-ii-agent-sam-uluchshaet-svoi-instrukcii-versii-konfiguracii-i-otkat-2026/)
 - [MiniMax M3.1 Flash: веса открыты, что менять в бюджете бота](./minimax-m3-1-flash-chto-menyat-v-byudzhete-bota-poka-vesa-ne-vyshli-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/minimax-m3-1-flash-chto-menyat-v-byudzhete-bota-poka-vesa-ne-vyshli-2026/)
 - [Grok Voice 3.0: русский в списке языков, но проверьте на 20 звонках](./grok-voice-3-0-russkiy-v-spiske-kak-proverit-golosovogo-agenta-na-20-zvonkah-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/grok-voice-3-0-russkiy-v-spiske-kak-proverit-golosovogo-agenta-na-20-zvonkah-2026/)
-- [DeepSeek V4.1-Flash-1017: что менять в бюджете и настройках бота](./deepseek-v4-1-flash-1017-chto-menyat-v-byudzhete-i-nastroykakh-bota-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/deepseek-v4-1-flash-1017-chto-menyat-v-byudzhete-i-nastroykakh-bota-2026/)
+- [DeepSeek V4.1-Flash-1214: что проверить в боте после обновления](./deepseek-v4-1-flash-1017-chto-menyat-v-byudzhete-i-nastroykakh-bota-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/deepseek-v4-1-flash-1017-chto-menyat-v-byudzhete-i-nastroykakh-bota-2026/)
 - [Sora API закрыт 24 сентября: что делать, если процесс на нём](./sora-api-zakryt-24-sentyabrya-2026-chto-delat-esli-process-derzhalsya-na-nem.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sora-api-zakryt-24-sentyabrya-2026-chto-delat-esli-process-derzhalsya-na-nem/)
 - [Gemini 4 Argon: цена вдвое вырастет 1 декабря. Что менять в боте](./gemini-4-argon-chto-menyat-v-byudzhete-i-nastroykakh-bota-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/gemini-4-argon-chto-menyat-v-byudzhete-i-nastroykakh-bota-2026/)
 - [ИИ плохо видит: что показал Humanity's Sixth Sense в проверке по фото](./ii-ploho-vidit-humanitys-sixth-sense-chto-eto-znachit-dlya-proverki-po-foto-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-ploho-vidit-humanitys-sixth-sense-chto-eto-znachit-dlya-proverki-po-foto-2026/)
