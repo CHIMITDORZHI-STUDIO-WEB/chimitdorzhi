@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2947**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2961**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -160,6 +160,20 @@
 
 ## cases
 
+- [ИИ-агент, который помнит людей: стиль, карточки и граф фактов](./ii-agent-pamyat-lyudey-kartochki-stil-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-agent-pamyat-lyudey-kartochki-stil-keys-2026/)
+- [Поддержка проекта о родословных в пяти местах: бот и человек](./podderzhka-rodoslovnogo-proekta-pyat-mest-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/podderzhka-rodoslovnogo-proekta-pyat-mest-keys-2026/)
+- [Заявки с сайта в отдельном боте Telegram (Телеграм): журнал и очередь](./otdelnyy-bot-dlya-zayavok-s-sayta-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/otdelnyy-bot-dlya-zayavok-s-sayta-keys-2026/)
+- [Атлас упал из-за одной точки: откат и проверка данных перед выкладкой](./proverka-dannyh-karty-pered-vykladkoy-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/proverka-dannyh-karty-pered-vykladkoy-keys-2026/)
+- [Аудит своих серверов: вход по паролю закрыт, откат подготовлен](./audit-serverov-vhod-tolko-po-klyuchu-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/audit-serverov-vhod-tolko-po-klyuchu-keys-2026/)
+- [Ночная копия базы на второй сервер и порядок восстановления](./nochnaya-kopiya-bazy-na-vtoroy-server-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nochnaya-kopiya-bazy-na-vtoroy-server-keys-2026/)
+- [Замечания пользователей учебного приложения стали автопроверками](./uchebnik-pisma-zamechaniya-v-avtoproverki-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchebnik-pisma-zamechaniya-v-avtoproverki-keys-2026/)
+- [Вертикальное монгольское письмо: проверка центровки по пикселям](./vertikalnoe-pismo-proverka-centrovki-po-pikselyam-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vertikalnoe-pismo-proverka-centrovki-po-pikselyam-keys-2026/)
+- [Такси в районе города: районы и цены проверяю по настоящим заказам](./taksi-pravki-rayonov-po-zakazam-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/taksi-pravki-rayonov-po-zakazam-keys-2026/)
+- [Пекарня в Перу: штампы у покупателя и касса в телефоне кассира](./kassa-v-telefone-kassira-pekarnya-peru-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kassa-v-telefone-kassira-pekarnya-peru-keys-2026/)
+- [Объявления из приложения сами выходят в каналы MAX (МАХ) и Telegram по расписанию](./obyavleniya-v-kanaly-po-raspisaniyu-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obyavleniya-v-kanaly-po-raspisaniyu-keys-2026/)
+- [Сборщик компаний из карт 2ГИС, Яндекс и Google (Гугл) с панелью](./sborshchik-kompaniy-iz-kart-panel-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sborshchik-kompaniy-iz-kart-panel-keys-2026/)
+- [Клуб деловых контактов в Telegram (Телеграм): прототип](./klub-delovyh-kontaktov-bot-mini-app-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/klub-delovyh-kontaktov-bot-mini-app-keys-2026/)
+- [Витрина токена с выкупом: демо в тестовой сети Solana (Солана)](./vitrina-tokena-s-vykupom-devnet-demo-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vitrina-tokena-s-vykupom-devnet-demo-keys-2026/)
 - [ИИ-бухгалтер для 1С:Фреш (1C:Fresh): расширение под проверку](./ii-buhgalter-rasshirenie-1s-fresh-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-buhgalter-rasshirenie-1s-fresh-keys-2026/)
 - [Свой GPS-сервер вместо абонентской платы: путевые листы из данных трекера](./gps-server-vmesto-abonplaty-putevye-listy-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/gps-server-vmesto-abonplaty-putevye-listy-keys-2026/)
 - [Реклама в Яндексе внутри биржи мастеров Калининграда](./reklama-v-yandekse-dlya-mastera-birzha-uslug-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/reklama-v-yandekse-dlya-mastera-birzha-uslug-keys-2026/)

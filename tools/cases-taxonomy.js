@@ -28,6 +28,20 @@ const INDUSTRIES = [
 
 // slug: [type, ind]
 const MAP = {
+  'ii-agent-pamyat-lyudey-kartochki-stil-keys-2026': ['ai', 'it'],
+  'podderzhka-rodoslovnogo-proekta-pyat-mest-keys-2026': ['platform', 'culture'],
+  'otdelnyy-bot-dlya-zayavok-s-sayta-keys-2026': ['bot', 'it'],
+  'proverka-dannyh-karty-pered-vykladkoy-keys-2026': ['site', 'culture'],
+  'audit-serverov-vhod-tolko-po-klyuchu-keys-2026': ['platform', 'it'],
+  'nochnaya-kopiya-bazy-na-vtoroy-server-keys-2026': ['platform', 'culture'],
+  'uchebnik-pisma-zamechaniya-v-avtoproverki-keys-2026': ['site', 'culture'],
+  'vertikalnoe-pismo-proverka-centrovki-po-pikselyam-keys-2026': ['site', 'culture'],
+  'taksi-pravki-rayonov-po-zakazam-keys-2026': ['platform', 'auto'],
+  'kassa-v-telefone-kassira-pekarnya-peru-keys-2026': ['platform', 'food'],
+  'obyavleniya-v-kanaly-po-raspisaniyu-keys-2026': ['platform', 'retail'],
+  'sborshchik-kompaniy-iz-kart-panel-keys-2026': ['platform', 'it'],
+  'klub-delovyh-kontaktov-bot-mini-app-keys-2026': ['bot', 'services'],
+  'vitrina-tokena-s-vykupom-devnet-demo-keys-2026': ['platform', 'it'],
   'avtovse-max-bot-miniapp-keys-2026': ['bot', 'auto'],
   'arey-promotion-keys-2026': ['bot', 'culture'],
   'mango-bot-artel-keys-2026': ['bot', 'retail'],
