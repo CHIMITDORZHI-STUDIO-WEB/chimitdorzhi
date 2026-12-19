@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2965**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2983**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -160,6 +160,24 @@
 
 ## cases
 
+- [CRM для турфирмы с несколькими офисами: заявки, роли и сроки](./crm-turfirmy-ofisy-roli-sroki-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-turfirmy-ofisy-roli-sroki-keys-2026/)
+- [Личная почта в Telegram (Телеграм) с кнопками](./lichnaya-pochta-v-telegram-s-knopkami-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/lichnaya-pochta-v-telegram-s-knopkami-keys-2026/)
+- [Страница «Проверка» для диспетчера: ошибки в водителях и рейсах](./proverka-dlya-dispetchera-voditeli-i-reysy-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/proverka-dlya-dispetchera-voditeli-i-reysy-keys-2026/)
+- [Кафе с гостиницей на трассе: заказ еды с дороги, номера и праздники](./kafe-s-gostinicey-na-trasse-zakaz-s-dorogi-demo-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kafe-s-gostinicey-na-trasse-zakaz-s-dorogi-demo-keys-2026/)
+- [Сетевые продажи товаров: заявка из заказов и напоминание о повторе](./setevye-prodazhi-zayavka-iz-zakazov-povtor-demo-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/setevye-prodazhi-zayavka-iz-zakazov-povtor-demo-keys-2026/)
+- [Гостевой дом у Байкала: календарь, заявка, подтверждение и источник гостя](./gostevoy-dom-u-baykala-kalendar-zayavki-demo-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/gostevoy-dom-u-baykala-kalendar-zayavki-demo-keys-2026/)
+- [Мебель на заказ: 3D-конструктор с ценой, наличием и раскроем](./mebel-na-zakaz-3d-konstruktor-raskroy-demo-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/mebel-na-zakaz-3d-konstruktor-raskroy-demo-keys-2026/)
+- [Кабинет сети партнёров с регистрацией за границей: роли, структура, статусы](./kabinet-seti-partnerov-registraciya-za-granicey-demo-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kabinet-seti-partnerov-registraciya-za-granicey-demo-keys-2026/)
+- [Демо интернет-магазина унтов: покупатель, владелец и продавец](./demo-magazin-untov-ostatki-dostavka-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/demo-magazin-untov-ostatki-dostavka-keys-2026/)
+- [Демо аренды квартир посуточно и на месяц: гость и владелец](./demo-arenda-kvartir-posutochno-i-na-mesyac-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/demo-arenda-kvartir-posutochno-i-na-mesyac-keys-2026/)
+- [Демо бесплатного розыгрыша для сообщества: участник и организатор](./demo-besplatnyy-rozygrysh-dlya-soobshchestva-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/demo-besplatnyy-rozygrysh-dlya-soobshchestva-keys-2026/)
+- [Демо для мастерской украшений: заказ с открыткой в коробку](./demo-masterskaya-ukrasheniy-otkrytka-v-korobku-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/demo-masterskaya-ukrasheniy-otkrytka-v-korobku-keys-2026/)
+- [Демо для байера из Китая: закуп до минимума и лист поставщику](./demo-bayer-iz-kitaya-zakup-do-minimuma-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/demo-bayer-iz-kitaya-zakup-do-minimuma-keys-2026/)
+- [Запись артистов на открытый микрофон: демо-образец](./zapis-artistov-na-otkrytyy-mikrofon-demo-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zapis-artistov-na-otkrytyy-mikrofon-demo-keys-2026/)
+- [Запись на выезды для клуба походов: демо-образец](./zapis-na-vyezdy-turkluba-demo-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zapis-na-vyezdy-turkluba-demo-keys-2026/)
+- [Платформа встреч при ресторане: бот и мини-приложение](./platforma-vstrech-pri-restorane-bot-mini-app-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/platforma-vstrech-pri-restorane-bot-mini-app-keys-2026/)
+- [Бот конкурса приглашений для канала магазина в MAX](./konkurs-priglasheniy-v-kanale-max-bot-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/konkurs-priglasheniy-v-kanale-max-bot-keys-2026/)
+- [Бот и кабинет для агентов по продажам с CRM](./bot-i-kabinet-agentov-po-prodazham-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-i-kabinet-agentov-po-prodazham-keys-2026/)
 - [ИИ-агент, который помнит людей: стиль, карточки и граф фактов](./ii-agent-pamyat-lyudey-kartochki-stil-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-agent-pamyat-lyudey-kartochki-stil-keys-2026/)
 - [Поддержка проекта о родословных в пяти местах: бот и человек](./podderzhka-rodoslovnogo-proekta-pyat-mest-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/podderzhka-rodoslovnogo-proekta-pyat-mest-keys-2026/)
 - [Заявки с сайта в отдельном боте Telegram (Телеграм): журнал и очередь](./otdelnyy-bot-dlya-zayavok-s-sayta-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/otdelnyy-bot-dlya-zayavok-s-sayta-keys-2026/)
