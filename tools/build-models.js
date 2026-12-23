@@ -56,6 +56,7 @@ const readOpt = (f) => { try { return require(f); } catch (e) { return null; } }
 const COLL = readOpt('./models/_collections.js');
 const ALTS = (readOpt('./models/_alternatives.js') || []).filter((a) => a && a.slug && Array.isArray(a.picks));
 const GUIDES = readOpt('./models/_guides.js') || {};
+const ABOUT = readOpt('./models/_about.js') || {};
 const STACKS = (readOpt('./models/_stacks.js') || []).filter((x) => x && x.slug && Array.isArray(x.steps));
 const GLOSS = (readOpt('./models/_glossary.js') || []).filter((x) => x && x.term && x.def);
 const HWPAGES = (readOpt('./models/_hardware.js') || []).filter((x) => x && x.slug && x.key);
@@ -453,14 +454,13 @@ function detail(m0, lang) {
   const cta = tg(t.tgModel(m.name));
   const cmps = CMP.filter((p) => (p.a === m.id || p.b === m.id) && (lang === 'ru' || (EN_IDS.has(p.a) && EN_IDS.has(p.b))));
   const arts = lang === 'ru' ? (ARTICLES[m.id] || []).slice(0, 6) : [];
-  const src = m.source || m.hf || m.github;
+  const src = (/huggingface\.co\/api\//.test(m.source || '') ? '' : m.source) || m.hf || m.github;
   const both = EN_IDS.has(m.id);
   // Частые вопросы собираются из данных карточки — и отдаются поисковикам разметкой FAQPage.
   const faq = [
     [t.faqQ1(m.name), t.faqA[m.commercial](m.name, m.license)],
     [t.faqQ2(m.name), t.faqA2(HW[m.hardware[0]][lang][1], m.cpu)],
     [t.faqQ3(m.name), t.faqA3[m.ru || 'unknown']],
-    [t.faqQ4(m.name), t.faqA4(m.name)],
   ];
   const main = `<section class="section md-page md-detail"><div class="container">
   ${crumbs(lang, [[BASE[lang], t.section], [null, m.name]])}
@@ -489,20 +489,19 @@ function detail(m0, lang) {
   </header>
   <div class="md-d-body">
     <div class="md-d-main">
+      ${ABOUT[m.id] && ABOUT[m.id][lang] ? `<section class="md-about"><h2>${t.aboutH}</h2>${ABOUT[m.id][lang].map((x) => `<p>${esc(x)}</p>`).join('')}</section>` : ''}
       <section><h2>${t.tasksH}</h2><ul class="md-check">${m.tasks.map((x) => `<li><i class="ph ph-check-circle" aria-hidden="true"></i>${esc(x)}</li>`).join('')}</ul></section>
       <section><h2>${t.whereH}</h2><div class="md-where">${m.where.map((w) => `<span>${esc(w)}</span>`).join('')}</div></section>
-      <section><h2>${t.hwH}</h2><div class="md-hw">${Object.keys(HW).map((k) => `<div class="md-hw-row${m.hardware.includes(k) ? ' is-on' : ''}"><i class="ph ph-${HW[k].icon}" aria-hidden="true"></i><div><b>${HW[k][lang][0]}</b><span>${HW[k][lang][1]}</span></div><em>${m.hardware.includes(k) ? t.fits : t.noVer}</em></div>`).join('')}</div></section>
+      <section><h2>${t.hwH}</h2><div class="md-hw">${Object.keys(HW).filter((k) => m.hardware.includes(k)).map((k) => `<div class="md-hw-row${m.hardware.includes(k) ? ' is-on' : ''}"><i class="ph ph-${HW[k].icon}" aria-hidden="true"></i><div><b>${HW[k][lang][0]}</b><span>${HW[k][lang][1]}</span></div><em>${m.hardware.includes(k) ? t.fits : t.noVer}</em></div>`).join('')}</div></section>
       <section><h2>${t.versionsH}</h2><ol class="md-timeline">${[...m.versions].reverse().map(([n, d]) => `<li><time>${fmtMonth(d, lang)}</time><span>${esc(n)}</span></li>`).join('')}</ol></section>
       <section><h2>${t.runH}</h2><div class="md-run">
         ${m.ollama ? `<div class="md-run-row"><i class="ph ph-lightning" aria-hidden="true"></i><div><b>${t.runOllamaT}</b><span>${t.runOllamaD}</span><a class="md-more" href="https://ollama.com/search?q=${encodeURIComponent(m.name)}" target="_blank" rel="noopener nofollow">${t.runOllamaBtn}<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a></div></div>` : ''}
-        <div class="md-run-row"><i class="ph ph-hard-drives" aria-hidden="true"></i><div><b>${t.runServerT}</b><span>${t.runServerD}</span>${m.hf ? `<a class="md-more" href="${m.hf}" target="_blank" rel="noopener nofollow">Hugging Face<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>` : ''}</div></div>
-        <div class="md-run-row"><i class="ph ph-cpu" aria-hidden="true"></i><div><b>${t.runHwT}</b><span>${t.runHwD}</span><a class="md-more" href="${BASE[lang]}kalkulyator-zheleza/">${t.runHwBtn}<i class="ph ph-arrow-right" aria-hidden="true"></i></a></div></div>
-      </div><p class="md-run-note">${t.runNote}${quantOf(m).length ? ' ' + t.quantNote : ''}</p></section>
+        <div class="md-run-row"><i class="ph ph-hard-drives" aria-hidden="true"></i><div><b>${t.runServerT}</b>${m.hf ? `<a class="md-more" href="${m.hf}" target="_blank" rel="noopener nofollow">Hugging Face<i class="ph ph-arrow-up-right" aria-hidden="true"></i></a>` : ''}<a class="md-more" href="${BASE[lang]}kalkulyator-zheleza/">${t.runHwBtn}<i class="ph ph-arrow-right" aria-hidden="true"></i></a></div></div>
+      </div>${quantOf(m).length ? `<p class="md-run-note">${t.quantNote}</p>` : ''}</section>
       <section><h2>${t.faqH}</h2><div class="md-faq">${faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></section>
-      <section><h2>${t.howH}</h2><ol class="md-steps md-steps-v">${t.how.map(([b, s]) => `<li><b>${b}</b><span>${s}</span></li>`).join('')}</ol></section>
       ${cmps.length ? `<section><h2>${t.comparesH}</h2><ul class="md-links">${cmps.map((p) => `<li><a href="${BASE[lang]}sravnenie/${p.slug}/">${esc(lang === 'en' ? (p.h1_en || p.h1) : p.h1)}</a></li>`).join('')}</ul></section>` : ''}
       ${arts.length ? `<section><h2>${t.articlesH}</h2><ul class="md-links md-articles">${arts.map((a) => `<li><a href="/blog/${a.slug}/">${esc(a.title)}</a></li>`).join('')}</ul></section>` : ''}
-      ${alts.length ? `<section><h2>${t.altsH}</h2><div class="md-alts">${alts.map((a0) => { const a = loc(a0, lang); return `<a href="${BASE[lang]}${a.id}/">${modChip(a.modality[0], lang)}<b>${esc(a.name)}</b><span class="md-alt-dev">${esc(a.developer)} · ${esc(a.country)}</span>${lic(a.commercial, lang)}<p>${esc(a.summary)}</p><span class="md-alt-foot"><span class="md-more">${t.more}<i class="ph ph-arrow-right" aria-hidden="true"></i></span></span></a>`; }).join('')}</div></section>` : ''}
+      ${alts.length ? `<section class="md-cmp-page"><h2>${t.altsH}</h2><div class="md-cmp-scroll" tabindex="0"><table class="md-cmp-table"><thead><tr><th scope="col">${t.cmpModel}</th><th scope="col">${t.sizes}</th><th scope="col">${t.license}</th><th scope="col">${t.ruLang}</th><th scope="col">${t.latest}</th></tr></thead><tbody>${[m0, ...alts].map((a0, i) => { const a = loc(a0, lang); return `<tr><td>${i ? `<a href="${BASE[lang]}${a.id}/">${esc(a.name)}</a>` : `<b>${esc(a.name)}</b>`}</td><td>${esc(a.sizes)}</td><td>${COM[a.commercial][lang]}</td><td>${a.ru && a.ru !== 'na' ? RU_LANG[lang][a.ru] : '—'}</td><td>${fmtMonth(a.latest, lang)}</td></tr>`; }).join('')}</tbody></table></div></section>` : ''}
       <p class="md-source">${src ? `${t.source}: <a href="${esc(src)}" target="_blank" rel="noopener nofollow">${esc(src.replace(/^https?:\/\//, '').slice(0, 70))}</a>. ` : ''}${t.checked(UPDATED[lang])}</p>
     </div>
     <aside class="md-d-side">
