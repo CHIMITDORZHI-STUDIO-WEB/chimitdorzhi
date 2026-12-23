@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3030**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3055**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -117,7 +117,7 @@
 - [ИИ-агент для заявок с сайта: отвечает 24/7 и заносит лида в CRM](./ii-agent-zayavki-s-sayta-crm-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-agent-zayavki-s-sayta-crm-2027/)
 - [ИИ отвечает на отзывы и вопросы на Wildberries и Ozon за селлера](./ii-otvety-na-otzyvy-wb-ozon-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-otvety-na-otzyvy-wb-ozon-2027/)
 - [ИИ разбирает входящую почту и документы: сортирует и извлекает данные](./ii-razbor-vhodyashchey-pochty-dokumentov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-razbor-vhodyashchey-pochty-dokumentov-2027/)
-- [Бот записи в 2 клика вместо звонка администратору](./bot-zapis-v-2-klika-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-zapis-v-2-klika-2027/)
+- [Бот для записи клиентов: запись в 2 клика вместо звонка](./bot-zapis-v-2-klika-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-zapis-v-2-klika-2027/)
 - [Как устроены большие языковые модели: как ИИ «понимает» текст](./kak-ustroeny-bolshie-yazykovye-modeli-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-ustroeny-bolshie-yazykovye-modeli-2027/)
 - [Компьютерное зрение: как машины «видят» мир](./kompyuternoe-zrenie-kak-mashiny-vidyat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kompyuternoe-zrenie-kak-mashiny-vidyat-2027/)
 - [Как работает распознавание речи: от звука до текста](./kak-rabotaet-raspoznavanie-rechi-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-rabotaet-raspoznavanie-rechi-2027/)
@@ -139,7 +139,7 @@
 - [ИИ для отдела продаж: 10 задач, которые он закрывает](./ii-dlya-otdela-prodazh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-otdela-prodazh-2026/)
 - [ИИ для бизнеса в Чите и Улан-Удэ: задачи, с чего начать и цена](./ii-dlya-biznesa-chita-ulan-ude-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-biznesa-chita-ulan-ude-2026/)
 - [Как создать ИИ-агента в 2026: первый рабочий агент без кода за вечер](./kak-sozdat-ai-agenta-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-sozdat-ai-agenta-2026/)
-- [Бесплатные и локальные ИИ-агенты в 2026: что попробовать без бюджета](./besplatnye-ai-agenty-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/besplatnye-ai-agenty-2026/)
+- [Бесплатные ИИ-агенты в 2026: онлайн-сервисы и локальный запуск](./besplatnye-ai-agenty-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/besplatnye-ai-agenty-2026/)
 - [Нейросети для бизнеса: 10 задач, которые ИИ закроет уже сейчас](./neyroseti-dlya-biznesa-10-zadach-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/neyroseti-dlya-biznesa-10-zadach-2026/)
 - [Автоматизация бизнес-процессов: 7 рутин, что съедают время](./avtomatizaciya-7-rutin-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/avtomatizaciya-7-rutin-2026/)
 - [Корпоративный AI-ассистент на своих данных: приватный RAG без утечек](./korporativnyy-ai-assistent-na-svoih-dannyh-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/korporativnyy-ai-assistent-na-svoih-dannyh-2027/)
@@ -754,6 +754,7 @@
 
 ## Безопасность
 
+- [Если Яндекс Клауд (Yandex Cloud) не работает: запасной план](./yandex-klaud-ne-rabotaet-zapasnoy-plan-dlya-sayta-i-bota-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandex-klaud-ne-rabotaet-zapasnoy-plan-dlya-sayta-i-bota-2027/)
 - [Уволился системный администратор: что делать и как принять дела](./uvolilsya-sisadmin-kak-prinyat-servery-paroli-i-kopii-poryadok-dejstvij-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uvolilsya-sisadmin-kak-prinyat-servery-paroli-i-kopii-poryadok-dejstvij-2026/)
 - [Атаки ИИ-агентов на серверы малого бизнеса: приманки и правила обнаружения](./ataki-ii-agentov-na-servery-primanki-i-pravila-obnaruzheniya-dlya-malogo-biznesa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ataki-ii-agentov-na-servery-primanki-i-pravila-obnaruzheniya-dlya-malogo-biznesa-2026/)
 - [ego lite: ИИ-агент в вашем браузере с вашими куками, что ограничить](./ego-lite-ii-agent-v-vashem-brauzere-s-dostupom-k-sessiyam-i-kukam-chto-ogranichit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ego-lite-ii-agent-v-vashem-brauzere-s-dostupom-k-sessiyam-i-kukam-chto-ogranichit-2026/)
@@ -1224,6 +1225,7 @@
 
 ## Маркетинг
 
+- [О чём писать в канале MAX (Макс): 30 тем по сферам бизнеса](./o-chem-pisat-v-kanale-max-30-tem-po-sferam-biznesa-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/o-chem-pisat-v-kanale-max-30-tem-po-sferam-biznesa-2027/)
 - [Реклама в Яндексе для мастера без агентства: бюджет и ошибки](./reklama-v-yandekse-dlya-mastera-bez-agentstva-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/reklama-v-yandekse-dlya-mastera-bez-agentstva-2027/)
 - [claude-seo: 26 навыков и 19 агентов для SEO-аудита, что умеют](./claude-seo-25-navykov-i-18-agentov-dlya-seo-audita-sayta-chto-realno-umeet-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/claude-seo-25-navykov-i-18-agentov-dlya-seo-audita-sayta-chto-realno-umeet-2026/)
 - [claude-ads: аудит рекламы по 250 проверкам и судьба оценки 0-100](./claude-ads-audit-reklamnyh-kampaniy-250-proverok-i-ocenka-0-100-chto-realno-umeet-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/claude-ads-audit-reklamnyh-kampaniy-250-proverok-i-ocenka-0-100-chto-realno-umeet-2026/)
@@ -1403,6 +1405,23 @@
 - [Смета плиточных работ онлайн: калькулятор на сайт и тёплый пол](./kalkulyator-smety-plitochnyh-rabot-i-teplyj-pol-onlayn-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kalkulyator-smety-plitochnyh-rabot-i-teplyj-pol-onlayn-2027/)
 - [Калькулятор переезда для сайта перевозчика: формула и бюджет](./kalkulyator-pereezda-dlya-sayta-perevozchika-formula-i-nastroyka-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kalkulyator-pereezda-dlya-sayta-perevozchika-formula-i-nastroyka-2027/)
 - [Выплаты самозанятым курьерам: чеки и акты в Telegram (Телеграм)](./vyplaty-samozanyatym-kuryeram-v-10-gorodah-cheki-akty-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vyplaty-samozanyatym-kuryeram-v-10-gorodah-cheki-akty-2027/)
+- [Программа для склада малого бизнеса: как выбрать](./programma-dlya-sklada-malogo-biznesa-kak-vybrat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sklada-malogo-biznesa-kak-vybrat-2027/)
+- [Программа для магазина без 1С: учёт, остатки и касса](./programma-dlya-magazina-bez-1c-uchet-ostatki-kassa-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-magazina-bez-1c-uchet-ostatki-kassa-2027/)
+- [Программа для гостиницы и мини-отеля: что выбрать](./programma-dlya-gostinicy-i-mini-otelya-kak-vybrat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-gostinicy-i-mini-otelya-kak-vybrat-2027/)
+- [Программа для стоматологии: готовая IDENT (Айдент) или своя](./programma-dlya-stomatologii-gotovaya-ili-svoya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-stomatologii-gotovaya-ili-svoya-2027/)
+- [Программа для аптеки: учёт, маркировка и когда нужна своя](./programma-dlya-apteki-uchet-markirovka-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-apteki-uchet-markirovka-2027/)
+- [Программа для грузоперевозок: заявки, рейсы, водители](./programma-dlya-gruzoperevozok-zayavki-reysy-voditeli-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-gruzoperevozok-zayavki-reysy-voditeli-2027/)
+- [Программа для кафе: что нужно маленькой точке](./programma-dlya-kafe-malenkoy-tochki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-kafe-malenkoy-tochki-2027/)
+- [Программа для автошколы: ученики, график вождения, оплаты](./programma-dlya-avtoshkoly-ucheniki-grafik-vozhdeniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-avtoshkoly-ucheniki-grafik-vozhdeniya-2027/)
+- [Программа для проката и аренды оборудования: как выбрать](./programma-dlya-prokata-i-arendy-oborudovaniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-prokata-i-arendy-oborudovaniya-2027/)
+- [Программа для сервисного центра по ремонту техники: выбор](./programma-dlya-servisnogo-centra-po-remontu-tehniki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-servisnogo-centra-po-remontu-tehniki-2027/)
+- [Программа для мебельного производства: заказы, замеры, цех](./programma-dlya-mebelnogo-proizvodstva-zakazy-zamery-ceh-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-mebelnogo-proizvodstva-zakazy-zamery-ceh-2027/)
+- [Программа для шиномонтажа: запись, хранение шин, учёт](./programma-dlya-shinomontazha-zapis-hranenie-shin-uchet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-shinomontazha-zapis-hranenie-shin-uchet-2027/)
+- [Автоматизация паба и бара: программа для разливного и смен](./programma-dlya-bara-i-paba-razlivnoe-ostatki-smeny-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-bara-i-paba-razlivnoe-ostatki-smeny-2027/)
+- [Программа производственного контроля для кофейни и пекарни](./programma-proizvodstvennogo-kontrolya-dlya-kofeyni-i-pekarni-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-proizvodstvennogo-kontrolya-dlya-kofeyni-i-pekarni-2027/)
+- [CRM для юристов и юридической фирмы: как выбрать систему](./crm-dlya-yuristov-i-yuridicheskoy-firmy-kak-vybrat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-dlya-yuristov-i-yuridicheskoy-firmy-kak-vybrat-2027/)
+- [CRM для онлайн-школы: как выбрать систему и не потерять учеников](./crm-dlya-onlayn-shkoly-kak-vybrat-sistemu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-dlya-onlayn-shkoly-kak-vybrat-sistemu-2027/)
+- [Программа для автомойки и CRM: как выбрать под свой формат](./programma-dlya-avtomoyki-i-crm-kak-vybrat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-avtomoyki-i-crm-kak-vybrat-2027/)
 - [Оцифровать архив газеты: распознавание, поиск по годам, публикация](./ocifrovka-arhiva-gazety-raspoznavanie-poisk-po-godam-publikaciya-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ocifrovka-arhiva-gazety-raspoznavanie-poisk-po-godam-publikaciya-2026/)
 - [Ответственное хранение: учёт паллет, оплата по дням и кабинет клиента](./sklad-otvetstvennogo-hraneniya-uchet-pallet-oplata-po-dnyam-kabinet-klienta-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sklad-otvetstvennogo-hraneniya-uchet-pallet-oplata-po-dnyam-kabinet-klienta-2026/)
 - [Доступ в бокс без охранника: замки, PIN-коды, камеры и журнал входов](./dostup-v-boks-bez-ohrannika-elektronnye-zamki-pin-kody-zhurnal-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dostup-v-boks-bez-ohrannika-elektronnye-zamki-pin-kody-zhurnal-2026/)
@@ -1568,12 +1587,12 @@
 - [Как нанимать продавцов, официантов и курьеров через бота](./nayom-cherez-bota-prodavcy-oficianty-kurery-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nayom-cherez-bota-prodavcy-oficianty-kurery-2026/)
 - [Почему кандидаты не приходят на собеседование и что с этим делать](./kandidaty-ne-prihodyat-na-sobesedovanie-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kandidaty-ne-prihodyat-na-sobesedovanie-2026/)
 - [YCLIENTS, Dikidi или свой бот для записи: что выбрать салону](./yclients-dikidi-ili-svoy-bot-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yclients-dikidi-ili-svoy-bot-2026/)
-- [iiko или r_keeper: что выбрать кафе и ресторану](./iiko-ili-r-keeper-chto-vybrat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/iiko-ili-r-keeper-chto-vybrat-2026/)
+- [Программа для ресторана: iiko (айко) или r_keeper (р-кипер)](./iiko-ili-r-keeper-chto-vybrat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/iiko-ili-r-keeper-chto-vybrat-2026/)
 - [Мастер на дому или частный специалист: запись, оплата и напоминания без администратора](./master-na-domu-zapis-bez-administratora-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/master-na-domu-zapis-bez-administratora-2026/)
 - [Ремонт квартир: заявки, сметы и фотоотчёты клиенту в одном месте](./remont-kvartir-zayavki-smety-fotootchety-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/remont-kvartir-zayavki-smety-fotootchety-2026/)
 - [Окна и натяжные потолки: как не терять заявки между звонком и замером](./okna-i-natyazhnye-potolki-ot-zvonka-do-zamera-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/okna-i-natyazhnye-potolki-ot-zvonka-do-zamera-2026/)
 - [Бухгалтерская компания: как собирать документы от клиентов без хаоса в мессенджерах](./buhgalterskaya-kompaniya-sbor-dokumentov-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/buhgalterskaya-kompaniya-sbor-dokumentov-2026/)
-- [Агентство недвижимости: объекты, клиенты и показы в одной системе](./agentstvo-nedvizhimosti-obekty-klienty-pokazy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/agentstvo-nedvizhimosti-obekty-klienty-pokazy-2026/)
+- [CRM для риелтора и агентства недвижимости: объекты, клиенты, показы](./agentstvo-nedvizhimosti-obekty-klienty-pokazy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/agentstvo-nedvizhimosti-obekty-klienty-pokazy-2026/)
 - [Транспортная компания: заявки на перевозку и статус груза клиенту без звонков](./transportnaya-kompaniya-status-gruza-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/transportnaya-kompaniya-status-gruza-2026/)
 - [Бурение скважин: как не терять заявки в сезон и считать смету на месте](./burenie-skvazhin-zayavki-i-smeta-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/burenie-skvazhin-zayavki-i-smeta-2026/)
 - [Колодцы и септики: заявка, выезд, расчёт и напоминание о повторном обслуживании](./kolodcy-i-septiki-zayavki-i-obsluzhivanie-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kolodcy-i-septiki-zayavki-i-obsluzhivanie-2026/)
@@ -1763,11 +1782,11 @@
 - [Автоматизация кафе и магазина в Чите и Улан-Удэ: что внедрить и сколько стоит](./avtomatizaciya-kafe-magazina-chita-ulan-ude-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/avtomatizaciya-kafe-magazina-chita-ulan-ude-2026/)
 - [IT для салона красоты: запись, напоминания, лояльность, отзывы](./it-dlya-salona-krasoty-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-salona-krasoty-2026/)
 - [Автоматизация барбершопа: запись, абонементы, возврат клиентов](./it-dlya-barbershopa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-barbershopa-2026/)
-- [IT для кофейни и точки общепита: заказы, QR-меню, лояльность](./it-dlya-kofeyni-obshchepita-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-kofeyni-obshchepita-2026/)
+- [Программа для кофейни: предзаказ, QR-меню и лояльность гостей](./it-dlya-kofeyni-obshchepita-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-kofeyni-obshchepita-2026/)
 - [IT для детского центра: запись, расписание, оплата, чат с родителями](./it-dlya-detskogo-centra-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-detskogo-centra-2026/)
 - [IT для частной школы и репетиторского центра: CRM, оплаты, журнал](./it-dlya-chastnoy-shkoly-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-chastnoy-shkoly-2026/)
 - [IT для юридической фирмы: учёт дел, документооборот, клиентский портал](./it-dlya-yuridicheskoy-firmy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-yuridicheskoy-firmy-2026/)
-- [IT для турагентства: заявки, подбор туров, напоминания, рассрочка](./it-dlya-turagentstva-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-turagentstva-2026/)
+- [CRM для турагентства: заявки, подбор туров, напоминания туристам](./it-dlya-turagentstva-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-turagentstva-2026/)
 - [IT для аптеки: учёт, бронь лекарств, маркировка, лояльность](./it-dlya-apteki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-apteki-2026/)
 - [IT для оптики: запись к врачу, заказы линз и оправ, напоминания о замене](./it-dlya-optiki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-optiki-2026/)
 - [IT для ювелирного магазина: учёт, рассрочка, лояльность, безопасность](./it-dlya-yuvelirnogo-magazina-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-yuvelirnogo-magazina-2026/)
@@ -1811,7 +1830,7 @@
 - [МАКС для школ и детсадов: уведомления родителям и чаты](./max-dlya-shkol-detsadov-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/max-dlya-shkol-detsadov-2026/)
 - [МАКС-бот для записи на услуги: салоны, клиники, автосервис](./max-bot-zapis-na-uslugi-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/max-bot-zapis-na-uslugi-2026/)
 - [IT для стоматологий и медцентров 2026: CRM, запись, МИС, телемедицина](./it-dlya-stomatologiy-medcentrov-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-stomatologiy-medcentrov-2026/)
-- [Цифровизация фитнес-клуба и студии 2026: абонементы, расписание, удержание, приложение](./cifrovizaciya-fitnes-kluba-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/cifrovizaciya-fitnes-kluba-2026/)
+- [CRM для фитнес-клуба и студии 2026: абонементы, расписание, удержание](./cifrovizaciya-fitnes-kluba-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/cifrovizaciya-fitnes-kluba-2026/)
 - [Цифровизация автомойки и детейлинга 2026: запись, лояльность, тэг-доступ, оплаты](./cifrovizaciya-avtomoyki-detailing-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/cifrovizaciya-avtomoyki-detailing-2026/)
 - [IT для клининговой компании 2026: заявки, маршруты бригад, расчёт, контроль качества](./it-dlya-kliningovoy-kompanii-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-kliningovoy-kompanii-2026/)
 - [IT для летних веранд, террас и сезонного общепита 2026: быстрый запуск к сезону](./it-dlya-letnih-verand-obshchepita-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-letnih-verand-obshchepita-2026/)
@@ -1820,7 +1839,7 @@
 - [Цифровизация мебельного производства 2026: заказы на заказ, раскрой, замеры, статус](./cifrovizaciya-mebelnogo-proizvodstva-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/cifrovizaciya-mebelnogo-proizvodstva-2026/)
 - [Цифровизация ветклиник 2026: карта питомца, Меркурий, напоминания, рецепты](./cifrovizaciya-vetklinik-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/cifrovizaciya-vetklinik-2026/)
 - [Цифровизация цветочного магазина 2026: заказы, доставка, учёт скоропорта, пики спроса](./cifrovizaciya-cvetochnogo-magazina-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/cifrovizaciya-cvetochnogo-magazina-2026/)
-- [IT для пекарни и кондитерской 2026: производство, заказы тортов, списания, маркировка](./it-dlya-pekarni-konditerskoy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-pekarni-konditerskoy-2026/)
+- [Программа для пекарни 2026: касса, план выпечки и себестоимость](./it-dlya-pekarni-konditerskoy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-pekarni-konditerskoy-2026/)
 - [IT для шиномонтажа и хранения шин 2026: запись, сезонное хранение, ячейки, напоминания](./it-dlya-shinomontazha-hraneniya-shin-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-shinomontazha-hraneniya-shin-2026/)
 - [IT для свадебных и event-агентств 2026: сметы, тайминги, площадки, подрядчики](./it-dlya-svadebnyh-event-agentstv-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-svadebnyh-event-agentstv-2026/)
 - [Цифровизация оптовой базы и дистрибьютора 2026: B2B-кабинет, прайсы, остатки, заказы](./cifrovizaciya-optovoy-bazy-distributora-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/cifrovizaciya-optovoy-bazy-distributora-2026/)
@@ -1838,7 +1857,7 @@
 - [Экскурсии и гиды 2026: своя платформа бронирования вместо агрегаторов](./ekskursii-gidy-platforma-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ekskursii-gidy-platforma-2026/)
 - [Глэмпинг и базы отдыха 2026: IT под ключ — бронь домиков, динамические цены, бот](./glamping-bazy-otdyha-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/glamping-bazy-otdyha-2026/)
 - [IT для HoReCa 2026: iiko, r_keeper, доставка, программа лояльности — полный стек](./it-dlya-horeca-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-horeca-2026/)
-- [IT для салонов красоты 2026: онлайн-запись, CRM, мобильное приложение, маркетплейс](./it-dlya-salonov-krasoty-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-salonov-krasoty-2026/)
+- [CRM для салона красоты в 2026: онлайн-запись, клиенты и лояльность](./it-dlya-salonov-krasoty-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-salonov-krasoty-2026/)
 - [IT для автосервиса 2026: запись на ТО, parts.ru, диагностика, отзывы](./it-dlya-avtoservisa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-avtoservisa-2026/)
 - [IT для туризма и отелей 2026: бронирование, AI-гид, после Booking](./it-dlya-turizma-otelei-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-dlya-turizma-otelei-2026/)
 - [ИИ для логистики 2026: маршруты, тарифы, оптимизация и рабочий стек](./ai-dlya-logistiki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ai-dlya-logistiki-2026/)
@@ -1988,6 +2007,7 @@
 - [Мониторинг изменений на сайте конкурента: как настроить](./monitoring-izmeneniy-na-sayte-konkurenta-kak-nastroit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/monitoring-izmeneniy-na-sayte-konkurenta-kak-nastroit-2027/)
 - [Как ответить на отзыв в Яндекс Картах: шаблоны на хорошие и плохие](./otvet-na-otzyv-v-yandeks-kartah-shablony-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/otvet-na-otzyv-v-yandeks-kartah-shablony-2027/)
 - [Рынок B2G: как продавать софт госзаказчикам и с чего начать](./rynok-b2g-kak-prodavat-po-goszakazchikam-s-chego-nachat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rynok-b2g-kak-prodavat-po-goszakazchikam-s-chego-nachat-2027/)
+- [Личная CRM для фрилансера и мастера-одиночки](./lichnaya-crm-dlya-frilansera-i-mastera-odinochki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/lichnaya-crm-dlya-frilansera-i-mastera-odinochki-2027/)
 - [Оценка после услуги (CSAT): рейтинг мастеров и точек для собственника](./ocenka-posle-uslugi-csat-reyting-masterov-i-filialov-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ocenka-posle-uslugi-csat-reyting-masterov-i-filialov-2026/)
 - [Обратная связь B2B-клиентов после этапа: недовольство до разрыва](./obratnaya-svyaz-b2b-klientov-posle-etapa-signaly-ottoka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obratnaya-svyaz-b2b-klientov-posle-etapa-signaly-ottoka-2026/)
 - [Редактура текстов сайта под заявки: что переписать в первую очередь](./redaktura-tekstov-sayta-pod-zayavki-chto-perepisat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/redaktura-tekstov-sayta-pod-zayavki-chto-perepisat-2026/)
@@ -2172,6 +2192,10 @@
 - [Парсер на заказ: что законно, сколько стоит, выгрузка в CSV](./parser-na-zakaz-zakonnost-po-pervoistochnikam-i-cena-csv-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/parser-na-zakaz-zakonnost-po-pervoistochnikam-i-cena-csv-2027/)
 - [Парсер Google Play (Гугл Плей) на заказ: отзывы и конкуренты](./parser-google-play-na-zakaz-otzyvy-konkurenty-chto-razresheno-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/parser-google-play-na-zakaz-otzyvy-konkurenty-chto-razresheno-2027/)
 - [Опрос в канале MAX (МАКС) одной кнопкой: встроенный или бот](./opros-v-kanale-max-odnoy-knopkoy-vstroennyy-ili-bot-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/opros-v-kanale-max-odnoy-knopkoy-vstroennyy-ili-bot-2027/)
+- [Программа для учёта заявок: Excel, облако или своя](./programma-dlya-ucheta-zayavok-excel-oblako-ili-svoya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-zayavok-excel-oblako-ili-svoya-2027/)
+- [Программа для учёта рабочего времени и табель: что выбрать](./programma-dlya-ucheta-rabochego-vremeni-i-tabel-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-rabochego-vremeni-i-tabel-2027/)
+- [Переезжаем на новую CRM, старая ещё работает: дубли и откат](./pereezd-na-novuyu-crm-poka-staraya-rabotaet-dubli-otkat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/pereezd-na-novuyu-crm-poka-staraya-rabotaet-dubli-otkat-2027/)
+- [Бот или мини-приложение в MAX (Макс): что выбрать бизнесу](./bot-ili-mini-prilozhenie-v-max-chto-vybrat-biznesu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-ili-mini-prilozhenie-v-max-chto-vybrat-biznesu-2027/)
 - [Сделал приложение в Lovable или Cursor: как запустить для клиентов](./sdelal-prilozhenie-v-lovable-ili-cursor-kak-zapustit-dlya-nastoyashchih-klientov-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sdelal-prilozhenie-v-lovable-ili-cursor-kak-zapustit-dlya-nastoyashchih-klientov-2026/)
 - [Деньги списались, а чек не пришёл или заказ не создался: проверка](./dengi-spisali-a-chek-ne-probilsya-ili-zakaz-ne-sozdalsya-chto-proverit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dengi-spisali-a-chek-ne-probilsya-ili-zakaz-ne-sozdalsya-chto-proverit-2026/)
 - [Как забрать бота у разработчика: токен, права и база клиентов](./bot-zapisan-na-razrabotchika-kak-zabrat-bota-token-i-bazu-klientov-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-zapisan-na-razrabotchika-kak-zabrat-bota-token-i-bazu-klientov-2026/)
@@ -2522,7 +2546,7 @@
 - [Учёт возвратной тары: кеги, баллоны, паллеты и ящики у клиентов](./uchet-vozvratnoy-tary-kegi-ballony-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-vozvratnoy-tary-kegi-ballony-2026/)
 - [Учёт серийных номеров и гарантии: кому продали, когда кончается гарантия, что уже ремонтировали](./uchet-seriynyh-nomerov-i-garantii-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-seriynyh-nomerov-i-garantii-2026/)
 - [Учёт топлива и ГСМ по машинам: заправки, пробег, нормы и отклонения](./uchet-topliva-i-gsm-po-mashinam-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-topliva-i-gsm-po-mashinam-2026/)
-- [Заявки на закупку с согласованием: от сотрудника до оплаты поставщику](./zayavki-na-zakupku-s-soglasovaniem-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zayavki-na-zakupku-s-soglasovaniem-2026/)
+- [Программа согласования заявок для отдела закупок: от заявки до оплаты](./zayavki-na-zakupku-s-soglasovaniem-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zayavki-na-zakupku-s-soglasovaniem-2026/)
 - [Пропуска и гости в офисе или бизнес-центре: заявка, список на охрану и журнал](./propuska-i-gosti-v-ofise-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/propuska-i-gosti-v-ofise-2026/)
 - [Приложение для замерщика и выездного мастера: акт, фото и подпись клиента на телефоне](./prilozhenie-dlya-zamershchika-i-vyezdnogo-mastera-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-zamershchika-i-vyezdnogo-mastera-2026/)
 - [Паллетный учёт в 1С УТ 11.5: что есть из коробки, а что придётся дописать](./palletnyy-uchet-1c-ut-11-5-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/palletnyy-uchet-1c-ut-11-5-2026/)
@@ -2627,7 +2651,7 @@
 - [Оцифровка бумажных форм: анкеты и бланки в электронный вид](./ocifrovka-bumazhnyh-form-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ocifrovka-bumazhnyh-form-2026/)
 - [RPA: робот делает рутину в браузере вместо сотрудника](./rpa-robot-v-brauzere-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rpa-robot-v-brauzere-2026/)
 - [Тильда или WordPress: что выбрать для сайта бизнеса](./tilda-ili-wordpress-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/tilda-ili-wordpress-2026/)
-- [amoCRM или Битрикс24: что выбрать под отдел продаж](./amocrm-ili-bitrix24-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/amocrm-ili-bitrix24-2026/)
+- [Программа для отдела продаж: amoCRM (амоЦРМ) или Битрикс24 (Bitrix24)](./amocrm-ili-bitrix24-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/amocrm-ili-bitrix24-2026/)
 - [1С или Битрикс24: где вести учёт, а где продажи](./1c-ili-bitrix24-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1c-ili-bitrix24-2026/)
 - [Своя разработка или готовое решение: считаем TCO за 3 года](./svoya-razrabotka-ili-gotovoe-tco-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoya-razrabotka-ili-gotovoe-tco-2026/)
 - [Личный кабинет партнёра: что внутри и как сделать](./lichnyy-kabinet-partnera-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/lichnyy-kabinet-partnera-2026/)
@@ -2785,6 +2809,7 @@
 
 ## Финансы
 
+- [Как оплачивать зарубежные сервисы из России для бизнеса](./kak-oplachivat-zarubezhnye-servisy-iz-rossii-biznesu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-oplachivat-zarubezhnye-servisy-iz-rossii-biznesu-2027/)
 - [Учёт для ИП без бухгалтера: доходы, чеки, налоги](./uchet-dlya-ip-bez-buhgaltera-dohody-cheki-nalogi-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-dlya-ip-bez-buhgaltera-dohody-cheki-nalogi-2027/)
 - [ЕНС с 1 сентября 2026: уведомление на год и зачёт с УКЭП](./ens-s-1-sentyabrya-2026-zachet-za-tretih-lic-ukep-uvedomlenie-na-god-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ens-s-1-sentyabrya-2026-zachet-za-tretih-lic-ukep-uvedomlenie-na-god-2026/)
 - [Сколько стоит 1С в 2026: ИТС, лицензии, облако, что обязательно](./skolko-stoit-1s-its-licenzii-chto-obyazatelno-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/skolko-stoit-1s-its-licenzii-chto-obyazatelno-2026/)

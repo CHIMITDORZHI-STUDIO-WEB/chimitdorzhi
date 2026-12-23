@@ -80,7 +80,7 @@ canonical: https://chimitdorzhi.tech/blog/beskontaktnoe-zaselenie-mini-otel-apar
 
 - **Выезд.** Код гаснет, клинер получает задачу на уборку, гость получает просьбу об отзыве.
 
-Как связать выезд с уборкой, я разбирал в статье про [координацию клинеров между заездами](/blog/koordinaciya-klinerov-mezhdu-zaezdami-2027/). Общую картину для небольшого объекта описывал в материале про [IT для мини-гостиницы и хостела](/blog/it-dlya-mini-gostinicy-hostela-2026/), а прямые брони без комиссии площадок в статье про [посуточную без комиссии](/blog/posutochnaya-arenda-bez-komissii-2026/).
+Как связать выезд с уборкой, я разбирал в статье про [координацию клинеров между заездами](/blog/koordinaciya-klinerov-mezhdu-zaezdami-2027/). Общую картину для небольшого объекта описывал в материале про [IT для мини-гостиницы и хостела](/blog/it-dlya-mini-gostinicy-hostela-2026/), а прямые брони без комиссии площадок в статье про [посуточную без комиссии](/blog/posutochnaya-arenda-bez-komissii-2026/). Если система ещё не выбрана, начните со статьи [о программах для мини-отеля](/blog/programma-dlya-gostinicy-i-mini-otelya-kak-vybrat-2027/).
 
 ## Как я это делаю
 
