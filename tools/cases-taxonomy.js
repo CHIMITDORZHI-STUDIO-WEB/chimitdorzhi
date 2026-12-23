@@ -28,6 +28,19 @@ const INDUSTRIES = [
 
 // slug: [type, ind]
 const MAP = {
+  'gps-parka-broski-na-hodu-dopolnenie-listov-keys-2026': ['platform', 'auto'],
+  'zakazy-pokupateley-plan-fakt-peremeshcheniya-tsd-keys-2026': ['platform', 'retail'],
+  'server-klienta-lezhal-tri-dnya-kopiya-prodlenie-keys-2026': ['platform', 'services'],
+  'sayt-dostavka-iiko-bron-kupolov-restorana-predlozhenie-keys-2026': ['doc', 'food'],
+  'stomatologiya-sistema-pomesyachno-egisz-predlozhenie-keys-2026': ['doc', 'health'],
+  'ii-razbor-socsetey-i-kp-platforma-turnirov-fidzhital-predlozhenie-keys-2026': ['doc', 'culture'],
+  'kp-turkompanii-dubay-ru-en-v-stile-brendbuka-predlozhenie-keys-2026': ['doc', 'travel'],
+  'mdating-znakomstva-diaspory-bot-mini-app-adminka-keys-2026': ['platform', 'culture'],
+  'platnyy-bot-dlya-semeynoy-temy-oplata-tribute-keys-2026': ['bot', 'services'],
+  'partnerskaya-posadochnaya-oae-tri-yazyka-oplata-stripe-keys-2026': ['site', 'services'],
+  'sloy-vera-i-svyatyni-na-karte-roda-18-tem-keys-2026': ['platform', 'culture'],
+  'poisk-lyudey-po-gazetnomu-arhivu-fio-iz-dreva-keys-2026': ['ai', 'culture'],
+  'kontent-plan-na-10-dney-telegram-max-19-postov-taymery-keys-2026': ['bot', 'culture'],
   'crm-turfirmy-ofisy-roli-sroki-keys-2026': ['crm', 'travel'],
   'lichnaya-pochta-v-telegram-s-knopkami-keys-2026': ['bot', 'it'],
   'proverka-dlya-dispetchera-voditeli-i-reysy-keys-2026': ['crm', 'auto'],

@@ -974,4 +974,18 @@ module.exports = [
   require('./_case-platforma-vstrech-pri-restorane-bot-mini-app-keys-2026.js').flagship,
   require('./_case-konkurs-priglasheniy-v-kanale-max-bot-keys-2026.js').flagship,
   require('./_case-bot-i-kabinet-agentov-po-prodazham-keys-2026.js').flagship,
+  // 23 декабря 2026: работы последних дней.
+  require('./_case-gps-parka-broski-na-hodu-dopolnenie-listov-keys-2026.js').flagship,
+  require('./_case-zakazy-pokupateley-plan-fakt-peremeshcheniya-tsd-keys-2026.js').flagship,
+  require('./_case-server-klienta-lezhal-tri-dnya-kopiya-prodlenie-keys-2026.js').flagship,
+  require('./_case-sayt-dostavka-iiko-bron-kupolov-restorana-predlozhenie-keys-2026.js').flagship,
+  require('./_case-stomatologiya-sistema-pomesyachno-egisz-predlozhenie-keys-2026.js').flagship,
+  require('./_case-ii-razbor-socsetey-i-kp-platforma-turnirov-fidzhital-predlozhenie-keys-2026.js').flagship,
+  require('./_case-kp-turkompanii-dubay-ru-en-v-stile-brendbuka-predlozhenie-keys-2026.js').flagship,
+  require('./_case-mdating-znakomstva-diaspory-bot-mini-app-adminka-keys-2026.js').flagship,
+  require('./_case-platnyy-bot-dlya-semeynoy-temy-oplata-tribute-keys-2026.js').flagship,
+  require('./_case-partnerskaya-posadochnaya-oae-tri-yazyka-oplata-stripe-keys-2026.js').flagship,
+  require('./_case-sloy-vera-i-svyatyni-na-karte-roda-18-tem-keys-2026.js').flagship,
+  require('./_case-poisk-lyudey-po-gazetnomu-arhivu-fio-iz-dreva-keys-2026.js').flagship,
+  require('./_case-kontent-plan-na-10-dney-telegram-max-19-postov-taymery-keys-2026.js').flagship,
 ];

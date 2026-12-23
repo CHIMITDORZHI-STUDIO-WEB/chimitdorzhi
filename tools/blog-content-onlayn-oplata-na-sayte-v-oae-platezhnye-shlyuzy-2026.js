@@ -16,7 +16,7 @@ module.exports = `
 <p>Поэтому подключайтесь к банку или к провайдеру, у которого есть лицензия ЦБ ОАЭ. Статус можно сверить в реестре лицензированных организаций на <a href="https://www.centralbank.ae/" rel="noopener nofollow" target="_blank">сайте ЦБ ОАЭ</a>.</p>
 
 <h2 id="shlyuzy">Какие платёжные шлюзы работают с компаниями в ОАЭ</h2>
-<p>В список ниже я включил только тех, у кого работа с компаниями в ОАЭ подтверждена на собственном сайте. Шлюзов в стране больше, плюс эквайринг предлагают сами банки.</p>
+<p>В список ниже я включил только тех, у кого работа с компаниями в ОАЭ подтверждена на собственном сайте. Шлюзов в стране больше, плюс эквайринг предлагают сами банки. Для небольших партнёрских продаж я обошёлся готовыми ссылками Stripe и счётом, как в кейсе <a href="/blog/partnerskaya-posadochnaya-oae-tri-yazyka-oplata-stripe-keys-2026/">про партнёрскую страницу для консультантов по ОАЭ</a>.</p>
 <ul>
 <li><strong>Network International, N-Genius Online.</strong> Компания <a href="https://network.global/ksa/en/about-us/press-and-media/news/network-international-launches-n-genius-payment-platform-for-uae-businesses" rel="noopener nofollow" target="_blank">запустила платформу N-Genius для бизнеса в ОАЭ</a>. В <a href="https://docs.ngenius-payments.com/reference/hosted-payment-page" rel="noopener nofollow" target="_blank">документации</a> есть платёжная страница, прямой API, оплата по ссылке, возвраты, Apple Pay и Google Pay, тестовая среда.</li>
 <li><strong>Telr.</strong> Сообщает, что <a href="https://telr.com/blog/telr-retail-payment-services-license-central-bank-uae" rel="noopener nofollow" target="_blank">получил Retail Payment Services License от ЦБ ОАЭ</a> (новость от 20 марта 2025 года) на эквайринг и платёжную агрегацию.</li>
