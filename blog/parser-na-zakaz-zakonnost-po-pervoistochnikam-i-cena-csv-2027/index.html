@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Парсер на заказ: законность, цена, выгрузка в CSV</title>
+    <meta name="description" content="Парсер для сбора данных на заказ: что говорят ГК, 152-ФЗ и условия площадок, как выглядит CSV с ценами, сколько стоит простой и регулярный парсер по часам.">
+    <meta name="keywords" content="парсер на заказ, сбор данных, парсинг законность, CSV, 152-ФЗ">
+    <meta name="author" content="Дарижапов Чимитдоржи">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="canonical" href="https://chimitdorzhi.tech/blog/parser-na-zakaz-zakonnost-po-pervoistochnikam-i-cena-csv-2027/">
+    <link rel="alternate" hreflang="ru" href="https://chimitdorzhi.tech/blog/parser-na-zakaz-zakonnost-po-pervoistochnikam-i-cena-csv-2027/">
+    <link rel="alternate" hreflang="x-default" href="https://chimitdorzhi.tech/blog/parser-na-zakaz-zakonnost-po-pervoistochnikam-i-cena-csv-2027/">
+    <link rel="alternate" type="application/rss+xml" title="Блог Чимитдоржи Дарижапова" href="https://chimitdorzhi.tech/blog/feed.xml">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chimitdorzhi.tech/blog/parser-na-zakaz-zakonnost-po-pervoistochnikam-i-cena-csv-2027/">
+    <meta property="og:title" content="Парсер на заказ: законность, цена, выгрузка в CSV">
+    <meta property="og:description" content="Парсер для сбора данных на заказ: что говорят ГК, 152-ФЗ и условия площадок, как выглядит CSV с ценами, сколько стоит простой и регулярный парсер по часам.">
+    <meta property="og:image" content="https://chimitdorzhi.tech/blog/parser-na-zakaz-zakonnost-po-pervoistochnikam-i-cena-csv-2027/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="CHIMITDORZHI.TECH">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Парсер на заказ: законность, цена, выгрузка в CSV">
+    <meta name="twitter:description" content="Парсер для сбора данных на заказ: что говорят ГК, 152-ФЗ и условия площадок, как выглядит CSV с ценами, сколько стоит простой и регулярный парсер по часам.">
+    <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/parser-na-zakaz-zakonnost-po-pervoistochnikam-i-cena-csv-2027/cover.jpg">
+
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+    <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/phosphor/fill.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/phosphor/regular.css">
+        <link rel="stylesheet" href="/assets/phosphor/fill.css">
+    </noscript>
+    <link rel="stylesheet" href="/style.css?v=79">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Парсер на заказ: что законно, сколько стоит, выгрузка в CSV",
+  "description": "Парсер для сбора данных на заказ: что говорят ГК, 152-ФЗ и условия площадок, как выглядит CSV с ценами, сколько стоит простой и регулярный парсер по часам.",
+  "image": "https://chimitdorzhi.tech/blog/parser-na-zakaz-zakonnost-po-pervoistochnikam-i-cena-csv-2027/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://chimitdorzhi.tech/#person",
+    "name": "Чимитдоржи Дарижапов",
+    "url": "https://chimitdorzhi.tech/about/",
+    "jobTitle": "IT-предприниматель, AI/ML-эксперт, специалист по 152-ФЗ",
+    "sameAs": [
+      "https://t.me/chimitdorzhi",
+      "https://t.me/chimitdorzhi_studio",
+      "https://max.ru/channel_chimitdorzhi",
+      "https://vk.com/chimitdorzhi",
+      "https://www.youtube.com/@chimitdorzhi_studio",
+      "https://github.com/chimitdorzhi",
+      "https://chimitdorzhi.tech/about/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Vanderbilt University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "MongoDB Inc."
+        }
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://chimitdorzhi.tech/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://chimitdorzhi.tech/#website"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chimitdorzhi.tech/blog/parser-na-zakaz-zakonnost-po-pervoistochnikam-i-cena-csv-2027/"
+  },
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "keywords": "парсер на заказ, сбор данных, парсинг законность, CSV, 152-ФЗ",
+  "articleSection": "Разработка",
+  "inLanguage": "ru",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-lead",
+      ".blog-tldr"
+    ]
+  },
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://chimitdorzhi.tech/slovar/#152-fz",
+      "name": "152-ФЗ"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://chimitdorzhi.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://chimitdorzhi.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Парсер на заказ: что законно, сколько стоит, выгрузка в CSV",
+      "item": "https://chimitdorzhi.tech/blog/parser-na-zakaz-zakonnost-po-pervoistochnikam-i-cena-csv-2027/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Можно ли парсить цены конкурентов?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Цены, которые сайт открыто показывает всем, обычно собирать можно при разумной нагрузке. Рискованнее копировать каталог целиком, так как у изготовителя базы данных есть исключительное право на её существенную часть. Спорные случаи показывайте юристу."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Нужен ли договор с площадкой?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Если площадка продаёт доступ к данным или запрещает сбор в условиях, лучше взять официальный API или договор. Это дороже на старте и дешевле, чем блокировка в разгар работы."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "В каком виде придут данные?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CSV, Excel, Google Таблица или прямая запись в вашу систему. Формат и кодировку согласуем заранее."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Что если сайт поменяет вёрстку?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Парсер сломается, это нормально. Поэтому закладываю проверки и уведомления об ошибках, а правку считаю по часам."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько ждать?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Простой разовый парсер от нескольких дней, регулярный сбор с расписанием около недели и больше."
+      }
+    }
+  ]
+}
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+var inject=function(){for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)};
+var go=function(){('requestIdleCallback' in window)?requestIdleCallback(inject,{timeout:5000}):setTimeout(inject,3000)};var run=function(){var c=null;try{c=JSON.parse(localStorage.getItem('cookieConsent'))}catch(_){}if(c&&c.analytics){go()}else{m.addEventListener('cookieConsent',function(ev){if(ev.detail&&ev.detail.analytics)go()})}};
+(e.readyState==='complete')?run():m.addEventListener('load',run);})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<!-- Цели Метрики: клики по контактам и услугам -->
+<script type="text/javascript">
+(function(){
+  var GOALS = [
+    { re: /t\.me\//i,                     goal: 'tg_click' },
+    { re: /max\.ru\//i,                    goal: 'max_click' },
+    { re: /audit\.chimitdorzhi\.tech/i,    goal: 'audit_click' },
+    { re: /chimitdorzhi\.tech\/services\//i, goal: 'service_click' },
+    { re: /chimitdorzhi\.tech\/predlozheniya\//i, goal: 'offer_click' }
+  ];
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
+    for (var i = 0; i < GOALS.length; i++) {
+      if (GOALS[i].re.test(href)) {
+        try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+</head>
+<body class="wx-read">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+
+    <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo">CHIMITDORZHI<span class="logo-dot">.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" data-i18n="nav.home">Главная</a></li>
+            <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+            <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+            <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+            <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+            <li class="nav-dropdown">
+                <a href="/cases/" class="nav-dropdown-toggle"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i></a>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-label" data-i18n="nav.proj.label">Наши продукты</div>
+                    <a href="https://gerel.space" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title">Gerel.space</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/universe_buryat/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/arey/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.arey">AREY</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </li>
+            <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-search-btn js-search-open" type="button" aria-label="Поиск по сайту"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+            <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Выбор языка">
+                <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+                <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+                <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">
+                <i class="ph ph-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://t.me/chimitdorzhi" target="_blank" class="btn btn-accent nav-cta" data-i18n="nav.cta">СВЯЗАТЬСЯ</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="/" data-i18n="nav.home">Главная</a></li>
+        <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+        <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+        <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+        <li class="mobile-has-submenu">
+            <details>
+                <summary aria-label="Проекты — развернуть"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down" aria-hidden="true"></i></summary>
+                <ul class="mobile-submenu">
+                    <li>
+                        <a href="https://gerel.space" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title">Gerel.space</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/universe_buryat/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/arey/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.arey">AREY</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                    </li>
+                </ul>
+            </details>
+        </li>
+        <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+    </ul>
+    <div class="mobile-controls">
+        <div class="mobile-lang-switcher" role="group" aria-label="Выбор языка">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+            <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle" aria-label="Переключить тему" aria-pressed="false">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-modal-backdrop js-search-close"></div>
+  <div class="search-modal-box">
+    <div class="search-modal-bar">
+      <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+      <input id="navSearchInput" type="search" placeholder="Поиск по статьям и предложениям…" autocomplete="off" aria-label="Поиск по сайту">
+      <button class="search-modal-close js-search-close" type="button" aria-label="Закрыть поиск"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="search-modal-results" id="navSearchResults"></div>
+  </div>
+</div>
+<style>
+.nav-search-btn{background:none;border:none;cursor:pointer;color:var(--text);font-size:1.2rem;padding:8px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;transition:color .2s;}
+.nav-search-btn:hover{color:var(--accent);}
+.search-modal{position:fixed;inset:0;z-index:10010;}
+.search-modal[hidden]{display:none;}
+.search-modal-backdrop{position:absolute;inset:0;background:rgba(10,12,16,.55);}
+.search-modal-box{position:relative;max-width:680px;margin:8vh auto 0;background:var(--bg-card);border:1.5px solid var(--border);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.3);overflow:hidden;}
+.search-modal-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--border);}
+.search-modal-bar i{color:var(--text-secondary);font-size:1.3rem;}
+.search-modal-bar input{flex:1;border:none;background:none;color:var(--text);font-family:inherit;font-size:1.05rem;outline:none;}
+.search-modal-close{background:none;border:none;color:var(--text-secondary);font-size:1.1rem;cursor:pointer;padding:4px 8px;line-height:1;}
+.search-modal-results{max-height:60vh;overflow:auto;}
+.search-modal-results .search-item{display:block;padding:12px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);}
+.search-modal-results .search-item:last-child{border-bottom:none;}
+.search-modal-results .search-item:hover{background:var(--bg-card-hover);}
+.search-modal-results .search-kind{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);}
+.search-modal-results .search-t{display:block;font-weight:700;font-size:.98rem;line-height:1.3;margin-top:1px;}
+.search-modal-results .search-d{display:block;color:var(--text-secondary);font-size:.85rem;line-height:1.4;margin-top:2px;}
+.search-modal-results .search-empty{padding:16px;color:var(--text-secondary);}
+@media(max-width:600px){.search-modal-box{margin:0;border-radius:0;height:100%;max-width:none;}.search-modal-results{max-height:calc(100vh - 62px);}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('searchModal');if(!modal)return;
+  var inp=document.getElementById('navSearchInput'),box=document.getElementById('navSearchResults');
+  var idx=null,loading=false,pending=null;
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function load(cb){if(idx)return cb();if(loading){pending=cb;return;}loading=true;fetch('/search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;cb();if(pending){var p=pending;pending=null;p();}}).catch(function(){});}
+  function render(q){var t=q.trim().toLowerCase();if(t.length<2){box.innerHTML='<div class="search-empty">Введите минимум 2 символа</div>';return;}var w=t.split(/\s+/);var res=idx.filter(function(it){var hay=(it.t+' '+it.d+' '+(it.g||'')+' '+(it.c||'')).toLowerCase();return w.every(function(x){return hay.indexOf(x)>=0;});});var n=res.length;res=res.slice(0,20);if(!n){box.innerHTML='<div class="search-empty">Ничего не найдено</div>';return;}box.innerHTML=res.map(function(it){return '<a class="search-item" href="'+it.u+'"><span class="search-kind">'+esc(it.k)+(it.c?' · '+esc(it.c):'')+'</span><span class="search-t">'+esc(it.t)+'</span><span class="search-d">'+esc(it.d).slice(0,110)+'</span></a>';}).join('')+(n>20?'<div class="search-empty">+ ещё '+(n-20)+' — уточните запрос</div>':'');}
+  function open(){modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){inp.focus();},30);load(function(){render(inp.value);});}
+  function close(){modal.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){if(e.target.closest('.js-search-open')){e.preventDefault();open();}else if(e.target.closest('.js-search-close')){close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)close();});
+  var deb;inp.addEventListener('input',function(){clearTimeout(deb);var q=inp.value;deb=setTimeout(function(){load(function(){render(q);});},110);});
+})();
+</script>
+
+    <main id="main" class="blog-article-wrap">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <a href="/">Главная</a>
+                <span class="breadcrumbs-sep">›</span>
+                <a href="/blog/">Блог</a>
+                <span class="breadcrumbs-sep">›</span>
+                <span aria-current="page">Парсер на заказ: что законно, сколько стоит, выгрузка в CSV</span>
+            </nav>
+
+            <div class="blog-article-layout">
+                <article class="blog-article">
+                    <div class="blog-meta">
+                        <a class="blog-meta-cat" href="/blog/category/development/"><i class="ph ph-bookmark" aria-hidden="true"></i> Разработка</a>
+                        <span><i class="ph ph-clock" aria-hidden="true"></i> 9 мин чтения</span>
+                        <time datetime="2026-12-23"><i class="ph ph-calendar" aria-hidden="true"></i> 23 декабря 2026</time>
+                    </div>
+
+                    <h1 class="blog-h1">Парсер на заказ: что законно, сколько стоит, выгрузка в CSV</h1>
+
+                    <p class="blog-lead">Проверяю по текстам норм и обзорам, где проходит граница законного парсинга: право на базу данных, персональные данные, условия площадок. Показываю формат CSV и считаю цену парсера часами.</p>
+
+                    <div class="blog-tags"><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>парсер на заказ</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>сбор данных</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>парсинг законность</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>CSV</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>152-ФЗ</span></div>
+
+                    <div class="blog-body">
+                        
+<div class="blog-tldr"><h3>Коротко (TL;DR)</h3><ul>
+<li><a href="https://chimitdorzhi.tech/services/business-automation/" class="blog-inline-link">Парсер</a> для сбора данных с сайтов на заказ ограничен четырьмя вещами: правом изготовителя базы данных (ст. 1334 ГК РФ), персональными данными (152-ФЗ), условиями самой площадки и нагрузкой на чужой сервер. Запрета на сам сбор открытых данных в этих нормах я не нашёл, но граница размыта, судебной практики мало.</li>
+<li>Результат парсера чаще всего файл CSV с ценами и характеристиками, который открывается в Excel и подгружается в 1С, CRM или сайт. Формат, кодировку и поля согласуют до начала работы.</li>
+<li>Простой парсер одного сайта по моей оценке занимает 8-16 часов, в рублях это от 24 000 ₽ при ставке от 3 000 ₽/час. Сложные сайты и расписание дороже, цифры ниже.</li>
+</ul></div>
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю сбор и мониторинг данных с сайтов: от 40 000 ₽, точную стоимость называю после разговора.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9F%D0%B0%D1%80%D1%81%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%3A%20%D1%87%D1%82%D0%BE%20%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BD%D0%BE%2C%20%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%2C%20%D0%B2%D1%8B%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0%20%D0%B2%20CSV%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BC%D0%BE%D0%BD%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%BD%D0%B3%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/ceny/" class="btn btn-ghost" data-goal="article_offer_page">Все цены <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+
+
+<p>Вы ищете «парсер на заказ», «парсер для сбора данных» или «парсер CSV цены» и хотите понять две вещи: можно ли вам вообще это делать и сколько платить исполнителю. У блога уже есть общая статья про <a href="/blog/parser-dannyh-na-zakaz-2026/">парсер данных на заказ</a>. Здесь я иду глубже в закон, проверяю первоисточники и считаю бюджет часами. Я не юрист, поэтому где вопрос спорный, прямо это отмечаю и советую показать задачу юристу.</p>
+
+<h2 id="chto-na-vyhode">Что вы получаете на выходе: CSV и всё вокруг него</h2>
+<p>Парсер сам по себе никому не нужен. Нужен файл или поток данных, с которыми работает человек или система. Самый ходовой формат CSV: строка на товар или запись, столбцы по полям. Что стоит согласовать заранее:</p>
+<ul>
+<li>Поля: название, артикул, цена числом без пробелов и значка валюты, наличие, ссылка на карточку, дата и время сбора.</li>
+<li>Разделитель и кодировка. Excel с русскими настройками привычнее открывает файл с точкой с запятой и кодировкой UTF-8 с меткой BOM, иначе вместо кириллицы будут «кракозябры». Для загрузки в системы чаще удобнее запятая и UTF-8.</li>
+<li>Уникальный ключ: артикул или ссылка. Без него нельзя сравнить сегодняшний файл со вчерашним.</li>
+<li>Что делать с пропусками: пустая цена, снятый с продажи товар, ошибка сайта.</li>
+<li>Куда файл попадает: письмо, папка, Google Таблица, 1С, CRM или сайт.</li>
+</ul>
+<p>Если нужны именно цены маркетплейсов, у меня разобрана отдельная задача: <a href="/blog/parser-cen-wb-ozon-v-tablicu-2026/">парсер цен и остатков с Wildberries и Ozon в таблицу</a>.</p>
+
+<h2 id="zakonnost">Что законно: пять уровней проверки</h2>
+<p>Ниже то, что я проверил по текстам норм и юридическим обзорам 23 декабря 2026 года. По состоянию на декабрь 2026, проверьте актуальность редакций, а спорные случаи покажите юристу.</p>
+<table>
+<thead><tr><th>Уровень</th><th>Что говорит источник</th><th>Что это значит для заказчика</th></tr></thead>
+<tbody>
+<tr><td>Право на базу данных, ст. 1334 ГК РФ</td><td>Изготовитель базы данных с существенными затратами на создание имеет исключительное право извлекать материалы и использовать их. Извлечением считается перенос всего содержимого или существенной части. При отсутствии доказательств иного база от десяти тысяч элементов считается созданной с существенными затратами.</td><td>Копировать каталог целиком или его большую часть рискованно. Взять цены на 200 нужных вам позиций для сравнения с вашим прайсом это другая ситуация, но «существенность» в законе не определена.</td></tr>
+<tr><td>Практика по базам данных</td><td>Дело «ВКонтакте» против компании «Дабл» дошло до Суда по интеллектуальным правам и закончилось мировым соглашением, дело А40-18827/2017. Первая инстанция отказала в иске, апелляция встала на сторону соцсети, СИП отправил дело на новое рассмотрение.</td><td>Окончательной позиции высших судов по массовому парсингу открытых страниц это дело не дало. Опираться на него как на разрешение нельзя.</td></tr>
+<tr><td>Персональные данные, 152-ФЗ</td><td>Ст. 10.1: молчание и бездействие человека не считаются согласием на распространение его данных. По сообщениям юридических обзоров, Роскомнадзор в письме от 06.10.2022 № 08-90016 указал, что распространение данных, разрешённых для распространения, держится на согласии человека, остальные основания из ст. 6 здесь не работают.</td><td>Сбор ФИО, телефонов и профилей людей из открытых источников самый рискованный тип парсинга. Цены и характеристики товаров к персональным данным не относятся.</td></tr>
+<tr><td>Условия площадки</td><td>У каждой площадки свои правила. Например, в условиях Google Play, которые я открыл, нет прямого запрета на автоматизированный доступ, но есть запрет собирать персональные данные пользователей через сервис. В robots.txt закрыты некоторые служебные пути.</td><td>Правила читайте до заказа. Нарушение условий обычно ведёт к блокировке и спору, уголовное дело маловероятно, но блокировка может обрушить ваш процесс.</td></tr>
+<tr><td>Уголовный кодекс, ст. 272 и 272.1</td><td>Ст. 272 про неправомерный доступ к охраняемой законом компьютерной информации. Из обзоров следует, что открытые страницы без особого режима защиты под неё обычно не подпадают, но обход защиты и закрытый доступ это зона риска. В кодексе есть и ст. 272.1 про незаконный сбор и использование компьютерной информации с персональными данными.</td><td>Парсер не должен ломать авторизацию, подбирать пароли и обходить закрытые разделы. Сбор данных за логином по чужому аккаунту я не делаю.</td></tr>
+</tbody>
+</table>
+<p>Что я не нашёл. Отдельного закона, который прямо запрещал бы парсинг открытых страниц с ценами, я не нашёл. Не нашёл и однозначной судебной позиции, что любой парсинг цен законен. Поэтому аккуратная формулировка такая: сбор открытых сведений, которые сайт показывает всем, при разумной нагрузке, без обхода защиты и без персональных данных, обычно не нарушает закон, но гарантии без юриста дать нельзя. Подробнее о смежной теме защиты сайтов от парсинга в статье <a href="/blog/zashchita-sayta-ot-botov-parsinga-2027/">про защиту сайта от ботов и парсинга</a>, а о конкурентной разведке в границах закона в материале <a href="/blog/konkurentnaya-razvedka-legalno-2026/">про легальную конкурентную разведку</a>.</p>
+
+<h2 id="moi-pravila">Мои правила для парсера на заказ</h2>
+<ol>
+<li>Только то, что страница показывает любому посетителю без входа.</li>
+<li>Без обхода капч, паролей, закрытых разделов и без чужих аккаунтов.</li>
+<li>Без персональных данных людей. Если вам нужна база компаний с публичными контактами организаций, обсуждаем условия источника отдельно.</li>
+<li>Нагрузка как у обычного посетителя: пауза между запросами, ночное окно, без параллельных штурмов.</li>
+<li>Если у источника есть официальный API или платный фид, предлагаю сначала его. Он стабильнее.</li>
+<li>Кэширую страницы и не запрашиваю повторно то, что не менялось.</li>
+</ol>
+<p>Про предложение сначала посмотреть API есть реальный пример. Когда я разбирал проект по машинам из Китая, выяснилось, что данные там приходят от платного агрегатора, который отдаёт готовый фид по API. Это разумно: фид держит провайдер, и никто не чинит сбор каждый раз, когда сайт-источник меняет вёрстку.</p>
+
+<h2 id="skolko-stoit">Сколько стоит парсер на заказ</h2>
+<p>В моём прайсе отдельной строки «парсер» нет, поэтому считаю по позиции «Разработка по часам, от 3 000 ₽/час». Часы это моя оценка по типу задачи, не прайс. Ориентир по моему прайсу, итог после технического аудита сайта-источника.</p>
+<table>
+<thead><tr><th>Задача</th><th>Оценка часов</th><th>Сумма</th></tr></thead>
+<tbody>
+<tr><td>Разовый сбор с одного простого сайта, выгрузка в CSV</td><td>8-16</td><td>от 24 000 до 48 000 ₽</td></tr>
+<tr><td>Один сайт с подгрузкой через JavaScript, пагинацией, фильтрами</td><td>16-30</td><td>от 48 000 до 90 000 ₽</td></tr>
+<tr><td>Несколько сайтов, единый формат, расписание, уведомления об ошибках</td><td>30-60</td><td>от 90 000 до 180 000 ₽</td></tr>
+<tr><td>Сопровождение: сайт-источник поменял вёрстку</td><td>по факту</td><td>по часам</td></tr>
+</tbody>
+</table>
+<p>Что удорожает: защита от ботов, огромный объём, сложная очистка данных, привязка к вашей системе. Что удешевляет: понятный список страниц, готовый образец итоговой таблицы, один разовый запуск. Про поломки и поддержку смотрите статью <a href="/blog/parser-perestal-rabotat-prichiny-i-podderzhka-2026/">парсер перестал работать: причины и поддержка</a>. Сервер для регулярных запусков оплачивается напрямую поставщику, цену уточняйте у него.</p>
+
+<h2 id="opyt">Мой опыт с парсерами</h2>
+<p>Я собираю компании из карт для холодных предложений: 2ГИС, Яндекс Карты и Google Карты, с панелью, статусами контактов и повторным сбором раз в неделю. Это работающий внутренний инструмент, на витрину он не выставлен, и один из источников по условиям не разрешает сбор без договора, поэтому логика «сначала условия источника» у меня встроена в практику. Готового проекта «парсер цен конкурентов» в портфолио нет, делаю по запросу, и сейчас есть близкая работа в виде сбора базы компаний, о которой написано в статье <a href="/blog/sbor-bazy-kompaniy-iz-otkrytyh-istochnikov-2026/">про сбор базы компаний из открытых источников</a>.</p>
+
+<h2 id="etapy">Этапы и сроки</h2>
+<ol>
+<li>День 1: вы присылаете список сайтов, поля и образец нужной таблицы. Я смотрю условия, robots.txt и устройство страниц и называю вилку.</li>
+<li>Дни 2-4: прототип на 20-50 страницах, вы проверяете поля.</li>
+<li>Дни 5-6: полный сбор, очистка, выгрузка в CSV.</li>
+<li>День 7: расписание, уведомления об ошибках, передача кода и инструкции.</li>
+</ol>
+
+<h2 id="kak-ya-rabotayu">Как я работаю и что нужно от вас</h2>
+<p>Всё удалённо. От вас нужны сайты, поля, примеры того, что вы считаете правильным результатом, и подтверждение, что вы вправе использовать данные в своём бизнесе. Сервер либо ваш, либо я разворачиваю на вашей инфраструктуре. Перед стартом смотрю источник, а иногда рекомендую <a href="/services/it-audit/">технический аудит</a>, если парсер встраивается в вашу систему. Заявку на сам парсер можно оставить на странице <a href="/predlozheniya/razovye-zadachi-skripty-parsery/">«Разовые задачи: скрипт, парсер, выгрузка»</a>: вы получите разбор задачи и смету, без обязательств.</p>
+
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю сбор и мониторинг данных с сайтов: от 40 000 ₽, точную стоимость называю после разговора.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9F%D0%B0%D1%80%D1%81%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%3A%20%D1%87%D1%82%D0%BE%20%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BD%D0%BE%2C%20%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%2C%20%D0%B2%D1%8B%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0%20%D0%B2%20CSV%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BC%D0%BE%D0%BD%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%BD%D0%B3%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/ceny/" class="btn btn-ghost" data-goal="article_offer_page">Все цены <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+<h2 id="faq">Частые вопросы</h2>
+<h3>Можно ли парсить цены конкурентов?</h3>
+<p>Цены, которые сайт открыто показывает всем, обычно собирать можно при разумной нагрузке. Рискованнее копировать каталог целиком, так как у изготовителя базы данных есть исключительное право на её существенную часть. Спорные случаи показывайте юристу.</p>
+<h3>Нужен ли договор с площадкой?</h3>
+<p>Если площадка продаёт доступ к данным или запрещает сбор в условиях, лучше взять официальный API или договор. Это дороже на старте и дешевле, чем блокировка в разгар работы.</p>
+<h3>В каком виде придут данные?</h3>
+<p>CSV, Excel, Google Таблица или прямая запись в вашу систему. Формат и кодировку согласуем заранее.</p>
+<h3>Что если сайт поменяет вёрстку?</h3>
+<p>Парсер сломается, это нормально. Поэтому закладываю проверки и уведомления об ошибках, а правку считаю по часам.</p>
+<h3>Сколько ждать?</h3>
+<p>Простой разовый парсер от нескольких дней, регулярный сбор с расписанием около недели и больше.</p>
+
+<h2 id="vyvody">Выводы и следующий шаг</h2>
+<p>Парсер на заказ имеет смысл, когда вы знаете, какие поля нужны, и готовы жить с рамками закона и правил площадок. Бюджет простого сбора от 24 000 ₽, сложные и регулярные задачи дороже, точная цифра после взгляда на сайт-источник. Опишите сайт и таблицу на странице <a href="/predlozheniya/razovye-zadachi-skripty-parsery/">разовых задач</a>, я оценю сроки и стоимость, а если задача серьёзная, начните с <a href="/services/it-audit/">технического аудита</a>.</p>
+
+                    </div>
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+<div class="blog-services-offer">
+  <div class="blog-services-offer-eyebrow">Обсудим вашу задачу</div>
+  <h3 class="blog-services-offer-title">Что я делаю для бизнеса</h3>
+  <p class="blog-services-offer-lead">Напишите одной фразой, что нужно. Отвечу, что подойдёт, сколько займёт и сколько стоит. Сообщение уже подготовлено.</p>
+  <ul class="blog-services-offer-list"><li><i class="ph-fill ph-plugs-connected"></i> <span>Связка учёта, CRM, сайта и мессенджеров</span></li><li><i class="ph-fill ph-robot"></i> <span>Боты и ИИ-помощники для рутины</span></li><li><i class="ph-fill ph-code"></i> <span>Сайты, боты и системы под задачу</span></li><li><i class="ph-fill ph-shield-check"></i> <span>Защита данных и доступов</span></li></ul>
+  <div class="blog-services-offer-ctas">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9F%D0%B0%D1%80%D1%81%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%3A%20%D1%87%D1%82%D0%BE%20%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BD%D0%BE%2C%20%D1%81%D0%BA%D0%BE%D0%BB%D1%8C%D0%BA%D0%BE%20%D1%81%D1%82%D0%BE%D0%B8%D1%82%2C%20%D0%B2%D1%8B%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0%20%D0%B2%20CSV%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8E%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0." target="_blank" rel="noopener" class="blog-services-offer-cta">
+      <i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Написать в Telegram
+    </a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="blog-services-offer-cta blog-services-offer-cta-max">
+      <i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> Написать в MAX
+    </a>
+    <a href="https://chimitdorzhi.tech/predlozheniya/razovye-zadachi-skripty-parsery/" class="blog-services-offer-cta blog-services-offer-cta-max"><i class="ph ph-arrow-right" aria-hidden="true"></i> Заказать парсер или выгрузку</a>
+  </div>
+</div>
+                    <div class="blog-cta-card">
+                        <div class="blog-cta-card-body">
+                            <h3>Бесплатно: чек-лист «Готов ли ваш бизнес к 152-ФЗ»</h3>
+                            <p>12 пунктов, которые проверяют готовность за час: данные, согласия, уведомление в РКН, локализация, защита. Отметьте, что уже сделано, и увидите дыры, за которые сейчас штрафуют.</p>
+                        </div>
+                        <div class="blog-cta-card-actions">
+                            <a href="/checklist-152-fz/" class="btn btn-accent"><i class="ph-fill ph-clipboard-text" aria-hidden="true"></i> Открыть чек-лист</a>
+                        </div>
+                    </div>
+                    <section class="blog-related">
+  <h2>Читайте также</h2>
+  <div class="blog-grid"><a class="blog-card" href="/blog/parser-dannyh-na-zakaz-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-download-simple"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Парсер данных на заказ: сбор информации легально</h3>
+  <p>Как парсер собирает цены, товары и контакты в таблицу или базу, что можно парсить легально и сколько стоит разработка под задачу.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 22 июля 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/parser-cen-wb-ozon-v-tablicu-2026/" data-category="marketing" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-tag"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Маркетинг и контент</span>
+  <h3>Парсер цен и остатков с Wildberries и Ozon в таблицу: разово или каждый день</h3>
+  <p>Селлеру нужно видеть цены и наличие конкурентов, а не копировать их руками. Разбираю, как устроен парсер маркетплейсов, что в нём собирать и когда хватит разового снимка.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 19 сентября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/konkurentnaya-razvedka-legalno-2026/" data-category="marketing" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-strategy"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Маркетинг и контент</span>
+  <h3>Конкурентная разведка легально: что можно узнать из открытых источников</h3>
+  <p>О конкуренте легально видно многое: цены, стек из вакансий, отзывы, реклама, отчётность. Разбираю, что можно узнать из открытых источников и как применить — и где проходит граница закона.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 19 июня 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 9 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/parser-perestal-rabotat-prichiny-i-podderzhka-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-plugs-connected"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Парсер перестал работать: почему ломается и как не чинить</h3>
+  <p>Парсер молча перестал обновлять таблицу, и вы узнали об этом по чужим ценам. Разбираем шесть причин поломки, как заметить её раньше заказчика, когда лучше официальный API и что требовать от исполнителя: журнал, тесты, оповещения.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 4 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a></div>
+</section>
+                    
+                    <section class="blog-subscribe">
+  <div class="blog-subscribe-body">
+    <strong>Пишу о разработке, ИИ и законах для бизнеса</strong>
+    <p>Разборы, кейсы и практика — без воды. Выходит регулярно, читать 3–5 минут.</p>
+  </div>
+  <div class="blog-subscribe-actions">
+    <a href="https://t.me/chimitdorzhi_studio" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/channel_chimitdorzhi" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-broadcast" aria-hidden="true"></i> MAX</a>
+  </div>
+</section>
+                    
+                    
+                    
+                    
+                    
+                    <a class="blog-offer-cta" href="/predlozheniya/">
+                        <span class="blog-offer-cta-body">
+                            <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">474 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">474 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">474 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">474 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 474 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
+                        </span>
+                        <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
+                    </a>
+                </article>
+
+                <aside class="blog-toc" aria-label="Оглавление">
+  <h2><i class="ph ph-list-bullets" aria-hidden="true"></i> Содержание</h2>
+  <ol><li><a href="#chto-na-vyhode"><span class="blog-toc-num">01</span> Что вы получаете на выходе: CSV и всё вокруг него</a></li>
+<li><a href="#zakonnost"><span class="blog-toc-num">02</span> Что законно: пять уровней проверки</a></li>
+<li><a href="#moi-pravila"><span class="blog-toc-num">03</span> Мои правила для парсера на заказ</a></li>
+<li><a href="#skolko-stoit"><span class="blog-toc-num">04</span> Сколько стоит парсер на заказ</a></li>
+<li><a href="#opyt"><span class="blog-toc-num">05</span> Мой опыт с парсерами</a></li>
+<li><a href="#etapy"><span class="blog-toc-num">06</span> Этапы и сроки</a></li>
+<li><a href="#kak-ya-rabotayu"><span class="blog-toc-num">07</span> Как я работаю и что нужно от вас</a></li>
+<li><a href="#faq"><span class="blog-toc-num">08</span> Частые вопросы</a></li>
+<li><a href="#vyvody"><span class="blog-toc-num">09</span> Выводы и следующий шаг</a></li></ol>
+</aside>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+    <div class="container footer-inner">
+        <div class="footer-cta">
+            <span class="section-label" data-i18n="footer.label">КОНТАКТ</span>
+            <h2 data-i18n="footer.h1">ЕСТЬ ЗАДАЧА?</h2>
+            <h2 class="text-gradient" data-i18n="footer.h2">ДАВАЙТЕ РЕШИМ.</h2>
+            <div class="footer-actions">
+                <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+                <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+                <a href="mailto:chimitdorzhi26@gmail.com" class="btn btn-ghost">chimitdorzhi26@gmail.com</a>
+                <a href="tel:+971563369591" class="btn btn-ghost"><i class="ph ph-phone" aria-hidden="true"></i> +971 56 336 9591</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 <span data-i18n="footer.copy">Дарижапов Чимитдоржи. Все права защищены.</span></p>
+            <div class="footer-legal">
+                <p class="footer-legal-name" data-i18n="footer.legal_name">RA Standard - F.Z.E</p>
+                <p class="footer-legal-details">
+                    <span data-i18n="footer.legal_licence">Лицензия 57033</span><span> · </span><span data-i18n="footer.legal_authority">Free Zones Authority of Ajman</span>
+                </p>
+                <p class="footer-legal-details" data-i18n="footer.legal_address">Эмират Аджман, ОАЭ</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about/" class="footer-policy-link">Об авторе</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/cases/" class="footer-policy-link">Кейсы</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/slovar/" class="footer-policy-link">Словарь терминов</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/privacy_policy.html" class="footer-policy-link" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/oferta.html" class="footer-policy-link" data-i18n="footer.oferta">Публичная оферта</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/terms.html" class="footer-policy-link" data-i18n="footer.terms">Пользовательское соглашение</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/accessibility/" class="footer-policy-link" data-i18n="footer.a11y">Доступность</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="/i18n.js?v=44" defer></script>
+<script src="/services-i18n.js?v=44" defer></script>
+<script src="/script.js?v=41" defer></script>
+<script src="/search-widget.js?v=1" defer></script>
+    <script>
+    (function(){
+      var bar=document.getElementById('readingProgress');
+      var art=document.querySelector('.blog-article');
+      if(!bar||!art)return;
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){bar.style.display='none';return;}
+      function upd(){
+        var r=art.getBoundingClientRect();
+        var total=art.offsetHeight-window.innerHeight;
+        var passed=Math.min(Math.max(-r.top,0),total);
+        bar.style.width=(total>0?(passed/total*100):0)+'%';
+      }
+      window.addEventListener('scroll',upd,{passive:true});
+      window.addEventListener('resize',upd,{passive:true});
+      upd();
+    })();
+    </script>
+    <script>
+    (function(){
+      var toc=document.querySelector('.blog-toc');
+      if(!toc)return;
+      var links=[].slice.call(toc.querySelectorAll('a[href^="#"]'));
+      if(!links.length)return;
+      var map={};
+      var targets=links.map(function(l){
+        var id=l.getAttribute('href').slice(1);
+        var el=document.getElementById(id);
+        if(el)map[id]=l;
+        return el;
+      }).filter(Boolean);
+      if(!targets.length)return;
+      var current=null;
+      function setActive(id){
+        if(current===id)return;
+        current=id;
+        links.forEach(function(l){l.classList.remove('active');});
+        if(map[id])map[id].classList.add('active');
+      }
+      var obs=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting)setActive(e.target.id);
+        });
+      },{rootMargin:'-20% 0px -70% 0px',threshold:0});
+      targets.forEach(function(t){obs.observe(t);});
+    })();
+    </script>
+</body>
+</html>

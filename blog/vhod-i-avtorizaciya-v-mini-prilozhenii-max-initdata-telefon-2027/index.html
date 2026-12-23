@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авторизация в мини-приложении MAX (Макс): как сделать</title>
+    <meta name="description" content="Как сделать вход в мини-приложении MAX (Макс): проверка initData, подпись hash, requestContact для телефона, срок auth_date, вход из браузера и ошибки.">
+    <meta name="keywords" content="MAX, Макс, мини-приложение, авторизация, initData">
+    <meta name="author" content="Дарижапов Чимитдоржи">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="canonical" href="https://chimitdorzhi.tech/blog/vhod-i-avtorizaciya-v-mini-prilozhenii-max-initdata-telefon-2027/">
+    <link rel="alternate" hreflang="ru" href="https://chimitdorzhi.tech/blog/vhod-i-avtorizaciya-v-mini-prilozhenii-max-initdata-telefon-2027/">
+    <link rel="alternate" hreflang="x-default" href="https://chimitdorzhi.tech/blog/vhod-i-avtorizaciya-v-mini-prilozhenii-max-initdata-telefon-2027/">
+    <link rel="alternate" type="application/rss+xml" title="Блог Чимитдоржи Дарижапова" href="https://chimitdorzhi.tech/blog/feed.xml">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chimitdorzhi.tech/blog/vhod-i-avtorizaciya-v-mini-prilozhenii-max-initdata-telefon-2027/">
+    <meta property="og:title" content="Авторизация в мини-приложении MAX (Макс): как сделать">
+    <meta property="og:description" content="Как сделать вход в мини-приложении MAX (Макс): проверка initData, подпись hash, requestContact для телефона, срок auth_date, вход из браузера и ошибки.">
+    <meta property="og:image" content="https://chimitdorzhi.tech/blog/vhod-i-avtorizaciya-v-mini-prilozhenii-max-initdata-telefon-2027/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="CHIMITDORZHI.TECH">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Авторизация в мини-приложении MAX (Макс): как сделать">
+    <meta name="twitter:description" content="Как сделать вход в мини-приложении MAX (Макс): проверка initData, подпись hash, requestContact для телефона, срок auth_date, вход из браузера и ошибки.">
+    <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/vhod-i-avtorizaciya-v-mini-prilozhenii-max-initdata-telefon-2027/cover.jpg">
+
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+    <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/phosphor/fill.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/phosphor/regular.css">
+        <link rel="stylesheet" href="/assets/phosphor/fill.css">
+    </noscript>
+    <link rel="stylesheet" href="/style.css?v=79">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Вход и авторизация в мини-приложении MAX (Макс): как сделать",
+  "description": "Как сделать вход в мини-приложении MAX (Макс): проверка initData, подпись hash, requestContact для телефона, срок auth_date, вход из браузера и ошибки.",
+  "image": "https://chimitdorzhi.tech/blog/vhod-i-avtorizaciya-v-mini-prilozhenii-max-initdata-telefon-2027/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://chimitdorzhi.tech/#person",
+    "name": "Чимитдоржи Дарижапов",
+    "url": "https://chimitdorzhi.tech/about/",
+    "jobTitle": "IT-предприниматель, AI/ML-эксперт, специалист по 152-ФЗ",
+    "sameAs": [
+      "https://t.me/chimitdorzhi",
+      "https://t.me/chimitdorzhi_studio",
+      "https://max.ru/channel_chimitdorzhi",
+      "https://vk.com/chimitdorzhi",
+      "https://www.youtube.com/@chimitdorzhi_studio",
+      "https://github.com/chimitdorzhi",
+      "https://chimitdorzhi.tech/about/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Vanderbilt University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "MongoDB Inc."
+        }
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://chimitdorzhi.tech/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://chimitdorzhi.tech/#website"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chimitdorzhi.tech/blog/vhod-i-avtorizaciya-v-mini-prilozhenii-max-initdata-telefon-2027/"
+  },
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "keywords": "MAX, Макс, мини-приложение, авторизация, initData",
+  "articleSection": "Разработка",
+  "inLanguage": "ru",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-lead",
+      ".blog-tldr"
+    ]
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://chimitdorzhi.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://chimitdorzhi.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Вход и авторизация в мини-приложении MAX (Макс): как сделать",
+      "item": "https://chimitdorzhi.tech/blog/vhod-i-avtorizaciya-v-mini-prilozhenii-max-initdata-telefon-2027/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Нужен ли пароль в мини-приложении MAX?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет, подпись данных мессенджера служит подтверждением, кто открыл приложение. Пароль нужен только если вы строите отдельный вход вне MAX."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли доверять user_id из initDataUnsafe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Только после проверки подписи на сервере. Без неё значение можно подделать."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как получить телефон, если человек отказался?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Предложите продолжить без него и спросите позже, когда он понадобится: для заказа или записи. Принудительно блокировать вход не стоит."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чем вход в MAX отличается от Telegram?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Алгоритм подписи сходный: ключ получается из константы WebAppData и токена бота. Отличаются формат данных (фрагмент адреса), поля, метод запроса телефона с собственной подписью и ограничения хранилищ. Детали для Telegram есть в официальной документации."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как сделать вход на сайт через MAX?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Через мост: код или одноразовая ссылка, подтверждаемые в боте, как описано выше. Прямого входа «через MAX» для произвольных сайтов, подобного кнопке известных сервисов, я в документации не нашёл."
+      }
+    }
+  ]
+}
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+var inject=function(){for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)};
+var go=function(){('requestIdleCallback' in window)?requestIdleCallback(inject,{timeout:5000}):setTimeout(inject,3000)};var run=function(){var c=null;try{c=JSON.parse(localStorage.getItem('cookieConsent'))}catch(_){}if(c&&c.analytics){go()}else{m.addEventListener('cookieConsent',function(ev){if(ev.detail&&ev.detail.analytics)go()})}};
+(e.readyState==='complete')?run():m.addEventListener('load',run);})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<!-- Цели Метрики: клики по контактам и услугам -->
+<script type="text/javascript">
+(function(){
+  var GOALS = [
+    { re: /t\.me\//i,                     goal: 'tg_click' },
+    { re: /max\.ru\//i,                    goal: 'max_click' },
+    { re: /audit\.chimitdorzhi\.tech/i,    goal: 'audit_click' },
+    { re: /chimitdorzhi\.tech\/services\//i, goal: 'service_click' },
+    { re: /chimitdorzhi\.tech\/predlozheniya\//i, goal: 'offer_click' }
+  ];
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
+    for (var i = 0; i < GOALS.length; i++) {
+      if (GOALS[i].re.test(href)) {
+        try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+</head>
+<body class="wx-read">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+
+    <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo">CHIMITDORZHI<span class="logo-dot">.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" data-i18n="nav.home">Главная</a></li>
+            <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+            <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+            <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+            <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+            <li class="nav-dropdown">
+                <a href="/cases/" class="nav-dropdown-toggle"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i></a>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-label" data-i18n="nav.proj.label">Наши продукты</div>
+                    <a href="https://gerel.space" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title">Gerel.space</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/universe_buryat/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/arey/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.arey">AREY</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </li>
+            <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-search-btn js-search-open" type="button" aria-label="Поиск по сайту"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+            <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Выбор языка">
+                <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+                <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+                <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">
+                <i class="ph ph-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://t.me/chimitdorzhi" target="_blank" class="btn btn-accent nav-cta" data-i18n="nav.cta">СВЯЗАТЬСЯ</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="/" data-i18n="nav.home">Главная</a></li>
+        <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+        <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+        <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+        <li class="mobile-has-submenu">
+            <details>
+                <summary aria-label="Проекты — развернуть"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down" aria-hidden="true"></i></summary>
+                <ul class="mobile-submenu">
+                    <li>
+                        <a href="https://gerel.space" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title">Gerel.space</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/universe_buryat/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/arey/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.arey">AREY</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                    </li>
+                </ul>
+            </details>
+        </li>
+        <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+    </ul>
+    <div class="mobile-controls">
+        <div class="mobile-lang-switcher" role="group" aria-label="Выбор языка">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+            <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle" aria-label="Переключить тему" aria-pressed="false">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-modal-backdrop js-search-close"></div>
+  <div class="search-modal-box">
+    <div class="search-modal-bar">
+      <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+      <input id="navSearchInput" type="search" placeholder="Поиск по статьям и предложениям…" autocomplete="off" aria-label="Поиск по сайту">
+      <button class="search-modal-close js-search-close" type="button" aria-label="Закрыть поиск"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="search-modal-results" id="navSearchResults"></div>
+  </div>
+</div>
+<style>
+.nav-search-btn{background:none;border:none;cursor:pointer;color:var(--text);font-size:1.2rem;padding:8px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;transition:color .2s;}
+.nav-search-btn:hover{color:var(--accent);}
+.search-modal{position:fixed;inset:0;z-index:10010;}
+.search-modal[hidden]{display:none;}
+.search-modal-backdrop{position:absolute;inset:0;background:rgba(10,12,16,.55);}
+.search-modal-box{position:relative;max-width:680px;margin:8vh auto 0;background:var(--bg-card);border:1.5px solid var(--border);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.3);overflow:hidden;}
+.search-modal-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--border);}
+.search-modal-bar i{color:var(--text-secondary);font-size:1.3rem;}
+.search-modal-bar input{flex:1;border:none;background:none;color:var(--text);font-family:inherit;font-size:1.05rem;outline:none;}
+.search-modal-close{background:none;border:none;color:var(--text-secondary);font-size:1.1rem;cursor:pointer;padding:4px 8px;line-height:1;}
+.search-modal-results{max-height:60vh;overflow:auto;}
+.search-modal-results .search-item{display:block;padding:12px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);}
+.search-modal-results .search-item:last-child{border-bottom:none;}
+.search-modal-results .search-item:hover{background:var(--bg-card-hover);}
+.search-modal-results .search-kind{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);}
+.search-modal-results .search-t{display:block;font-weight:700;font-size:.98rem;line-height:1.3;margin-top:1px;}
+.search-modal-results .search-d{display:block;color:var(--text-secondary);font-size:.85rem;line-height:1.4;margin-top:2px;}
+.search-modal-results .search-empty{padding:16px;color:var(--text-secondary);}
+@media(max-width:600px){.search-modal-box{margin:0;border-radius:0;height:100%;max-width:none;}.search-modal-results{max-height:calc(100vh - 62px);}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('searchModal');if(!modal)return;
+  var inp=document.getElementById('navSearchInput'),box=document.getElementById('navSearchResults');
+  var idx=null,loading=false,pending=null;
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function load(cb){if(idx)return cb();if(loading){pending=cb;return;}loading=true;fetch('/search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;cb();if(pending){var p=pending;pending=null;p();}}).catch(function(){});}
+  function render(q){var t=q.trim().toLowerCase();if(t.length<2){box.innerHTML='<div class="search-empty">Введите минимум 2 символа</div>';return;}var w=t.split(/\s+/);var res=idx.filter(function(it){var hay=(it.t+' '+it.d+' '+(it.g||'')+' '+(it.c||'')).toLowerCase();return w.every(function(x){return hay.indexOf(x)>=0;});});var n=res.length;res=res.slice(0,20);if(!n){box.innerHTML='<div class="search-empty">Ничего не найдено</div>';return;}box.innerHTML=res.map(function(it){return '<a class="search-item" href="'+it.u+'"><span class="search-kind">'+esc(it.k)+(it.c?' · '+esc(it.c):'')+'</span><span class="search-t">'+esc(it.t)+'</span><span class="search-d">'+esc(it.d).slice(0,110)+'</span></a>';}).join('')+(n>20?'<div class="search-empty">+ ещё '+(n-20)+' — уточните запрос</div>':'');}
+  function open(){modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){inp.focus();},30);load(function(){render(inp.value);});}
+  function close(){modal.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){if(e.target.closest('.js-search-open')){e.preventDefault();open();}else if(e.target.closest('.js-search-close')){close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)close();});
+  var deb;inp.addEventListener('input',function(){clearTimeout(deb);var q=inp.value;deb=setTimeout(function(){load(function(){render(q);});},110);});
+})();
+</script>
+
+    <main id="main" class="blog-article-wrap">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <a href="/">Главная</a>
+                <span class="breadcrumbs-sep">›</span>
+                <a href="/blog/">Блог</a>
+                <span class="breadcrumbs-sep">›</span>
+                <span aria-current="page">Вход и авторизация в мини-приложении MAX (Макс): как сделать</span>
+            </nav>
+
+            <div class="blog-article-layout">
+                <article class="blog-article">
+                    <div class="blog-meta">
+                        <a class="blog-meta-cat" href="/blog/category/development/"><i class="ph ph-bookmark" aria-hidden="true"></i> Разработка</a>
+                        <span><i class="ph ph-clock" aria-hidden="true"></i> 9 мин чтения</span>
+                        <time datetime="2026-12-23"><i class="ph ph-calendar" aria-hidden="true"></i> 23 декабря 2026</time>
+                    </div>
+
+                    <h1 class="blog-h1">Вход и авторизация в мини-приложении MAX (Макс): как сделать</h1>
+
+                    <p class="blog-lead">Как в мини-приложении MAX узнать, кто его открыл: проверка подписи initData на сервере, запрос номера через requestContact, срок действия данных, мост для входа из браузера и типичные ошибки.</p>
+
+                    <div class="blog-tags"><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>MAX</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>Макс</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>мини-приложение</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>авторизация</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>initData</span></div>
+
+                    <div class="blog-body">
+                        
+<div class="blog-tldr"><h3>Коротко (TL;DR)</h3><ul>
+<li>Мини-приложение MAX получает от мессенджера строку initData с подписью. Сервер проверяет подпись токеном бота и выдаёт свою сессию. Пароль не нужен, а данные из initDataUnsafe для проверки использовать нельзя.</li>
+<li>Номер телефона запрашивается отдельно: метод requestContact возвращает номер с собственной подписью, которую тоже проверяет сервер. Номер можно использовать только внутри этого мини-приложения.</li>
+<li>Мини-приложение работает только внутри чата бота. Для входа в обычный браузер строят мост через бота: код или одноразовая ссылка. Базовая реализация входа от 30 000 ₽ в составе бота, мини-приложение от 150 000 ₽, итог после технического аудита.</li>
+</ul></div>
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю мини-приложение в мессенджере: от 150 000 ₽, точную стоимость называю после разговора.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%20%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D0%B2%20%D0%BC%D0%B8%D0%BD%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8%20MAX%20(%D0%9C%D0%B0%D0%BA%D1%81)%3A%20%D0%BA%D0%B0%D0%BA%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BC%D0%B8%D0%BD%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/development/telegram-mini-apps/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+
+
+<p>Запрос «мини-апп MAX авторизация» задают те, кто уже получил доступ к документации и столкнулся с практическим вопросом: как узнать, кто открыл приложение, и не дать подделать этого человека. Принцип вы, возможно, видели в Telegram. В MAX схема похожа, но детали другие. Все факты ниже проверены по <a href="https://dev.max.ru/docs/webapps/validation" target="_blank" rel="noopener">документации MAX по проверке данных</a> и <a href="https://dev.max.ru/docs/webapps/bridge/" target="_blank" rel="noopener">описанию MAX Bridge</a> на 23 декабря 2026. Общий разбор входа без пароля для Telegram и MAX у меня уже есть в статье <a href="/blog/vhod-v-mini-prilozhenie-telegram-max-bez-parolya-2026/">вход без пароля</a>, здесь копаю именно MAX.</p>
+
+<h2 id="chto-poluchaet-prilozhenie">Что получает мини-приложение при запуске</h2>
+<p>Мини-приложение MAX - веб-страница, которая открывается внутри чата бота и не существует отдельно. Параметры запуска приходят во фрагменте адреса после знака решётки. Те же данные доступны в JavaScript как <code>window.WebApp.initData</code> (строка) и <code>window.WebApp.initDataUnsafe</code> (разобранный объект).</p>
+<p>В объекте лежат пользователь (идентификатор, имя, фамилия, ник, язык, фото), чат (идентификатор и тип: личный, группа или канал), время запуска auth_date в секундах, идентификатор запроса query_id, параметр start_param и подпись hash. Платформу и версию клиента даёт отдельно <code>WebApp.platform</code> (ios, android, desktop или web) и <code>WebApp.version</code>.</p>
+<p>Главное правило в документации: initDataUnsafe нельзя использовать для проверки. Вы можете показать по нему имя в интерфейсе, но решения о доступе принимает только сервер по проверенной подписи.</p>
+
+<h2 id="proverka-podpisi">Как сервер проверяет подпись</h2>
+<p>Фронтенд отправляет на сервер строку initData без изменений. Документация прямо предупреждает: не пересобирайте её через URLSearchParams.toString() и подобные методы, иначе поменяется кодировка и подпись не сойдётся. Дальше сервер делает по шагам:</p>
+<ol>
+<li>Берёт параметр WebAppData и делит его на пары ключ=значение по знаку &amp;.</li>
+<li>Убеждается, что hash встречается ровно один раз, запоминает его и убирает из списка.</li>
+<li>Раскодирует значения, если платформа не сделала этого раньше.</li>
+<li>Сортирует пары по ключу от a до z и склеивает строкой через перевод строки.</li>
+<li>Считает секретный ключ: HMAC-SHA256 с ключом «WebAppData» и сообщением в виде токена бота. Порядок важен: константа служит ключом, токен сообщением.</li>
+<li>Считает HMAC-SHA256 от склеенной строки этим ключом и переводит результат в hex.</li>
+<li>Сравнивает с запомненным hash.</li>
+</ol>
+<p>Короткий пример на Python:</p>
+<pre><code>import hmac, hashlib, time
+from urllib.parse import unquote
+
+def check_init_data(init_data: str, bot_token: str, max_age: int = 3600) -> bool:
+    pairs = init_data.split("&amp;")
+    hashes = [p for p in pairs if p.startswith("hash=")]
+    if len(hashes) != 1:
+        return False
+    received = hashes[0][5:]
+    rest = [unquote(p) for p in pairs if not p.startswith("hash=")]
+    rest.sort(key=lambda p: p.split("=", 1)[0])
+    data = "\n".join(rest)
+    secret = hmac.new(b"WebAppData", bot_token.encode(), hashlib.sha256).digest()
+    calc = hmac.new(secret, data.encode(), hashlib.sha256).hexdigest()
+    if not hmac.compare_digest(calc, received):
+        return False
+    auth_date = next((int(p.split("=", 1)[1]) for p in rest if p.startswith("auth_date=")), 0)
+    return auth_date > 0 and (int(time.time()) - auth_date) <= max_age</code></pre>
+<p>Пример учебный: перед боевым запуском прогоните его на реальных данных своего бота и на подделанных, чтобы убедиться, что подпись сходится и неверная отклоняется.</p>
+
+<h2 id="srok-i-povtor">Срок действия и повторное использование</h2>
+<p>Документация называет auth_date временем запуска и в примере отбрасывает данные старше заданного возраста, но рекомендуемого срока не даёт. Выбирайте сами. Я ставлю от нескольких минут до часа в зависимости от чувствительности действия: просмотр каталога допускает час, оплата и смена данных - минуты, а для денег советую свежую подпись на каждый запрос. Проверьте также, что часы вашего сервера идут верно, иначе у людей пойдут ложные «просрочено».</p>
+<p>После успешной проверки сервер выдаёт свою сессию: короткоживущий токен в защищённой cookie или в заголовке. Дальше приложение общается по этому токену, а initData проверяется только при входе и при обновлении сессии.</p>
+
+<h2 id="telefon">Номер телефона: requestContact</h2>
+<p>Для записи, заказа и лояльности нужен телефон. Метод <code>WebApp.requestContact()</code> показывает системное окно MAX, где человек соглашается поделиться номером. Результат содержит phone, authDate и hash. Проверяется он отдельно:</p>
+<ul>
+<li>собираете строку из authDate, phone и userId как пары ключ=значение в алфавитном порядке, через перевод строки;</li>
+<li>считаете HMAC-SHA256, где ключом служит токен бота;</li>
+<li>сравниваете с hash;</li>
+<li>перед проверкой убираете знак плюс из номера: нужно 7XXXXXXXXXX без плюса.</li>
+</ul>
+<p>Если человек отказался, метод возвращает ошибку client.request_phone.user_refused_provide_phone_number, при сбое сети другую (request_error). Оба случая нужно обработать: показать вариант без телефона или объяснить, зачем он нужен.</p>
+<p>В чате с ботом есть и кнопка «запросить контакт» (тип request_contact), там проверка идёт по подписи к данным визитки (vcf_info). Контакт, присланный вручную через скрепку или из телефонной книги, подписи не содержит, и подтвердить по нему владельца номера нельзя. Документация разрешает использовать номер только внутри этого бота или мини-приложения.</p>
+<p>Номер телефона - персональные данные. Нужно согласие и политика, хранение на сервере в России. Условия разобраны в статье <a href="/blog/152-fz-dlya-chat-botov-i-messendzherov-2026/">152-ФЗ для чат-ботов и мессенджеров</a>. Что закон требует именно от вашего способа входа на сайте, смотрите в <a href="/blog/avtorizaciya-na-sayte-i-v-prilozhenii-199-fz-kakie-sposoby-dopustimy-2026/">разборе способов авторизации</a> и уточните у юриста.</p>
+
+<h2 id="chto-eshche-daet-bridge">Что ещё помогает входу</h2>
+<ul>
+<li><strong>start_param.</strong> Ссылка вида max.ru/имя_бота?startapp=метка открывает приложение с меткой, до 512 символов из латиницы, цифр, подчёркивания и дефиса. Секреты в метку не кладут: используйте одноразовый код и проверяйте его на сервере. Так, например, работает приглашение по <a href="https://chimitdorzhi.tech/services/business-automation/" class="blog-inline-link">реферальной ссылк</a>е, разобранное в статье про <a href="/blog/referalnaya-mehanika-v-max-keys-2027/">реферальную механику в MAX</a>.</li>
+<li><strong>SecureStorage и DeviceStorage.</strong> Хранилище на стороне клиента, SecureStorage для токенов и секретов, до 10 ключей на пользователя у бота. В веб-версии MAX они не поддерживаются, поэтому рассчитывайте на сессию на сервере.</li>
+<li><strong>BiometricManager.</strong> Подтверждение по отпечатку или лицу на телефоне, на десктопе и в вебе недоступно. Подходит для повторного входа и подтверждения платежа.</li>
+</ul>
+
+<h2 id="vhod-v-brauzere">Вход вне MAX: браузер и сайт</h2>
+<p>Мини-приложение работает только внутри чата бота. Если нужен <a href="https://chimitdorzhi.tech/services/web-development/" class="blog-inline-link">личный кабинет</a> на сайте или в PWA, мост строится через бота. Схема, которую я использовал в одном проекте: человек открывает страницу входа, нажимает «войти через MAX», сайт показывает короткий код или ссылку, человек присылает код боту или нажимает в боте кнопку, бот отправляет подтверждение на сервер, страница получает сессию. Номер при этом берётся из кнопки «поделиться номером», он есть у каждого профиля MAX, и один номер привязывается к одному аккаунту.</p>
+<p>Тот же принцип пригождается, когда у приложения два входа: MAX и Telegram. Профили склеиваются по подтверждённому номеру, но в Telegram номера может не быть, и на этом шаге теряются люди. Я проверял это на живых пользователях и добавлял отдельный экран подтверждения номера.</p>
+
+<h2 id="gde-brat-token">Откуда берётся токен и кто может его получить</h2>
+<p>Подпись считается токеном бота, поэтому бот должен быть вашим. Создать бота и подключить мини-приложение могут юридические лица, ИП и самозанятые - резиденты РФ, это следует из документации MAX для бизнеса. Если проект делает подрядчик, бот регистрируется на вашу компанию, а токен передаётся безопасным способом и лежит только на сервере. Пошаговое создание бота описано в статье <a href="/blog/kak-sozdat-bota-v-max-poshagovo-2026/">как создать бота в MAX</a>. Если токен утёк, его перевыпускают, и старые подписи перестают сходиться, это нужно учесть в плане обновления.</p>
+<p>После входа вы знаете, кто пользователь, и можно принимать деньги. Как не застрять на публикации платёжного бота, разобрано в статье <a href="/blog/kak-sdelat-platezhnogo-bota-v-max-2027/">платёжный бот в MAX</a>, а когда мини-приложению нужен кабинет и роли - в разборе <a href="/blog/mini-app-v-max-dlya-biznesa-2026/">мини-приложение в MAX для бизнеса</a>.</p>
+
+<h2 id="oshibki">Типичные ошибки</h2>
+<ul>
+<li>Проверка подписи на клиенте или доверие initDataUnsafe.</li>
+<li>Пересборка строки initData перед отправкой.</li>
+<li>Токен бота в коде страницы или в публичном репозитории. Токен хранится только на сервере.</li>
+<li>Нет проверки срока auth_date, старая подпись принимается бесконечно.</li>
+<li>Секреты и персональные данные в start_param.</li>
+<li>Номер телефона, присланный вручную, принимается как подтверждённый.</li>
+<li>Одна сессия на все устройства без возможности завершить её.</li>
+</ul>
+
+<h2 id="skolko-stoit">Сколько стоит</h2>
+<p>Вход - часть любого мини-приложения. Ориентиры по моему прайсу (нижняя граница, сервер в месяц):</p>
+<div class="blog-table"><table>
+<thead><tr><th>Что делаем</th><th>Позиция прайса</th><th>Разработка</th><th>Сервер</th><th>Срок</th></tr></thead>
+<tbody>
+<tr><td>Бот с входом по номеру и мостом в браузер</td><td>Бот в мессенджере</td><td>от 30 000 ₽</td><td>от 500 ₽</td><td>от 1 недели</td></tr>
+<tr><td>Бот с оплатой и личным кабинетом</td><td>Бот для бизнеса</td><td>от 80 000 ₽</td><td>от 1 000 ₽</td><td>от 2 недель</td></tr>
+<tr><td>Мини-приложение с входом, ролями и сессиями</td><td>Мини-приложение в мессенджере</td><td>от 150 000 ₽</td><td>от 2 000 ₽</td><td>от 1 месяца</td></tr>
+</tbody>
+</table></div>
+<p>Пример за первый год для мини-приложения: 150 000 ₽ плюс сервер 12 × 2 000 = 24 000 ₽, итого от 174 000 ₽. Это ориентир по моему прайсу, итог после технического аудита. Размещение мини-приложения у MAX проходит по правилам платформы: подключить его могут юрлица, ИП и самозанятые - резиденты РФ, страница должна открываться по HTTPS. Домен и сертификат оплачиваются поставщику отдельно.</p>
+
+<h2 id="kak-ya-rabotayu">Как я работаю и что нужно от вас</h2>
+<p>Вход через MAX я делал в нескольких ботах и мини-приложениях. Самый полный вариант собран в приложении знакомств: вход по номеру из профиля, мост для браузера и PWA через бота с короткими кодами, склейка профилей из двух мессенджеров. Вход через MAX подтвердили живые люди. Что проверено на людях, а что только в тестах, я говорю по каждому проекту отдельно.</p>
+<ol>
+<li><strong>Разбор, 1-2 дня.</strong> Какие роли, где нужен телефон, нужен ли вход вне MAX.</li>
+<li><strong>Каркас входа, 3-5 дней.</strong> Проверка подписи, сессии, requestContact, обработка отказов.</li>
+<li><strong>Экраны и сценарии, от 1 недели.</strong> Профиль, заявки, оплата, роли.</li>
+<li><strong>Проверка на людях, неделя.</strong> Заходим с iOS, Android, десктопа и веба, смотрим, где обрываются входы.</li>
+</ol>
+<p>Работаю удалённо. От вас: профиль организации в MAX для бизнеса, токен бота (передаётся безопасным способом и хранится только на сервере), список ролей и согласие на обработку данных. Оставить заявку можно на странице <a href="/predlozheniya/max-mini-app-pod-klyuch/">MAX Mini App под ключ</a>: разберу задачу и пришлю смету по позициям.</p>
+
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю мини-приложение в мессенджере: от 150 000 ₽, точную стоимость называю после разговора.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%20%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D0%B2%20%D0%BC%D0%B8%D0%BD%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8%20MAX%20(%D0%9C%D0%B0%D0%BA%D1%81)%3A%20%D0%BA%D0%B0%D0%BA%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%BC%D0%B8%D0%BD%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/development/telegram-mini-apps/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+<h2 id="faq">Частые вопросы</h2>
+<h3>Нужен ли пароль в мини-приложении MAX?</h3>
+<p>Нет, подпись данных мессенджера служит подтверждением, кто открыл приложение. Пароль нужен только если вы строите отдельный вход вне MAX.</p>
+<h3>Можно ли доверять user_id из initDataUnsafe?</h3>
+<p>Только после проверки подписи на сервере. Без неё значение можно подделать.</p>
+<h3>Как получить телефон, если человек отказался?</h3>
+<p>Предложите продолжить без него и спросите позже, когда он понадобится: для заказа или записи. Принудительно блокировать вход не стоит.</p>
+<h3>Чем вход в MAX отличается от Telegram?</h3>
+<p>Алгоритм подписи сходный: ключ получается из константы WebAppData и токена бота. Отличаются формат данных (фрагмент адреса), поля, метод запроса телефона с собственной подписью и ограничения хранилищ. Детали для Telegram есть в <a href="https://core.telegram.org/bots/webapps" target="_blank" rel="noopener">официальной документации</a>.</p>
+<h3>Как сделать вход на сайт через MAX?</h3>
+<p>Через мост: код или одноразовая ссылка, подтверждаемые в боте, как описано выше. Прямого входа «через MAX» для произвольных сайтов, подобного кнопке известных сервисов, я в документации не нашёл.</p>
+
+<h2 id="vyvody">Что сделать на этой неделе</h2>
+<p>Если приложение уже есть, проверьте три вещи: подпись проверяется на сервере, срок auth_date ограничен, токен бота не попал на страницу. Если приложения ещё нет, начните с профиля организации в MAX для бизнеса, потому что верификация занимает время.</p>
+<p>Нужна помощь с входом или полноценное мини-приложение? Опишите задачу в заявке: я скажу, хватит ли бота, и посчитаю смету. Для сложных случаев, где есть вход в несколько систем, сначала предлагаю <a href="/services/it-audit/">технический аудит</a> от 50 000 ₽.</p>
+
+                    </div>
+                    
+                    
+
+                    
+                    
+                    
+                    <div class="blog-cta-card">
+                        <div class="blog-cta-card-body">
+                            <h3>Всё о мессенджере MAX в одном месте</h3>
+                            <p>Эта статья — часть кластера материалов о MAX: разработка ботов и мини-аппов, продвижение канала, воронки, отраслевые сценарии и кейсы с реальными результатами.</p>
+                        </div>
+                        <div class="blog-cta-card-actions">
+                            <a href="/blog/max-messendzher-dlya-biznesa-2026/" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> Опорная страница по MAX</a>
+                        </div>
+                    </div>
+                    
+                    
+<div class="blog-services-offer">
+  <div class="blog-services-offer-eyebrow">Обсудим вашу задачу</div>
+  <h3 class="blog-services-offer-title">Что я делаю для бизнеса</h3>
+  <p class="blog-services-offer-lead">Напишите одной фразой, что нужно. Отвечу, что подойдёт, сколько займёт и сколько стоит. Сообщение уже подготовлено.</p>
+  <ul class="blog-services-offer-list"><li><i class="ph-fill ph-plugs-connected"></i> <span>Связка учёта, CRM, сайта и мессенджеров</span></li><li><i class="ph-fill ph-robot"></i> <span>Боты и ИИ-помощники для рутины</span></li><li><i class="ph-fill ph-code"></i> <span>Сайты, боты и системы под задачу</span></li><li><i class="ph-fill ph-shield-check"></i> <span>Защита данных и доступов</span></li></ul>
+  <div class="blog-services-offer-ctas">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%92%D1%85%D0%BE%D0%B4%20%D0%B8%20%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D0%B2%20%D0%BC%D0%B8%D0%BD%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8%20MAX%20(%D0%9C%D0%B0%D0%BA%D1%81)%3A%20%D0%BA%D0%B0%D0%BA%20%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BC%D0%B8%D0%BD%D0%B8-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0." target="_blank" rel="noopener" class="blog-services-offer-cta">
+      <i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Написать в Telegram
+    </a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="blog-services-offer-cta blog-services-offer-cta-max">
+      <i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> Написать в MAX
+    </a>
+    <a href="https://chimitdorzhi.tech/predlozheniya/max-mini-app-pod-klyuch/" class="blog-services-offer-cta blog-services-offer-cta-max"><i class="ph ph-arrow-right" aria-hidden="true"></i> Мини-приложение MAX под ключ</a>
+  </div>
+</div>
+                    
+                    <section class="blog-related">
+  <h2>Читайте также</h2>
+  <div class="blog-grid"><a class="blog-card" href="/blog/vhod-v-mini-prilozhenie-telegram-max-bez-parolya-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-lock-key"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Вход в мини-приложение Telegram и MAX без пароля: как это работает</h3>
+  <p>Мини-приложение узнаёт человека по подписи, которую ставит мессенджер. Объясняю простым языком, как сервер проверяет initData токеном бота, зачем ограничивать срок по auth_date, как склеить профиль из Telegram, MAX и сайта и что делать в PWA.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 29 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 8 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/mini-app-v-max-dlya-biznesa-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-device-mobile"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Мини-апп в MAX: что это и каким бизнесам он реально нужен</h3>
+  <p>Мини-апп в MAX — это полноценный интерфейс внутри мессенджера без установки отдельного приложения. Разбираем, чем он отличается от бота, кому реально нужен, а кому хватит обычного бота с кнопками.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 5 июля 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 6 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/referalnaya-mehanika-v-max-keys-2027/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-share-network"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Реферальная механика в MAX: deep links, проверка подписки и антифрод (разбор кейса)</h3>
+  <p>Хотите вирусную механику «приведи друга» в MAX, но боитесь накруток? Разбираю на реальном кейсе, как работают deep links, проверка подписки и антифрод — и что нужно, чтобы это не превратилось в раздачу призов ботам.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 30 июня 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 9 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/avtovse-max-bot-miniapp-keys-2026/" data-category="cases" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-car"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Кейсы</span>
+  <h3>Как я собрал разрозненное сообщество автовладельцев в одну платформу с геймификацией в MAX</h3>
+  <p>Сообщество автовладельцев АвтоВсё жило в десятке разрозненных чатов, а заявки и приглашения терялись без учёта. Я построил бота и мини-апп в MAX с геймификацией и реферальной системой, которые собрали всё сообщество в одном месте.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 6 июля 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 7 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a></div>
+</section>
+                    
+                    <section class="blog-subscribe">
+  <div class="blog-subscribe-body">
+    <strong>Пишу о разработке, ИИ и законах для бизнеса</strong>
+    <p>Разборы, кейсы и практика — без воды. Выходит регулярно, читать 3–5 минут.</p>
+  </div>
+  <div class="blog-subscribe-actions">
+    <a href="https://t.me/chimitdorzhi_studio" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/channel_chimitdorzhi" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-broadcast" aria-hidden="true"></i> MAX</a>
+  </div>
+</section>
+                    
+                    
+                    
+                    
+                    
+                    <a class="blog-offer-cta" href="/predlozheniya/">
+                        <span class="blog-offer-cta-body">
+                            <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">474 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">474 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">474 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">474 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 474 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
+                        </span>
+                        <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
+                    </a>
+                </article>
+
+                <aside class="blog-toc" aria-label="Оглавление">
+  <h2><i class="ph ph-list-bullets" aria-hidden="true"></i> Содержание</h2>
+  <ol><li><a href="#chto-poluchaet-prilozhenie"><span class="blog-toc-num">01</span> Что получает мини-приложение при запуске</a></li>
+<li><a href="#proverka-podpisi"><span class="blog-toc-num">02</span> Как сервер проверяет подпись</a></li>
+<li><a href="#srok-i-povtor"><span class="blog-toc-num">03</span> Срок действия и повторное использование</a></li>
+<li><a href="#telefon"><span class="blog-toc-num">04</span> Номер телефона: requestContact</a></li>
+<li><a href="#chto-eshche-daet-bridge"><span class="blog-toc-num">05</span> Что ещё помогает входу</a></li>
+<li><a href="#vhod-v-brauzere"><span class="blog-toc-num">06</span> Вход вне MAX: браузер и сайт</a></li>
+<li><a href="#gde-brat-token"><span class="blog-toc-num">07</span> Откуда берётся токен и кто может его получить</a></li>
+<li><a href="#oshibki"><span class="blog-toc-num">08</span> Типичные ошибки</a></li>
+<li><a href="#skolko-stoit"><span class="blog-toc-num">09</span> Сколько стоит</a></li>
+<li><a href="#kak-ya-rabotayu"><span class="blog-toc-num">10</span> Как я работаю и что нужно от вас</a></li>
+<li><a href="#faq"><span class="blog-toc-num">11</span> Частые вопросы</a></li>
+<li><a href="#vyvody"><span class="blog-toc-num">12</span> Что сделать на этой неделе</a></li></ol>
+</aside>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+    <div class="container footer-inner">
+        <div class="footer-cta">
+            <span class="section-label" data-i18n="footer.label">КОНТАКТ</span>
+            <h2 data-i18n="footer.h1">ЕСТЬ ЗАДАЧА?</h2>
+            <h2 class="text-gradient" data-i18n="footer.h2">ДАВАЙТЕ РЕШИМ.</h2>
+            <div class="footer-actions">
+                <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+                <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+                <a href="mailto:chimitdorzhi26@gmail.com" class="btn btn-ghost">chimitdorzhi26@gmail.com</a>
+                <a href="tel:+971563369591" class="btn btn-ghost"><i class="ph ph-phone" aria-hidden="true"></i> +971 56 336 9591</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 <span data-i18n="footer.copy">Дарижапов Чимитдоржи. Все права защищены.</span></p>
+            <div class="footer-legal">
+                <p class="footer-legal-name" data-i18n="footer.legal_name">RA Standard - F.Z.E</p>
+                <p class="footer-legal-details">
+                    <span data-i18n="footer.legal_licence">Лицензия 57033</span><span> · </span><span data-i18n="footer.legal_authority">Free Zones Authority of Ajman</span>
+                </p>
+                <p class="footer-legal-details" data-i18n="footer.legal_address">Эмират Аджман, ОАЭ</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about/" class="footer-policy-link">Об авторе</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/cases/" class="footer-policy-link">Кейсы</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/slovar/" class="footer-policy-link">Словарь терминов</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/privacy_policy.html" class="footer-policy-link" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/oferta.html" class="footer-policy-link" data-i18n="footer.oferta">Публичная оферта</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/terms.html" class="footer-policy-link" data-i18n="footer.terms">Пользовательское соглашение</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/accessibility/" class="footer-policy-link" data-i18n="footer.a11y">Доступность</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="/i18n.js?v=44" defer></script>
+<script src="/services-i18n.js?v=44" defer></script>
+<script src="/script.js?v=41" defer></script>
+<script src="/search-widget.js?v=1" defer></script>
+    <script>
+    (function(){
+      var bar=document.getElementById('readingProgress');
+      var art=document.querySelector('.blog-article');
+      if(!bar||!art)return;
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){bar.style.display='none';return;}
+      function upd(){
+        var r=art.getBoundingClientRect();
+        var total=art.offsetHeight-window.innerHeight;
+        var passed=Math.min(Math.max(-r.top,0),total);
+        bar.style.width=(total>0?(passed/total*100):0)+'%';
+      }
+      window.addEventListener('scroll',upd,{passive:true});
+      window.addEventListener('resize',upd,{passive:true});
+      upd();
+    })();
+    </script>
+    <script>
+    (function(){
+      var toc=document.querySelector('.blog-toc');
+      if(!toc)return;
+      var links=[].slice.call(toc.querySelectorAll('a[href^="#"]'));
+      if(!links.length)return;
+      var map={};
+      var targets=links.map(function(l){
+        var id=l.getAttribute('href').slice(1);
+        var el=document.getElementById(id);
+        if(el)map[id]=l;
+        return el;
+      }).filter(Boolean);
+      if(!targets.length)return;
+      var current=null;
+      function setActive(id){
+        if(current===id)return;
+        current=id;
+        links.forEach(function(l){l.classList.remove('active');});
+        if(map[id])map[id].classList.add('active');
+      }
+      var obs=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting)setActive(e.target.id);
+        });
+      },{rootMargin:'-20% 0px -70% 0px',threshold:0});
+      targets.forEach(function(t){obs.observe(t);});
+    })();
+    </script>
+</body>
+</html>

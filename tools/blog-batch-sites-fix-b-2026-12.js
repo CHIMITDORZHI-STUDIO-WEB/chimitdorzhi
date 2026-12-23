@@ -26,9 +26,9 @@ module.exports = [
 
   E({ slug: 'onlayn-chat-na-sayt-jivo-ili-svoy-vidzhet-otvety-v-messendzher-2026', heroIcon: 'ph-fill ph-chat-circle-dots', category: 'development', readingMinutes: 9,
     ctaInternal: P('omnikanalnyy-chat-centr', 'Оставить заявку на чат для сайта'),
-    title: 'Онлайн-чат на сайте: Jivo (Живо), свой виджет и ответы в мессенджер',
-    metaTitle: 'Онлайн-чат на сайт: Jivo (Живо) или свой виджет',
-    metaDescription: 'Какой онлайн-чат поставить на сайт: Jivo, виджет Битрикс24 или свой с ответами из Telegram и MAX. Кто отвечает ночью, ИИ на первой линии, 152-ФЗ и цены.',
+    title: 'Онлайн-консультант для сайта: Jivo (Живо) или свой виджет, что выбрать',
+    metaTitle: 'Онлайн-консультант для сайта: Jivo (Живо) или свой виджет',
+    metaDescription: 'Какой онлайн-консультант поставить на сайт: Jivo (Живо), Bitrix24 (Битрикс24) или свой виджет с ответами из Telegram (Телеграм). Кто отвечает ночью, ИИ, цены.',
     excerpt: 'Чат на сайте приносит заявки, только если на него быстро отвечают. Сравниваю готовые сервисы и свой виджет с ответами прямо из Telegram или MAX, разбираю, кто закрывает ночь, где хранить переписку по 152-ФЗ и сколько это стоит.',
     tags: ['онлайн-чат', 'виджет на сайт', 'Jivo', 'Telegram', 'MAX', '152-ФЗ'],
     relatedSlugs: ['svoy-vidzhet-onlayn-chata-2027', 'ii-pervaya-liniya-podderzhki-2026', 'edinoe-okno-zayavok-omnikanalnost-2027', 'avtootvet-vne-rabochego-vremeni-zayavki-nochyu-2026'] }),

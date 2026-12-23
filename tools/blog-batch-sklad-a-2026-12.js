@@ -63,9 +63,9 @@ module.exports = [
 
   E({ slug: 'tsd-dlya-malenkogo-sklada-skolko-stoit-2027', heroIcon: 'ph-fill ph-qr-code', category: 'industries', readingMinutes: 8,
     ctaInternal: SV('logistics-automation', 'Обсудить ТСД и учёт для склада'),
-    title: 'ТСД для маленького склада: какой взять и сколько стоит в сумме',
-    metaTitle: 'ТСД для маленького склада: какой взять и сколько стоит',
-    metaDescription: 'Телефон, Bluetooth-сканер или ТСД на Android: сравнение трёх вариантов для малого склада, ориентиры цен на оборудование, принтер этикеток и программу.',
+    title: 'ТСД для маленького склада: телефон, сканер или терминал, смета',
+    metaTitle: 'ТСД для маленького склада: цены и три варианта оснащения',
+    metaDescription: 'Сколько стоит ТСД для малого склада: телефон, Bluetooth-сканер или терминал, цены на железо, этикетки и принтер, программа и смета по трём вариантам.',
     excerpt: 'Для малого склада не всегда нужен дорогой ТСД. Сравниваю телефон, Bluetooth-сканер и терминал на Android, даю ориентиры цен на железо, этикетки и программу и считаю итоговую смету.',
     tags: ['ТСД', 'склад', 'бюджет', 'штрихкоды'],
     relatedSlugs: ['sklad-bez-1c-uchet-na-telefone-2026', 'sklad-v-1c-i-tsd-bez-dorogoy-dorabotki-2026', 'svoe-prilozhenie-tsd-ili-gotovoe-reshenie-2026', 'pechat-etiketok-iz-1c-i-s-tsd-2026'] }),

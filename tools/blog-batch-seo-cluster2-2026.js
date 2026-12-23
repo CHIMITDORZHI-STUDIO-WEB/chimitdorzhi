@@ -129,9 +129,9 @@ module.exports = [
     relatedSlugs: ['zaschita-sayta-ot-parsinga', 'kak-obnaruzhit-fishing-2026', 'zaschita-bota-ot-spama-atak-2026', 'cookie-banner-zakon'] }),
 
   E({ slug: 'crm-bot-dlya-avtoservisa-2026', category: 'industries', heroIcon: 'ph-fill ph-wrench', ctaInternal: BOTS, servicesOffer: SVC_BIZ,
-    title: 'Бот и CRM для автосервиса: напоминания о ТО и ОСАГО, история по VIN',
-    metaTitle: 'Бот и CRM для автосервиса: ТО, ОСАГО, история',
-    metaDescription: 'Как бот и CRM возвращают клиентов автосервиса: напоминания о ТО, ОСАГО и замене масла, история ремонтов по VIN, запись без звонков. Разбираю на практике.',
+    title: 'CRM и бот для автосервиса: напоминания о ТО и ОСАГО, история по VIN',
+    metaTitle: 'CRM и бот для СТО: напоминания о ТО, история по VIN',
+    metaDescription: 'CRM и бот для СТО и автосервиса: напоминания о ТО, ОСАГО и замене масла, история ремонтов по VIN, запись без звонков. Как вернуть клиента после ремонта.',
     excerpt: 'Клиент уехал после ремонта — и забыл про вас до следующей поломки. Разбираю, как бот и CRM сами напоминают про ТО и ОСАГО, хранят историю по VIN и возвращают клиента.',
     tags: ['автосервис', 'бот', 'CRM', 'напоминания'],
     toc: [{ id: 'problema', text: 'Клиенты уходят и не возвращаются' }, { id: 'napominaniya', text: 'Напоминания, которые возвращают' }, { id: 'istoriya-vin', text: 'История по VIN и запись' }, { id: 'effekt', text: 'Что это даёт' }, ...FAQ_VYV],
