@@ -7561,7 +7561,7 @@ const ALL_ARTICLES = [
       { id: 'bezopasnost', text: 'Безопасность' },
       { id: 'pedagogi', text: 'Управление педагогами' },
       { id: 'litsenziya', text: 'Лицензия vs присмотр' },
-      { id: 'sanpin', text: 'СанПиН 2.4.3648-20' },
+      { id: 'sanpin', text: 'СП 2.4.2.4283-26' },
       { id: 'yur', text: 'Юр-нюансы' },
       { id: 'marketing', text: 'Маркетинг' },
       { id: 'finance', text: 'Финансы' },
