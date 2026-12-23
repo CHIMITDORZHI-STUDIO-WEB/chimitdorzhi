@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3020**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3030**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -424,6 +424,7 @@
 
 ## Open-source и свой сервер
 
+- [grommunio: установка и настройка замены Exchange под ключ](./grommunio-zamena-microsoft-exchange-pochta-i-kalendari-s-outlook-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/grommunio-zamena-microsoft-exchange-pochta-i-kalendari-s-outlook-nastrojka-pod-klyuch-2026/)
 - [WinBoat (ВинБоут): офис уходит на Linux, а пара Windows-программ остаётся](./winboat-windows-programmy-v-linux-kogda-ofis-uhodit-s-windows-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/winboat-windows-programmy-v-linux-kogda-ofis-uhodit-s-windows-2026/)
 - [WooCommerce: установка и настройка интернет-магазина под ключ](./woocommerce-internet-magazin-na-wordpress-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/woocommerce-internet-magazin-na-wordpress-ustanovka-i-nastrojka-pod-klyuch-2026/)
 - [Proxmox для офиса: установка и настройка сервера и копий под ключ](./proxmox-server-dlya-ofisa-virtualizaciya-i-rezervnye-kopii-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/proxmox-server-dlya-ofisa-virtualizaciya-i-rezervnye-kopii-ustanovka-i-nastrojka-pod-klyuch-2026/)
@@ -2154,6 +2155,15 @@
 
 ## Разработка
 
+- [Замена Active Directory: настройка Samba AD и FreeIPA под ключ](./zamena-active-directory-samba-ad-i-freeipa-domen-dlya-ofisa-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zamena-active-directory-samba-ad-i-freeipa-domen-dlya-ofisa-nastrojka-pod-klyuch-2026/)
+- [UrBackup: установка и настройка копий всех компьютеров офиса](./urbackup-rezervnoe-kopirovanie-vseh-kompyuterov-ofisa-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/urbackup-rezervnoe-kopirovanie-vseh-kompyuterov-ofisa-ustanovka-i-nastrojka-pod-klyuch-2026/)
+- [Seafile: установка и настройка облачного диска компании под ключ](./seafile-svoj-oblachnyj-disk-kompanii-s-pravami-dostupa-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/seafile-svoj-oblachnyj-disk-kompanii-s-pravami-dostupa-ustanovka-i-nastrojka-pod-klyuch-2026/)
+- [MeshCentral: установка и настройка поддержки компьютеров под ключ](./meshcentral-udalennaya-podderzhka-kompyuterov-kompanii-svoj-server-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/meshcentral-udalennaya-podderzhka-kompyuterov-kompanii-svoj-server-nastrojka-pod-klyuch-2026/)
+- [Open Journal Systems: установка и настройка сайта научного журнала](./ojs-sajt-nauchnogo-zhurnala-s-priemom-i-recenzirovaniem-statej-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ojs-sajt-nauchnogo-zhurnala-s-priemom-i-recenzirovaniem-statej-nastrojka-pod-klyuch-2026/)
+- [DSpace: установка и настройка репозитория вуза и института](./dspace-elektronnyj-repozitorij-vuza-i-instituta-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dspace-elektronnyj-repozitorij-vuza-i-instituta-ustanovka-i-nastrojka-pod-klyuch-2026/)
+- [Koha: установка и настройка электронного каталога библиотеки под ключ](./koha-avtomatizaciya-biblioteki-elektronnyj-katalog-i-vydacha-knig-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/koha-avtomatizaciya-biblioteki-elektronnyj-katalog-i-vydacha-knig-nastrojka-pod-klyuch-2026/)
+- [Docassemble: установка и настройка конструктора договоров под ключ](./docassemble-konstruktor-dogovorov-i-dokumentov-po-ankete-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/docassemble-konstruktor-dogovorov-i-dokumentov-po-ankete-ustanovka-i-nastrojka-pod-klyuch-2026/)
+- [LibreBooking: установка и настройка бронирования переговорных](./librebooking-bronirovanie-peregovorok-kabinetov-i-oborudovaniya-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/librebooking-bronirovanie-peregovorok-kabinetov-i-oborudovaniya-ustanovka-i-nastrojka-pod-klyuch-2026/)
 - [Календарь бронирования в MAX (Макс): запись клиентов без сайта](./max-kalendar-bronirovaniya-zapis-klientov-bez-sayta-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/max-kalendar-bronirovaniya-zapis-klientov-bez-sayta-2027/)
 - [Админка для чат-бота на своём сервере: что в ней должно быть](./adminka-dlya-chat-bota-na-svoem-servere-chto-dolzhno-byt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/adminka-dlya-chat-bota-na-svoem-servere-chto-dolzhno-byt-2027/)
 - [Вход и авторизация в мини-приложении MAX (Макс): как сделать](./vhod-i-avtorizaciya-v-mini-prilozhenii-max-initdata-telefon-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vhod-i-avtorizaciya-v-mini-prilozhenii-max-initdata-telefon-2027/)
