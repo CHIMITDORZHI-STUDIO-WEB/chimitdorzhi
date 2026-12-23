@@ -83,9 +83,9 @@ module.exports = [
 
   E({ slug: 'amocrm-ili-bitrix24-2026', category: 'development', heroIcon: 'ph-fill ph-address-book',
     servicesOffer: SVC_CRM, ctaInternal: CTA_CRM,
-    title: 'amoCRM или Битрикс24: что выбрать под отдел продаж',
-    metaTitle: 'amoCRM или Битрикс24: что выбрать бизнесу',
-    metaDescription: 'amoCRM или Битрикс24: чем отличаются по логике работы, сложности внедрения, интеграциям и стоимости владения.',
+    title: 'Программа для отдела продаж: amoCRM (амоЦРМ) или Битрикс24 (Bitrix24)',
+    metaTitle: 'Программа для отдела продаж: amoCRM или Битрикс24',
+    metaDescription: 'Программа для отдела продаж: amoCRM или Битрикс24. Чем отличаются по логике работы, внедрению, интеграциям и стоимости владения и когда нужна своя CRM.',
     metaKeywords: 'amocrm или битрикс24, что лучше amocrm или bitrix24, выбор crm системы, сравнение crm, внедрение crm',
     excerpt: 'Чем amoCRM отличается от Битрикс24 по логике работы, сложности внедрения и стоимости владения, кому что подходит и когда нужна своя система.',
     tags: ['CRM', 'amoCRM', 'Битрикс24', 'сравнение'],

@@ -65,7 +65,7 @@ module.exports = `
 <li><strong>Выезд.</strong> Код гаснет, клинер получает задачу на уборку, гость получает просьбу об отзыве.</li>
 </ol>
 
-<p>Как связать выезд с уборкой, я разбирал в статье про <a href="/blog/koordinaciya-klinerov-mezhdu-zaezdami-2027/">координацию клинеров между заездами</a>. Общую картину для небольшого объекта описывал в материале про <a href="/blog/it-dlya-mini-gostinicy-hostela-2026/">IT для мини-гостиницы и хостела</a>, а прямые брони без комиссии площадок в статье про <a href="/blog/posutochnaya-arenda-bez-komissii-2026/">посуточную без комиссии</a>.</p>
+<p>Как связать выезд с уборкой, я разбирал в статье про <a href="/blog/koordinaciya-klinerov-mezhdu-zaezdami-2027/">координацию клинеров между заездами</a>. Общую картину для небольшого объекта описывал в материале про <a href="/blog/it-dlya-mini-gostinicy-hostela-2026/">IT для мини-гостиницы и хостела</a>, а прямые брони без комиссии площадок в статье про <a href="/blog/posutochnaya-arenda-bez-komissii-2026/">посуточную без комиссии</a>. Если система ещё не выбрана, начните со статьи <a href="/blog/programma-dlya-gostinicy-i-mini-otelya-kak-vybrat-2027/">о программах для мини-отеля</a>.</p>
 
 <h2 id="kak-ya-delayu">Как я это делаю</h2>
 

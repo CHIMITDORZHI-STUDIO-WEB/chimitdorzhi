@@ -160,9 +160,9 @@ module.exports = [
     relatedSlugs: ['platezhnyy-kalendar-malyy-biznes-2026', 'bankovskaya-vypiska-v-tablicu-po-statyam-2026', 'zayavki-na-zakupku-s-soglasovaniem-2026'] }),
 
   E({ slug: 'zayavki-na-zakupku-s-soglasovaniem-2026', group: 'zayavki', heroIcon: 'ph-fill ph-shopping-cart',
-    title: 'Заявки на закупку с согласованием: от сотрудника до оплаты поставщику',
-    metaTitle: 'Заявки на закупку с согласованием: программа',
-    metaDescription: 'Заявка с позициями и обоснованием, согласование по сумме, предложения поставщиков, счёт, приёмка и закрытие. Плюс отчёт по закупкам по отделам.',
+    title: 'Программа согласования заявок для отдела закупок: от заявки до оплаты',
+    metaTitle: 'Программа согласования заявок для отдела закупок',
+    metaDescription: 'Программа согласования заявок для отдела закупок: позиции и обоснование, согласование по сумме, предложения поставщиков, счёт, приёмка и отчёт.',
     excerpt: 'Просьбы «надо купить» теряются в чатах, а бюджет на закупки никто не видит. Разбираю, как вести закупки от заявки до приёмки в одной программе.',
     tags: ['закупки', 'согласование', 'заявки', 'программа на заказ'],
     relatedSlugs: ['soglasovanie-schetov-na-oplatu-2026', 'vnutrennie-zayavki-v-ofise-cherez-bota-2026', 'priemka-tovara-ot-postavshchika-v-magazine-2026'] }),
