@@ -33,7 +33,7 @@ canonical: https://chimitdorzhi.tech/blog/onlayn-oplata-na-sayte-v-oae-platezhny
 
 ## Какие платёжные шлюзы работают с компаниями в ОАЭ
 
-В список ниже я включил только тех, у кого работа с компаниями в ОАЭ подтверждена на собственном сайте. Шлюзов в стране больше, плюс эквайринг предлагают сами банки.
+В список ниже я включил только тех, у кого работа с компаниями в ОАЭ подтверждена на собственном сайте. Шлюзов в стране больше, плюс эквайринг предлагают сами банки. Для небольших партнёрских продаж я обошёлся готовыми ссылками Stripe и счётом, как в кейсе [про партнёрскую страницу для консультантов по ОАЭ](/blog/partnerskaya-posadochnaya-oae-tri-yazyka-oplata-stripe-keys-2026/).
 
 - **Network International, N-Genius Online.** Компания [запустила платформу N-Genius для бизнеса в ОАЭ](https://network.global/ksa/en/about-us/press-and-media/news/network-international-launches-n-genius-payment-platform-for-uae-businesses). В [документации](https://docs.ngenius-payments.com/reference/hosted-payment-page) есть платёжная страница, прямой API, оплата по ссылке, возвраты, Apple Pay и Google Pay, тестовая среда.
 

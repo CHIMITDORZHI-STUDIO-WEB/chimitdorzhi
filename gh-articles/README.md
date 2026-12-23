@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **2983**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **2996**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -160,6 +160,19 @@
 
 ## cases
 
+- [GPS-сервер парка: фильтр бросков на ходу, выбор карт и дополнение листов](./gps-parka-broski-na-hodu-dopolnenie-listov-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/gps-parka-broski-na-hodu-dopolnenie-listov-keys-2026/)
+- [Заказы покупателей, план-факт и перемещения на ТСД поверх 1С для оптовика](./zakazy-pokupateley-plan-fakt-peremeshcheniya-tsd-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zakazy-pokupateley-plan-fakt-peremeshcheniya-tsd-keys-2026/)
+- [Сервер клиента лежал три дня: вернули, сняли копию, выводы про продление](./server-klienta-lezhal-tri-dnya-kopiya-prodlenie-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/server-klienta-lezhal-tri-dnya-kopiya-prodlenie-keys-2026/)
+- [Сайт, доставка с заказами в iiko и бронь куполов для ресторана: предложение](./sayt-dostavka-iiko-bron-kupolov-restorana-predlozhenie-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-dostavka-iiko-bron-kupolov-restorana-predlozhenie-keys-2026/)
+- [Система для стоматологии с оплатой по месяцам и обязательным ЕГИСЗ: предложение](./stomatologiya-sistema-pomesyachno-egisz-predlozhenie-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/stomatologiya-sistema-pomesyachno-egisz-predlozhenie-keys-2026/)
+- [ИИ разобрал соцсети организатора турниров и составил КП для фиджитал-спорта](./ii-razbor-socsetey-i-kp-platforma-turnirov-fidzhital-predlozhenie-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-razbor-socsetey-i-kp-platforma-turnirov-fidzhital-predlozhenie-keys-2026/)
+- [КП для туристической компании в Дубае на русском и английском в стиле её брендбука](./kp-turkompanii-dubay-ru-en-v-stile-brendbuka-predlozhenie-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kp-turkompanii-dubay-ru-en-v-stile-brendbuka-predlozhenie-keys-2026/)
+- [MDating: знакомства для диаспоры, бот и мини-приложение с админкой](./mdating-znakomstva-diaspory-bot-mini-app-adminka-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/mdating-znakomstva-diaspory-bot-mini-app-adminka-keys-2026/)
+- [Платный бот для семейной темы: вопрос в чате, оплата через Tribute](./platnyy-bot-dlya-semeynoy-temy-oplata-tribute-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/platnyy-bot-dlya-semeynoy-temy-oplata-tribute-keys-2026/)
+- [Партнёрская страница для консультантов по ОАЭ на трёх языках](./partnerskaya-posadochnaya-oae-tri-yazyka-oplata-stripe-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/partnerskaya-posadochnaya-oae-tri-yazyka-oplata-stripe-keys-2026/)
+- [Слой о вере и святынях на карте рода: 18 тем в шести вкладках](./sloy-vera-i-svyatyni-na-karte-roda-18-tem-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sloy-vera-i-svyatyni-na-karte-roda-18-tem-keys-2026/)
+- [Поиск людей по газетному архиву за 90 лет: фамилии из семейного древа](./poisk-lyudey-po-gazetnomu-arhivu-fio-iz-dreva-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/poisk-lyudey-po-gazetnomu-arhivu-fio-iz-dreva-keys-2026/)
+- [Контент-план на 10 дней в Telegram и MAX: 19 постов по таймерам на сервере](./kontent-plan-na-10-dney-telegram-max-19-postov-taymery-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kontent-plan-na-10-dney-telegram-max-19-postov-taymery-keys-2026/)
 - [CRM для турфирмы с несколькими офисами: заявки, роли и сроки](./crm-turfirmy-ofisy-roli-sroki-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-turfirmy-ofisy-roli-sroki-keys-2026/)
 - [Личная почта в Telegram (Телеграм) с кнопками](./lichnaya-pochta-v-telegram-s-knopkami-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/lichnaya-pochta-v-telegram-s-knopkami-keys-2026/)
 - [Страница «Проверка» для диспетчера: ошибки в водителях и рейсах](./proverka-dlya-dispetchera-voditeli-i-reysy-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/proverka-dlya-dispetchera-voditeli-i-reysy-keys-2026/)
