@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3055**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3065**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1397,6 +1397,7 @@
 
 ## Отрасли
 
+- [Интеграция iiko с 1С: выручка и списания без двойного ввода](./integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026/)
 - [CRM для кондиционерного бизнеса: заявки, бригады, гарантия, сезон](./crm-dlya-kondicionernogo-biznesa-zayavki-brigady-garantiya-sezon-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-dlya-kondicionernogo-biznesa-zayavki-brigady-garantiya-sezon-2026/)
 - [Клининг: заявки со склада на объекты, в какой программе вести](./zayavki-so-sklada-na-obekty-klining-himiya-inventar-programma-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zayavki-so-sklada-na-obekty-klining-himiya-inventar-programma-2026/)
 - [Программа для СТО и автосервиса: готовая или своя, сколько стоит](./programma-dlya-sto-gotovaya-ili-svoya-skolko-stoit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sto-gotovaya-ili-svoya-skolko-stoit-2026/)
@@ -2175,6 +2176,15 @@
 
 ## Разработка
 
+- [1С не запускается: что проверить самому и когда звать специалиста](./1s-ne-zapuskaetsya-chto-proverit-i-kogda-zvat-specialista-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-ne-zapuskaetsya-chto-proverit-i-kogda-zvat-specialista-2026/)
+- [Как восстановить базу 1С, если она повреждена или удалена](./kak-vosstanovit-bazu-1s-povrezhdena-ili-udalena-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-vosstanovit-bazu-1s-povrezhdena-ili-udalena-2026/)
+- [Ошибка обмена 1С: данные не дошли или задвоились, что делать](./oshibki-obmena-1s-chto-delat-kogda-dannye-ne-doshli-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oshibki-obmena-1s-chto-delat-kogda-dannye-ne-doshli-2026/)
+- [Настроить синхронизацию 1С: торговля, зарплата и бухгалтерия](./nastroit-sinhronizaciyu-baz-1s-torgovlya-i-buhgalteriya-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroit-sinhronizaciyu-baz-1s-torgovlya-i-buhgalteriya-2026/)
+- [Как подключить кассу к 1С и наладить обмен чеками без ручного ввода](./podklyuchit-kassu-k-1s-cheki-i-obmen-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/podklyuchit-kassu-k-1s-cheki-i-obmen-bez-ruchnogo-vvoda-2026/)
+- [Сервер для 1С: какой нужен, что купить и как настроить](./kakoj-server-nuzhen-dlya-1s-kak-vybrat-i-nastroit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kakoj-server-nuzhen-dlya-1s-kak-vybrat-i-nastroit-2026/)
+- [Как перенести 1С на другой компьютер: базы и лицензия без потерь](./perenesti-1s-na-drugoj-kompyuter-bazy-i-licenzii-bez-poter-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perenesti-1s-na-drugoj-kompyuter-bazy-i-licenzii-bez-poter-2026/)
+- [1С на Linux и Astra Linux: установка сервера и перенос с Windows](./1s-na-linux-i-astra-linux-ustanovka-servera-i-perenos-bazy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-na-linux-i-astra-linux-ustanovka-servera-i-perenos-bazy-2026/)
+- [MCP для 1С: подключить ИИ к базе и спрашивать обычными словами](./mcp-dlya-1s-podklyuchit-ii-k-baze-i-sprashivat-slovami-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/mcp-dlya-1s-podklyuchit-ii-k-baze-i-sprashivat-slovami-2026/)
 - [Замена Active Directory: настройка Samba AD и FreeIPA под ключ](./zamena-active-directory-samba-ad-i-freeipa-domen-dlya-ofisa-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zamena-active-directory-samba-ad-i-freeipa-domen-dlya-ofisa-nastrojka-pod-klyuch-2026/)
 - [UrBackup: установка и настройка копий всех компьютеров офиса](./urbackup-rezervnoe-kopirovanie-vseh-kompyuterov-ofisa-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/urbackup-rezervnoe-kopirovanie-vseh-kompyuterov-ofisa-ustanovka-i-nastrojka-pod-klyuch-2026/)
 - [Seafile: установка и настройка облачного диска компании под ключ](./seafile-svoj-oblachnyj-disk-kompanii-s-pravami-dostupa-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/seafile-svoj-oblachnyj-disk-kompanii-s-pravami-dostupa-ustanovka-i-nastrojka-pod-klyuch-2026/)
