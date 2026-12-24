@@ -201,4 +201,24 @@ module.exports = {
       'The vocabulary was pruned from 128 thousand to 8448 tokens for smart home tasks, so it is not for open conversation. Its place is a smart home hub that has to understand a spoken command without sending it to the cloud.',
     ],
   },
+  neutrino: {
+    ru: [
+      'Модель рассуждает, повторно прогоняя данные через одни и те же слои, поэтому параметров у неё на 26 миллиардов, а весит она как маленькая. Есть отдельные файлы для Mac на чипах Apple и для видеокарт NVIDIA от поколения Turing. На карте с 8 ГБ помещается около 12 тысяч токенов контекста, на 16 ГБ и больше все 131 тысяча.',
+      'Ставится командой pip install fermion-research, запускается командой fermion chat neutrino-2. В llama.cpp и Ollama эти веса не открыть, это нужно учесть, если у вас уже настроен свой сервер. Проценты сохранённой точности посчитаны самими авторами; на своих задачах, особенно на следовании инструкциям, проверьте отдельно: там отставание самое заметное.',
+    ],
+    en: [
+      'The model reasons by running data through the same layers again, so it counts 26 billion parameters while weighing like a small one. There are separate files for Apple Silicon Macs and for NVIDIA GPUs from the Turing generation up. An 8 GB card holds about 12 thousand tokens of context, 16 GB or more holds the full 131 thousand.',
+      'It installs with pip install fermion-research and runs with fermion chat neutrino-2. These weights do not open in llama.cpp or Ollama, which matters if you already run your own server. The retained-accuracy figures come from the authors; check instruction following on your own tasks, where the gap is widest.',
+    ],
+  },
+  'sage-ncp': {
+    ru: [
+      'Выложено несколько чекпоинтов на одной архитектуре: Base для продолжения текста, Instruct для чата, математики и кода, Agent для многошаговых задач с инструментами и Blender для генерации 3D-скриптов. Instruct и Agent держат до 262 тысяч токенов контекста, Base только 8 тысяч.',
+      'По замерам авторов основа декодирует в 2,6 раза быстрее Qwen3.5-9B на длинных запросах. При этом по математике Instruct уступает Qwen3.5-9B: 76,9 против 87,0 на AIME 2026. Брать стоит, если важны скорость на длинном контексте и свободная лицензия, и проверить качество на своих примерах.',
+    ],
+    en: [
+      'Several checkpoints share one architecture: Base for text completion, Instruct for chat, math and code, Agent for multi-step tasks with tools and Blender for 3D scripts. Instruct and Agent take up to 262 thousand tokens of context, Base only 8 thousand.',
+      'By the measurements of the authors the base model decodes 2.6 times faster than Qwen3.5-9B on long requests. In math Instruct trails Qwen3.5-9B: 76.9 against 87.0 on AIME 2026. Choose it when speed on long context and a permissive license matter, and check quality on your own examples.',
+    ],
+  },
 };
