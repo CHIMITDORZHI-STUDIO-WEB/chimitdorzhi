@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3065**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3075**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1398,6 +1398,11 @@
 ## Отрасли
 
 - [Интеграция iiko с 1С: выручка и списания без двойного ввода](./integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026/)
+- [Программа для детского центра: запись, абонементы, посещения](./programma-dlya-detskogo-centra-zapis-abonementy-poseshcheniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-detskogo-centra-zapis-abonementy-poseshcheniya-2027/)
+- [Программа для управляющей компании: заявки жильцов и мастера](./programma-dlya-upravlyayushchey-kompanii-zayavki-zhiltsov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-upravlyayushchey-kompanii-zayavki-zhiltsov-2027/)
+- [Программа для типографии: расчёт тиража и заказы в работе](./programma-dlya-tipografii-raschet-tirazha-zakazy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-tipografii-raschet-tirazha-zakazy-2027/)
+- [Программа для оптовой торговли: прайсы, дилеры, долги](./programma-dlya-optovoy-torgovli-praysy-dilery-dolgi-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-optovoy-torgovli-praysy-dilery-dolgi-2027/)
+- [Программа для цветочного магазина: остатки, списания, доставка](./programma-dlya-cvetochnogo-magazina-ostatki-spisaniya-dostavka-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-cvetochnogo-magazina-ostatki-spisaniya-dostavka-2027/)
 - [CRM для кондиционерного бизнеса: заявки, бригады, гарантия, сезон](./crm-dlya-kondicionernogo-biznesa-zayavki-brigady-garantiya-sezon-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-dlya-kondicionernogo-biznesa-zayavki-brigady-garantiya-sezon-2026/)
 - [Клининг: заявки со склада на объекты, в какой программе вести](./zayavki-so-sklada-na-obekty-klining-himiya-inventar-programma-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zayavki-so-sklada-na-obekty-klining-himiya-inventar-programma-2026/)
 - [Программа для СТО и автосервиса: готовая или своя, сколько стоит](./programma-dlya-sto-gotovaya-ili-svoya-skolko-stoit-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sto-gotovaya-ili-svoya-skolko-stoit-2026/)
@@ -2003,6 +2008,8 @@
 
 ## Продажи
 
+- [Программа для учёта клиентов: таблица, CRM или своя](./programma-dlya-ucheta-klientov-tablica-crm-ili-svoya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-klientov-tablica-crm-ili-svoya-2027/)
+- [Программа для коммерческих предложений: КП за несколько минут](./programma-dlya-kommercheskih-predlozheniy-kp-za-minuty-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-kommercheskih-predlozheniy-kp-za-minuty-2027/)
 - [Бесплатный онлайн-консультант на сайт: что выбрать и когда мало](./besplatnyy-onlayn-konsultant-na-sayt-chto-vybrat-i-kogda-ne-hvataet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/besplatnyy-onlayn-konsultant-na-sayt-chto-vybrat-i-kogda-ne-hvataet-2027/)
 - [Парсер цен и наличия конкурентов: свой вместо сервиса, цена](./svoy-parser-cen-i-nalichiya-vmesto-servisov-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoy-parser-cen-i-nalichiya-vmesto-servisov-skolko-stoit-2027/)
 - [Мониторинг изменений на сайте конкурента: как настроить](./monitoring-izmeneniy-na-sayte-konkurenta-kak-nastroit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/monitoring-izmeneniy-na-sayte-konkurenta-kak-nastroit-2027/)
@@ -2185,6 +2192,9 @@
 - [Как перенести 1С на другой компьютер: базы и лицензия без потерь](./perenesti-1s-na-drugoj-kompyuter-bazy-i-licenzii-bez-poter-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perenesti-1s-na-drugoj-kompyuter-bazy-i-licenzii-bez-poter-2026/)
 - [1С на Linux и Astra Linux: установка сервера и перенос с Windows](./1s-na-linux-i-astra-linux-ustanovka-servera-i-perenos-bazy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-na-linux-i-astra-linux-ustanovka-servera-i-perenos-bazy-2026/)
 - [MCP для 1С: подключить ИИ к базе и спрашивать обычными словами](./mcp-dlya-1s-podklyuchit-ii-k-baze-i-sprashivat-slovami-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/mcp-dlya-1s-podklyuchit-ii-k-baze-i-sprashivat-slovami-2026/)
+- [Программа для учёта договоров: сроки, оплаты, продления](./programma-dlya-ucheta-dogovorov-sroki-oplaty-prodleniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-dogovorov-sroki-oplaty-prodleniya-2027/)
+- [Программа для учёта заказов: статусы, сроки и деньги](./programma-dlya-ucheta-zakazov-kak-vybrat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-zakazov-kak-vybrat-2027/)
+- [Программа для учёта денежных средств: приход, расход, остаток](./programma-dlya-ucheta-denezhnyh-sredstv-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-denezhnyh-sredstv-2027/)
 - [Замена Active Directory: настройка Samba AD и FreeIPA под ключ](./zamena-active-directory-samba-ad-i-freeipa-domen-dlya-ofisa-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zamena-active-directory-samba-ad-i-freeipa-domen-dlya-ofisa-nastrojka-pod-klyuch-2026/)
 - [UrBackup: установка и настройка копий всех компьютеров офиса](./urbackup-rezervnoe-kopirovanie-vseh-kompyuterov-ofisa-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/urbackup-rezervnoe-kopirovanie-vseh-kompyuterov-ofisa-ustanovka-i-nastrojka-pod-klyuch-2026/)
 - [Seafile: установка и настройка облачного диска компании под ключ](./seafile-svoj-oblachnyj-disk-kompanii-s-pravami-dostupa-ustanovka-i-nastrojka-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/seafile-svoj-oblachnyj-disk-kompanii-s-pravami-dostupa-ustanovka-i-nastrojka-pod-klyuch-2026/)
