@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Публикация базы 1С на веб-сервере: IIS, Apache, HTTPS под ключ</title>
+    <meta name="description" content="Публикация базы 1С на веб-сервере под ключ: IIS или Apache, HTTPS, права пользователей и проверка сервисов по документации 1С. Работаю удалённо.">
+    <meta name="keywords" content="публикация базы 1С, веб-сервер, IIS и Apache, безопасность 1С">
+    <meta name="author" content="Дарижапов Чимитдоржи">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="canonical" href="https://chimitdorzhi.tech/blog/publikaciya-bazy-1s-na-veb-servere-na-zakaz-iis-apache-i-https-2026/">
+    <link rel="alternate" hreflang="ru" href="https://chimitdorzhi.tech/blog/publikaciya-bazy-1s-na-veb-servere-na-zakaz-iis-apache-i-https-2026/">
+    <link rel="alternate" hreflang="x-default" href="https://chimitdorzhi.tech/blog/publikaciya-bazy-1s-na-veb-servere-na-zakaz-iis-apache-i-https-2026/">
+    <link rel="alternate" type="application/rss+xml" title="Блог Чимитдоржи Дарижапова" href="https://chimitdorzhi.tech/blog/feed.xml">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chimitdorzhi.tech/blog/publikaciya-bazy-1s-na-veb-servere-na-zakaz-iis-apache-i-https-2026/">
+    <meta property="og:title" content="Публикация базы 1С на веб-сервере: IIS, Apache, HTTPS под ключ">
+    <meta property="og:description" content="Публикация базы 1С на веб-сервере под ключ: IIS или Apache, HTTPS, права пользователей и проверка сервисов по документации 1С. Работаю удалённо.">
+    <meta property="og:image" content="https://chimitdorzhi.tech/blog/publikaciya-bazy-1s-na-veb-servere-na-zakaz-iis-apache-i-https-2026/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="CHIMITDORZHI.TECH">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Публикация базы 1С на веб-сервере: IIS, Apache, HTTPS под ключ">
+    <meta name="twitter:description" content="Публикация базы 1С на веб-сервере под ключ: IIS или Apache, HTTPS, права пользователей и проверка сервисов по документации 1С. Работаю удалённо.">
+    <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/publikaciya-bazy-1s-na-veb-servere-na-zakaz-iis-apache-i-https-2026/cover.jpg">
+
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+    <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/phosphor/fill.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/phosphor/regular.css">
+        <link rel="stylesheet" href="/assets/phosphor/fill.css">
+    </noscript>
+    <link rel="stylesheet" href="/style.css?v=79">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Публикация 1С на веб-сервере на заказ: IIS, Apache и HTTPS",
+  "description": "Публикация базы 1С на веб-сервере под ключ: IIS или Apache, HTTPS, права пользователей и проверка сервисов по документации 1С. Работаю удалённо.",
+  "image": "https://chimitdorzhi.tech/blog/publikaciya-bazy-1s-na-veb-servere-na-zakaz-iis-apache-i-https-2026/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://chimitdorzhi.tech/#person",
+    "name": "Чимитдоржи Дарижапов",
+    "url": "https://chimitdorzhi.tech/about/",
+    "jobTitle": "IT-предприниматель, AI/ML-эксперт, специалист по 152-ФЗ",
+    "sameAs": [
+      "https://t.me/chimitdorzhi",
+      "https://t.me/chimitdorzhi_studio",
+      "https://max.ru/channel_chimitdorzhi",
+      "https://vk.com/chimitdorzhi",
+      "https://www.youtube.com/@chimitdorzhi_studio",
+      "https://github.com/chimitdorzhi",
+      "https://chimitdorzhi.tech/about/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Vanderbilt University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "MongoDB Inc."
+        }
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://chimitdorzhi.tech/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://chimitdorzhi.tech/#website"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chimitdorzhi.tech/blog/publikaciya-bazy-1s-na-veb-servere-na-zakaz-iis-apache-i-https-2026/"
+  },
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "keywords": "публикация базы 1С, веб-сервер, IIS и Apache, безопасность 1С",
+  "articleSection": "Разработка",
+  "inLanguage": "ru",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-lead",
+      ".blog-tldr"
+    ]
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://chimitdorzhi.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://chimitdorzhi.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Публикация 1С на веб-сервере на заказ: IIS, Apache и HTTPS",
+      "item": "https://chimitdorzhi.tech/blog/publikaciya-bazy-1s-na-veb-servere-na-zakaz-iis-apache-i-https-2026/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Сколько это стоит?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Зависит от веб-сервера, состояния сервера, числа баз и того, что подключаете. Сумму называю после описания задачи, ориентиры на странице цен."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли опубликовать на нашем сервере?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да, если на нём подходящая ОС, есть доступ администратора и к конфигуратору. Арендованный сервер тоже подойдёт."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Нужен ли белый IP и домен?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Для входа из интернета нужен адрес, по которому сервер достижим, а доверенный сертификат обычно оформляют на доменное имя. Если белого IP нет, это решается туннелем или арендованным сервером, выбираем по вашей сети."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Нужны ли новые лицензии 1С?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Вход через веб не уменьшает число нужных клиентских лицензий. Свою схему уточните у партнёра 1С до начала работ."
+      }
+    }
+  ]
+}
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+var inject=function(){for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)};
+var go=function(){('requestIdleCallback' in window)?requestIdleCallback(inject,{timeout:5000}):setTimeout(inject,3000)};var run=function(){var c=null;try{c=JSON.parse(localStorage.getItem('cookieConsent'))}catch(_){}if(c&&c.analytics){go()}else{m.addEventListener('cookieConsent',function(ev){if(ev.detail&&ev.detail.analytics)go()})}};
+(e.readyState==='complete')?run():m.addEventListener('load',run);})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<!-- Цели Метрики: клики по контактам и услугам -->
+<script type="text/javascript">
+(function(){
+  var GOALS = [
+    { re: /t\.me\//i,                     goal: 'tg_click' },
+    { re: /max\.ru\//i,                    goal: 'max_click' },
+    { re: /audit\.chimitdorzhi\.tech/i,    goal: 'audit_click' },
+    { re: /chimitdorzhi\.tech\/services\//i, goal: 'service_click' },
+    { re: /chimitdorzhi\.tech\/predlozheniya\//i, goal: 'offer_click' }
+  ];
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
+    for (var i = 0; i < GOALS.length; i++) {
+      if (GOALS[i].re.test(href)) {
+        try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+</head>
+<body class="wx-read">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+
+    <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo">CHIMITDORZHI<span class="logo-dot">.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" data-i18n="nav.home">Главная</a></li>
+            <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+            <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+            <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+            <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+            <li class="nav-dropdown">
+                <a href="/cases/" class="nav-dropdown-toggle"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i></a>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-label" data-i18n="nav.proj.label">Наши продукты</div>
+                    <a href="https://gerel.space" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title">Gerel.space</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/universe_buryat/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/arey/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.arey">AREY</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </li>
+            <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-search-btn js-search-open" type="button" aria-label="Поиск по сайту"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+            <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Выбор языка">
+                <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+                <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+                <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">
+                <i class="ph ph-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://t.me/chimitdorzhi" target="_blank" class="btn btn-accent nav-cta" data-i18n="nav.cta">СВЯЗАТЬСЯ</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="/" data-i18n="nav.home">Главная</a></li>
+        <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+        <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+        <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+        <li class="mobile-has-submenu">
+            <details>
+                <summary aria-label="Проекты — развернуть"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down" aria-hidden="true"></i></summary>
+                <ul class="mobile-submenu">
+                    <li>
+                        <a href="https://gerel.space" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title">Gerel.space</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/universe_buryat/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/arey/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.arey">AREY</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                    </li>
+                </ul>
+            </details>
+        </li>
+        <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+    </ul>
+    <div class="mobile-controls">
+        <div class="mobile-lang-switcher" role="group" aria-label="Выбор языка">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+            <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle" aria-label="Переключить тему" aria-pressed="false">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-modal-backdrop js-search-close"></div>
+  <div class="search-modal-box">
+    <div class="search-modal-bar">
+      <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+      <input id="navSearchInput" type="search" placeholder="Поиск по статьям и предложениям…" autocomplete="off" aria-label="Поиск по сайту">
+      <button class="search-modal-close js-search-close" type="button" aria-label="Закрыть поиск"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="search-modal-results" id="navSearchResults"></div>
+  </div>
+</div>
+<style>
+.nav-search-btn{background:none;border:none;cursor:pointer;color:var(--text);font-size:1.2rem;padding:8px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;transition:color .2s;}
+.nav-search-btn:hover{color:var(--accent);}
+.search-modal{position:fixed;inset:0;z-index:10010;}
+.search-modal[hidden]{display:none;}
+.search-modal-backdrop{position:absolute;inset:0;background:rgba(10,12,16,.55);}
+.search-modal-box{position:relative;max-width:680px;margin:8vh auto 0;background:var(--bg-card);border:1.5px solid var(--border);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.3);overflow:hidden;}
+.search-modal-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--border);}
+.search-modal-bar i{color:var(--text-secondary);font-size:1.3rem;}
+.search-modal-bar input{flex:1;border:none;background:none;color:var(--text);font-family:inherit;font-size:1.05rem;outline:none;}
+.search-modal-close{background:none;border:none;color:var(--text-secondary);font-size:1.1rem;cursor:pointer;padding:4px 8px;line-height:1;}
+.search-modal-results{max-height:60vh;overflow:auto;}
+.search-modal-results .search-item{display:block;padding:12px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);}
+.search-modal-results .search-item:last-child{border-bottom:none;}
+.search-modal-results .search-item:hover{background:var(--bg-card-hover);}
+.search-modal-results .search-kind{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);}
+.search-modal-results .search-t{display:block;font-weight:700;font-size:.98rem;line-height:1.3;margin-top:1px;}
+.search-modal-results .search-d{display:block;color:var(--text-secondary);font-size:.85rem;line-height:1.4;margin-top:2px;}
+.search-modal-results .search-empty{padding:16px;color:var(--text-secondary);}
+@media(max-width:600px){.search-modal-box{margin:0;border-radius:0;height:100%;max-width:none;}.search-modal-results{max-height:calc(100vh - 62px);}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('searchModal');if(!modal)return;
+  var inp=document.getElementById('navSearchInput'),box=document.getElementById('navSearchResults');
+  var idx=null,loading=false,pending=null;
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function load(cb){if(idx)return cb();if(loading){pending=cb;return;}loading=true;fetch('/search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;cb();if(pending){var p=pending;pending=null;p();}}).catch(function(){});}
+  function render(q){var t=q.trim().toLowerCase();if(t.length<2){box.innerHTML='<div class="search-empty">Введите минимум 2 символа</div>';return;}var w=t.split(/\s+/);var res=idx.filter(function(it){var hay=(it.t+' '+it.d+' '+(it.g||'')+' '+(it.c||'')).toLowerCase();return w.every(function(x){return hay.indexOf(x)>=0;});});var n=res.length;res=res.slice(0,20);if(!n){box.innerHTML='<div class="search-empty">Ничего не найдено</div>';return;}box.innerHTML=res.map(function(it){return '<a class="search-item" href="'+it.u+'"><span class="search-kind">'+esc(it.k)+(it.c?' · '+esc(it.c):'')+'</span><span class="search-t">'+esc(it.t)+'</span><span class="search-d">'+esc(it.d).slice(0,110)+'</span></a>';}).join('')+(n>20?'<div class="search-empty">+ ещё '+(n-20)+' — уточните запрос</div>':'');}
+  function open(){modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){inp.focus();},30);load(function(){render(inp.value);});}
+  function close(){modal.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){if(e.target.closest('.js-search-open')){e.preventDefault();open();}else if(e.target.closest('.js-search-close')){close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)close();});
+  var deb;inp.addEventListener('input',function(){clearTimeout(deb);var q=inp.value;deb=setTimeout(function(){load(function(){render(q);});},110);});
+})();
+</script>
+
+    <main id="main" class="blog-article-wrap">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <a href="/">Главная</a>
+                <span class="breadcrumbs-sep">›</span>
+                <a href="/blog/">Блог</a>
+                <span class="breadcrumbs-sep">›</span>
+                <span aria-current="page">Публикация 1С на веб-сервере на заказ: IIS, Apache и HTTPS</span>
+            </nav>
+
+            <div class="blog-article-layout">
+                <article class="blog-article">
+                    <div class="blog-meta">
+                        <a class="blog-meta-cat" href="/blog/category/development/"><i class="ph ph-bookmark" aria-hidden="true"></i> Разработка</a>
+                        <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин чтения</span>
+                        <time datetime="2026-12-26"><i class="ph ph-calendar" aria-hidden="true"></i> 26 декабря 2026</time>
+                    </div>
+
+                    <h1 class="blog-h1">Публикация 1С на веб-сервере на заказ: IIS, Apache и HTTPS</h1>
+
+                    <p class="blog-lead">Публикация базы 1С даёт вход из браузера и адрес для приложений и обменов. Разбираю IIS и Apache, HTTPS, права, типичные ошибки и то, что нельзя выставлять в интернет без защиты.</p>
+
+                    <div class="blog-tags"><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>публикация базы 1С</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>веб-сервер</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>IIS и Apache</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>безопасность 1С</span></div>
+
+                    <div class="blog-body">
+                        
+<div class="blog-tldr"><strong>Коротко.</strong> Публикация базы 1С на веб-сервере даёт вход из браузера и адрес для внешних сервисов. Её делают на IIS или Apache и наружу выпускают только по HTTPS, с паролями, урезанными правами и без лишних сервисов. Сверено с ИТС и сайтом 1С 26.12.2026.</div>
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю связку 1С с сайтом, CRM и ботом: от 40 000 ₽, точную стоимость называю после разговора. Кейс: <a href="/blog/servis-desk-1c-telegram-max-keys-2026/" data-goal="article_offer_case">Сервис Деск на 1С: задачи, учёт времени и боты в Telegram и MAX</a>.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%201%D0%A1%20%D0%BD%D0%B0%20%D0%B2%D0%B5%D0%B1-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B5%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%3A%20IIS%2C%20Apache%20%D0%B8%20HTTPS%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E%20%D1%81%201%D0%A1." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+
+
+<p>Бухгалтер хочет открыть базу из дома, менеджер с телефона, а разработчик приложения просит «ссылку на 1С». Вам говорят, что базу надо опубликовать. Кто-то ставит галочки в конфигураторе, страница открывается по обычному http, и кажется, что всё готово. Но пароли и данные при этом идут по открытому каналу, а наружу могло уехать больше, чем вы собирались показать.</p>
+
+<h2 id="pochemu">Почему 1С не открывается из браузера сама</h2>
+
+<p>Чтобы тонкий или веб-клиент, приложение или сайт обращались к базе по веб-адресу, между ними и 1С обычно стоит веб-сервер. По <a href="https://its.1c.ru/db/content/edtdoc/src/topics/t000325.html" target="_blank" rel="noopener">документации 1С на ИТС</a>, при публикации регистрируется модуль расширения веб-сервера и виртуальное приложение, создаётся каталог с файлом настроек default.vrd. У файловой базы ещё назначают права на каталог с ней.</p>
+
+<p>Там же перечислено, что стандартно публикуется: тонкий и веб-клиенты, интерфейс OData, все <a href="https://chimitdorzhi.tech/services/web-development/" class="blog-inline-link">веб-сервис</a>ы и HTTP-сервисы конфигурации и расширений. Ненужное можно отключить, но это надо сделать осознанно.</p>
+
+<h2 id="varianty">IIS или Apache, Windows или Linux</h2>
+
+<p>Платформа 1С работает с двумя веб-серверами. <strong>IIS</strong> входит в Windows: удобно, когда 1С уже стоит на Windows и есть тот, кто эту систему обслуживает. <strong>Apache</strong> <a href="https://its.1c.ru/db/content/metod8dev/src/developers/scalability/instructions/i8105978.htm" target="_blank" rel="noopener">работает и в Windows, и в Linux</a>, но сертификат и настройки в нём правят в файлах. Если сервер на Linux, берут Apache, про саму платформу есть статья о <a href="/blog/1s-na-linux-i-astra-linux-ustanovka-servera-i-perenos-bazy-2026/">1С на Linux и Astra Linux</a>.</p>
+
+<p>Публикация нужна не всегда. Удалённый рабочий стол через VPN оставляет базу внутри сети, но людям с телефоном и внешним сервисам он неудобен. Облачная 1С снимает заботы о сервере и ограничивает свободу доработок. Можно ничего не менять, если все работают в одном офисе.</p>
+
+<p>Файловую базу опубликовать тоже можно, но под постоянную работу нескольких людей это слабый вариант. Когда пора на клиент-серверный, какое нужно железо и лицензии, я разобрал в статье <a href="/blog/kakoj-server-nuzhen-dlya-1s-kak-vybrat-i-nastroit-2026/">про сервер для 1С</a>.</p>
+
+<h2 id="bezopasnost">HTTPS, права и то, что нельзя выставлять наружу</h2>
+
+<p>Фирма 1С в <a href="https://its.1c.ru/db/content/metod8dev/src/developers/scalability/instructions/i8105977.htm" target="_blank" rel="noopener">инструкции по IIS</a> (от 31.07.2020) категорически не советует публиковать базы в интернете по обычному HTTP, потому что данные можно перехватить. Там же самоподписанный сертификат не рекомендован для реальных систем.</p>
+
+<p>Без защиты наружу не должны смотреть:</p>
+
+<ul>
+  <li>публикация по http;</li>
+  <li>пользователи 1С без пароля или с простым паролем;</li>
+  <li>порты сервера 1С и СУБД, это моё правило при любой публикации;</li>
+  <li>сервисы и OData, которыми никто не пользуется.</li>
+</ul>
+
+<p>Отдельно смотрят права. В <a href="https://its.1c.ru/db/content/metod8dev/src/platform81/scalability/administration/i8105816.htm" target="_blank" rel="noopener">статье ИТС о безопасности</a> (2015 год, про версию 8.1, принципы полезны и сейчас) сказано: административные функции позволяют выгрузить базу целиком, а без администратора кластера создавать базы на сервере может любой. Как разложить роли, описано в статье про <a href="/blog/prava-dostupa-v-1c-utechka-bazy-2026/">права доступа в 1С</a>.</p>
+
+<p>Есть и штатные средства платформы. В клиент-серверном варианте можно <a href="https://downloads.v8.1c.ru/content/Platform/8_3_17_1469/1cv8upd_8_3_17_1469.htm" target="_blank" rel="noopener">ограничить число попыток входа с неверным паролем</a>. С версии 8.3.26 платформа умеет <a href="https://v8.1c.ru/platforma/news/novoe-v-platforme-8-3-26/" target="_blank" rel="noopener">отсеивать слабые пароли</a>. Для доменных пользователей на IIS можно настроить вход по учётной записи Windows, это описано в <a href="https://its.1c.ru/db/content/metod8dev/src/developers/additional/analytics/i8106016.htm" target="_blank" rel="noopener">руководстве ИТС по HTTPS</a>.</p>
+
+<h2 id="chto-nastraivayut">Что настраивают и что прислать перед началом</h2>
+
+<ul>
+  <li>веб-сервер и модуль расширения 1С;</li>
+  <li>саму публикацию и состав default.vrd;</li>
+  <li>доменное имя, сертификат и привязку HTTPS;</li>
+  <li>брандмауэр и проброс порта на роутере;</li>
+  <li>пользователей, роли, пароли и отдельную учётную запись для обмена;</li>
+  <li>резервную копию перед изменениями.</li>
+</ul>
+
+<p>Перед началом пришлите версию платформы и название конфигурации, вариант базы (файловый или клиент-серверный), ОС сервера, кто и откуда будет заходить и какие сервисы подключаете. Пароли в переписку не присылайте: заведите для работы отдельную временную учётную запись.</p>
+
+<p>Если к базе подключают бота или приложение, посмотрите, как устроен <a href="/blog/odata-1s-podklyuchit-prilozhenie-bez-rasshireniya-2026/">OData в 1С</a>: часто наружу достаточно отдать несколько объектов.</p>
+
+<h2 id="oshibki">Типичные ошибки настройки</h2>
+
+<ul>
+  <li>Конфигуратор запущен без прав администратора, хотя в инструкциях 1С его запускают именно с ними.</li>
+  <li>В IIS не включены расширения и фильтры ISAPI.</li>
+  <li>У файловой базы учётной записи веб-сервера не выданы права на каталог.</li>
+  <li>Оставлен состав публикации по умолчанию со всеми сервисами.</li>
+  <li>Для рабочей системы выпущен самоподписанный сертификат.</li>
+  <li>Базы разных версий платформы висят на одном веб-сервере. По документации ИТС, все они будут использовать расширение той версии, которую публиковали последней.</li>
+</ul>
+
+<p>Если у вас IIS и платформа 8.3.26 или новее, сверьтесь с отдельной статьёй ИТС <a href="https://its.1c.ru/db/metod8dev/content/6034/hdoc" target="_blank" rel="noopener">об особенностях такой публикации</a>.</p>
+
+<h2 id="pod-klyuch">Что входит в работу под ключ</h2>
+
+<ol>
+  <li>Разбираю задачу по вашему описанию: кто заходит, откуда и что подключаете.</li>
+  <li>Проверяю сервер и версию платформы, предлагаю IIS или Apache.</li>
+  <li>Прошу сделать копию базы и пробную публикацию поднимаю на копии, доступной только из вашей сети.</li>
+  <li>Настраиваю HTTPS и оставляю в публикации только нужное.</li>
+  <li>Вместе с вашим администратором разбираю пользователей и права.</li>
+  <li>Публикую рабочую базу, открываю доступ снаружи и проверяю обмены.</li>
+  <li>Оставляю записку: что настроено, как обновить платформу и когда продлевать сертификат.</li>
+</ol>
+
+<p>Работаю удалённо и на вашей инфраструктуре. Домен, аренду сервера и лицензии 1С оформляете и оплачиваете вы. Если понадобится что-то сделать руками, например подключить кабель или перезагрузить роутер кнопкой, это делает человек на вашей стороне. Идём так: короткая переписка, пилот на копии, запуск. Стоимость и срок называю после короткого описания задачи, есть страница <a href="/ceny/">цен</a> и услуга <a href="/services/it-infrastructure/">IT-инфраструктуры</a>.</p>
+
+<h3>Как принять работу</h3>
+
+<ul>
+  <li>Адрес открывается по https из другой сети и с телефона без предупреждения о сертификате.</li>
+  <li>По обычному http войти в базу нельзя.</li>
+  <li>Каждый пользователь входит под своим паролем и видит только своё.</li>
+  <li>У вас есть список опубликованных сервисов, лишних в нём нет.</li>
+  <li>Порты сервера 1С и СУБД из интернета закрыты.</li>
+  <li>Тестовая операция в приложении или обмене дошла до базы.</li>
+  <li>Свежая копия базы сделана и проверена восстановлением.</li>
+</ul>
+
+<h2 id="kogda-ne-nuzhno">Когда это вам не нужно</h2>
+
+<p>Если все сидят в одном офисе и внешних сервисов нет, оставьте тонкий клиент по локальной сети. Если из дома заходит один человек, иногда проще VPN. Если базу обслуживать некому и доработки небольшие, посмотрите в сторону облака. А пока в базе пользователи без паролей и у всех полные права, начните с этого: публиковать её рано.</p>
+
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю связку 1С с сайтом, CRM и ботом: от 40 000 ₽, точную стоимость называю после разговора. Кейс: <a href="/blog/servis-desk-1c-telegram-max-keys-2026/" data-goal="article_offer_case">Сервис Деск на 1С: задачи, учёт времени и боты в Telegram и MAX</a>.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%201%D0%A1%20%D0%BD%D0%B0%20%D0%B2%D0%B5%D0%B1-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B5%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%3A%20IIS%2C%20Apache%20%D0%B8%20HTTPS%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E%20%D1%81%201%D0%A1." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+<h2 id="faq">Частые вопросы</h2>
+
+<h3>Сколько это стоит?</h3>
+<p>Зависит от веб-сервера, состояния сервера, числа баз и того, что подключаете. Сумму называю после описания задачи, ориентиры на странице <a href="/ceny/">цен</a>.</p>
+
+<h3>Можно ли опубликовать на нашем сервере?</h3>
+<p>Да, если на нём подходящая ОС, есть доступ администратора и к конфигуратору. Арендованный сервер тоже подойдёт.</p>
+
+<h3>Нужен ли белый IP и домен?</h3>
+<p>Для входа из интернета нужен адрес, по которому сервер достижим, а доверенный сертификат обычно оформляют на доменное имя. Если белого IP нет, это решается туннелем или арендованным сервером, выбираем по вашей сети.</p>
+
+<h3>Нужны ли новые лицензии 1С?</h3>
+<p>Вход через веб не уменьшает число нужных клиентских лицензий. Свою схему уточните у партнёра 1С до начала работ.</p>
+
+<h2 id="vyvody">Коротко о главном</h2>
+
+<p>Опубликовать базу можно за несколько нажатий, и именно поэтому стоит проверить, что получилось: шифрование, состав сервисов, пароли, права и закрытые порты.</p>
+
+<p>Если хотите, чтобы публикацию сделал и проверил я, напишите мне в Telegram, MAX или VK кодовое слово «ОКОШКО» и одной фразой опишите задачу.</p>
+
+                    </div>
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+<div class="blog-services-offer">
+  <div class="blog-services-offer-eyebrow">Обсудим вашу задачу</div>
+  <h3 class="blog-services-offer-title">Что я делаю для бизнеса</h3>
+  <p class="blog-services-offer-lead">Напишите одной фразой, что нужно. Отвечу, что подойдёт, сколько займёт и сколько стоит. Сообщение уже подготовлено.</p>
+  <ul class="blog-services-offer-list"><li><i class="ph-fill ph-robot"></i> <span>Боты в Telegram, MAX, VK</span></li><li><i class="ph-fill ph-gear"></i> <span>Автоматизация процессов и CRM</span></li><li><i class="ph-fill ph-chart-bar"></i> <span>Аналитика и дашборды</span></li><li><i class="ph-fill ph-globe"></i> <span>Сайты и лендинги под ключ</span></li></ul>
+  <div class="blog-services-offer-ctas">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F%201%D0%A1%20%D0%BD%D0%B0%20%D0%B2%D0%B5%D0%B1-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B5%20%D0%BD%D0%B0%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%3A%20IIS%2C%20Apache%20%D0%B8%20HTTPS%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8E%20%D0%B4%D0%BB%D1%8F%20%D1%81%D0%B2%D0%BE%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0." target="_blank" rel="noopener" class="blog-services-offer-cta">
+      <i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Написать в Telegram
+    </a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="blog-services-offer-cta blog-services-offer-cta-max">
+      <i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> Написать в MAX
+    </a>
+    <a href="https://chimitdorzhi.tech/services/it-infrastructure/" class="blog-services-offer-cta blog-services-offer-cta-max"><i class="ph ph-arrow-right" aria-hidden="true"></i> Опубликовать базу 1С</a>
+  </div>
+</div>
+                    
+                    <section class="blog-related">
+  <h2>Читайте также</h2>
+  <div class="blog-grid"><a class="blog-card" href="/blog/kakoj-server-nuzhen-dlya-1s-kak-vybrat-i-nastroit-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-desktop-tower"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Сервер для 1С: какой нужен, что купить и как настроить</h3>
+  <p>Перед тем как купить сервер для 1С, стоит понять, нужен ли он вообще. Разбираю файловый и клиент-серверный варианты, железо, ОС, лицензии и настройку по документации 1С.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 24 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/odata-1s-podklyuchit-prilozhenie-bez-rasshireniya-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-plugs-connected"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>OData в 1С: как подключить приложение, бота или ИИ без расширения</h3>
+  <p>Стандартный интерфейс OData включается при публикации базы 1С и даёт внешнему приложению, боту или нейросети чтение и запись без расширения конфигурации. Как его опубликовать, какие объекты видны, где ломаются PATCH и PUT, фильтры, права и лицензии, и когда всё же нужен HTTP-сервис. На примере двух моих проектов.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 29 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 8 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/prava-dostupa-v-1c-utechka-bazy-2026/" data-category="security" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-lock-key"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Безопасность</span>
+  <h3>Права доступа в 1С: кто что видит и как не слить базу клиентов изнутри</h3>
+  <p>Общий логин и полные права «чтобы было проще» — прямой путь к утечке базы. Разбираю, кому что открыть в 1С, как найти следы выгрузки и что делать при увольнении.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 18 сентября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 5 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/1s-na-linux-i-astra-linux-ustanovka-servera-i-perenos-bazy-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-linux-logo"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>1С на Linux и Astra Linux: установка сервера и перенос с Windows</h3>
+  <p>1С на Linux ставится штатно, а трудности прячутся в доработках: COM-объекты, внешние компоненты, пути и MS SQL. Разбираю поддерживаемые связки, порядок установки сервера, перенос базы с Windows и путь назад.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 24 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a></div>
+</section>
+                    
+                    <section class="blog-subscribe">
+  <div class="blog-subscribe-body">
+    <strong>Пишу о разработке, ИИ и законах для бизнеса</strong>
+    <p>Разборы, кейсы и практика — без воды. Выходит регулярно, читать 3–5 минут.</p>
+  </div>
+  <div class="blog-subscribe-actions">
+    <a href="https://t.me/chimitdorzhi_studio" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/channel_chimitdorzhi" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-broadcast" aria-hidden="true"></i> MAX</a>
+  </div>
+</section>
+                    
+                    
+                    
+                    
+                    
+                    <a class="blog-offer-cta" href="/predlozheniya/">
+                        <span class="blog-offer-cta-body">
+                            <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">474 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">474 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">474 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">474 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 474 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
+                        </span>
+                        <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
+                    </a>
+                </article>
+
+                <aside class="blog-toc" aria-label="Оглавление">
+  <h2><i class="ph ph-list-bullets" aria-hidden="true"></i> Содержание</h2>
+  <ol><li><a href="#pochemu"><span class="blog-toc-num">01</span> Почему 1С не открывается из браузера сама</a></li>
+<li><a href="#varianty"><span class="blog-toc-num">02</span> IIS или Apache, Windows или Linux</a></li>
+<li><a href="#bezopasnost"><span class="blog-toc-num">03</span> HTTPS, права и то, что нельзя выставлять наружу</a></li>
+<li><a href="#chto-nastraivayut"><span class="blog-toc-num">04</span> Что настраивают и что прислать перед началом</a></li>
+<li><a href="#oshibki"><span class="blog-toc-num">05</span> Типичные ошибки настройки</a></li>
+<li><a href="#pod-klyuch"><span class="blog-toc-num">06</span> Что входит в работу под ключ</a></li>
+<li><a href="#kogda-ne-nuzhno"><span class="blog-toc-num">07</span> Когда это вам не нужно</a></li>
+<li><a href="#faq"><span class="blog-toc-num">08</span> Частые вопросы</a></li>
+<li><a href="#vyvody"><span class="blog-toc-num">09</span> Коротко о главном</a></li></ol>
+</aside>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+    <div class="container footer-inner">
+        <div class="footer-cta">
+            <span class="section-label" data-i18n="footer.label">КОНТАКТ</span>
+            <h2 data-i18n="footer.h1">ЕСТЬ ЗАДАЧА?</h2>
+            <h2 class="text-gradient" data-i18n="footer.h2">ДАВАЙТЕ РЕШИМ.</h2>
+            <div class="footer-actions">
+                <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+                <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+                <a href="mailto:chimitdorzhi26@gmail.com" class="btn btn-ghost">chimitdorzhi26@gmail.com</a>
+                <a href="tel:+971563369591" class="btn btn-ghost"><i class="ph ph-phone" aria-hidden="true"></i> +971 56 336 9591</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 <span data-i18n="footer.copy">Дарижапов Чимитдоржи. Все права защищены.</span></p>
+            <div class="footer-legal">
+                <p class="footer-legal-name" data-i18n="footer.legal_name">RA Standard - F.Z.E</p>
+                <p class="footer-legal-details">
+                    <span data-i18n="footer.legal_licence">Лицензия 57033</span><span> · </span><span data-i18n="footer.legal_authority">Free Zones Authority of Ajman</span>
+                </p>
+                <p class="footer-legal-details" data-i18n="footer.legal_address">Эмират Аджман, ОАЭ</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about/" class="footer-policy-link">Об авторе</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/cases/" class="footer-policy-link">Кейсы</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/slovar/" class="footer-policy-link">Словарь терминов</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/privacy_policy.html" class="footer-policy-link" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/oferta.html" class="footer-policy-link" data-i18n="footer.oferta">Публичная оферта</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/terms.html" class="footer-policy-link" data-i18n="footer.terms">Пользовательское соглашение</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/accessibility/" class="footer-policy-link" data-i18n="footer.a11y">Доступность</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="/i18n.js?v=44" defer></script>
+<script src="/services-i18n.js?v=44" defer></script>
+<script src="/script.js?v=41" defer></script>
+<script src="/search-widget.js?v=1" defer></script>
+    <script>
+    (function(){
+      var bar=document.getElementById('readingProgress');
+      var art=document.querySelector('.blog-article');
+      if(!bar||!art)return;
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){bar.style.display='none';return;}
+      function upd(){
+        var r=art.getBoundingClientRect();
+        var total=art.offsetHeight-window.innerHeight;
+        var passed=Math.min(Math.max(-r.top,0),total);
+        bar.style.width=(total>0?(passed/total*100):0)+'%';
+      }
+      window.addEventListener('scroll',upd,{passive:true});
+      window.addEventListener('resize',upd,{passive:true});
+      upd();
+    })();
+    </script>
+    <script>
+    (function(){
+      var toc=document.querySelector('.blog-toc');
+      if(!toc)return;
+      var links=[].slice.call(toc.querySelectorAll('a[href^="#"]'));
+      if(!links.length)return;
+      var map={};
+      var targets=links.map(function(l){
+        var id=l.getAttribute('href').slice(1);
+        var el=document.getElementById(id);
+        if(el)map[id]=l;
+        return el;
+      }).filter(Boolean);
+      if(!targets.length)return;
+      var current=null;
+      function setActive(id){
+        if(current===id)return;
+        current=id;
+        links.forEach(function(l){l.classList.remove('active');});
+        if(map[id])map[id].classList.add('active');
+      }
+      var obs=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting)setActive(e.target.id);
+        });
+      },{rootMargin:'-20% 0px -70% 0px',threshold:0});
+      targets.forEach(function(t){obs.observe(t);});
+    })();
+    </script>
+</body>
+</html>
