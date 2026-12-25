@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3093**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3103**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1225,6 +1225,7 @@
 
 ## Маркетинг
 
+- [Настройка Яндекс Метрики на заказ: цели, заявки и приёмка](./nastrojka-yandeks-metriki-na-zakaz-celi-zayavki-i-otchety-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-yandeks-metriki-na-zakaz-celi-zayavki-i-otchety-2026/)
 - [О чём писать в канале MAX (Макс): 30 тем по сферам бизнеса](./o-chem-pisat-v-kanale-max-30-tem-po-sferam-biznesa-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/o-chem-pisat-v-kanale-max-30-tem-po-sferam-biznesa-2027/)
 - [Реклама в Яндексе для мастера без агентства: бюджет и ошибки](./reklama-v-yandekse-dlya-mastera-bez-agentstva-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/reklama-v-yandekse-dlya-mastera-bez-agentstva-2027/)
 - [claude-seo: 26 навыков и 19 агентов для SEO-аудита, что умеют](./claude-seo-25-navykov-i-18-agentov-dlya-seo-audita-sayta-chto-realno-umeet-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/claude-seo-25-navykov-i-18-agentov-dlya-seo-audita-sayta-chto-realno-umeet-2026/)
@@ -1397,6 +1398,7 @@
 
 ## Отрасли
 
+- [Настройка МойСклад под ключ: склады, касса и маркетплейсы](./nastrojka-mojsklad-na-zakaz-sklad-kassa-i-marketplejsy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-mojsklad-na-zakaz-sklad-kassa-i-marketplejsy-2026/)
 - [Настройка 1С Розница для магазина: касса, маркировка, обмен](./nastroyka-1s-roznica-dlya-magazina-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-roznica-dlya-magazina-2027/)
 - [Интеграция iiko с 1С: выручка и списания без двойного ввода](./integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026/)
 - [Программа для детского центра: запись, абонементы, посещения](./programma-dlya-detskogo-centra-zapis-abonementy-poseshcheniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-detskogo-centra-zapis-abonementy-poseshcheniya-2027/)
@@ -2186,6 +2188,14 @@
 
 ## Разработка
 
+- [Настройка 1С:Бухгалтерии на заказ: учётная политика, права, обмены](./nastrojka-1s-buhgalterii-na-zakaz-uchet-prava-obmeny-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-buhgalterii-na-zakaz-uchet-prava-obmeny-2026/)
+- [Настройка 1С УНФ для малой фирмы: склад, продажи и касса](./nastrojka-1s-unf-dlya-maloj-firmy-sklad-prodazhi-kassa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-unf-dlya-maloj-firmy-sklad-prodazhi-kassa-2026/)
+- [Настройка 1С:Документооборота на заказ: маршруты, права, 1С](./nastrojka-1s-dokumentooborota-marshruty-soglasovaniya-na-zakaz-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-dokumentooborota-marshruty-soglasovaniya-na-zakaz-2026/)
+- [Настройка Эвотора на заказ: касса, товары, маркировка и 1С](./nastrojka-evotora-na-zakaz-kassa-tovary-markirovka-i-1s-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-evotora-na-zakaz-kassa-tovary-markirovka-i-1s-2026/)
+- [Настройка ТСД на складе на заказ: подключение к 1С и проверка](./nastrojka-tsd-na-sklade-podklyuchenie-k-1s-priemka-i-inventarizaciya-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-tsd-na-sklade-podklyuchenie-k-1s-priemka-i-inventarizaciya-2026/)
+- [Настройка Яндекс 360 для бизнеса: почта, диск и доступы под ключ](./nastrojka-yandeks-360-dlya-organizacii-pochta-disk-i-dostupy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-yandeks-360-dlya-organizacii-pochta-disk-i-dostupy-2026/)
+- [Настройка IP-телефонии в офисе на заказ: номера, запись, CRM](./nastrojka-ip-telefonii-v-ofise-nomera-zapis-i-svyaz-s-crm-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-ip-telefonii-v-ofise-nomera-zapis-i-svyaz-s-crm-2026/)
+- [Настройка DataLens на заказ: дашборд из 1С, таблиц и CRM](./nastrojka-dashborda-v-datalens-na-zakaz-cifry-biznesa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-dashborda-v-datalens-na-zakaz-cifry-biznesa-2026/)
 - [Настройка MikroTik на заказ: VPN, два провайдера и защита офиса](./nastrojka-mikrotik-na-zakaz-vpn-dva-provajdera-i-zashchita-ofisa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-mikrotik-na-zakaz-vpn-dva-provajdera-i-zashchita-ofisa-2026/)
 - [Настройка Astra Linux на заказ: рабочие места, сеть, принтеры, домен](./nastrojka-astra-linux-rabochie-mesta-set-printery-i-domen-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-astra-linux-rabochie-mesta-set-printery-i-domen-2026/)
 - [Настроить Честный знак в 1С и на кассе: сканер и локальный модуль](./nastrojka-chestnogo-znaka-v-1s-i-na-kasse-skaner-i-lokalnyj-modul-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-chestnogo-znaka-v-1s-i-na-kasse-skaner-i-lokalnyj-modul-2026/)
