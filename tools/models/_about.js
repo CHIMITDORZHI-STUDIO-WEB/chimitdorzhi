@@ -221,4 +221,34 @@ module.exports = {
       'By the measurements of the authors the base model decodes 2.6 times faster than Qwen3.5-9B on long requests. In math Instruct trails Qwen3.5-9B: 76.9 against 87.0 on AIME 2026. Choose it when speed on long context and a permissive license matter, and check quality on your own examples.',
     ],
   },
+  'omni-duplex': {
+    ru: [
+      'Обычные голосовые боты работают по очереди: дослушали, распознали, ответили. Здесь модель слушает и говорит одновременно, поэтому её можно перебить на полуслове. Устроена из двух частей: одна отвечает за речь, другая за смысл, и языковую модель во второй части разработчики обещают менять без переобучения речевой.',
+      'Заявлены копирование голоса по образцу, настройка манеры разговора подсказкой и подключение инструментов, в том числе по MCP. В репозитории пока стоит пометка, что полный выпуск впереди. Для рабочего проекта компании модель не подойдёт из-за некоммерческой лицензии, присмотреться стоит как к образцу того, что уже умеет открытая русская речь.',
+    ],
+    en: [
+      'Usual voice bots take turns: listen, recognise, answer. This model listens and speaks at once, so you can cut it off mid-sentence. It has two parts, one for speech and one for meaning, and the developers promise that the language model in the second part can be swapped without retraining the speech one.',
+      'Stated features include voice cloning from a sample, a speaking style set by a system prompt and tool connections, MCP included. The repository still says the full release is ahead. The non-commercial license rules it out for a company product, but it shows what open Russian speech can already do.',
+    ],
+  },
+  'longtail-tts': {
+    ru: [
+      'Японские синтезаторы речи часто спотыкаются на редких сочетаниях иероглифов и словах, которые читаются по-разному в зависимости от смысла. Эту модель дообучили именно на такие случаи: ей достаточно обычного текста, без подписей с произношением.',
+      'Работает на Linux с видеокартой NVIDIA. Код запуска открыт под MIT, но на веса, встроенный голос и на полученные записи коммерческих прав он не даёт.',
+    ],
+    en: [
+      'Japanese speech synthesis often stumbles on rare kanji compounds and on words read differently depending on meaning. This model was tuned for exactly those cases: plain text is enough, with no pronunciation marks.',
+      'It runs on Linux with an NVIDIA GPU. The inference code is open under MIT, but that grants no commercial rights to the weights, the built-in voice or the audio you generate.',
+    ],
+  },
+  alderson: {
+    ru: [
+      'Модель ведёт по каждому пользователю, адресу или машине короткую память в 2 КБ и оценивает новое событие с учётом того, что было раньше. Есть готовый сервис на Rust, который ставится рядом с вашим приложением, и вариант на Python.',
+      'По замерам авторов ложных срабатываний на обычной активности нет, но часть атак она пропускает: на потоке событий облака поймано 65%. Поэтому это дополнительный фильтр рядом с имеющейся защитой, а не замена ей.',
+    ],
+    en: [
+      'The model keeps a short 2 KB memory for each user, address or machine and judges a new event in light of what came before. There is a ready Rust service that sits next to your application and a Python option.',
+      'By the measurements of the authors it raises no false alarms on normal activity, yet it misses some attacks: on the cloud event stream it caught 65%. Treat it as an extra filter next to your existing defences, not a replacement.',
+    ],
+  },
 };
