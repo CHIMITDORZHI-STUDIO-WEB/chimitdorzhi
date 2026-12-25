@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3118**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3124**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -754,6 +754,7 @@
 
 ## Безопасность
 
+- [Настройка UserGate: удалённый доступ, правила и журналы](./nastrojka-usergate-na-zakaz-mezhsetevoj-ekran-i-udalennyj-dostup-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-usergate-na-zakaz-mezhsetevoj-ekran-i-udalennyj-dostup-2026/)
 - [Если Яндекс Клауд (Yandex Cloud) не работает: запасной план](./yandex-klaud-ne-rabotaet-zapasnoy-plan-dlya-sayta-i-bota-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandex-klaud-ne-rabotaet-zapasnoy-plan-dlya-sayta-i-bota-2027/)
 - [Уволился системный администратор: что делать и как принять дела](./uvolilsya-sisadmin-kak-prinyat-servery-paroli-i-kopii-poryadok-dejstvij-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uvolilsya-sisadmin-kak-prinyat-servery-paroli-i-kopii-poryadok-dejstvij-2026/)
 - [Атаки ИИ-агентов на серверы малого бизнеса: приманки и правила обнаружения](./ataki-ii-agentov-na-servery-primanki-i-pravila-obnaruzheniya-dlya-malogo-biznesa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ataki-ii-agentov-na-servery-primanki-i-pravila-obnaruzheniya-dlya-malogo-biznesa-2026/)
@@ -2190,6 +2191,11 @@
 
 ## Разработка
 
+- [Услуги по обновлению 1С: платформа, конфигурация, доработанная база](./obnovlenie-1s-na-zakaz-platforma-konfiguraciya-i-dorabotannaya-baza-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obnovlenie-1s-na-zakaz-platforma-konfiguraciya-i-dorabotannaya-baza-2026/)
+- [Настройка кассы АТОЛ на заказ: драйвер, 1С, маркировка и ТС ПИоТ](./nastrojka-kassy-atol-na-zakaz-drajver-1s-i-markirovka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-kassy-atol-na-zakaz-drajver-1s-i-markirovka-2026/)
+- [Публикация 1С на веб-сервере на заказ: IIS, Apache и HTTPS](./publikaciya-bazy-1s-na-veb-servere-na-zakaz-iis-apache-i-https-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/publikaciya-bazy-1s-na-veb-servere-na-zakaz-iis-apache-i-https-2026/)
+- [Настройка PostgreSQL и MS SQL для 1С на заказ: копии и замер](./nastrojka-postgresql-i-ms-sql-dlya-1s-na-zakaz-kopii-i-obsluzhivanie-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-postgresql-i-ms-sql-dlya-1s-na-zakaz-kopii-i-obsluzhivanie-2026/)
+- [Настройка Kaspersky Security Center на заказ: агенты и политики](./nastrojka-kaspersky-security-center-na-zakaz-agenty-politiki-i-otchety-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-kaspersky-security-center-na-zakaz-agenty-politiki-i-otchety-2026/)
 - [Настройка СБИС (Saby): рабочее место, подпись и обмен с 1С](./nastroyka-sbis-saby-rabochee-mesto-i-obmen-s-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-sbis-saby-rabochee-mesto-i-obmen-s-1s-2027/)
 - [Настройка КриптоПро и электронной подписи на рабочем месте](./nastroyka-kriptopro-i-elektronnoy-podpisi-na-rabochem-meste-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-kriptopro-i-elektronnoy-podpisi-na-rabochem-meste-2027/)
 - [Настройка Диадок: подключение, роуминг и обмен с 1С](./nastroyka-diadoka-podklyuchenie-rouming-i-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-diadoka-podklyuchenie-rouming-i-1s-2027/)
