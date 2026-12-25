@@ -285,6 +285,7 @@ ${METRIKA}</head>
                     ${maxBtn('btn btn-ghost btn-big')}
                         <a href="#web" class="btn btn-ghost btn-big">К продуктам ↓</a>
                     </div>
+                    <p class="dev-cta-note">Работаю удалённо с любым городом: <a href="/regiony/">страницы по регионам</a>.</p>
                 </div>
                 <aside class="dev-hero-side" aria-label="Стек и популярные услуги">
                     <div class="dev-tech-grid" role="list" aria-label="Технологический стек">
@@ -522,4 +523,7 @@ function main() {
   console.log(`\nGenerated: 1 hub + ${services.length} sub-pages = ${services.length + 1} total`);
 }
 
-main();
+if (require.main === module) main();
+
+// Общие блоки страницы для tools/build-regions.js
+module.exports = { head, footer, faqHtml, faqJsonLd, breadcrumbJsonLd, navbar };

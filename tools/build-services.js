@@ -604,6 +604,8 @@ function sitemap() {
     { loc: `${SITE}/mn/`,        priority: '0.9', freq: 'weekly', alts: true },
     { loc: `${SITE}/checklist-152-fz/`, priority: '0.7', freq: 'monthly' },
     { loc: `${SITE}/services/`,  priority: '0.9', freq: 'weekly' },
+    { loc: `${SITE}/regiony/`,   priority: '0.7', freq: 'monthly' },
+    ...require('./regions-data.js').regions.map((r) => ({ loc: `${SITE}/regiony/${r.slug}/`, priority: '0.7', freq: 'monthly' })),
   ];
   for (const svc of services) {
     if (svc.moved) continue; // страница склеена с другой, в sitemap только адрес назначения
