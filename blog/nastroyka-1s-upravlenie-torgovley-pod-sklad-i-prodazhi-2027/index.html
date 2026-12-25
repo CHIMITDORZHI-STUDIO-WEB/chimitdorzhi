@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Настройка 1С УТ под склад и продажи</title>
+    <meta name="description" content="Настройка 1С УТ под склад и продажи: ордерная схема и ячейки, цены и соглашения, права, начальные остатки, проверка перед стартом и цены.">
+    <meta name="keywords" content="настройка 1С УТ, Управление торговлей, ордерный склад, адресное хранение, продажи">
+    <meta name="author" content="Дарижапов Чимитдоржи">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="canonical" href="https://chimitdorzhi.tech/blog/nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027/">
+    <link rel="alternate" hreflang="ru" href="https://chimitdorzhi.tech/blog/nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027/">
+    <link rel="alternate" hreflang="x-default" href="https://chimitdorzhi.tech/blog/nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027/">
+    <link rel="alternate" type="application/rss+xml" title="Блог Чимитдоржи Дарижапова" href="https://chimitdorzhi.tech/blog/feed.xml">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chimitdorzhi.tech/blog/nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027/">
+    <meta property="og:title" content="Настройка 1С УТ под склад и продажи">
+    <meta property="og:description" content="Настройка 1С УТ под склад и продажи: ордерная схема и ячейки, цены и соглашения, права, начальные остатки, проверка перед стартом и цены.">
+    <meta property="og:image" content="https://chimitdorzhi.tech/blog/nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="CHIMITDORZHI.TECH">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Настройка 1С УТ под склад и продажи">
+    <meta name="twitter:description" content="Настройка 1С УТ под склад и продажи: ордерная схема и ячейки, цены и соглашения, права, начальные остатки, проверка перед стартом и цены.">
+    <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027/cover.jpg">
+
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+    <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/phosphor/fill.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/phosphor/regular.css">
+        <link rel="stylesheet" href="/assets/phosphor/fill.css">
+    </noscript>
+    <link rel="stylesheet" href="/style.css?v=79">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Настройка 1С УТ под склад и продажи: порядок до старта",
+  "description": "Настройка 1С УТ под склад и продажи: ордерная схема и ячейки, цены и соглашения, права, начальные остатки, проверка перед стартом и цены.",
+  "image": "https://chimitdorzhi.tech/blog/nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://chimitdorzhi.tech/#person",
+    "name": "Чимитдоржи Дарижапов",
+    "url": "https://chimitdorzhi.tech/about/",
+    "jobTitle": "IT-предприниматель, AI/ML-эксперт, специалист по 152-ФЗ",
+    "sameAs": [
+      "https://t.me/chimitdorzhi",
+      "https://t.me/chimitdorzhi_studio",
+      "https://max.ru/channel_chimitdorzhi",
+      "https://vk.com/chimitdorzhi",
+      "https://www.youtube.com/@chimitdorzhi_studio",
+      "https://github.com/chimitdorzhi",
+      "https://chimitdorzhi.tech/about/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Vanderbilt University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "MongoDB Inc."
+        }
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://chimitdorzhi.tech/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://chimitdorzhi.tech/#website"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chimitdorzhi.tech/blog/nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027/"
+  },
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "keywords": "настройка 1С УТ, Управление торговлей, ордерный склад, адресное хранение, продажи",
+  "articleSection": "Разработка",
+  "inLanguage": "ru",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-lead",
+      ".blog-tldr"
+    ]
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://chimitdorzhi.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://chimitdorzhi.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Настройка 1С УТ под склад и продажи: порядок до старта",
+      "item": "https://chimitdorzhi.tech/blog/nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Можно ли настроить УТ удалённо?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да. На месте нужен человек, который подключит сканер и принтер этикеток и пройдёт с товаром по складу во время проверки."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Сколько времени занимает настройка 1С УТ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Зависит от числа складов, чистоты справочников и доработок. Честный срок появляется после разбора процессов и пробной загрузки номенклатуры."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Нужна ли УТ, если у нас один магазин?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Часто хватает Розницы. Порядок её запуска описан в статье о настройке 1С Розница. УТ берут под опт, несколько складов и сложные условия продаж."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Что делать, если остатки уже разъехались?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Найти причину: непроведённые ордера, отгрузки задним числом, двойные карточки. Потом инвентаризация и корректировка. Без поиска причины расхождения вернутся через месяц."
+      }
+    }
+  ]
+}
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+var inject=function(){for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)};
+var go=function(){('requestIdleCallback' in window)?requestIdleCallback(inject,{timeout:5000}):setTimeout(inject,3000)};var run=function(){var c=null;try{c=JSON.parse(localStorage.getItem('cookieConsent'))}catch(_){}if(c&&c.analytics){go()}else{m.addEventListener('cookieConsent',function(ev){if(ev.detail&&ev.detail.analytics)go()})}};
+(e.readyState==='complete')?run():m.addEventListener('load',run);})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<!-- Цели Метрики: клики по контактам и услугам -->
+<script type="text/javascript">
+(function(){
+  var GOALS = [
+    { re: /t\.me\//i,                     goal: 'tg_click' },
+    { re: /max\.ru\//i,                    goal: 'max_click' },
+    { re: /audit\.chimitdorzhi\.tech/i,    goal: 'audit_click' },
+    { re: /chimitdorzhi\.tech\/services\//i, goal: 'service_click' },
+    { re: /chimitdorzhi\.tech\/predlozheniya\//i, goal: 'offer_click' }
+  ];
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
+    for (var i = 0; i < GOALS.length; i++) {
+      if (GOALS[i].re.test(href)) {
+        try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+</head>
+<body class="wx-read">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+
+    <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo">CHIMITDORZHI<span class="logo-dot">.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" data-i18n="nav.home">Главная</a></li>
+            <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+            <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+            <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+            <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+            <li class="nav-dropdown">
+                <a href="/cases/" class="nav-dropdown-toggle"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i></a>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-label" data-i18n="nav.proj.label">Наши продукты</div>
+                    <a href="https://gerel.space" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title">Gerel.space</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/universe_buryat/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/arey/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.arey">AREY</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </li>
+            <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-search-btn js-search-open" type="button" aria-label="Поиск по сайту"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+            <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Выбор языка">
+                <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+                <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+                <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">
+                <i class="ph ph-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://t.me/chimitdorzhi" target="_blank" class="btn btn-accent nav-cta" data-i18n="nav.cta">СВЯЗАТЬСЯ</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="/" data-i18n="nav.home">Главная</a></li>
+        <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+        <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+        <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+        <li class="mobile-has-submenu">
+            <details>
+                <summary aria-label="Проекты — развернуть"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down" aria-hidden="true"></i></summary>
+                <ul class="mobile-submenu">
+                    <li>
+                        <a href="https://gerel.space" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title">Gerel.space</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/universe_buryat/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/arey/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.arey">AREY</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                    </li>
+                </ul>
+            </details>
+        </li>
+        <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+    </ul>
+    <div class="mobile-controls">
+        <div class="mobile-lang-switcher" role="group" aria-label="Выбор языка">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+            <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle" aria-label="Переключить тему" aria-pressed="false">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-modal-backdrop js-search-close"></div>
+  <div class="search-modal-box">
+    <div class="search-modal-bar">
+      <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+      <input id="navSearchInput" type="search" placeholder="Поиск по статьям и предложениям…" autocomplete="off" aria-label="Поиск по сайту">
+      <button class="search-modal-close js-search-close" type="button" aria-label="Закрыть поиск"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="search-modal-results" id="navSearchResults"></div>
+  </div>
+</div>
+<style>
+.nav-search-btn{background:none;border:none;cursor:pointer;color:var(--text);font-size:1.2rem;padding:8px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;transition:color .2s;}
+.nav-search-btn:hover{color:var(--accent);}
+.search-modal{position:fixed;inset:0;z-index:10010;}
+.search-modal[hidden]{display:none;}
+.search-modal-backdrop{position:absolute;inset:0;background:rgba(10,12,16,.55);}
+.search-modal-box{position:relative;max-width:680px;margin:8vh auto 0;background:var(--bg-card);border:1.5px solid var(--border);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.3);overflow:hidden;}
+.search-modal-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--border);}
+.search-modal-bar i{color:var(--text-secondary);font-size:1.3rem;}
+.search-modal-bar input{flex:1;border:none;background:none;color:var(--text);font-family:inherit;font-size:1.05rem;outline:none;}
+.search-modal-close{background:none;border:none;color:var(--text-secondary);font-size:1.1rem;cursor:pointer;padding:4px 8px;line-height:1;}
+.search-modal-results{max-height:60vh;overflow:auto;}
+.search-modal-results .search-item{display:block;padding:12px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);}
+.search-modal-results .search-item:last-child{border-bottom:none;}
+.search-modal-results .search-item:hover{background:var(--bg-card-hover);}
+.search-modal-results .search-kind{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);}
+.search-modal-results .search-t{display:block;font-weight:700;font-size:.98rem;line-height:1.3;margin-top:1px;}
+.search-modal-results .search-d{display:block;color:var(--text-secondary);font-size:.85rem;line-height:1.4;margin-top:2px;}
+.search-modal-results .search-empty{padding:16px;color:var(--text-secondary);}
+@media(max-width:600px){.search-modal-box{margin:0;border-radius:0;height:100%;max-width:none;}.search-modal-results{max-height:calc(100vh - 62px);}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('searchModal');if(!modal)return;
+  var inp=document.getElementById('navSearchInput'),box=document.getElementById('navSearchResults');
+  var idx=null,loading=false,pending=null;
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function load(cb){if(idx)return cb();if(loading){pending=cb;return;}loading=true;fetch('/search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;cb();if(pending){var p=pending;pending=null;p();}}).catch(function(){});}
+  function render(q){var t=q.trim().toLowerCase();if(t.length<2){box.innerHTML='<div class="search-empty">Введите минимум 2 символа</div>';return;}var w=t.split(/\s+/);var res=idx.filter(function(it){var hay=(it.t+' '+it.d+' '+(it.g||'')+' '+(it.c||'')).toLowerCase();return w.every(function(x){return hay.indexOf(x)>=0;});});var n=res.length;res=res.slice(0,20);if(!n){box.innerHTML='<div class="search-empty">Ничего не найдено</div>';return;}box.innerHTML=res.map(function(it){return '<a class="search-item" href="'+it.u+'"><span class="search-kind">'+esc(it.k)+(it.c?' · '+esc(it.c):'')+'</span><span class="search-t">'+esc(it.t)+'</span><span class="search-d">'+esc(it.d).slice(0,110)+'</span></a>';}).join('')+(n>20?'<div class="search-empty">+ ещё '+(n-20)+' — уточните запрос</div>':'');}
+  function open(){modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){inp.focus();},30);load(function(){render(inp.value);});}
+  function close(){modal.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){if(e.target.closest('.js-search-open')){e.preventDefault();open();}else if(e.target.closest('.js-search-close')){close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)close();});
+  var deb;inp.addEventListener('input',function(){clearTimeout(deb);var q=inp.value;deb=setTimeout(function(){load(function(){render(q);});},110);});
+})();
+</script>
+
+    <main id="main" class="blog-article-wrap">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <a href="/">Главная</a>
+                <span class="breadcrumbs-sep">›</span>
+                <a href="/blog/">Блог</a>
+                <span class="breadcrumbs-sep">›</span>
+                <span aria-current="page">Настройка 1С УТ под склад и продажи: порядок до старта</span>
+            </nav>
+
+            <div class="blog-article-layout">
+                <article class="blog-article">
+                    <div class="blog-meta">
+                        <a class="blog-meta-cat" href="/blog/category/development/"><i class="ph ph-bookmark" aria-hidden="true"></i> Разработка</a>
+                        <span><i class="ph ph-clock" aria-hidden="true"></i> 8 мин чтения</span>
+                        <time datetime="2026-12-25"><i class="ph ph-calendar" aria-hidden="true"></i> 25 декабря 2026</time>
+                    </div>
+
+                    <h1 class="blog-h1">Настройка 1С УТ под склад и продажи: порядок до старта</h1>
+
+                    <p class="blog-lead">Что решить до настройки «Управления торговлей», как выбрать схему склада, настроить продажи и проверить всё на одной сделке перед запуском.</p>
+
+                    <div class="blog-tags"><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>настройка 1С УТ</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>Управление торговлей</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>ордерный склад</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>адресное хранение</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>продажи</span></div>
+
+                    <div class="blog-body">
+                        
+<div class="blog-tldr"><h3>Коротко (TL;DR)</h3><ul>
+<li>Настройка 1С УТ начинается с описания того, как товар приходит, лежит и уходит. Галочки в программе ставят уже под это описание.</li>
+<li>Главные решения: ордерная схема и ячейки на складе, виды цен и соглашения в продажах, права пользователей и дата начальных остатков.</li>
+<li>Ориентир по моему прайсу: доработки 1С от 2 700 ₽ за час, обмен с сайтом, CRM или ботом от 40 000 ₽, бот заказов с 1С от 80 000 ₽.</li>
+</ul></div>
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю связку 1С с сайтом, CRM и ботом: от 40 000 ₽, точную стоимость называю после разговора. Кейс: <a href="/blog/servis-desk-1c-telegram-max-keys-2026/" data-goal="article_offer_case">Сервис Деск на 1С: задачи, учёт времени и боты в Telegram и MAX</a>.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%201%D0%A1%20%D0%A3%D0%A2%20%D0%BF%D0%BE%D0%B4%20%D1%81%D0%BA%D0%BB%D0%B0%D0%B4%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8%3A%20%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA%20%D0%B4%D0%BE%20%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B0%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E%20%D1%81%201%D0%A1." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+
+
+<p>Настройка 1С УТ под склад и продажи проваливается там, где не описан порядок работы. Программу включают «как есть», и через месяц менеджеры продают то, чего нет на полке, кладовщик ведёт свою таблицу, а остаткам никто не верит. В этой статье идёт порядок настройки новой базы «1С:Управление торговлей 11»: что решить на берегу, что включить по складу и продажам и как проверить это до рабочего старта. Переезд со старой редакции здесь не разбираю, для него есть статья <a href="/blog/perehod-s-ut-10-3-na-ut-11-2026/">о переходе с УТ 10.3 на УТ 11</a>.</p>
+
+<h2 id="do-nastroyki">Что решить до настройки</h2>
+<p>Сядьте с кладовщиком и старшим менеджером и ответьте письменно на эти вопросы. Без ответов настройщик будет угадывать.</p>
+<div class="blog-table"><table>
+<thead><tr><th>Вопрос</th><th>На что влияет</th></tr></thead>
+<tbody>
+<tr><td>Сколько юрлиц и складов, есть ли розничные точки?</td><td>Организации, склады, перемещения</td></tr>
+<tr><td>Принимает и отгружает тот же человек, который оформляет документы?</td><td>Ордерная схема</td></tr>
+<tr><td>Ищут ли товар по памяти или по адресу полки?</td><td>Адресное хранение</td></tr>
+<tr><td>Есть ли размеры, цвета, сроки годности, партии?</td><td>Характеристики и серии</td></tr>
+<tr><td>Кто даёт скидки и до какого предела?</td><td>Соглашения и ограничения</td></tr>
+<tr><td>Отгружаете в долг?</td><td>Условия оплаты и контроль задолженности</td></tr>
+<tr><td>Где ведётся бухгалтерия?</td><td>Обмен и общие справочники</td></tr>
+</tbody>
+</table></div>
+
+<h2 id="spravochniki">Функции и справочники</h2>
+<p>Ненужные возможности в УТ можно отключать, это <a href="https://v8.1c.ru/trade/" target="_blank" rel="noopener">заявлено разработчиком</a> и очень помогает небольшой компании: меньше полей, меньше ошибок. Включайте только то, чем будете пользоваться в ближайшие полгода.</p>
+<p>Дальше номенклатура. Это самая трудоёмкая часть и самая недооценённая:</p>
+<ul>
+<li>виды номенклатуры и группы, чтобы товар находили за несколько секунд;</li>
+<li>единицы измерения и упаковки: штука, коробка, паллета;</li>
+<li>характеристики и серии только там, где без них нельзя;</li>
+<li>штрихкоды и артикулы без дублей;</li>
+<li>контрагенты без двойных карточек.</li>
+</ul>
+<p>Если справочники переносите из таблиц, сначала почистите их. Двойная карточка товара даёт два остатка, и оба неверные.</p>
+
+<h2 id="sklad">Настройка 1С УТ для склада</h2>
+<p>У склада есть три уровня сложности. Берите самый простой из тех, что решают вашу задачу.</p>
+<div class="blog-table"><table>
+<thead><tr><th>Вариант</th><th>Как работает</th><th>Кому</th></tr></thead>
+<tbody>
+<tr><td>Простой склад</td><td>Накладная сразу меняет остаток</td><td>Небольшой склад, менеджер сам отгружает</td></tr>
+<tr><td>Ордерная схема</td><td>Накладная говорит, что должно прийти или уйти, кладовщик подтверждает ордером</td><td>Менеджеры и склад работают отдельно</td></tr>
+<tr><td>Ордерная схема и ячейки</td><td>Программа знает место товара, выдаёт задания на размещение и отбор</td><td>Много позиций, товар долго ищут</td></tr>
+</tbody>
+</table></div>
+<p>Ордерную схему можно включить отдельно для поступления и для отгрузки. Адресное хранение доступно только при ордерной схеме и настраивается в карточке склада или помещения. Адрес обычно складывается из секции, линии, стеллажа, яруса и позиции, поэтому до настройки повесьте на стеллажи метки по той же системе.</p>
+<p>Начинать сразу с ячеек я не советую, если люди раньше не работали с ордерами. Сначала ордера, через месяц, когда они проходят без долгов, адреса. Если нужны терминалы сбора данных, посмотрите разбор про <a href="/blog/sklad-v-1c-i-tsd-bez-dorogoy-dorabotki-2026/">склад в 1С и ТСД без дорогой доработки</a>. Когда складу мало возможностей УТ, пригодится статья <a href="/blog/upravlenie-skladom-3-1-i-starye-wms-yacheyki-otbor-specialist-2026/">про «Управление складом» и старые WMS</a>.</p>
+
+<h3>Маркированный товар</h3>
+<p>Если среди товаров есть маркированные, настройку кодов делают вместе со складом: приёмка по электронным документам, сканирование при отгрузке, передача сведений. Откладывать это на потом нельзя, иначе остатки кодов разойдутся с полкой. Что проверить по старым остаткам, описано в материале <a href="/blog/markirovka-ostatkov-na-sklade-2026/">о маркировке остатков на складе</a>.</p>
+
+<h2 id="prodazhi">Настройка продаж: цены, соглашения, заказы</h2>
+<p>В продажах порядок такой.</p>
+<ol>
+<li><strong>Виды цен.</strong> Закупочная, оптовая, розничная и те, что реально нужны. Решите, кто и когда их меняет.</li>
+<li><strong>Соглашения.</strong> Соглашение объединяет цены и условия оплаты. Типовое подходит для группы клиентов, индивидуальное делают для конкретного покупателя.</li>
+<li><strong>Скидки.</strong> Автоматические по условиям и ручные с ограничением по менеджерам или клиентам.</li>
+<li><strong>Статусы заказа.</strong> От согласования и обеспечения до отгрузки и закрытия. Договоритесь, кто переводит заказ из статуса в статус.</li>
+<li><strong>Резервы.</strong> Когда товар закрепляется за заказом и на какой срок. Без правила один менеджер «держит» половину склада.</li>
+<li><strong>Долги.</strong> Отсрочка, лимит и что происходит при просрочке.</li>
+</ol>
+<p>Заказы из сайта, бота или CRM лучше не перебивать руками. Обмен настраивается под ваш состав данных: что уходит из 1С (цены, остатки) и что приходит обратно (заказы, клиенты).</p>
+
+<h2 id="prava">Права, остатки и обмен с бухгалтерией</h2>
+<h3>Права пользователей</h3>
+<p>Менеджеру не нужна себестоимость, кладовщику не нужны цены закупки, и никто кроме ответственного не должен менять документы прошлого месяца. Задайте профили доступа по ролям и поставьте дату запрета изменений после каждой сверки.</p>
+<h3>Начальные остатки</h3>
+<p>Остатки вводят после инвентаризации, датой раньше начала работы в базе. Для расчётов с клиентами и поставщиками оформляют отдельные документы по каждой организации и типу операции. Не переносите цифры из старой таблицы без пересчёта: программа честно повторит все прошлые ошибки.</p>
+<h3>Обмен с 1С:Бухгалтерией</h3>
+<p>УТ передаёт данные в Бухгалтерию. Заранее решите, в какой базе заводят номенклатуру и контрагентов, иначе появятся дубли. Подробности в статье <a href="/blog/nastroit-sinhronizaciyu-baz-1s-torgovlya-i-buhgalteriya-2026/">о синхронизации торговли и бухгалтерии</a>.</p>
+
+<h2 id="proverka">Проверка перед стартом: одна сделка целиком</h2>
+<p>Пустая настройка всегда выглядит исправной. Проведите на копии базы полный круг с настоящими товарами:</p>
+<div class="blog-table"><table>
+<thead><tr><th>Шаг</th><th>Что должно получиться</th></tr></thead>
+<tbody>
+<tr><td>Заказ поставщику и приёмка</td><td>Остаток вырос после подтверждения склада</td></tr>
+<tr><td>Заказ клиента по соглашению</td><td>Цена и скидка подставились сами</td></tr>
+<tr><td>Резерв и второй заказ на тот же товар</td><td>Программа не даёт продать зарезервированное без решения</td></tr>
+<tr><td>Отгрузка с частичной оплатой</td><td>Долг виден в отчёте</td></tr>
+<tr><td>Возврат от клиента</td><td>Товар вернулся на склад, взаиморасчёты сошлись</td></tr>
+<tr><td>Выгрузка в бухгалтерию</td><td>Документы дошли без дублей</td></tr>
+</tbody>
+</table></div>
+<p>Отдельно попросите показать отчёты, по которым будете жить: остатки и свободные остатки, заказы в работе, долги, продажи по менеджерам. Если нужного разреза нет, его делают <a href="/blog/otchety-v-1s-na-zakaz-nastroyka-otchetov-2027/">отдельным отчётом</a>.</p>
+
+<h2 id="posle-starta">Что ломается после старта и где искать причину</h2>
+<div class="blog-table"><table>
+<thead><tr><th>Симптом</th><th>Где искать</th></tr></thead>
+<tbody>
+<tr><td>Остаток в программе есть, на полке пусто</td><td>Отгрузка без ордера, пересорт, неоформленное перемещение</td></tr>
+<tr><td>Товар на складе есть, продать нельзя</td><td>Старые резервы под заказы, которые давно отменены по телефону</td></tr>
+<tr><td>Менеджер видит не ту цену</td><td>Соглашение клиента, дата установки цен, вид цен в заказе</td></tr>
+<tr><td>Долг клиента не сходится</td><td>Оплата не привязана к заказу или договору</td></tr>
+<tr><td>Бухгалтерия получает дубли</td><td>Карточки заводят в двух базах, правила обмена</td></tr>
+</tbody>
+</table></div>
+<p>Первые две недели разбирайте такие случаи каждый день, пока они свежие. Заведите один список: что случилось, в каком документе, кто исправил. Через две недели в нём видно, чего не хватает: настройки, запрета или пятнадцати минут обучения конкретного человека.</p>
+<p>Обучать лучше по ролям и на своих товарах. Менеджеру показывают заказ, резерв и долг. Кладовщику приёмку, отбор и ордера. Руководителю три отчёта и то, что в них означают цифры. Общая лекция про все разделы программы забывается к вечеру.</p>
+
+<h2 id="stoimost">Сколько стоит настройка УТ</h2>
+<p>Все цены из моего прайса и начинаются со слова «от». Точную сумму называю после разбора ваших процессов.</p>
+<div class="blog-table"><table>
+<thead><tr><th>Работа</th><th>Ориентир</th><th>Срок</th></tr></thead>
+<tbody>
+<tr><td>Настройка, печатные формы, отчёты, доработки через расширения</td><td>от 2 700 ₽ за час</td><td>от 1 дня</td></tr>
+<tr><td>Обмен УТ с сайтом, CRM или ботом</td><td>от 40 000 ₽</td><td>от 1 недели</td></tr>
+<tr><td>Маркировка «Честный знак» в 1С</td><td>от 15 000 ₽</td><td>от 3 дней</td></tr>
+<tr><td>Бот заказов с ценами и остатками из 1С</td><td>от 80 000 ₽</td><td>от 2 недель</td></tr>
+<tr><td>Сопровождение после запуска</td><td>от 15 000 ₽ в месяц</td><td>постоянно</td></tr>
+</tbody>
+</table></div>
+<p>Доработки лучше делать расширениями, чтобы обновления вставали без переписывания. Почему так, разобрано в статье <a href="/blog/dorabotki-1c-cherez-rasshireniya-2026/">о доработках через расширения</a>. Что входит в удалённую настройку, читайте в материале про <a href="/blog/uslugi-po-nastroyke-1s-udalenno-chto-vhodit-i-skolko-stoit-2027/">услуги по настройке 1С</a>.</p>
+<p>Если кроме УТ нужны CRM и терминалы на складе, посмотрите страницу о <a href="/predlozheniya/vnedrenie-crm-1s-sklad-dlya-kompanii/">внедрении CRM, 1С и склада</a>: там этапы и порядок приёмки.</p>
+
+<h2 id="kak-rabotayu">Как я работаю и что нужно от вас</h2>
+<p>Настраиваю удалённо и по этапам: разбор процессов, настройка на копии базы, загрузка справочников, проверочная сделка, старт и сопровождение первых дней. От вас нужны доступ к базе, ответы на вопросы из первой таблицы и человек, который вправе решать спорные правила, например кто может снять чужой резерв. Без такого человека настройка останавливается на каждом разногласии между продажами и складом.</p>
+
+<aside class="blog-inline-tg blog-similar" style="grid-template-columns:minmax(0,1fr)" aria-label="Похожая задача">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Похожая задача?</p>
+    <p>Делаю связку 1С с сайтом, CRM и ботом: от 40 000 ₽, точную стоимость называю после разговора. Кейс: <a href="/blog/servis-desk-1c-telegram-max-keys-2026/" data-goal="article_offer_case">Сервис Деск на 1С: задачи, учёт времени и боты в Telegram и MAX</a>.</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%201%D0%A1%20%D0%A3%D0%A2%20%D0%BF%D0%BE%D0%B4%20%D1%81%D0%BA%D0%BB%D0%B0%D0%B4%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8%3A%20%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA%20%D0%B4%D0%BE%20%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B0%C2%BB.%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8E%20%D1%81%201%D0%A1." target="_blank" rel="noopener" class="btn btn-accent" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max"><i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</aside>
+<h2 id="faq">Частые вопросы</h2>
+<h3>Можно ли настроить УТ удалённо?</h3>
+<p>Да. На месте нужен человек, который подключит сканер и принтер этикеток и пройдёт с товаром по складу во время проверки.</p>
+<h3>Сколько времени занимает настройка 1С УТ?</h3>
+<p>Зависит от числа складов, чистоты справочников и доработок. Честный срок появляется после разбора процессов и пробной загрузки номенклатуры.</p>
+<h3>Нужна ли УТ, если у нас один магазин?</h3>
+<p>Часто хватает Розницы. Порядок её запуска описан в статье <a href="/blog/nastroyka-1s-roznica-dlya-magazina-2027/">о настройке 1С Розница</a>. УТ берут под опт, несколько складов и сложные условия продаж.</p>
+<h3>Что делать, если остатки уже разъехались?</h3>
+<p>Найти причину: непроведённые ордера, отгрузки задним числом, двойные карточки. Потом инвентаризация и корректировка. Без поиска причины расхождения вернутся через месяц.</p>
+
+<h2 id="vyvody">С чего начать на этой неделе</h2>
+<p>Ответьте на вопросы из первой таблицы и выгрузите список товаров в файл. По нему сразу видно, сколько там дублей и пустых артикулов, а это главный объём подготовки.</p>
+<p>Пришлите мне ответы и пару примеров ваших заказов. Напишу, какие настройки понадобятся, что придётся дорабатывать и сколько это будет стоить. Заявку можно оставить на странице <a href="/predlozheniya/vnedrenie-crm-1s-sklad-dlya-kompanii/">внедрения 1С и склада</a>.</p>
+
+                    </div>
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+<div class="blog-services-offer">
+  <div class="blog-services-offer-eyebrow">Обсудим вашу задачу</div>
+  <h3 class="blog-services-offer-title">Что я делаю для бизнеса</h3>
+  <p class="blog-services-offer-lead">Напишите одной фразой, что нужно. Отвечу, что подойдёт, сколько займёт и сколько стоит. Сообщение уже подготовлено.</p>
+  <ul class="blog-services-offer-list"><li><i class="ph-fill ph-gear"></i> <span>Настройка и доработка 1С под ваш процесс</span></li><li><i class="ph-fill ph-plugs-connected"></i> <span>Обмен 1С с кассой, сайтом, CRM и ботом</span></li><li><i class="ph-fill ph-database"></i> <span>Программы учёта и надстройки под задачу</span></li><li><i class="ph-fill ph-robot"></i> <span>Боты для заявок, отметок и напоминаний</span></li></ul>
+  <div class="blog-services-offer-ctas">
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%201%D0%A1%20%D0%A3%D0%A2%20%D0%BF%D0%BE%D0%B4%20%D1%81%D0%BA%D0%BB%D0%B0%D0%B4%20%D0%B8%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D0%B6%D0%B8%3A%20%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA%20%D0%B4%D0%BE%20%D1%81%D1%82%D0%B0%D1%80%D1%82%D0%B0%C2%BB.%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D1%83." target="_blank" rel="noopener" class="blog-services-offer-cta">
+      <i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Написать в Telegram
+    </a>
+    <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="blog-services-offer-cta blog-services-offer-cta-max">
+      <i class="ph-fill ph-chat-circle-dots" aria-hidden="true"></i> Написать в MAX
+    </a>
+    <a href="https://chimitdorzhi.tech/ceny/" class="blog-services-offer-cta blog-services-offer-cta-max"><i class="ph ph-arrow-right" aria-hidden="true"></i> Разобрать настройку УТ</a>
+  </div>
+</div>
+                    
+                    <section class="blog-related">
+  <h2>Читайте также</h2>
+  <div class="blog-grid"><a class="blog-card" href="/blog/perehod-s-ut-10-3-na-ut-11-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-arrows-clockwise"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Переход со старой УТ 10.3 на УТ 11: что перенесётся, а что придётся делать заново</h3>
+  <p>Многие годами сидят на УТ 10.3 и боятся переезда. Разбираю, что переносится само, где основная работа и как перейти без остановки бизнеса.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 18 сентября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 5 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/nastroyka-1s-roznica-dlya-magazina-2027/" data-category="industries" data-clicks="0">
+  <span class="blog-card-fresh">Свежее</span>
+  <div class="blog-card-icon"><i class="ph-fill ph-cash-register"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Отрасли</span>
+  <h3>Настройка 1С Розница для магазина: касса, маркировка, обмен</h3>
+  <p>Порядок настройки магазина в 1С:Рознице 3.0: оборудование на кассе, маркировка и ЕГАИС, скидки, обмен и пробный день перед запуском.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 25 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 8 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/uslugi-po-nastroyke-1s-udalenno-chto-vhodit-i-skolko-stoit-2027/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-gear"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Услуги по настройке 1С удалённо: что входит и сколько стоит</h3>
+  <p>Состав настройки 1С по задачам, порядок первой консультации, что проверить до начала, как идёт удалённая работа и ориентиры по цене.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 25 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 7 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/otchety-v-1s-na-zakaz-nastroyka-otchetov-2027/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-chart-bar"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Настройка отчетов в 1С: что сделать самому и когда заказывать отчет</h3>
+  <p>Что в отчётах 1С пользователь настраивает сам, как получать их по расписанию, когда нужен отдельный отчёт и как принять его по проверочной цифре.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 25 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 7 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a></div>
+</section>
+                    
+                    <section class="blog-subscribe">
+  <div class="blog-subscribe-body">
+    <strong>Пишу о разработке, ИИ и законах для бизнеса</strong>
+    <p>Разборы, кейсы и практика — без воды. Выходит регулярно, читать 3–5 минут.</p>
+  </div>
+  <div class="blog-subscribe-actions">
+    <a href="https://t.me/chimitdorzhi_studio" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/channel_chimitdorzhi" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-broadcast" aria-hidden="true"></i> MAX</a>
+  </div>
+</section>
+                    
+                    
+                    
+                    
+                    
+                    <a class="blog-offer-cta" href="/predlozheniya/">
+                        <span class="blog-offer-cta-body">
+                            <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">474 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">474 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">474 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">474 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 474 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
+                        </span>
+                        <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
+                    </a>
+                </article>
+
+                <aside class="blog-toc" aria-label="Оглавление">
+  <h2><i class="ph ph-list-bullets" aria-hidden="true"></i> Содержание</h2>
+  <ol><li><a href="#do-nastroyki"><span class="blog-toc-num">01</span> Что решить до настройки</a></li>
+<li><a href="#spravochniki"><span class="blog-toc-num">02</span> Функции и справочники</a></li>
+<li><a href="#sklad"><span class="blog-toc-num">03</span> Настройка 1С УТ для склада</a></li>
+<li><a href="#prodazhi"><span class="blog-toc-num">04</span> Настройка продаж: цены, соглашения, заказы</a></li>
+<li><a href="#prava"><span class="blog-toc-num">05</span> Права, остатки и обмен с бухгалтерией</a></li>
+<li><a href="#proverka"><span class="blog-toc-num">06</span> Проверка перед стартом: одна сделка целиком</a></li>
+<li><a href="#posle-starta"><span class="blog-toc-num">07</span> Что ломается после старта и где искать причину</a></li>
+<li><a href="#stoimost"><span class="blog-toc-num">08</span> Сколько стоит настройка УТ</a></li>
+<li><a href="#kak-rabotayu"><span class="blog-toc-num">09</span> Как я работаю и что нужно от вас</a></li>
+<li><a href="#faq"><span class="blog-toc-num">10</span> Частые вопросы</a></li>
+<li><a href="#vyvody"><span class="blog-toc-num">11</span> С чего начать на этой неделе</a></li></ol>
+</aside>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+    <div class="container footer-inner">
+        <div class="footer-cta">
+            <span class="section-label" data-i18n="footer.label">КОНТАКТ</span>
+            <h2 data-i18n="footer.h1">ЕСТЬ ЗАДАЧА?</h2>
+            <h2 class="text-gradient" data-i18n="footer.h2">ДАВАЙТЕ РЕШИМ.</h2>
+            <div class="footer-actions">
+                <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+                <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+                <a href="mailto:chimitdorzhi26@gmail.com" class="btn btn-ghost">chimitdorzhi26@gmail.com</a>
+                <a href="tel:+971563369591" class="btn btn-ghost"><i class="ph ph-phone" aria-hidden="true"></i> +971 56 336 9591</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 <span data-i18n="footer.copy">Дарижапов Чимитдоржи. Все права защищены.</span></p>
+            <div class="footer-legal">
+                <p class="footer-legal-name" data-i18n="footer.legal_name">RA Standard - F.Z.E</p>
+                <p class="footer-legal-details">
+                    <span data-i18n="footer.legal_licence">Лицензия 57033</span><span> · </span><span data-i18n="footer.legal_authority">Free Zones Authority of Ajman</span>
+                </p>
+                <p class="footer-legal-details" data-i18n="footer.legal_address">Эмират Аджман, ОАЭ</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about/" class="footer-policy-link">Об авторе</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/cases/" class="footer-policy-link">Кейсы</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/slovar/" class="footer-policy-link">Словарь терминов</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/privacy_policy.html" class="footer-policy-link" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/oferta.html" class="footer-policy-link" data-i18n="footer.oferta">Публичная оферта</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/terms.html" class="footer-policy-link" data-i18n="footer.terms">Пользовательское соглашение</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/accessibility/" class="footer-policy-link" data-i18n="footer.a11y">Доступность</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="/i18n.js?v=44" defer></script>
+<script src="/services-i18n.js?v=44" defer></script>
+<script src="/script.js?v=41" defer></script>
+<script src="/search-widget.js?v=1" defer></script>
+    <script>
+    (function(){
+      var bar=document.getElementById('readingProgress');
+      var art=document.querySelector('.blog-article');
+      if(!bar||!art)return;
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){bar.style.display='none';return;}
+      function upd(){
+        var r=art.getBoundingClientRect();
+        var total=art.offsetHeight-window.innerHeight;
+        var passed=Math.min(Math.max(-r.top,0),total);
+        bar.style.width=(total>0?(passed/total*100):0)+'%';
+      }
+      window.addEventListener('scroll',upd,{passive:true});
+      window.addEventListener('resize',upd,{passive:true});
+      upd();
+    })();
+    </script>
+    <script>
+    (function(){
+      var toc=document.querySelector('.blog-toc');
+      if(!toc)return;
+      var links=[].slice.call(toc.querySelectorAll('a[href^="#"]'));
+      if(!links.length)return;
+      var map={};
+      var targets=links.map(function(l){
+        var id=l.getAttribute('href').slice(1);
+        var el=document.getElementById(id);
+        if(el)map[id]=l;
+        return el;
+      }).filter(Boolean);
+      if(!targets.length)return;
+      var current=null;
+      function setActive(id){
+        if(current===id)return;
+        current=id;
+        links.forEach(function(l){l.classList.remove('active');});
+        if(map[id])map[id].classList.add('active');
+      }
+      var obs=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting)setActive(e.target.id);
+        });
+      },{rootMargin:'-20% 0px -70% 0px',threshold:0});
+      targets.forEach(function(t){obs.observe(t);});
+    })();
+    </script>
+</body>
+</html>
