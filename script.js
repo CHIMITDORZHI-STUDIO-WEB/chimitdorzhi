@@ -473,8 +473,8 @@ document.addEventListener('click', function(e){
           '<label class="cookie-option"><input type="checkbox" id="cookieAnalytics"><span class="cookie-option-info"><strong>Аналитика</strong><small>Яндекс Метрика: статистика посещений, карта кликов и запись действий на странице (Вебвизор). Помогает улучшать сайт.</small></span></label>'+
         '</div>'+
         '<div class="cookie-actions">'+
-          '<button type="button" class="cookie-btn cookie-btn-primary" id="cookieAcceptAll">Разрешить аналитику</button>'+
           '<button type="button" class="cookie-btn cookie-btn-ghost" id="cookieEssentialOnly">Только необходимые</button>'+
+          '<button type="button" class="cookie-btn cookie-btn-primary" id="cookieAcceptAll">Разрешить аналитику</button>'+
           '<button type="button" class="cookie-btn cookie-btn-link" id="cookieCustomize">Настроить</button>'+
           '<button type="button" class="cookie-btn cookie-btn-primary" id="cookieSave" hidden>Сохранить выбор</button>'+
         '</div>'+
