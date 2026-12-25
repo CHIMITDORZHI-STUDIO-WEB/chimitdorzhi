@@ -117,6 +117,8 @@ const MAP = {
   'biznes-plan-2026-shablon': { p: 'lending', u: '/predlozheniya/prototip-poc-investor/', t: 'Сделаю первую версию вашего проекта', x: 'Сайт, бот или прототип, чтобы проверить спрос до больших вложений и показать инвестору.', q: 'Какая идея и что уже есть' },
 };
 
+Object.assign(MAP, require('./article-lead-map-2.js')({ os, MLM, LLM }));
+
 const priceOf = (p) => {
   if (/₽/.test(p)) return p;
   const it = PRICES.find((x) => x.id === p);
