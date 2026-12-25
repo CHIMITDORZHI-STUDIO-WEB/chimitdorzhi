@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3108**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3118**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1398,6 +1398,7 @@
 
 ## Отрасли
 
+- [Настройка iiko для кафе и ресторана: склад, техкарты, касса](./nastroyka-iiko-dlya-kafe-i-restorana-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-iiko-dlya-kafe-i-restorana-2027/)
 - [Настройка МойСклад под ключ: склады, касса и маркетплейсы](./nastrojka-mojsklad-na-zakaz-sklad-kassa-i-marketplejsy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-mojsklad-na-zakaz-sklad-kassa-i-marketplejsy-2026/)
 - [Настройка 1С Розница для магазина: касса, маркировка, обмен](./nastroyka-1s-roznica-dlya-magazina-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-roznica-dlya-magazina-2027/)
 - [Интеграция iiko с 1С: выручка и списания без двойного ввода](./integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026/)
@@ -2189,6 +2190,15 @@
 
 ## Разработка
 
+- [Настройка СБИС (Saby): рабочее место, подпись и обмен с 1С](./nastroyka-sbis-saby-rabochee-mesto-i-obmen-s-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-sbis-saby-rabochee-mesto-i-obmen-s-1s-2027/)
+- [Настройка КриптоПро и электронной подписи на рабочем месте](./nastroyka-kriptopro-i-elektronnoy-podpisi-na-rabochem-meste-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-kriptopro-i-elektronnoy-podpisi-na-rabochem-meste-2027/)
+- [Настройка Диадок: подключение, роуминг и обмен с 1С](./nastroyka-diadoka-podklyuchenie-rouming-i-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-diadoka-podklyuchenie-rouming-i-1s-2027/)
+- [Настройка 1С-Отчетности: как сдавать отчеты из программы](./nastroyka-1s-otchetnosti-sdacha-otchetov-iz-programmy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-otchetnosti-sdacha-otchetov-iz-programmy-2027/)
+- [Настройка принтера этикеток: шаблоны и печать из учета](./nastroyka-printera-etiketok-shablony-i-pechat-iz-ucheta-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-printera-etiketok-shablony-i-pechat-iz-ucheta-2027/)
+- [Настройка 1С ERP: с чего начать и из чего складывается смета](./nastroyka-1s-erp-s-chego-nachat-i-smeta-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-erp-s-chego-nachat-i-smeta-2027/)
+- [Настройка 1С Комплексная автоматизация: порядок и что решить до старта](./nastroyka-1s-kompleksnaya-avtomatizaciya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-kompleksnaya-avtomatizaciya-2027/)
+- [Услуги по настройке Тильды: что входит и сколько стоит](./nastroyka-sayta-na-tilde-chto-vhodit-i-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-sayta-na-tilde-chto-vhodit-i-skolko-stoit-2027/)
+- [Настройка РЕД ОС на рабочих местах: порядок перехода](./nastroyka-red-os-na-rabochih-mestah-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-red-os-na-rabochih-mestah-2027/)
 - [Настройка 1С:Бухгалтерии на заказ: учётная политика, права, обмены](./nastrojka-1s-buhgalterii-na-zakaz-uchet-prava-obmeny-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-buhgalterii-na-zakaz-uchet-prava-obmeny-2026/)
 - [Настройка 1С УНФ для малой фирмы: склад, продажи и касса](./nastrojka-1s-unf-dlya-maloj-firmy-sklad-prodazhi-kassa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-unf-dlya-maloj-firmy-sklad-prodazhi-kassa-2026/)
 - [Настройка 1С:Документооборота на заказ: маршруты, права, 1С](./nastrojka-1s-dokumentooborota-marshruty-soglasovaniya-na-zakaz-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-dokumentooborota-marshruty-soglasovaniya-na-zakaz-2026/)
