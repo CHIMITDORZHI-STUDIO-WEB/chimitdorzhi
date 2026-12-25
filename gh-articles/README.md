@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3103**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3108**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2013,6 +2013,7 @@
 
 - [Услуги по настройке Битрикс24: что входит и в каком порядке](./uslugi-po-nastroyke-bitriks24-chto-vhodit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uslugi-po-nastroyke-bitriks24-chto-vhodit-2027/)
 - [CRM для магазина: что должна уметь и что выбрать](./crm-dlya-magazina-chto-dolzhna-umet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-dlya-magazina-chto-dolzhna-umet-2027/)
+- [Разработка CRM-системы на заказ: когда готовой уже мало](./razrabotka-crm-sistemy-na-zakaz-kogda-gotovoy-malo-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-crm-sistemy-na-zakaz-kogda-gotovoy-malo-2027/)
 - [Программа для учёта клиентов: таблица, CRM или своя](./programma-dlya-ucheta-klientov-tablica-crm-ili-svoya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-klientov-tablica-crm-ili-svoya-2027/)
 - [Программа для коммерческих предложений: КП за несколько минут](./programma-dlya-kommercheskih-predlozheniy-kp-za-minuty-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-kommercheskih-predlozheniy-kp-za-minuty-2027/)
 - [Бесплатный онлайн-консультант на сайт: что выбрать и когда мало](./besplatnyy-onlayn-konsultant-na-sayt-chto-vybrat-i-kogda-ne-hvataet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/besplatnyy-onlayn-konsultant-na-sayt-chto-vybrat-i-kogda-ne-hvataet-2027/)
@@ -2211,6 +2212,10 @@
 - [Настройка 1С ЗУП перед первым расчётом зарплаты](./nastroyka-1s-zup-pered-pervym-raschetom-zarplaty-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-zup-pered-pervym-raschetom-zarplaty-2027/)
 - [Программа для учёта кадров: что выбрать в 2027 году](./programma-dlya-kadrovogo-ucheta-chto-vybrat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-kadrovogo-ucheta-chto-vybrat-2027/)
 - [Настройка 1С УТ под склад и продажи: порядок до старта](./nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027/)
+- [Разработка мобильного приложения: этапы и что подготовить заказчику](./razrabotka-mobilnogo-prilozheniya-etapy-i-chto-podgotovit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-mobilnogo-prilozheniya-etapy-i-chto-podgotovit-2027/)
+- [Разработка чат-ботов для бизнеса: MAX, Telegram и порядок работы](./razrabotka-chat-botov-dlya-biznesa-max-i-telegram-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-chat-botov-dlya-biznesa-max-i-telegram-2027/)
+- [Разработка интернет-магазина под ключ: порядок работы, оплата и доставка](./razrabotka-internet-magazina-pod-klyuch-poryadok-raboty-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-internet-magazina-pod-klyuch-poryadok-raboty-2027/)
+- [Разработка корпоративного сайта: что в нём должно быть](./razrabotka-korporativnogo-sayta-chto-v-nem-dolzhno-byt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-korporativnogo-sayta-chto-v-nem-dolzhno-byt-2027/)
 - [1С не запускается: что проверить самому и когда звать специалиста](./1s-ne-zapuskaetsya-chto-proverit-i-kogda-zvat-specialista-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-ne-zapuskaetsya-chto-proverit-i-kogda-zvat-specialista-2026/)
 - [Как восстановить базу 1С, если она повреждена или удалена](./kak-vosstanovit-bazu-1s-povrezhdena-ili-udalena-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-vosstanovit-bazu-1s-povrezhdena-ili-udalena-2026/)
 - [Ошибка обмена 1С: данные не дошли или задвоились, что делать](./oshibki-obmena-1s-chto-delat-kogda-dannye-ne-doshli-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oshibki-obmena-1s-chto-delat-kogda-dannye-ne-doshli-2026/)
