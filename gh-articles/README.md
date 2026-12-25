@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3085**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3093**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2186,6 +2186,14 @@
 
 ## Разработка
 
+- [Настройка MikroTik на заказ: VPN, два провайдера и защита офиса](./nastrojka-mikrotik-na-zakaz-vpn-dva-provajdera-i-zashchita-ofisa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-mikrotik-na-zakaz-vpn-dva-provajdera-i-zashchita-ofisa-2026/)
+- [Настройка Astra Linux на заказ: рабочие места, сеть, принтеры, домен](./nastrojka-astra-linux-rabochie-mesta-set-printery-i-domen-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-astra-linux-rabochie-mesta-set-printery-i-domen-2026/)
+- [Настроить Честный знак в 1С и на кассе: сканер и локальный модуль](./nastrojka-chestnogo-znaka-v-1s-i-na-kasse-skaner-i-lokalnyj-modul-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-chestnogo-znaka-v-1s-i-na-kasse-skaner-i-lokalnyj-modul-2026/)
+- [Настройка Windows Server на заказ: домен, RDP, права и копии](./nastrojka-windows-server-domen-rdp-prava-i-kopii-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-windows-server-domen-rdp-prava-i-kopii-2026/)
+- [Услуги по настройке Linux-сервера под сайт или программу](./nastrojka-linux-servera-pod-sajt-ili-programmu-na-zakaz-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-linux-servera-pod-sajt-ili-programmu-na-zakaz-2026/)
+- [Доработка сайта на WordPress и услуги по настройке под ключ](./dorabotka-i-nastrojka-sajta-na-wordpress-na-zakaz-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-i-nastrojka-sajta-na-wordpress-na-zakaz-2026/)
+- [Настройка Synology в офисе: права, копии и удалённый доступ](./nastrojka-synology-v-ofise-dostup-kopii-i-udalyonka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-synology-v-ofise-dostup-kopii-i-udalyonka-2026/)
+- [Настройка amoCRM под ключ: воронки, поля, права и перенос базы](./nastrojka-amocrm-na-zakaz-voronki-integracii-i-perenos-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-amocrm-na-zakaz-voronki-integracii-i-perenos-2026/)
 - [Услуги по настройке 1С удалённо: что входит и сколько стоит](./uslugi-po-nastroyke-1s-udalenno-chto-vhodit-i-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uslugi-po-nastroyke-1s-udalenno-chto-vhodit-i-skolko-stoit-2027/)
 - [Услуги программиста 1С: что заказать разово и как описать задачу](./uslugi-programmista-1s-chto-zakazat-razovo-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uslugi-programmista-1s-chto-zakazat-razovo-2027/)
 - [Настройка отчетов в 1С: что сделать самому и когда заказывать отчет](./otchety-v-1s-na-zakaz-nastroyka-otchetov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/otchety-v-1s-na-zakaz-nastroyka-otchetov-2027/)
