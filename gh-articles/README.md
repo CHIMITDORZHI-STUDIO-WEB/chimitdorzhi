@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3124**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3133**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1208,6 +1208,7 @@
 
 ## Киберспорт
 
+- [Программа для компьютерного клуба: что взять готовым, а что дописать](./programma-dlya-kompyuternogo-kluba-dorabotki-i-otchety-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-kompyuternogo-kluba-dorabotki-i-otchety-2027/)
 - [Как заработать на своём сервере майнкрафт честно и по правилам](./svoj-minecraft-server-kak-zarabatyvat-chestno-i-po-pravilam-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoj-minecraft-server-kak-zarabatyvat-chestno-i-po-pravilam-2026/)
 - [Спонсорство в киберспорте: как бренду зайти и не слить бюджет](./sponsorstvo-v-kibersporte-gayd-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sponsorstvo-v-kibersporte-gayd-2026/)
 - [Бизнес на приватном сервере GTA/CS/Minecraft: юнит-экономика, донат-система, риски с правообладателями](./biznes-privatnyy-server-gta-cs-minecraft-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/biznes-privatnyy-server-gta-cs-minecraft-2027/)
@@ -1400,6 +1401,9 @@
 ## Отрасли
 
 - [Настройка iiko для кафе и ресторана: склад, техкарты, касса](./nastroyka-iiko-dlya-kafe-i-restorana-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-iiko-dlya-kafe-i-restorana-2027/)
+- [Программа для швейного производства: пачки кроя, операции и зарплата](./programma-dlya-shveynogo-proizvodstva-uchet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-shveynogo-proizvodstva-uchet-2027/)
+- [Программа для зуботехнической лаборатории: наряды, этапы и сроки](./programma-dlya-zubotehnicheskoy-laboratorii-naryady-i-sroki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-zubotehnicheskoy-laboratorii-naryady-i-sroki-2027/)
+- [Программа для испытательной лаборатории: образцы, приборы, протоколы](./programma-dlya-ispytatelnoy-laboratorii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ispytatelnoy-laboratorii-2027/)
 - [Настройка МойСклад под ключ: склады, касса и маркетплейсы](./nastrojka-mojsklad-na-zakaz-sklad-kassa-i-marketplejsy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-mojsklad-na-zakaz-sklad-kassa-i-marketplejsy-2026/)
 - [Настройка 1С Розница для магазина: касса, маркировка, обмен](./nastroyka-1s-roznica-dlya-magazina-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-roznica-dlya-magazina-2027/)
 - [Интеграция iiko с 1С: выручка и списания без двойного ввода](./integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026/)
@@ -2205,6 +2209,11 @@
 - [Настройка 1С Комплексная автоматизация: порядок и что решить до старта](./nastroyka-1s-kompleksnaya-avtomatizaciya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-kompleksnaya-avtomatizaciya-2027/)
 - [Услуги по настройке Тильды: что входит и сколько стоит](./nastroyka-sayta-na-tilde-chto-vhodit-i-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-sayta-na-tilde-chto-vhodit-i-skolko-stoit-2027/)
 - [Настройка РЕД ОС на рабочих местах: порядок перехода](./nastroyka-red-os-na-rabochih-mestah-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-red-os-na-rabochih-mestah-2027/)
+- [Программа учета инструктажей по охране труда: что вести и что выбрать](./programma-ucheta-instruktazhey-po-ohrane-truda-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-instruktazhey-po-ohrane-truda-2027/)
+- [Программа учета медосмотров работников: сроки, направления, списки](./programma-ucheta-medosmotrov-rabotnikov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-medosmotrov-rabotnikov-2027/)
+- [Программа учета огнетушителей: сроки проверки, перезарядка, журнал](./programma-ucheta-ognetushiteley-sroki-proverki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-ognetushiteley-sroki-proverki-2027/)
+- [Программа учета ключей: выдача, возврат и права доступа](./programma-ucheta-vydachi-klyuchey-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-vydachi-klyuchey-2027/)
+- [Программа учета картриджей и заправок: что записывать и что выбрать](./programma-ucheta-kartridzhey-i-zapravok-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-kartridzhey-i-zapravok-2027/)
 - [Настройка 1С:Бухгалтерии на заказ: учётная политика, права, обмены](./nastrojka-1s-buhgalterii-na-zakaz-uchet-prava-obmeny-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-buhgalterii-na-zakaz-uchet-prava-obmeny-2026/)
 - [Настройка 1С УНФ для малой фирмы: склад, продажи и касса](./nastrojka-1s-unf-dlya-maloj-firmy-sklad-prodazhi-kassa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-unf-dlya-maloj-firmy-sklad-prodazhi-kassa-2026/)
 - [Настройка 1С:Документооборота на заказ: маршруты, права, 1С](./nastrojka-1s-dokumentooborota-marshruty-soglasovaniya-na-zakaz-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-dokumentooborota-marshruty-soglasovaniya-na-zakaz-2026/)
