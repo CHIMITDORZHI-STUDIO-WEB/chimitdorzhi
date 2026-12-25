@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3075**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3085**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1397,6 +1397,7 @@
 
 ## Отрасли
 
+- [Настройка 1С Розница для магазина: касса, маркировка, обмен](./nastroyka-1s-roznica-dlya-magazina-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-roznica-dlya-magazina-2027/)
 - [Интеграция iiko с 1С: выручка и списания без двойного ввода](./integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026/)
 - [Программа для детского центра: запись, абонементы, посещения](./programma-dlya-detskogo-centra-zapis-abonementy-poseshcheniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-detskogo-centra-zapis-abonementy-poseshcheniya-2027/)
 - [Программа для управляющей компании: заявки жильцов и мастера](./programma-dlya-upravlyayushchey-kompanii-zayavki-zhiltsov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-upravlyayushchey-kompanii-zayavki-zhiltsov-2027/)
@@ -2008,6 +2009,8 @@
 
 ## Продажи
 
+- [Услуги по настройке Битрикс24: что входит и в каком порядке](./uslugi-po-nastroyke-bitriks24-chto-vhodit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uslugi-po-nastroyke-bitriks24-chto-vhodit-2027/)
+- [CRM для магазина: что должна уметь и что выбрать](./crm-dlya-magazina-chto-dolzhna-umet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-dlya-magazina-chto-dolzhna-umet-2027/)
 - [Программа для учёта клиентов: таблица, CRM или своя](./programma-dlya-ucheta-klientov-tablica-crm-ili-svoya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-klientov-tablica-crm-ili-svoya-2027/)
 - [Программа для коммерческих предложений: КП за несколько минут](./programma-dlya-kommercheskih-predlozheniy-kp-za-minuty-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-kommercheskih-predlozheniy-kp-za-minuty-2027/)
 - [Бесплатный онлайн-консультант на сайт: что выбрать и когда мало](./besplatnyy-onlayn-konsultant-na-sayt-chto-vybrat-i-kogda-ne-hvataet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/besplatnyy-onlayn-konsultant-na-sayt-chto-vybrat-i-kogda-ne-hvataet-2027/)
@@ -2183,6 +2186,13 @@
 
 ## Разработка
 
+- [Услуги по настройке 1С удалённо: что входит и сколько стоит](./uslugi-po-nastroyke-1s-udalenno-chto-vhodit-i-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uslugi-po-nastroyke-1s-udalenno-chto-vhodit-i-skolko-stoit-2027/)
+- [Услуги программиста 1С: что заказать разово и как описать задачу](./uslugi-programmista-1s-chto-zakazat-razovo-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uslugi-programmista-1s-chto-zakazat-razovo-2027/)
+- [Настройка отчетов в 1С: что сделать самому и когда заказывать отчет](./otchety-v-1s-na-zakaz-nastroyka-otchetov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/otchety-v-1s-na-zakaz-nastroyka-otchetov-2027/)
+- [Доработка сайта на Битрикс: что меняем и сколько стоит](./dorabotka-sayta-na-bitriks-chto-menyaem-i-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-sayta-na-bitriks-chto-menyaem-i-skolko-stoit-2027/)
+- [Настройка 1С ЗУП перед первым расчётом зарплаты](./nastroyka-1s-zup-pered-pervym-raschetom-zarplaty-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-zup-pered-pervym-raschetom-zarplaty-2027/)
+- [Программа для учёта кадров: что выбрать в 2027 году](./programma-dlya-kadrovogo-ucheta-chto-vybrat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-kadrovogo-ucheta-chto-vybrat-2027/)
+- [Настройка 1С УТ под склад и продажи: порядок до старта](./nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027/)
 - [1С не запускается: что проверить самому и когда звать специалиста](./1s-ne-zapuskaetsya-chto-proverit-i-kogda-zvat-specialista-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-ne-zapuskaetsya-chto-proverit-i-kogda-zvat-specialista-2026/)
 - [Как восстановить базу 1С, если она повреждена или удалена](./kak-vosstanovit-bazu-1s-povrezhdena-ili-udalena-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-vosstanovit-bazu-1s-povrezhdena-ili-udalena-2026/)
 - [Ошибка обмена 1С: данные не дошли или задвоились, что делать](./oshibki-obmena-1s-chto-delat-kogda-dannye-ne-doshli-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oshibki-obmena-1s-chto-delat-kogda-dannye-ne-doshli-2026/)
