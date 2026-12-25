@@ -60,15 +60,15 @@ module.exports = [
     toc: T([{ id: 'chto-eto', text: 'Что такое ЭТК' }, { id: 'obyazannosti', text: 'Что обязан работодатель' }, { id: 'sroki', text: 'Сроки и формы' }, { id: 'avtomatizaciya', text: 'Как автоматизировать' }]),
     relatedSlugs: ['ohrana-truda-dokumenty-2026', 'kedo-kadrovyy-edo-perehod-2026', 'voinskiy-uchet-v-kompanii-2026'] }),
 
-  E({ slug: 'ohrana-truda-dokumenty-2026', category: 'legal', heroIcon: 'ph-fill ph-hard-hat',
+  E({ slug: 'ohrana-truda-dokumenty-2026', dateModified: '2026-12-26', category: 'legal', heroIcon: 'ph-fill ph-hard-hat',
     servicesOffer: SVC_HR, ctaInternal: CTA_HR,
     title: 'Охрана труда: обязательные документы для ИП и ООО',
     metaTitle: 'Охрана труда: обязательные документы ИП и ООО',
     metaDescription: 'Охрана труда в малом бизнесе: какие документы обязательны для ИП и ООО с сотрудниками, инструктажи, СОУТ и оценка рисков, штрафы за их отсутствие.',
     metaKeywords: 'охрана труда документы, охрана труда для ип, обязательные документы по охране труда, соут, инструктаж по охране труда',
-    excerpt: 'Какие документы по охране труда обязательны для ИП и ООО с сотрудниками, что с инструктажами, оценкой рисков и СОУТ, штрафы и как вести всё электронно.',
+    excerpt: 'Какие документы по охране труда обязательны для ИП и ООО с сотрудниками, что с инструктажами, оценкой рисков и СОУТ, штрафы и что из этого можно вести электронно.',
     tags: ['охрана труда', 'документы', 'работодателю', 'штрафы'],
-    toc: T([{ id: 'komu-nuzhno', text: 'Кому это обязательно' }, { id: 'dokumenty', text: 'Обязательные документы' }, { id: 'shtrafy', text: 'Штрафы за отсутствие' }, { id: 'avtomatizaciya', text: 'Как вести электронно' }]),
+    toc: T([{ id: 'komu-nuzhno', text: 'Кому это обязательно' }, { id: 'dokumenty', text: 'Обязательные документы' }, { id: 'shtrafy', text: 'Штрафы за отсутствие' }, { id: 'avtomatizaciya', text: 'Что можно вести электронно' }]),
     relatedSlugs: ['elektronnye-trudovye-knizhki-2026', 'voinskiy-uchet-v-kompanii-2026', 'kedo-kadrovyy-edo-perehod-2026'] }),
 
   // === Сайт для профессии ===
