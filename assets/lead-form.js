@@ -14,6 +14,7 @@
     var status = form.querySelector('.lead-status');
     var f = function (n) { return form.elements[n]; };
     var started = false;
+    var btnLabel = form.getAttribute('data-btn') || 'Отправить заявку';
 
     function setErr(input, errId, bad) {
       var err = document.getElementById(errId);
@@ -27,6 +28,7 @@
       [['name', 'leadNameErr', function (v) { return v.trim().length < 2; }],
        ['contact', 'leadContactErr', function (v) { return v.trim().length < 3; }]].forEach(function (c) {
         var el = f(c[0]);
+        if (!el) return; // в короткой форме статьи имени нет
         if (setErr(el, c[1], c[2](el.value))) { bad = true; first = first || el; }
       });
       if (setErr(f('consent'), 'leadConsentErr', !f('consent').checked)) { bad = true; first = first || f('consent'); }
@@ -38,14 +40,14 @@
       var m = f('message');
       // Заранее подставленный текст повторяет первую строку, его не дублируем.
       if (m.value.trim() && m.value !== m.defaultValue) parts.push(m.value.trim());
-      if (f('name').value.trim()) parts.push('Меня зовут ' + f('name').value.trim() + '.');
+      if (f('name') && f('name').value.trim()) parts.push('Меня зовут ' + f('name').value.trim() + '.');
       return TG + encodeURIComponent(parts.join('\n'));
     }
     function busy(on) {
       form.classList.toggle('is-loading', on);
       btn.disabled = on;
       btn.setAttribute('aria-busy', on ? 'true' : 'false');
-      btnText.textContent = on ? 'Отправляю…' : 'Отправить заявку';
+      btnText.textContent = on ? 'Отправляю…' : btnLabel;
     }
 
     // Ошибку поля убираем, как только человек начал его исправлять.
@@ -67,7 +69,7 @@
       if (!check()) return;
       busy(true);
       var body = {
-        name: f('name').value, contact: f('contact').value, message: f('message').value,
+        name: f('name') ? f('name').value : 'Из статьи, имя не спрашивали', contact: f('contact').value, message: f('message').value,
         website: f('website').value, consent: true,
         source: form.getAttribute('data-source') || '', page: location.href,
       };
@@ -113,12 +115,16 @@
     if (text && text.charAt(0) !== '@') form.elements.message.value = text;
     var box = document.getElementById('zayavka');
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (box) box.scrollIntoView({ behavior: reduce ? 'instant' : 'smooth', block: 'start' });
+    if (!box) return;
+    // В длинной статье плавная прокрутка сбивается, пока догружаются картинки: далеко переходим сразу.
+    var far = Math.abs(box.getBoundingClientRect().top) > innerHeight * 2;
+    var go = function (b) { box.scrollIntoView({ behavior: b, block: 'start' }); };
+    var off = function () { var t = box.getBoundingClientRect().top; return t < -40 || t > innerHeight * 0.6; };
+    go(reduce || far ? 'instant' : 'smooth');
     setTimeout(function () {
-      // Если плавная прокрутка не дошла (вкладка в фоне, старый браузер), переходим сразу.
-      var top = box ? box.getBoundingClientRect().top : 0;
-      if (box && (top < -40 || top > innerHeight * 0.6)) box.scrollIntoView({ behavior: 'instant', block: 'start' });
-      form.elements.name.focus({ preventScroll: true });
+      if (off()) go('instant');
+      (form.elements.name || form.elements.message).focus({ preventScroll: true });
     }, 600);
+    setTimeout(function () { if (off() && form.contains(document.activeElement)) go('instant'); }, 1300);
   });
 })();

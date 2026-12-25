@@ -1911,6 +1911,25 @@ module.exports = [
     "monthly": "лицензия CRM от 2 500 ₽"
   },
   {
+    "id": "ustanovka-servisa-na-server",
+    "group": "c1",
+    "section": "Учёт и автоматизация",
+    "name": "Установка одного сервиса на ваш сервер",
+    "what": "База знаний, трекер задач, облачный диск, почта, VPN или локальная нейросеть: установка, доступы, копии",
+    "price": {
+      "kind": "price",
+      "value": 15000,
+      "unit": "once",
+      "prefix": ""
+    },
+    "priceRaw": "от 15 000 ₽",
+    "term": {
+      "days": 2,
+      "label": "от 2 дней"
+    },
+    "monthly": "сервер от 1 000 ₽"
+  },
+  {
     "id": "gotovye-sistemy-na-servere-klienta",
     "group": "c1",
     "section": "Учёт и автоматизация",

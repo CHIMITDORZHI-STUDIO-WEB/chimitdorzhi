@@ -11,8 +11,8 @@ const esc = (s) => String(s == null ? '' : s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 // Подключение стилей и скрипта: в <head> и перед </body> соответственно.
-const leadFormHead = () => `<link rel="stylesheet" href="/assets/lead-form.css?v=${ASSET_V}">\n`;
-const leadFormScript = () => `<script src="/assets/lead-form.js?v=${ASSET_V}" defer></script>`;
+const leadFormHead = (v = ASSET_V) => `<link rel="stylesheet" href="/assets/lead-form.css?v=${v}">\n`;
+const leadFormScript = (v = ASSET_V) => `<script src="/assets/lead-form.js?v=${v}" defer></script>`;
 
 /**
  * @param {object} o
@@ -64,4 +64,36 @@ function leadForm(o) {
 </section>`;
 }
 
-module.exports = { leadForm, leadFormHead, leadFormScript, LEAD_URL };
+// Короткая форма внутри статьи: контакт, суть и согласие. Имя не спрашиваем.
+function articleLeadForm(o) {
+  return `<section class="lead lead-art" id="zayavka" aria-labelledby="leadH">
+  <div class="lead-intro">
+    <p class="lead-h" id="leadH" role="heading" aria-level="2">${esc(o.title)}</p>
+    <p>${esc(o.price.charAt(0).toUpperCase() + o.price.slice(1))}. ${o.note ? esc(o.note) + ' ' : ''}Сначала посмотрю вашу ситуацию и назову точную сумму и срок, потом решаете вы.</p>
+  </div>
+  <form class="lead-form" action="${LEAD_URL}" method="post" novalidate data-source="${esc(o.source)}" data-tg="${esc(o.tgText || '')}" data-btn="${esc(o.btn)}">
+    <div class="lead-field">
+      <label class="lead-label" for="leadMsg">Что случилось или что нужно</label>
+      <textarea id="leadMsg" name="message" rows="3" maxlength="2000" placeholder="${esc(o.ask)}"></textarea>
+    </div>
+    <div class="lead-field">
+      <label class="lead-label" for="leadContact">Телефон, Telegram или MAX</label>
+      <input id="leadContact" name="contact" type="text" autocomplete="tel" maxlength="160" required aria-describedby="leadContactErr" placeholder="+7 900 000-00-00 или @username">
+      <span class="lead-err" id="leadContactErr" hidden>Оставьте контакт, иначе я не смогу ответить</span>
+    </div>
+    <div class="lead-hp" aria-hidden="true"><input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
+    <label class="lead-consent">
+      <input name="consent" type="checkbox" required aria-describedby="leadConsentErr">
+      <span>Согласен на обработку персональных данных по <a href="/privacy_policy.html" target="_blank" rel="noopener">политике конфиденциальности</a></span>
+    </label>
+    <span class="lead-err" id="leadConsentErr" hidden>Без согласия я не могу принять заявку</span>
+    <div class="lead-actions">
+      <button type="submit" class="btn btn-accent lead-submit"><span>${esc(o.btn)}</span></button>
+      ${o.alt || ''}
+    </div>
+    <div class="lead-status" role="status" aria-live="polite"></div>
+  </form>
+</section>`;
+}
+
+module.exports = { articleLeadForm, leadForm, leadFormHead, leadFormScript, LEAD_URL };

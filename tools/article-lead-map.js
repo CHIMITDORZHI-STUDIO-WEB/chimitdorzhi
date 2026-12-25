@@ -1,0 +1,148 @@
+// Предложение и короткая форма заявки внутри самых посещаемых статей.
+// Имеет приоритет над article-offer-map.js. Ключ: slug статьи.
+// p: id позиции прайса (prices-data.js) или готовая строка цены; t: заголовок; x: что сделаю;
+// q: подсказка в поле «Задача»; u: страница услуги; note: уточнение к цене.
+// Если t и x не заданы, берутся из блока blog-cta-internal самой статьи.
+const PRICES = require('./prices-data.js');
+
+const INSTALL = 'ustanovka-servisa-na-server';
+const OS = '/predlozheniya/open-source-pod-klyuch/';
+const MLM = { p: 'lending' };
+const LLM = { p: `На одном компьютере ${PRICES.find((x) => x.id === INSTALL).priceRaw}, на сервере для команды ${PRICES.find((x) => x.id === 'svoy-ii-na-servere-kompanii').priceRaw}` };
+const os = (t, x, q, u) => ({ p: INSTALL, t, x, q, u: u || OS });
+
+const MAP = {
+  // Сетевые компании: читают и партнёры, им предлагаем сайт
+  'whieda-obzor-2026': MLM, 'greenleaf-obzor-2026': MLM, 'sibirskoe-zdorovie-obzor-2026': MLM, 'fohow-obzor-2026': MLM,
+  'nl-international-obzor-2026': MLM, 'greenway-obzor-2026': MLM, 'm-international-obzor-2026': MLM, 'mlm-industrii-gde-rabotaet-2026': MLM,
+  'oriflame-vs-sibirskoe-zdorovie-vs-faberlik-2026': { p: 'lending', u: '/predlozheniya/sayt-distributora/', t: 'Соберу личный сайт партнёру сетевой компании', x: 'Страница с вашим именем, продуктами и формой заявки. Обращения приходят вам в мессенджер, без обещаний дохода.', q: 'С какой компанией работаете и где сейчас ищете клиентов' },
+  'kontent-plan-dlya-setevika-30-dney-2026': { p: 'ii-publikaciya-v-socseti' },
+
+  // 1С, маркировка, обмены
+  'token-chestnyy-znak-oshibka-400-uuid-2026': { p: 'markirovka-chestnyy-znak', u: '/predlozheniya/chestnyy-znak-markirovka/', t: 'Восстановлю обмен 1С с Честным знаком', x: 'Подключусь удалённо, найду, на каком шаге падает получение токена, настрою вход и проверю обмен на вашем документе. Если вы вернулись на JWT, заранее подготовлю переход на UUID.', q: 'Какая у вас программа 1С и версия, какой текст ошибки', b: 'Починить обмен' },
+  'uskorenie-1c-postgresql': { p: 'razrabotka-po-chasam', u: '/services/devops/', t: 'Найду, почему тормозит ваша 1С на PostgreSQL', x: 'Проверю настройки базы, диски, память и тяжёлые запросы, исправлю то, что решается настройкой, и покажу замеры до и после.', q: 'Сколько пользователей, размер базы и что именно работает медленно', b: 'Ускорить 1С' },
+  'integraciya-sayta-s-1c-2026': { p: '1s-i-sayt-crm-bot' },
+  'vypiska-sberbanka-v-1s-ne-gruzitsya-sber-api-2026': { p: 'dorabotka-1s', u: '/services/accounting-automation/', t: 'Настрою загрузку выписки Сбербанка в 1С', x: 'Разберусь, почему выписка не грузится, настрою обмен с банком или загрузку файлом и проверю на ваших платежах.', q: 'Какая у вас 1С, как грузили выписку раньше и что пишет сейчас', b: 'Настроить выписку' },
+  'obmen-zup-i-buhgalteriya-posle-obnovleniya-kd2-rib-2026': { p: 'dorabotka-1s', u: '/services/accounting-automation/', t: 'Починю обмен ЗУП и Бухгалтерии после обновления', x: 'Сделаю копию баз, найду причину сбоя в правилах обмена, исправлю и проведу контрольную выгрузку.', q: 'Версии ЗУП и Бухгалтерии, после какого обновления сломалось, текст ошибки', b: 'Починить обмен' },
+  'palletnyy-uchet-1c-ut-11-5-2026': { p: 'mobilnoe-prilozhenie-s-1s', u: '/predlozheniya/palletnyy-uchet-na-tsd-1c/', t: 'Сделаю паллетный учёт на терминалах для вашей 1С', x: 'Приёмка, сборка и отгрузка паллетами на ТСД, данные сразу в 1С. Небольшие доработки УТ считаю по часам.', q: 'Какая у вас 1С, есть ли терминалы и сколько паллет в день' },
+
+  // Свой ИИ
+  'skolko-ram-dlya-lokalnogo-ii-2026': LLM, 'ollama-vs-lm-studio-2026': LLM, 'qwen-uncensored-lokalno-2026': LLM,
+  'lokalnyy-llm-na-noutbuke-2026': { ...LLM, u: '/predlozheniya/privatnoe-ai-oblako/' }, 'kakoy-lokalnyy-llm-vybrat-2026': LLM,
+  'strata-svoy-ii-na-igrovoy-videokarte-lokalnyy-api-2026': { ...LLM, u: '/predlozheniya/privatnoe-ai-oblako/', t: 'Поставлю свой ИИ на вашу видеокарту', x: 'Проверю, какую модель потянет ваше железо, установлю её и подключу к рабочим программам через API.', q: 'Какая видеокарта, сколько памяти и для чего нужна модель' },
+  'lokalnyy-ii-na-slabom-noutbuke-2026': { ...LLM, u: '/predlozheniya/privatnoe-ai-oblako/', t: 'Настрою локальный ИИ под ваш компьютер', x: 'Подберу модель, которая не будет тормозить на вашем железе, установлю и покажу, как с ней работать. Если компьютер слабый, скажу об этом сразу.', q: 'Какой компьютер, сколько памяти и какие задачи' },
+  'portativnyy-ii-na-fleshke-2026': { ...LLM, u: '/predlozheniya/privatnoe-ai-oblako/', t: 'Соберу переносной ИИ, который работает без интернета', x: 'Подготовлю накопитель с моделью и простым запуском, проверю на вашем компьютере и подключу ваши документы, если нужно.', q: 'На каких компьютерах запускать и для каких задач' },
+  'besplatnye-ai-agenty-2026': { p: 'ii-konsultant', note: 'Агент с действиями в CRM и 1С от 150 000 ₽.' },
+  'kak-sozdat-ai-agenta-2026': { p: 'ii-konsultant', t: 'Нужен агент без самостоятельной сборки?', x: 'Соберу агента под вашу задачу: сценарий, прототип, связь с CRM и мессенджерами, передача сложных случаев человеку.', q: 'Какую работу хотите отдать агенту', u: '/services/ai-agents/', note: 'Агент с действиями в CRM и 1С от 150 000 ₽.' },
+  'rossiyskiy-ai-stack-2026': { p: 'ii-konsultant' },
+  'ai-agent-vyzov-instrumentov-gigachat-2026': { p: 'ii-agent', u: '/services/ai-agents/', t: 'Соберу агента на GigaChat или YandexGPT под вашу задачу', x: 'Опишу инструменты, подключу CRM, 1С или базу, добавлю проверку действий и передачу человеку.', q: 'Что агент должен делать и с какими системами работать' },
+  'dify-ai-prilozheniya-2026': os('Разверну Dify на вашем сервере', 'Поставлю платформу, подключу модель, загружу ваши документы и соберу первое рабочее приложение.', 'Какое приложение хотите собрать и где будет сервер'),
+  'gemini-skills-svoy-assistent-bez-razrabotchika-2026': { p: 'ii-konsultant', u: '/services/ai-agents/', t: 'Настрою ассистента под вашу работу', x: 'Перенесу ваши инструкции, загружу документы и подключу ассистента к мессенджеру, чтобы им пользовалась вся команда.', q: 'Какую работу хотите передать ассистенту' },
+  'whisperx-transkribaciya-rechi-2026': { p: INSTALL, note: 'Протоколы встреч с поручениями от 50 000 ₽.' },
+  'moneyprinterturbo-ai-video-2026': { p: INSTALL },
+
+  // Серверы и инфраструктура
+  'sboy-dc-oblachnogo-provaydera-yandex-cloud-chto-delat-saytu-botu-crm-2026': { p: 'it-infrastruktura', u: '/services/devops/', t: 'Сделаю запасной вариант на случай сбоя провайдера', x: 'Настрою копии в другом месте, проверю восстановление и напишу план, что включать первым: сайт, бота или CRM.', q: 'Что у вас работает на сервере, у какого провайдера, есть ли копии', b: 'Защититься от сбоя' },
+  'svoy-oblachnyy-disk-2026': { p: INSTALL },
+  'svoy-vps-dlya-razrabotchika-2026': { p: INSTALL }, 'besplatnyy-vps-2026': { p: INSTALL },
+  'pritunl-korporativnyy-vpn-2026': { p: INSTALL },
+  'migraciya-na-astra-linux-2026': { p: 'perehod-na-rossiyskoe-po' },
+  'stalwart-pochtovyy-server-2026': os('Подниму почтовый сервер компании на Stalwart', 'Настрою домен, SPF, DKIM и DMARC, заведу ящики, перенесу письма и проверю, что почта не попадает в спам.', 'Сколько ящиков и где почта сейчас'),
+  'pangolin-bezopasnyy-dostup-k-servisam-2026': os('Настрою безопасный доступ к вашим внутренним сервисам', 'Поставлю Pangolin, закрою лишние порты и дам сотрудникам вход только туда, куда нужно.', 'К каким сервисам нужен доступ и сколько людей', '/services/secure-remote-access/'),
+  'scanopy-avtomaticheskaya-shema-seti-ofisa-i-prilozheniy-2026': os('Сниму карту вашей сети и поставлю Scanopy', 'Покажу, что подключено в офисе, где слабые места и что устарело. Карта останется у вас и будет обновляться.', 'Сколько компьютеров и есть ли свой сервер', '/services/it-infrastructure/'),
+  'yopass-odnorazovye-ssylki-dlya-paroley-klientam-2026': os('Поставлю Yopass на ваш домен', 'Пароли клиентам будут уходить ссылкой на один просмотр. Настрою сервер, HTTPS и покажу команде, как пользоваться.', 'Есть ли сервер и домен, сколько человек будет пользоваться'),
+  'frigate-umnoe-videonablyudenie-2026': os('Настрою Frigate с вашими камерами', 'Подключу камеры, зоны и распознавание людей и машин, уведомления придут в мессенджер.', 'Сколько камер, какие модели и какой есть компьютер или сервер', '/services/computer-vision/'),
+  'openwisp-upravlenie-wifi-2026': os('Настрою управление Wi-Fi и гостевую сеть', 'Поставлю OpenWISP, подключу точки доступа и вход для гостей с учётом требований к идентификации.', 'Сколько точек доступа, какие модели и где'),
+  'srs-strim-server-2026': { p: INSTALL },
+  'umami-analitika-bez-google-2026': os('Поставлю Umami на ваш сервер', 'Счётчик на своём домене, данные у вас. Настрою цели: заявки, звонки, клики в мессенджер.', 'Адрес сайта и что хотите считать'),
+
+  // Готовые системы на своём сервере
+  'snipe-it-uchet-orgtehniki-2026': { p: INSTALL }, 'bookstack-baza-znaniy-2026': { p: INSTALL }, 'redmine-upravlenie-proektami-2026': { p: INSTALL },
+  'budibase-vnutrennie-prilozheniya-2026': os('Разверну Budibase и соберу первое приложение', 'Поставлю на ваш сервер, подключу базу или таблицы и настрою доступы. Приложение под ваш процесс считаю отдельно.', 'Какой процесс сейчас ведёте в таблицах'),
+  'outline-baza-znaniy-2026': os('Разверну Outline на вашем сервере', 'Поставлю базу знаний, настрою вход сотрудникам и копии, перенесу документы из Notion или файлов.', 'Сколько сотрудников и где документы сейчас'),
+  'wiki-js-korporativnaya-wiki-2026': os('Разверну Wiki.js на вашем сервере', 'Настрою разделы, права и резервные копии, перенесу первые документы.', 'Сколько сотрудников и где документы сейчас'),
+  'inventree-skladskoy-uchet-2026': os('Разверну InvenTree под ваш склад', 'Поставлю систему, загружу номенклатуру из таблицы, настрою места хранения и печать этикеток.', 'Сколько позиций и как ведёте учёт сейчас'),
+  'espocrm-besplatnaya-crm-2026': os('Разверну EspoCRM и настрою под ваши продажи', 'Поставлю на ваш сервер, заведу этапы сделок и сотрудников, перенесу клиентов из таблицы.', 'Сколько менеджеров и где клиенты сейчас'),
+  'plane-upravlenie-proektami-2026': os('Разверну Plane для вашей команды', 'Поставлю на ваш сервер, настрою проекты и роли, перенесу задачи из Jira, Trello или таблиц.', 'Сколько человек и где задачи сейчас'),
+  'mattermost-korporativnyy-messenger-2026': os('Разверну Mattermost для вашей компании', 'Поставлю мессенджер на ваш сервер, заведу сотрудников и каналы, настрою телефоны и копии.', 'Сколько сотрудников и чем пользуетесь сейчас'),
+  'medusa-headless-magazin-2026': { p: 'internet-magazin', u: '/services/web-development/', t: 'Соберу интернет-магазин на Medusa', x: 'Витрина, корзина, оплата, доставка и обмен с учётом. Магазин остаётся на вашем сервере.', q: 'Что продаёте, сколько товаров и есть ли сайт сейчас' },
+  'h5p-interaktivnye-uroki-2026': { p: INSTALL },
+
+  // Закон
+  'kak-pomechat-instagram-whatsapp-meta-na-sayte-2026': { p: 'audit-sayta-po-152-fz', u: '/services/rkn-audit/', t: 'Проверю ваш сайт и расставлю пометки за вас', x: 'Найду упоминания и ссылки на Instagram, WhatsApp и Facebook, заодно проверю формы, cookie и политику. Пришлю список с исправлениями.', q: 'Адрес вашего сайта', b: 'Проверить сайт' },
+  '152-fz-dlya-psihologa-2026': { p: 'privedenie-v-poryadok-po-152-fz', note: 'Только проверка от 15 000 ₽.' },
+  'cookie-banner-zakon': { p: 'privedenie-v-poryadok-po-152-fz', note: 'Только проверка от 15 000 ₽.' },
+  'audit-152-fz-2026': { p: 'audit-sayta-po-152-fz', u: '/services/rkn-audit/', t: 'Проведу аудит вашего сайта по 152-ФЗ', x: 'Проверю формы, cookie, счётчики, политику и согласия, пришлю список нарушений с тем, как исправить каждое.', q: 'Адрес сайта и какие данные собираете', note: 'Исправление с документами от 30 000 ₽.', b: 'Проверить сайт' },
+  'sayt-medicinskoy-kliniki-trebovaniya-zakona-2026': { p: 'audit-sayta-po-152-fz', u: '/services/clinics-digitalization/', t: 'Проверю сайт вашей клиники на обязательные сведения', x: 'Сверю сайт с требованиями к медицинским организациям и 152-ФЗ, пришлю список, чего не хватает, и могу всё добавить.', q: 'Адрес сайта клиники', note: 'Приведение в порядок от 30 000 ₽.', b: 'Проверить сайт' },
+
+  // Безопасность
+  'php-kriticheskaya-uyazvimost-naydena-ii-chto-proverit-vladeltsu-sayta-2026': { p: 'razrabotka-po-chasam', u: '/services/cybersecurity/', t: 'Проверю ваш сайт и обновлю PHP', x: 'Посмотрю версию, сделаю копию, обновлю и проверю, что сайт, формы и админка работают.', q: 'Адрес сайта и на чём он сделан', b: 'Проверить сайт' },
+  'socialnaya-inzheneriya-kak-obmanyvayut-2027': { p: 'kiberbezopasnost', u: '/services/cybersecurity/', t: 'Проверю, как легко обмануть вашу компанию', x: 'Разберу доступы, почту и порядок оплаты счетов, составлю правила для сотрудников и настрою двухфакторный вход.', q: 'Сколько сотрудников и были ли попытки обмана' },
+  'osint-freymvork-2026': { p: 'monitoring-cen-konkurentov' },
+  'besplatnye-osint-instrumenty-2026': { p: 'monitoring-cen-konkurentov', u: '/predlozheniya/ai-monitoring-riskov/', t: 'Настрою проверку и мониторинг по открытым источникам', x: 'Соберу отслеживание бренда, контрагентов и утечек по законно доступным данным, сообщения придут в мессенджер.', q: 'Что нужно проверять или отслеживать' },
+
+  // MAX, Telegram, боты
+  'kontent-plan-max-kanala-2027': { p: 'ii-publikaciya-v-socseti' },
+  'max-dlya-shkol-detsadov-2026': { p: 'bot-v-messendzhere' }, 'chto-novogo-v-max-2026': { p: 'bot-v-messendzhere' },
+  'ai-bot-v-max-gigachat-yandexgpt-2026': { p: 'ii-konsultant' }, 'zarabotok-na-chat-botah-dlya-biznesa-2026': { p: 'bot-v-messendzhere' },
+  'max-mini-apps-2026': { p: 'mini-prilozhenie-v-messendzhere', u: '/predlozheniya/max-mini-app-pod-klyuch/', t: 'Сделаю мини-приложение в MAX под ваш бизнес', x: 'Каталог, запись или кабинет клиента прямо в мессенджере. Если хватит бота, скажу сразу: он от 30 000 ₽.', q: 'Чем занимаетесь и что клиент должен делать в приложении' },
+  'mini-app-v-max-dlya-biznesa-2026': { p: 'mini-prilozhenie-v-messendzhere', note: 'Если хватит бота, он от 30 000 ₽.' },
+  'kak-ustanovit-max-bez-google-play-2026': { p: 'bot-v-messendzhere' },
+  'kommentarii-v-kanalah-max-2026': { p: 'bot-v-messendzhere', u: '/development/max-bots/', t: 'Настрою канал в MAX: комментарии, бот, заявки', x: 'Включу обсуждения, поставлю бота для заявок и защиты от спама, свяжу канал с вашими продажами.', q: 'Ссылка на канал и чего от него хотите' },
+  'telegram-mini-app-obyazatelnaya-domennaya-zashchita-chto-proverit-2026': { p: 'razrabotka-po-chasam', u: '/development/telegram-mini-apps/', t: 'Проверю ваше мини-приложение в Telegram', x: 'Проверю домен, вход и ссылки, исправлю то, что перестало открываться, и протестирую на телефонах.', q: 'Ссылка на бота или приложение и что не работает', b: 'Проверить приложение' },
+  'zakrytyy-klub-po-podpiske-2026': { p: 'bot-dlya-biznesa' },
+  'avtovydacha-cifrovogo-tovara-posle-oplaty-tilda-yukassa-2026': { p: 'priem-platezhey', u: '/predlozheniya/magazin-cifrovyh-tovarov/', t: 'Настрою автовыдачу товара после оплаты', x: 'Свяжу Tilda и ЮKassa, покупатель получит файл или доступ сразу после оплаты, а вы уведомление и чек.', q: 'Что продаёте и на чём сделан сайт', b: 'Настроить автовыдачу' },
+  'email-push-rassylki-rf-2026': { p: 'email-i-sms-rassylki', u: '/services/digital-marketing/', t: 'Настрою рассылки по вашей базе', x: 'Подключу российский сервис, настрою домен, согласия и первые цепочки писем, проверю, что письма доходят.', q: 'Сколько адресов в базе и чем рассылали раньше' },
+  'karta-loyalnosti-kak-igra-2026': { p: 'programma-loyalnosti-i-partnerka' },
+  'nfc-tablichka-dlya-otzyvov-2026': { p: 'kvizy-i-kalkulyatory-na-sayt', u: '/predlozheniya/nps-obratnaya-svyaz/', t: 'Сделаю страницу отзывов под NFC-таблички и QR', x: 'Гость касается таблички и выбирает, где оставить отзыв: Яндекс Карты, 2ГИС или сообщение лично вам.', q: 'Сколько точек и на каких картах вы есть' },
+
+  // Отраслевые
+  'skolko-zarabatyvaet-shinomontazh-2026': { p: 'onlayn-zapis-i-bronirovanie', note: 'Начать можно с бота для записи от 30 000 ₽.' },
+  'skolko-zarabatyvaet-produktovyy-magazin-2026': { p: 'moysklad-evotor-i-drugie-uchetnye-sistemy', u: '/services/business-automation/', t: 'Настрою учёт и кассу для вашего магазина', x: 'Остатки, списания, сроки годности и маркировка в одной системе, отчёт по марже каждый день в телефон.', q: 'Сколько точек, какая касса и чем ведёте учёт' },
+  'cifrovizaciya-snt-tszh-2026': { p: 'bot-dlya-biznesa' },
+  'proverka-avto-iz-kitaya-po-vin-istoriya-probeg-2026': { p: 'proverka-avto-po-vin', u: '/services/china-it/', t: 'Встрою проверку авто по VIN в ваш сайт или бот', x: 'Клиент вводит VIN и получает отчёт, а вы контакт и заявку. Для компаний, которые возят и продают машины.', q: 'Есть ли сайт или бот и сколько машин в месяц' },
+  'kak-otkryt-punkt-vydachi-zakazov-marketpleysa-s-nulya-2026': { p: 'bot-v-messendzhere', u: '/predlozheniya/sistema-sovmestnyh-zakupok-i-pvz/', t: 'Настрою бота для вашего пункта выдачи', x: 'Напоминания о заказах, ответы на частые вопросы и график смен в MAX или Telegram.', q: 'Сколько пунктов и что отнимает больше всего времени' },
+  'gruzoperevozki-i-pereezdy-na-gazeli-s-nulya-zayavki-strahovanie-2026': { p: 'lending', u: '/predlozheniya/gruzoperevozki-pereezdy/', t: 'Сделаю сайт с расчётом переезда и заявками', x: 'Клиент считает стоимость по адресам и грузу, заявка сразу приходит вам в мессенджер.', q: 'Город, сколько машин и откуда заказы сейчас' },
+  'granty-podderzhka-biznesa-buryatiya-2026': { p: 'it-proekt-pod-grant', u: '/services/it-grants/', t: 'Подготовлю ИТ-проект под грант', x: 'Опишу решение, этапы и смету для заявки, сделаю прототип, который можно показать комиссии. Победу обещать не могу.', q: 'Какой проект и на какой конкурс подаёте' },
+  'granty-podderzhka-biznesa-zabaykalye-2026': { p: 'it-proekt-pod-grant', u: '/services/it-grants/', t: 'Подготовлю ИТ-проект под грант', x: 'Опишу решение, этапы и смету для заявки, сделаю прототип, который можно показать комиссии. Победу обещать не могу.', q: 'Какой проект и на какой конкурс подаёте' },
+  'chernaya-pyatnica-novyy-god-chek-list-na-8-nedel-dlya-magazina-2026': { p: 'razrabotka-po-chasam', u: '/services/web-development/', t: 'Подготовлю ваш магазин к следующей распродаже', x: 'Проверю скорость, корзину, оплату и остатки, исправлю то, из-за чего теряются заказы.', q: 'Адрес магазина и что не устраивает сейчас' },
+  'obyavlennaya-cennost-i-pretenziya-sdek-kak-vernut-dengi-za-poteryu-2026': { p: 'avtomatizaciya-processov-i-dokumentov', u: '/services/logistics-automation/', t: 'Свяжу ваш магазин со СДЭК и поставлю контроль посылок', x: 'Накладные создаются сами с правильной объявленной ценностью, о зависшей или потерянной посылке приходит сообщение.', q: 'Сколько отправлений в месяц и на чём работает магазин' },
+  'svoy-magazin-vs-wildberries-ozon-2026': { p: 'internet-magazin', u: '/services/web-development/', t: 'Сделаю свой интернет-магазин рядом с маркетплейсами', x: 'Каталог, оплата, доставка и общие остатки с Wildberries и Ozon. Сначала посчитаем, окупится ли он у вас.', q: 'Что продаёте, сколько товаров и средний чек' },
+  'live-commerce-rf-2026': { p: 'от 250 000 ₽', u: '/development/marketplaces/', t: 'Запущу для вас продажи в прямом эфире', x: 'Подберу площадки и оборудование, напишу сценарий, обучу команду и проведу первые эфиры вместе с вами.', q: 'Что продаёте и были ли уже эфиры' }, 'kibertirniry-organizaciya-2026': { p: 'от 500 000 ₽', q: 'Город, дата, игра и сколько участников' }, 'sponsorstvo-kibersport-streaming-2026': { p: 'от 100 000 ₽', q: 'Какая команда, канал или турнир и сколько аудитории' },
+
+  // Управление и кругозор
+  'raci-matrica-2026': { p: 'opisanie-processov-i-reglamenty', u: '/services/operations-efficiency/', t: 'Разложу ваши процессы по ролям и перенесу в систему', x: 'Соберу матрицу ответственности, регламенты и настрою задачи так, чтобы было видно, кто за что отвечает.', q: 'Сколько человек в команде и где теряются задачи' },
+  'customer-journey-map-cjm-2026': { p: 'ux-audit-s-zamerami', u: '/services/web-development/', t: 'Найду, где клиенты уходят с вашего сайта', x: 'Пройду путь покупателя по вашему сайту или боту, покажу места, где теряются заявки, и предложу исправления.', q: 'Адрес сайта и откуда приходят клиенты' },
+  'mentalnye-modeli-2026': { p: 'analitika', u: '/services/business-analytics-unit-economics/', t: 'Соберу цифры бизнеса в один отчёт', x: 'Выручка, маржа и заявки из 1С, CRM и рекламы на одном экране, чтобы решать по данным.', q: 'Где сейчас лежат цифры и каких не хватает' },
+  'biznes-plan-2026-shablon': { p: 'lending', u: '/predlozheniya/prototip-poc-investor/', t: 'Сделаю первую версию вашего проекта', x: 'Сайт, бот или прототип, чтобы проверить спрос до больших вложений и показать инвестору.', q: 'Какая идея и что уже есть' },
+};
+
+const priceOf = (p) => {
+  if (/₽/.test(p)) return p;
+  const it = PRICES.find((x) => x.id === p);
+  if (!it) throw new Error('article-lead-map: нет позиции прайса ' + p);
+  return it.priceRaw;
+};
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+const CTA_RE = /<div class="blog-cta-internal">[\s\S]*?<\/div>\s*<\/div>/;
+
+// Возвращает предложение для статьи или null.
+function leadFor(a) {
+  const m = MAP[a.slug];
+  if (!m) return null;
+  const own = (a.contentHtml.match(CTA_RE) || [''])[0];
+  const text = (re) => ((own.match(re) || [])[1] || '').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').trim();
+  const ownP = text(/<p>([\s\S]*?)<\/p>/);
+  const ask = ownP.match(/(?:Напишите в Telegram,?|Начать можно с сообщения в Telegram)\s*([^.]*)/);
+  const ownUrl = ((own.match(/href="(?:https:\/\/chimitdorzhi\.tech)?(\/[^"]+)"/) || [])[1]);
+  const o = {
+    title: (m.t || text(/<strong>([\s\S]*?)<\/strong>/)).replace(/\.\s*От [\d ]+₽$/, ''),
+    text: m.x || ownP.replace(/\s*(?:Напишите в Telegram|Начать можно с сообщения в Telegram)[\s\S]*$/, ''),
+    ask: m.q || (m.t ? '' : cap((ask && ask[1].replace(/, и я .*$/, '').trim()) || '')) || 'Коротко: что нужно сделать и к какому сроку',
+    price: priceOf(m.p), note: m.note || '', url: m.u || ownUrl, btn: m.b || 'Оставить заявку',
+  };
+  if (!o.title || !o.text || !o.url) throw new Error('article-lead-map: неполное предложение ' + a.slug);
+  return o;
+}
+
+module.exports = { leadFor, CTA_RE, MAP };

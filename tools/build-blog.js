@@ -1169,6 +1169,42 @@ function similarTaskBlock(a, m, published) {
   </div>
 </aside>`;
 }
+// Самые посещаемые статьи: предложение под тему в начале и короткая форма перед FAQ (article-lead-map.js).
+const { leadFor, CTA_RE } = require('./article-lead-map.js');
+const { articleLeadForm, leadFormHead, leadFormScript } = require('./lead-form.js');
+const LEAD_ART_V = 2;
+function leadTgUrl(a, o) {
+  return `${TG_URL}?text=${encodeURIComponent(`Здравствуйте! Пишу после статьи «${a.title}». ${o.title.replace(/[?!.]$/, '')}: хочу узнать срок и цену.`)}`;
+}
+function leadTopBlock(a, o) {
+  return `<aside class="blog-inline-tg blog-lead-offer" style="grid-template-columns:minmax(0,1fr)" aria-label="Предложение по теме статьи">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">${esc(o.title)}</p>
+    <p>${esc(o.text)}</p>
+    <p class="blog-lead-price">${esc(o.price.charAt(0).toUpperCase() + o.price.slice(1))}${o.note ? `. ${esc(o.note)}` : ''}</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="#zayavka" class="btn btn-accent" data-lead-fill="@">${esc(o.btn)}</a>
+    <a href="${esc(leadTgUrl(a, o))}" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="${o.url}" class="btn btn-ghost" data-goal="article_offer_page">Подробнее</a>
+  </div>
+</aside>`;
+}
+function injectLeadTop(html, a, o) {
+  const block = leadTopBlock(a, o);
+  if (CTA_RE.test(html)) return html.replace(CTA_RE, () => block);
+  const t = html.indexOf('<div class="blog-tldr"');
+  const end = t < 0 ? -1 : html.indexOf('</div>', t);
+  const at = end >= 0 ? end + 6 : html.search(/<h2[\s>]/);
+  return at >= 0 ? html.slice(0, at) + '\n' + block + '\n' + html.slice(at) : block + html;
+}
+function injectLeadForm(html, a, o) {
+  const form = articleLeadForm({ ...o, source: `Статья: ${a.title}`.slice(0, 190),
+    tgText: `Здравствуйте! Пишу после статьи «${a.title}».`,
+    alt: `<a href="${MAX_URL}" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max">Написать в MAX</a>` }) + '\n';
+  const faq = html.search(/<h2[^>]*id="faq"/);
+  return faq > 0 ? html.slice(0, faq) + form + html.slice(faq) : html + '\n' + form;
+}
 function injectSimilarTask(html, a, m, published) {
   const block = similarTaskBlock(a, m, published) + '\n';
   let out = html;
@@ -1808,11 +1844,13 @@ function articlePage(a, published) {
   const url = `${SITE}/blog/${a.slug}/`;
   const cat = CATEGORY_LABELS[a.category] || 'Блог';
   const linked = autolinkModels(autolinkServices(a.contentHtml, a.ctaInternal && a.ctaInternal.url), a.slug);
-  const similar = matchOffer(a);
-  const withCta = similar
+  const lead = leadFor(a);
+  const similar = lead ? null : matchOffer(a);
+  const withCta = lead ? injectLeadTop(linked, a, lead) : similar
     ? injectSimilarTask(a.inlineTg ? injectInlineTg(linked, a) : linked, a, similar, published)
     : injectTopCta(injectInlineTg(linked, a), a);
-  const bodyHtml = prefillTgLinks(injectReadNext(withCta, a, published), a);
+  const read = prefillTgLinks(injectReadNext(withCta, a, published), a);
+  const bodyHtml = lead ? injectLeadForm(read, a, lead) : read;
   const clientTopic = clientTopicText(a);
   return `${head({ title: a.metaTitle || a.title, description: a.metaDescription, keywords: a.metaKeywords || a.tags.join(', '), canonical: url, ogImage: coverUrl(a) })}    <script type="application/ld+json">
 ${blogPostingLd(a, url)}
@@ -1820,7 +1858,7 @@ ${blogPostingLd(a, url)}
     <script type="application/ld+json">
 ${breadcrumbLd(a, url)}
     </script>
-${faqLd(a)}${howToLd(a)}${itemListLd(a)}${METRIKA}</head>
+${faqLd(a)}${howToLd(a)}${itemListLd(a)}${METRIKA}${lead ? leadFormHead(LEAD_ART_V) : ''}</head>
 <body class="wx-read">
     <a href="#main" class="skip-link">Перейти к содержимому</a>
     <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
@@ -1865,7 +1903,7 @@ ${faqLd(a)}${howToLd(a)}${itemListLd(a)}${METRIKA}</head>
                     ${catalogHtml(a)}
                     ${maxHubHtml(a)}
                     ${mlmFunnelHtml(a)}
-                    ${finalCtaHtml(a)}
+                    ${lead ? '' : finalCtaHtml(a)}
                     ${isPdArticle(a) && !isMlmReview(a) ? leadMagnetCard() : ''}
                     ${relatedHtml(a, published)}
                     ${blogOfferCta(a)}
@@ -1929,7 +1967,7 @@ ${faqLd(a)}${howToLd(a)}${itemListLd(a)}${METRIKA}</head>
       targets.forEach(function(t){obs.observe(t);});
     })();
     </script>
-</body>
+${lead ? leadFormScript(LEAD_ART_V) : ''}</body>
 </html>`;
 }
 
