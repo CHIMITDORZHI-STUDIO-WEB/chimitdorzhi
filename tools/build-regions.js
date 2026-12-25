@@ -4,7 +4,7 @@
 const fs = require('fs');
 const path = require('path');
 const { SITE } = require('./development-data');
-const { head, footer, faqHtml, faqJsonLd, breadcrumbJsonLd, navbar } = require('./build-development.js');
+const { head, faqJsonLd, breadcrumbJsonLd } = require('./build-development.js');
 const { METRIKA, maxBtn } = require('./metrika-snippet.js');
 const RP = require('./restricted-platforms.js');
 const PRICES = require('./prices-data.js');
@@ -27,48 +27,61 @@ function price(id) {
 
 const ld = (o) => `    <script type="application/ld+json">\n${typeof o === 'string' ? o : JSON.stringify(o, null, 2)}\n    </script>\n`;
 
-const crumbs = (items) => `<nav class="breadcrumbs" aria-label="Хлебные крошки">
+const crumbs = (items) => `<nav class="rg-crumbs" aria-label="Хлебные крошки">
                     ${items.map((it, i) => (i === items.length - 1
     ? `<span aria-current="page">${esc(it.name)}</span>`
-    : `<a href="${it.url.replace(SITE, '')}">${esc(it.name)}</a>\n                    <span class="breadcrumbs-sep">›</span>`)).join('\n                    ')}
+    : `<a href="${it.url.replace(SITE, '')}">${esc(it.name)}</a> <span aria-hidden="true">›</span>`)).join('\n                    ')}
                 </nav>`;
 
-const buttons = `<a href="${TG}" target="_blank" rel="noopener" class="btn btn-accent btn-big"><i class="ph ph-telegram-logo"></i> Написать в Telegram</a>
-                    ${maxBtn('btn btn-ghost btn-big')}`;
+// Шапка, боковое меню и подвал берутся прямо из главной, чтобы вид совпадал и не расходился
+const HOME = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
+function cut(from, to, include) {
+  const a = HOME.indexOf(from);
+  const b = HOME.indexOf(to, a + from.length);
+  if (a < 0 || b < 0) throw new Error('на главной не найден блок ' + from);
+  return HOME.slice(a, include ? b + to.length : b);
+}
+const rooted = (html) => html
+  .replace(/href="#(?!")([^"]*)"/g, 'href="/#$1"')
+  .replace(/(href|src)="(?!\/|#|https?:|mailto:|tel:)([^"]+)"/g, '$1="/$2"');
+const HEADER = rooted(cut('<aside class="wx-rail"', '<main'))
+  // переключатели языка и темы на этих страницах ничего не переключают
+  .replace(/<div class="lang-switcher"[\s\S]*?<\/div>/g, '')
+  .replace(/<button class="theme-toggle"[\s\S]*?<\/button>/g, '')
+  .replace(' class="wx-nav on" aria-current="page"', ' class="wx-nav"');
+const FOOTER = rooted(cut('<footer id="contact"', '</footer>', true));
 
-const shell = (headHtml, main) => `${headHtml}${METRIKA}</head>
-<body>
-    <div class="noise-overlay"></div>
-    <div class="gradient-blob blob-1"></div>
-    <div class="gradient-blob blob-2"></div>
+const buttons = `<a href="${TG}" target="_blank" rel="noopener" class="nx-btn nx-btn-main"><i class="ph ph-telegram-logo" aria-hidden="true"></i>&nbsp;Написать в Telegram</a>
+                        ${maxBtn('nx-btn nx-glass nx-pill')}`;
 
-    ${navbar()}
+const shell = (headHtml, main) => `${headHtml.replace('content="#f4f1ea"', 'content="#070a1a"')}    <link rel="stylesheet" href="/assets/regions.css?v=1">
+${METRIKA}</head>
+<body class="home regions">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
 
-    <main>
+    ${HEADER}<main id="main">
+        <section class="hero nx-hero">
+            <div class="container">
+                <div class="nx-stage">
 ${main}
+                </div>
+            </div>
+        </section>
     </main>
 
-    ${footer()}
+    ${FOOTER}
+<script src="/script.js?v=41" defer></script>
 </body>
 </html>`;
 
-const regionLink = (r) => `<a href="/regiony/${r.slug}/" class="dev-card">
-    <div class="dev-card-icon"><i class="ph ph-map-pin"></i></div>
-    <h3>${esc(r.name)}</h3>
-    <p>${esc(r.sub)}</p>
-    <span class="dev-card-link">Открыть <i class="ph ph-arrow-right"></i></span>
-</a>`;
+const tile = (href, tag, title, text, more) => `<a href="${href}" class="nx-glass nx-case">
+                            ${tag ? `<span class="nx-tag">${esc(tag)}</span>` : ''}
+                            <h3>${title}</h3>
+                            <p>${esc(text)}</p>
+                            <span class="nx-res">${more} <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+                        </a>`;
 
-const cta = (title, text) => `        <section class="section">
-            <div class="container">
-                <div class="dev-cta-block">
-                    <h2>${esc(title)}</h2>
-                    <p>${esc(text)}</p>
-                    ${buttons}
-                    <p class="dev-cta-note">Все цены указаны «от» и не являются публичной офертой. Итоговая стоимость зависит от объёма задачи.</p>
-                </div>
-            </div>
-        </section>`;
+const head2 = (title, link) => `<div class="nx-sec-h"><h2>${esc(title)}</h2>${link || ''}</div>`;
 
 function regionPage(r) {
   const url = `${SITE}/regiony/${r.slug}/`;
@@ -77,15 +90,11 @@ function regionPage(r) {
     { name: 'Регионы', url: `${SITE}/regiony/` },
     { name: r.name, url },
   ];
-  const cards = r.cards.map(([icon, title, text, priceId, link]) => `<a href="${link}" class="dev-card">
-    <div class="dev-card-icon"><i class="ph ${icon}"></i></div>
-    <h3>${esc(title)}</h3>
-    <p>${esc(text)}</p>
-    <div class="dev-card-price">${price(priceId)}</div>
-    <span class="dev-card-link">Подробнее <i class="ph ph-arrow-right"></i></span>
-</a>`).join('\n');
+  const cards = r.cards.map(([icon, title, text, priceId, link]) => tile(
+    link, price(priceId), `<i class="ph ${icon} rg-ic" aria-hidden="true"></i>${esc(title)}`, text, 'Подробнее',
+  )).join('\n                        ');
   const others = regions.filter((x) => x.slug !== r.slug)
-    .map((x) => `<a href="/regiony/${x.slug}/">${esc(x.name)}</a>`).join(', ');
+    .map((x) => `<a class="nx-glass nx-pill" href="/regiony/${x.slug}/">${esc(x.name)}</a>`).join('\n                        ');
 
   const headHtml = head({ title: r.title, description: r.description, keywords: r.keywords, canonical: url })
     + ld({
@@ -100,51 +109,43 @@ function regionPage(r) {
     + ld(faqJsonLd(r.faq))
     + ld(breadcrumbJsonLd(bc));
 
-  return shell(headHtml, `        <section class="section dev-hero">
-            <div class="container">
-              <div class="dev-hero-main">
-                ${crumbs(bc)}
-                <h1 class="dev-hero-h1">${esc(r.h1)}</h1>
-                <p class="dev-hero-sub">${esc(r.sub)}</p>
-                <div class="dev-simple">${esc(r.intro)}</div>
-                <div class="dev-hero-actions">
-                    ${buttons}
-                    <a href="#tasks" class="btn btn-ghost btn-big">Что делаю</a>
-                </div>
-              </div>
-            </div>
-        </section>
+  return shell(headHtml, `                    ${crumbs(bc)}
+                    <div class="rg-head">
+                        <div class="nx-glass nx-pill nx-eyebrow">${esc(r.name)} · работаю удалённо</div>
+                        <h1 class="nx-title">${esc(r.h1)}</h1>
+                        <p class="nx-lead">${esc(r.sub)}</p>
+                        <p class="nx-glass rg-intro">${esc(r.intro)}</p>
+                        <div class="nx-cta">
+                        ${buttons}
+                        </div>
+                    </div>
 
-        <section id="tasks" class="section section-tight">
-            <div class="container">
-                <span class="section-label">ЗАДАЧИ</span>
-                <h2 class="section-heading">Что делаю ${esc(r.where)}</h2>
-                <div class="dev-grid">${cards}</div>
-                <p class="section-sub" style="margin-top:24px;">Это самые частые задачи. <a href="/regiony/#vse-uslugi">Весь список того, что я делаю</a>, и <a href="/ceny/">цены на каждую услугу</a>.</p>
-            </div>
-        </section>
+                    ${head2('Что делаю ' + r.where, '<a href="/regiony/#vse-uslugi">Весь список услуг</a>')}
+                    <div class="rg-grid">
+                        ${cards}
+                    </div>
+                    <p class="rg-note">Цены указаны «от». Полный прайс на странице <a href="/ceny/">цен</a>.</p>
 
-        <section class="section section-tight">
-            <div class="container">
-                <span class="section-label">ВОПРОСЫ</span>
-                <h2 class="section-heading">Частые вопросы</h2>
-                <div class="dev-faqs">
-${faqHtml(r.faq)}
-                </div>
-                <p class="section-sub" style="margin-top:24px;">Другие регионы: ${others}.</p>
-            </div>
-        </section>
+                    ${head2('Частые вопросы')}
+                    <div class="rg-faq">
+                        ${r.faq.map((q) => `<details class="nx-glass rg-q"><summary>${esc(q.q)}</summary><p>${esc(q.a)}</p></details>`).join('\n                        ')}
+                    </div>
 
-${cta('Напишите, что нужно сделать', 'Опишите задачу своими словами. Отвечу, что предлагаю, сколько это стоит и в какой срок.')}`);
+                    ${head2('Другие регионы')}
+                    <div class="rg-pills">
+                        ${others}
+                    </div>`);
 }
 
 function hubPage() {
   const url = `${SITE}/regiony/`;
   const bc = [{ name: 'Главная', url: `${SITE}/` }, { name: 'Регионы', url }];
-  const lists = allServices.map(([icon, title, items]) => `<h2 class="section-heading"><i class="ph ${icon}" aria-hidden="true"></i> ${esc(title)}</h2>
-                <ul class="dev-checklist">
-${items.map((t) => `<li class="dev-check-item"><i class="ph-fill ph-check-circle dev-check-icon" aria-hidden="true"></i><span>${esc(t)}</span></li>`).join('\n')}
-                </ul>`).join('\n                ');
+  const lists = allServices.map(([icon, title, items]) => `<div class="nx-glass rg-list">
+                            <h3><i class="ph ${icon} rg-ic" aria-hidden="true"></i>${esc(title)}</h3>
+                            <ul>
+                                ${items.map((t) => `<li>${esc(t)}</li>`).join('\n                                ')}
+                            </ul>
+                        </div>`).join('\n                        ');
 
   const headHtml = head({
     title: 'Разработка для регионов России: сайты, боты, учёт',
@@ -153,36 +154,26 @@ ${items.map((t) => `<li class="dev-check-item"><i class="ph-fill ph-check-circle
     canonical: url,
   }) + ld(breadcrumbJsonLd(bc));
 
-  return shell(headHtml, `        <section class="section dev-hero">
-            <div class="container">
-              <div class="dev-hero-main">
-                ${crumbs(bc)}
-                <h1 class="dev-hero-h1">Разработка для бизнеса в регионах</h1>
-                <p class="dev-hero-sub">Сибирь, Дальний Восток и Калининград. Работаю удалённо: задачу обсуждаем перепиской, результат показываю по ссылке.</p>
-                <div class="dev-hero-actions">
-                    ${buttons}
-                    <a href="#vse-uslugi" class="btn btn-ghost btn-big">Все услуги</a>
-                </div>
-              </div>
-            </div>
-        </section>
+  return shell(headHtml, `                    ${crumbs(bc)}
+                    <div class="rg-head">
+                        <div class="nx-glass nx-pill nx-eyebrow">Регионы</div>
+                        <h1 class="nx-title">Разработка для бизнеса в регионах</h1>
+                        <p class="nx-lead">Сибирь, Дальний Восток и Калининград. Работаю удалённо: задачу обсуждаем перепиской, результат показываю по ссылке. С другими городами тоже работаю.</p>
+                        <div class="nx-cta">
+                        ${buttons}
+                        </div>
+                    </div>
 
-        <section class="section section-tight">
-            <div class="container">
-                <span class="section-label">РЕГИОНЫ</span>
-                <h2 class="section-heading">Выберите свой регион</h2>
-                <div class="dev-grid">${regions.map(regionLink).join('\n')}</div>
-            </div>
-        </section>
+                    ${head2('Выберите свой регион')}
+                    <div class="rg-grid rg-grid-3">
+                        ${regions.map((r) => tile(`/regiony/${r.slug}/`, '', `<i class="ph ph-map-pin rg-ic" aria-hidden="true"></i>${esc(r.name)}`, r.sub, 'Открыть')).join('\n                        ')}
+                    </div>
 
-        <section id="vse-uslugi" class="section section-tight">
-            <div class="container">
-                <span class="section-label">ЧЕМ ЗАНИМАЮСЬ</span>
-                ${lists}
-            </div>
-        </section>
-
-${cta('Не нашли свой регион?', 'Работаю с любым городом: напишите, откуда вы и что нужно.')}`);
+                    <div id="vse-uslugi"></div>
+                    ${head2('Чем занимаюсь', '<a href="/ceny/">Цены</a>')}
+                    <div class="rg-lists">
+                        ${lists}
+                    </div>`);
 }
 
 function patchSitemap() {
