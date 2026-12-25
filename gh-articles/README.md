@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3133**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3139**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1400,6 +1400,7 @@
 
 ## Отрасли
 
+- [Программа для учета нарядов-допусков: журнал, сроки и роли](./programma-ucheta-naryadov-dopuskov-zhurnal-sroki-i-otvetstvennye-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-naryadov-dopuskov-zhurnal-sroki-i-otvetstvennye-2026/)
 - [Настройка iiko для кафе и ресторана: склад, техкарты, касса](./nastroyka-iiko-dlya-kafe-i-restorana-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-iiko-dlya-kafe-i-restorana-2027/)
 - [Программа для швейного производства: пачки кроя, операции и зарплата](./programma-dlya-shveynogo-proizvodstva-uchet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-shveynogo-proizvodstva-uchet-2027/)
 - [Программа для зуботехнической лаборатории: наряды, этапы и сроки](./programma-dlya-zubotehnicheskoy-laboratorii-naryady-i-sroki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-zubotehnicheskoy-laboratorii-naryady-i-sroki-2027/)
@@ -1880,6 +1881,8 @@
 
 ## Право и 152-ФЗ
 
+- [Программа для учёта претензий: сроки ответов и ответственные](./programma-ucheta-pretenzij-sroki-otvetov-i-otvetstvennye-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-pretenzij-sroki-otvetov-i-otvetstvennye-2026/)
+- [Программа для учёта судебных дел: заседания, сроки и документы](./programma-ucheta-sudebnyh-del-zasedaniya-sroki-i-dokumenty-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-sudebnyh-del-zasedaniya-sroki-i-dokumenty-2026/)
 - [Маркировка посуды и товаров для уборки с 2027 года: что сделать магазину и производителю](./markirovka-posudy-i-tovarov-dlya-uborki-s-2027-chto-sdelat-magazinu-i-proizvoditelyu-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/markirovka-posudy-i-tovarov-dlya-uborki-s-2027-chto-sdelat-magazinu-i-proizvoditelyu-2026/)
 - [Новые реквизиты чека с 1 марта 2027 и отмена ФФД 1.05 и 1.1: что проверить интернет-магазину](./novye-rekvizity-cheka-s-1-marta-2027-i-otmena-ffd-105-11-chto-proverit-internet-magazinu-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/novye-rekvizity-cheka-s-1-marta-2027-i-otmena-ffd-105-11-chto-proverit-internet-magazinu-2026/)
 - [ai-legal-claude: установка и настройка ИИ-проверки договоров](./ai-legal-claude-ii-proverka-dogovorov-i-yuridicheskih-dokumentov-na-svoem-servere-ustanovka-i-nastrojka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ai-legal-claude-ii-proverka-dogovorov-i-yuridicheskih-dokumentov-na-svoem-servere-ustanovka-i-nastrojka-2026/)
@@ -2195,6 +2198,9 @@
 
 ## Разработка
 
+- [Программа для учёта отходов на предприятии вместо Excel](./programma-ucheta-othodov-na-zakaz-zhurnal-nakopleniya-i-peredachi-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-othodov-na-zakaz-zhurnal-nakopleniya-i-peredachi-2026/)
+- [Программа для учёта посетителей: журнал на проходной и ресепшене](./programma-ucheta-posetitelej-zhurnal-na-prohodnoj-i-resepshene-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-posetitelej-zhurnal-na-prohodnoj-i-resepshene-2026/)
+- [Программа для учёта обучения сотрудников: сроки, протоколы, расходы](./programma-ucheta-obucheniya-i-attestacij-sotrudnikov-sroki-i-protokoly-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-obucheniya-i-attestacij-sotrudnikov-sroki-i-protokoly-2026/)
 - [Услуги по обновлению 1С: платформа, конфигурация, доработанная база](./obnovlenie-1s-na-zakaz-platforma-konfiguraciya-i-dorabotannaya-baza-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obnovlenie-1s-na-zakaz-platforma-konfiguraciya-i-dorabotannaya-baza-2026/)
 - [Настройка кассы АТОЛ на заказ: драйвер, 1С, маркировка и ТС ПИоТ](./nastrojka-kassy-atol-na-zakaz-drajver-1s-i-markirovka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-kassy-atol-na-zakaz-drajver-1s-i-markirovka-2026/)
 - [Публикация 1С на веб-сервере на заказ: IIS, Apache и HTTPS](./publikaciya-bazy-1s-na-veb-servere-na-zakaz-iis-apache-i-https-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/publikaciya-bazy-1s-na-veb-servere-na-zakaz-iis-apache-i-https-2026/)
