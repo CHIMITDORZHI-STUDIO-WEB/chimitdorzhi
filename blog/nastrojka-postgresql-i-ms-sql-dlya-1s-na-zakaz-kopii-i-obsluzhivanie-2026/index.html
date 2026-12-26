@@ -477,6 +477,7 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 <p>В PostgreSQL обычный дамп pg_dump берёт одну базу и <a href="https://www.postgresql.org/docs/current/backup-dump.html" target="_blank" rel="noopener">не сохраняет роли</a>, их выгружают отдельно. Простое копирование файлов работающего сервера <a href="https://www.postgresql.org/docs/current/backup-file.html" target="_blank" rel="noopener">пригодной копии не даёт</a>. Возврат на выбранную минуту требует физической копии и архива журнала, это разобрано в статье про <a href="/blog/databasus-kopii-postgresql-s-vosstanovleniem-na-moment-vremeni-2026/">Databasus</a>. Для клиент-серверной базы 1С <a href="https://its.1c.ru/db/content/metod8dev/src/admins/i8102922.htm" target="_blank" rel="noopener">советует копии средствами СУБД</a>: выгрузка в dt требует выгнать пользователей.</p>
 <p>Команда RESTORE VERIFYONLY проверяет, что копия полная и читается, но <a href="https://learn.microsoft.com/en-us/sql/t-sql/statements/restore-statements-verifyonly-transact-sql" target="_blank" rel="noopener">структуру данных внутри не проверяет</a>. У pg_verifybackup тоже есть границы, и разработчики PostgreSQL советуют всё равно <a href="https://www.postgresql.org/docs/current/app-pgverifybackup.html" target="_blank" rel="noopener">делать пробное восстановление</a>. Поэтому разворачиваю копию в отдельную базу, блокирую в ней регламентные задания, чтобы не ушли обмены и письма, открываю в 1С и сверяю с вами.</p>
 
+<div class="blog-callout blog-callout-info blog-read-next"><i class="ph-fill ph-book-open" aria-hidden="true"></i><div><strong>Читайте дальше по теме</strong><ul><li><a href="/blog/rezervnoe-kopirovanie-1c-2026/">Резервное копирование 1С: как настроить автоматический бэкап</a></li><li><a href="/blog/vosstanovlenie-bazy-sql-server-chto-proverit-2027/">Восстановление базы SQL Server: что проверить до команд</a></li></ul></div></div>
 <h2 id="pod-klyuch">Что входит в работу под ключ</h2>
 <ol>
 <li>Переписка и опись: версии, объём базы, пользователи, что тормозит.</li>
@@ -589,18 +590,6 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
   <p>Ночной дамп вернёт базу на вчера, а нужна минута до ошибки. Разбираю Databasus: что такое восстановление на момент времени в PostgreSQL, что проект обещает и что подтверждается, лицензия, установка и ограничения.</p>
   <div class="blog-card-meta">
     <span><i class="ph ph-calendar" aria-hidden="true"></i> 8 октября 2026</span>
-    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
-  </div>
-  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
-</a>
-<a class="blog-card" href="/blog/rezervnoe-kopirovanie-1c-2026/" data-category="development" data-clicks="0">
-  
-  <div class="blog-card-icon"><i class="ph-fill ph-database"></i></div>
-  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
-  <h3>Резервное копирование 1С: как настроить автоматический бэкап</h3>
-  <p>Как настроить автоматический бэкап 1С, где хранить копии, установка 1С на сервер и перенос в облако — чтобы не потерять базу при сбое или шифровальщике.</p>
-  <div class="blog-card-meta">
-    <span><i class="ph ph-calendar" aria-hidden="true"></i> 22 июля 2026</span>
     <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
   </div>
   <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
