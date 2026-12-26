@@ -120,18 +120,34 @@ const MAP = {
 Object.assign(MAP, require('./article-lead-map-2.js')({ os, MLM, LLM }));
 
 Object.assign(MAP, require('./article-lead-map-3.js')({ os, LLM }));
+Object.assign(MAP, require('./article-lead-map-4.js')({ os, LLM }));
 const priceOf = (p) => {
   if (/₽/.test(p)) return p;
   const it = PRICES.find((x) => x.id === p);
   if (!it) throw new Error('article-lead-map: нет позиции прайса ' + p);
   return it.priceRaw;
 };
+const { matchOffer } = require('./article-offer-map.js');
+const { AUTO, REFINE } = require('./article-lead-auto.js');
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const CTA_RE = /<div class="blog-cta-internal">[\s\S]*?<\/div>\s*<\/div>/;
 
-// Возвращает предложение для статьи или null.
+// Своё предложение статьи, а если его нет, общее по теме из article-offer-map.js. Без темы null.
+function autoEntry(a) {
+  const r = matchOffer(a);
+  if (!r) return null;
+  const c = (a.contentHtml.match(CTA_RE) || [''])[0];
+  const p = ((c.match(/<p>([\s\S]*?)<\/p>/) || [])[1] || '').trim();
+  const own = /<strong>/.test(c) && p && !/^(?:Напишите|Начать можно)|Начать просто|Опишите в|Бесплатно/.test(p);
+  const w = AUTO[r.id];
+  if (!w) throw new Error('article-lead-auto: нет текста для темы ' + r.id);
+  const t = a.title.toLowerCase().replace(/ё/g, 'е');
+  const f = own ? null : REFINE.find((x) => x.from.includes(r.id) && x.re.test(t));
+  if (f) return { p: f.p, u: f.u, t: f.w[0], x: f.w[1], q: f.w[2], b: f.w[3] };
+  return own ? { p: r.price, u: r.url, b: w[3] } : { p: r.price, u: r.url, t: w[0], x: w[1], q: w[2], b: w[3], caseSlug: r.caseSlug };
+}
 function leadFor(a) {
-  const m = MAP[a.slug];
+  const m = MAP[a.slug] || autoEntry(a);
   if (!m) return null;
   const own = (a.contentHtml.match(CTA_RE) || [''])[0];
   const text = (re) => ((own.match(re) || [])[1] || '').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').trim();
@@ -142,7 +158,7 @@ function leadFor(a) {
     title: (m.t || text(/<strong>([\s\S]*?)<\/strong>/)).replace(/\.\s*От [\d ]+₽$/, ''),
     text: m.x || ownP.replace(/\s*(?:Напишите в Telegram|Начать можно с сообщения в Telegram)[\s\S]*$/, ''),
     ask: m.q || (m.t ? '' : cap((ask && ask[1].replace(/, и я .*$/, '').trim()) || '')) || 'Коротко: что нужно сделать и к какому сроку',
-    price: priceOf(m.p), note: m.note || '', url: m.u || ownUrl, btn: m.b || 'Оставить заявку',
+    price: priceOf(m.p), note: m.note || '', url: m.u || ownUrl, btn: m.b || 'Оставить заявку', caseSlug: m.caseSlug,
   };
   if (!o.title || !o.text || !o.url) throw new Error('article-lead-map: неполное предложение ' + a.slug);
   return o;

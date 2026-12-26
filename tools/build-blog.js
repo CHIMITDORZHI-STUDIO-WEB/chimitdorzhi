@@ -1177,10 +1177,11 @@ function leadTgUrl(a, o) {
   return `${TG_URL}?text=${encodeURIComponent(`Здравствуйте! Пишу после статьи «${a.title}». ${o.title.replace(/[?!.]$/, '')}: хочу узнать срок и цену.`)}`;
 }
 function leadTopBlock(a, o) {
+  const caseTitle = o.caseSlug && o.caseSlug !== a.slug && CASE_TITLES ? CASE_TITLES.get(o.caseSlug) : null;
   return `<aside class="blog-inline-tg blog-lead-offer" style="grid-template-columns:minmax(0,1fr)" aria-label="Предложение по теме статьи">
   <div class="blog-inline-tg-body">
     <p class="blog-inline-tg-title">${esc(o.title)}</p>
-    <p>${esc(o.text)}</p>
+    <p>${esc(o.text)}${caseTitle ? ` Пример: <a href="/blog/${o.caseSlug}/" data-goal="article_offer_case">${esc(caseTitle)}</a>.` : ''}</p>
     <p class="blog-lead-price">${esc(o.price.charAt(0).toUpperCase() + o.price.slice(1))}${o.note ? `. ${esc(o.note)}` : ''}</p>
   </div>
   <div class="blog-inline-tg-actions">
@@ -1762,9 +1763,10 @@ function autolinkServices(html, selfUrl) {
       if (count >= MAX) break;
       if (used.has(rule.url)) continue;
       if (!rule.force && rule.url === selfUrl) continue; // don't self-link (force:true — ставим инлайн даже если совпадает с CTA)
-      const m = s.match(rule.re);
+      // Ищем только в видимом тексте: внутри тегов и скриптов слово может быть частью кода (bc-games и «mes»).
+      const m = s.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]*>/gi, (t) => ' '.repeat(t.length)).match(rule.re);
       if (!m) continue;
-      const idx = s.indexOf(m[0]);
+      const idx = m.index;
       s = s.slice(0, idx) +
           `<a href="${rule.url}" class="blog-inline-link">${m[0]}</a>` +
           s.slice(idx + m[0].length);
@@ -1844,6 +1846,7 @@ function articlePage(a, published) {
   const url = `${SITE}/blog/${a.slug}/`;
   const cat = CATEGORY_LABELS[a.category] || 'Блог';
   const linked = autolinkModels(autolinkServices(a.contentHtml, a.ctaInternal && a.ctaInternal.url), a.slug);
+  if (!CASE_TITLES) CASE_TITLES = new Map(published.map((p) => [p.slug, p.title]));
   const lead = leadFor(a);
   const similar = lead ? null : matchOffer(a);
   const withCta = lead ? injectLeadTop(linked, a, lead) : similar
