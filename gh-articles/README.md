@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3159**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3179**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2240,6 +2240,26 @@
 - [Настройка СКУД: двери, пропуска и учет рабочего времени в 1С](./nastroyka-skud-propuska-dveri-i-uchet-vremeni-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-skud-propuska-dveri-i-uchet-vremeni-2027/)
 - [Настройка DKIM, SPF и DMARC, чтобы письма не шли в спам](./nastroyka-spf-dkim-dmarc-chtoby-pisma-ne-shli-v-spam-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-spf-dkim-dmarc-chtoby-pisma-ne-shli-v-spam-2027/)
 - [Восстановление сайта после сбоя, взлома или удаления](./vosstanovlenie-sayta-posle-sboya-vzloma-ili-udaleniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vosstanovlenie-sayta-posle-sboya-vzloma-ili-udaleniya-2027/)
+- [Вывод из оборота в Честном знаке: как настроить без ошибок](./vyvod-iz-oborota-chestnyy-znak-kak-nastroit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vyvod-iz-oborota-chestnyy-znak-kak-nastroit-2027/)
+- [Ошибка АТОЛ на кассе: что значат коды и что проверить](./oshibka-na-kasse-atol-chto-proverit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oshibka-na-kasse-atol-chto-proverit-2027/)
+- [Касса Меркурий показывает ошибку: коды и порядок проверки](./kassa-merkuriy-pokazyvaet-oshibku-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kassa-merkuriy-pokazyvaet-oshibku-2027/)
+- [Ошибка Штрих-М на кассе: коды, блокировка и связь](./oshibka-na-kasse-shtrih-m-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oshibka-na-kasse-shtrih-m-2027/)
+- [Регистрация кассы в налоговой: порядок, сроки и ошибки](./registraciya-kassy-v-nalogovoy-poryadok-i-oshibki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/registraciya-kassy-v-nalogovoy-poryadok-i-oshibki-2027/)
+- [Эвотор не включается: что проверить до сервиса](./evotor-ne-vklyuchaetsya-chto-delat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/evotor-ne-vklyuchaetsya-chto-delat-2027/)
+- [Касса не печатает чеки: причины и порядок проверки](./kassa-ne-pechataet-cheki-prichiny-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kassa-ne-pechataet-cheki-prichiny-2027/)
+- [Отрицательные остатки в 1С: как найти и исправить](./otricatelnye-ostatki-v-1s-kak-nayti-i-ispravit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/otricatelnye-ostatki-v-1s-kak-nayti-i-ispravit-2027/)
+- [1С не проводит документ: что проверить по порядку](./1s-ne-provodit-dokument-chto-proverit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-ne-provodit-dokument-chto-proverit-2027/)
+- [Ошибка СУБД 1С: что делать, чтобы не потерять базу](./oshibka-subd-v-1s-chto-delat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oshibka-subd-v-1s-chto-delat-2027/)
+- [1С: недостаточно памяти. Причины и что делать по порядку](./nedostatochno-pamyati-v-1s-chto-delat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nedostatochno-pamyati-v-1s-chto-delat-2027/)
+- [Настройка производства в 1С: с чего начать в УНФ, КА и ERP](./nastroyka-proizvodstva-v-1s-s-chego-nachat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-proizvodstva-v-1s-s-chego-nachat-2027/)
+- [Эквайринг в 1С: настройка оплаты картой и терминала](./nastroyka-ekvayringa-v-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-ekvayringa-v-1s-2027/)
+- [Не найдена лицензия 1С: что проверить по порядку](./1s-ne-nahodit-licenziyu-chto-proverit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-ne-nahodit-licenziyu-chto-proverit-2027/)
+- [Ошибка закрытия месяца в 1С: что проверить по порядку](./ne-zakryvaetsya-mesyac-v-1s-chto-proverit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ne-zakryvaetsya-mesyac-v-1s-chto-proverit-2027/)
+- [Настройка сетевого принтера в офисе: адрес, драйвер, доступ](./nastroyka-setevogo-printera-v-ofise-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-setevogo-printera-v-ofise-2027/)
+- [Восстановление удалённых файлов с диска: что делать сразу](./vosstanovlenie-udalennyh-faylov-chto-delat-srazu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vosstanovlenie-udalennyh-faylov-chto-delat-srazu-2027/)
+- [Домен перестал работать: проверка и настройка DNS домена](./domen-perestal-otkryvatsya-nastroyka-dns-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/domen-perestal-otkryvatsya-nastroyka-dns-2027/)
+- [Восстановление базы SQL Server: что проверить до команд](./vosstanovlenie-bazy-sql-server-chto-proverit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vosstanovlenie-bazy-sql-server-chto-proverit-2027/)
+- [Не подключается по RDP: что проверить по порядку](./ne-podklyuchaetsya-po-rdp-chto-proverit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ne-podklyuchaetsya-po-rdp-chto-proverit-2027/)
 - [Настройка 1С:Бухгалтерии на заказ: учётная политика, права, обмены](./nastrojka-1s-buhgalterii-na-zakaz-uchet-prava-obmeny-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-buhgalterii-na-zakaz-uchet-prava-obmeny-2026/)
 - [Настройка 1С УНФ для малой фирмы: склад, продажи и касса](./nastrojka-1s-unf-dlya-maloj-firmy-sklad-prodazhi-kassa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-unf-dlya-maloj-firmy-sklad-prodazhi-kassa-2026/)
 - [Настройка 1С:Документооборота на заказ: маршруты, права, 1С](./nastrojka-1s-dokumentooborota-marshruty-soglasovaniya-na-zakaz-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-dokumentooborota-marshruty-soglasovaniya-na-zakaz-2026/)
