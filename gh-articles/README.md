@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3179**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3185**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2260,6 +2260,12 @@
 - [Домен перестал работать: проверка и настройка DNS домена](./domen-perestal-otkryvatsya-nastroyka-dns-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/domen-perestal-otkryvatsya-nastroyka-dns-2027/)
 - [Восстановление базы SQL Server: что проверить до команд](./vosstanovlenie-bazy-sql-server-chto-proverit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vosstanovlenie-bazy-sql-server-chto-proverit-2027/)
 - [Не подключается по RDP: что проверить по порядку](./ne-podklyuchaetsya-po-rdp-chto-proverit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ne-podklyuchaetsya-po-rdp-chto-proverit-2027/)
+- [Расчет себестоимости в 1С: не считается или считается неверно](./sebestoimost-v-1s-ne-schitaetsya-ili-nevernaya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sebestoimost-v-1s-ne-schitaetsya-ili-nevernaya-2027/)
+- [1С: отчет «Валовая прибыль» не сходится, где искать причину](./otchet-valovaya-pribyl-v-1s-ne-shoditsya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/otchet-valovaya-pribyl-v-1s-ne-shoditsya-2027/)
+- [Дубли номенклатуры в 1С: как найти и объединить без потерь](./dubli-nomenklatury-v-1s-kak-ubrat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dubli-nomenklatury-v-1s-kak-ubrat-2027/)
+- [Ошибка 1С «Поле объекта не обнаружено»: что делать](./1s-pole-obekta-ne-obnaruzheno-chto-delat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-pole-obekta-ne-obnaruzheno-chto-delat-2027/)
+- [1С: конфликт блокировок при выполнении транзакции, что делать](./konflikt-blokirovok-v-1s-chto-delat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/konflikt-blokirovok-v-1s-chto-delat-2027/)
+- [CRM для производства: что выбрать и как связать с цехом](./crm-dlya-proizvodstva-chto-vybrat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-dlya-proizvodstva-chto-vybrat-2027/)
 - [Настройка 1С:Бухгалтерии на заказ: учётная политика, права, обмены](./nastrojka-1s-buhgalterii-na-zakaz-uchet-prava-obmeny-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-buhgalterii-na-zakaz-uchet-prava-obmeny-2026/)
 - [Настройка 1С УНФ для малой фирмы: склад, продажи и касса](./nastrojka-1s-unf-dlya-maloj-firmy-sklad-prodazhi-kassa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-unf-dlya-maloj-firmy-sklad-prodazhi-kassa-2026/)
 - [Настройка 1С:Документооборота на заказ: маршруты, права, 1С](./nastrojka-1s-dokumentooborota-marshruty-soglasovaniya-na-zakaz-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-dokumentooborota-marshruty-soglasovaniya-na-zakaz-2026/)
