@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>1С отчет Валовая прибыль не сходится: причины</title>
+    <meta name="description" content="Почему в 1С отчет «Валовая прибыль» не сходится: отборы, НДС, себестоимость, возвраты и правки задним числом. Порядок поиска строки с разницей.">
+    <meta name="keywords" content="валовая прибыль, 1С, отчеты 1С, себестоимость, управленческий учет">
+    <meta name="author" content="Дарижапов Чимитдоржи">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="canonical" href="https://chimitdorzhi.tech/blog/otchet-valovaya-pribyl-v-1s-ne-shoditsya-2027/">
+    <link rel="alternate" hreflang="ru" href="https://chimitdorzhi.tech/blog/otchet-valovaya-pribyl-v-1s-ne-shoditsya-2027/">
+    <link rel="alternate" hreflang="x-default" href="https://chimitdorzhi.tech/blog/otchet-valovaya-pribyl-v-1s-ne-shoditsya-2027/">
+    <link rel="alternate" type="application/rss+xml" title="Блог Чимитдоржи Дарижапова" href="https://chimitdorzhi.tech/blog/feed.xml">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chimitdorzhi.tech/blog/otchet-valovaya-pribyl-v-1s-ne-shoditsya-2027/">
+    <meta property="og:title" content="1С отчет Валовая прибыль не сходится: причины">
+    <meta property="og:description" content="Почему в 1С отчет «Валовая прибыль» не сходится: отборы, НДС, себестоимость, возвраты и правки задним числом. Порядок поиска строки с разницей.">
+    <meta property="og:image" content="https://chimitdorzhi.tech/blog/otchet-valovaya-pribyl-v-1s-ne-shoditsya-2027/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="CHIMITDORZHI.TECH">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="1С отчет Валовая прибыль не сходится: причины">
+    <meta name="twitter:description" content="Почему в 1С отчет «Валовая прибыль» не сходится: отборы, НДС, себестоимость, возвраты и правки задним числом. Порядок поиска строки с разницей.">
+    <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/otchet-valovaya-pribyl-v-1s-ne-shoditsya-2027/cover.jpg">
+
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+    <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/phosphor/fill.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/phosphor/regular.css">
+        <link rel="stylesheet" href="/assets/phosphor/fill.css">
+    </noscript>
+    <link rel="stylesheet" href="/style.css?v=79">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "1С: отчет «Валовая прибыль» не сходится, где искать причину",
+  "description": "Почему в 1С отчет «Валовая прибыль» не сходится: отборы, НДС, себестоимость, возвраты и правки задним числом. Порядок поиска строки с разницей.",
+  "image": "https://chimitdorzhi.tech/blog/otchet-valovaya-pribyl-v-1s-ne-shoditsya-2027/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://chimitdorzhi.tech/#person",
+    "name": "Чимитдоржи Дарижапов",
+    "url": "https://chimitdorzhi.tech/about/",
+    "jobTitle": "IT-предприниматель, AI/ML-эксперт, специалист по 152-ФЗ",
+    "sameAs": [
+      "https://t.me/chimitdorzhi",
+      "https://t.me/chimitdorzhi_studio",
+      "https://max.ru/channel_chimitdorzhi",
+      "https://vk.com/chimitdorzhi",
+      "https://www.youtube.com/@chimitdorzhi_studio",
+      "https://github.com/chimitdorzhi",
+      "https://chimitdorzhi.tech/about/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Vanderbilt University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "MongoDB Inc."
+        }
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://chimitdorzhi.tech/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://chimitdorzhi.tech/#website"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chimitdorzhi.tech/blog/otchet-valovaya-pribyl-v-1s-ne-shoditsya-2027/"
+  },
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "keywords": "валовая прибыль, 1С, отчеты 1С, себестоимость, управленческий учет",
+  "articleSection": "Разработка",
+  "inLanguage": "ru",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-lead",
+      ".blog-tldr"
+    ]
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://chimitdorzhi.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://chimitdorzhi.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "1С: отчет «Валовая прибыль» не сходится, где искать причину",
+      "item": "https://chimitdorzhi.tech/blog/otchet-valovaya-pribyl-v-1s-ne-shoditsya-2027/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Почему отчёт за прошлый месяц изменился?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Значит, после вашей прошлой проверки изменились данные: исправили или догрузили документы, выполнили расчёт себестоимости. Дата запрета изменений помогает такие правки остановить."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Должна ли валовая прибыль совпадать с отчётом о финансовых результатах?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Не обязательно. Состав строк зависит от конфигурации и учётной политики. В Бухгалтерии сравнивайте с оборотами 90.01 и 90.02 за тот же период и помните про НДС."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли смотреть прибыль в середине месяца?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Можно как оперативную оценку. Окончательной она станет после расчёта себестоимости и закрытия месяца."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Поможет ли обновление конфигурации?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Если причина в документах или отборах, нет. Обновляйте по плану и после копии, отдельно от разбора расхождения."
+      }
+    }
+  ]
+}
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+var inject=function(){for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)};
+var go=function(){('requestIdleCallback' in window)?requestIdleCallback(inject,{timeout:5000}):setTimeout(inject,3000)};var run=function(){var c=null;try{c=JSON.parse(localStorage.getItem('cookieConsent'))}catch(_){}if(c&&c.analytics){go()}else{m.addEventListener('cookieConsent',function(ev){if(ev.detail&&ev.detail.analytics)go()})}};
+(e.readyState==='complete')?run():m.addEventListener('load',run);})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<!-- Цели Метрики: клики по контактам и услугам -->
+<script type="text/javascript">
+(function(){
+  var GOALS = [
+    { re: /t\.me\//i,                     goal: 'tg_click' },
+    { re: /max\.ru\//i,                    goal: 'max_click' },
+    { re: /audit\.chimitdorzhi\.tech/i,    goal: 'audit_click' },
+    { re: /chimitdorzhi\.tech\/services\//i, goal: 'service_click' },
+    { re: /chimitdorzhi\.tech\/predlozheniya\//i, goal: 'offer_click' }
+  ];
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
+    for (var i = 0; i < GOALS.length; i++) {
+      if (GOALS[i].re.test(href)) {
+        try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+<link rel="stylesheet" href="/assets/lead-form.css?v=2">
+</head>
+<body class="wx-read">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+
+    <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo">CHIMITDORZHI<span class="logo-dot">.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" data-i18n="nav.home">Главная</a></li>
+            <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+            <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+            <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+            <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+            <li class="nav-dropdown">
+                <a href="/cases/" class="nav-dropdown-toggle"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i></a>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-label" data-i18n="nav.proj.label">Наши продукты</div>
+                    <a href="https://gerel.space" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title">Gerel.space</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/universe_buryat/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/arey/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.arey">AREY</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </li>
+            <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-search-btn js-search-open" type="button" aria-label="Поиск по сайту"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+            <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Выбор языка">
+                <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+                <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+                <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">
+                <i class="ph ph-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://t.me/chimitdorzhi" target="_blank" class="btn btn-accent nav-cta" data-i18n="nav.cta">СВЯЗАТЬСЯ</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="/" data-i18n="nav.home">Главная</a></li>
+        <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+        <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+        <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+        <li class="mobile-has-submenu">
+            <details>
+                <summary aria-label="Проекты — развернуть"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down" aria-hidden="true"></i></summary>
+                <ul class="mobile-submenu">
+                    <li>
+                        <a href="https://gerel.space" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title">Gerel.space</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/universe_buryat/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/arey/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.arey">AREY</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                    </li>
+                </ul>
+            </details>
+        </li>
+        <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+    </ul>
+    <div class="mobile-controls">
+        <div class="mobile-lang-switcher" role="group" aria-label="Выбор языка">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+            <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle" aria-label="Переключить тему" aria-pressed="false">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-modal-backdrop js-search-close"></div>
+  <div class="search-modal-box">
+    <div class="search-modal-bar">
+      <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+      <input id="navSearchInput" type="search" placeholder="Поиск по статьям и предложениям…" autocomplete="off" aria-label="Поиск по сайту">
+      <button class="search-modal-close js-search-close" type="button" aria-label="Закрыть поиск"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="search-modal-results" id="navSearchResults"></div>
+  </div>
+</div>
+<style>
+.nav-search-btn{background:none;border:none;cursor:pointer;color:var(--text);font-size:1.2rem;padding:8px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;transition:color .2s;}
+.nav-search-btn:hover{color:var(--accent);}
+.search-modal{position:fixed;inset:0;z-index:10010;}
+.search-modal[hidden]{display:none;}
+.search-modal-backdrop{position:absolute;inset:0;background:rgba(10,12,16,.55);}
+.search-modal-box{position:relative;max-width:680px;margin:8vh auto 0;background:var(--bg-card);border:1.5px solid var(--border);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.3);overflow:hidden;}
+.search-modal-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--border);}
+.search-modal-bar i{color:var(--text-secondary);font-size:1.3rem;}
+.search-modal-bar input{flex:1;border:none;background:none;color:var(--text);font-family:inherit;font-size:1.05rem;outline:none;}
+.search-modal-close{background:none;border:none;color:var(--text-secondary);font-size:1.1rem;cursor:pointer;padding:4px 8px;line-height:1;}
+.search-modal-results{max-height:60vh;overflow:auto;}
+.search-modal-results .search-item{display:block;padding:12px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);}
+.search-modal-results .search-item:last-child{border-bottom:none;}
+.search-modal-results .search-item:hover{background:var(--bg-card-hover);}
+.search-modal-results .search-kind{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);}
+.search-modal-results .search-t{display:block;font-weight:700;font-size:.98rem;line-height:1.3;margin-top:1px;}
+.search-modal-results .search-d{display:block;color:var(--text-secondary);font-size:.85rem;line-height:1.4;margin-top:2px;}
+.search-modal-results .search-empty{padding:16px;color:var(--text-secondary);}
+@media(max-width:600px){.search-modal-box{margin:0;border-radius:0;height:100%;max-width:none;}.search-modal-results{max-height:calc(100vh - 62px);}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('searchModal');if(!modal)return;
+  var inp=document.getElementById('navSearchInput'),box=document.getElementById('navSearchResults');
+  var idx=null,loading=false,pending=null;
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function load(cb){if(idx)return cb();if(loading){pending=cb;return;}loading=true;fetch('/search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;cb();if(pending){var p=pending;pending=null;p();}}).catch(function(){});}
+  function render(q){var t=q.trim().toLowerCase();if(t.length<2){box.innerHTML='<div class="search-empty">Введите минимум 2 символа</div>';return;}var w=t.split(/\s+/);var res=idx.filter(function(it){var hay=(it.t+' '+it.d+' '+(it.g||'')+' '+(it.c||'')).toLowerCase();return w.every(function(x){return hay.indexOf(x)>=0;});});var n=res.length;res=res.slice(0,20);if(!n){box.innerHTML='<div class="search-empty">Ничего не найдено</div>';return;}box.innerHTML=res.map(function(it){return '<a class="search-item" href="'+it.u+'"><span class="search-kind">'+esc(it.k)+(it.c?' · '+esc(it.c):'')+'</span><span class="search-t">'+esc(it.t)+'</span><span class="search-d">'+esc(it.d).slice(0,110)+'</span></a>';}).join('')+(n>20?'<div class="search-empty">+ ещё '+(n-20)+' — уточните запрос</div>':'');}
+  function open(){modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){inp.focus();},30);load(function(){render(inp.value);});}
+  function close(){modal.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){if(e.target.closest('.js-search-open')){e.preventDefault();open();}else if(e.target.closest('.js-search-close')){close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)close();});
+  var deb;inp.addEventListener('input',function(){clearTimeout(deb);var q=inp.value;deb=setTimeout(function(){load(function(){render(q);});},110);});
+})();
+</script>
+
+    <main id="main" class="blog-article-wrap">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <a href="/">Главная</a>
+                <span class="breadcrumbs-sep">›</span>
+                <a href="/blog/">Блог</a>
+                <span class="breadcrumbs-sep">›</span>
+                <span aria-current="page">1С: отчет «Валовая прибыль» не сходится, где искать причину</span>
+            </nav>
+
+            <div class="blog-article-layout">
+                <article class="blog-article">
+                    <div class="blog-meta">
+                        <a class="blog-meta-cat" href="/blog/category/development/"><i class="ph ph-bookmark" aria-hidden="true"></i> Разработка</a>
+                        <span><i class="ph ph-clock" aria-hidden="true"></i> 6 мин чтения</span>
+                        <time datetime="2026-12-26"><i class="ph ph-calendar" aria-hidden="true"></i> 26 декабря 2026</time>
+                    </div>
+
+                    <h1 class="blog-h1">1С: отчет «Валовая прибыль» не сходится, где искать причину</h1>
+
+                    <p class="blog-lead">С чем сравнивать отчет о валовой прибыли, что в него входит в Бухгалтерии, УТ и УНФ и как дойти до документа с расхождением.</p>
+
+                    <div class="blog-tags"><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>валовая прибыль</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>1С</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>отчеты 1С</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>себестоимость</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>управленческий учет</span></div>
+
+                    <div class="blog-body">
+                        
+<div class="blog-tldr"><h3>Коротко (TL;DR)</h3><ul>
+<li>Сначала решите, с чем сравниваете: у отчёта свои отборы, свой состав доходов и расходов, своя обработка НДС.</li>
+<li>Если себестоимость нулевая или предварительная, прибыль в отчёте пока нельзя считать окончательной.</li>
+<li>Сужайте расхождение: месяц, потом организация и склад, потом номенклатура и документ. Правки делайте на копии базы.</li>
+</ul></div>
+<aside class="blog-inline-tg blog-lead-offer" style="grid-template-columns:minmax(0,1fr)" aria-label="Предложение по теме статьи">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Сведу валовую прибыль в вашей 1С</p>
+    <p>Найду, какие документы искажают выручку или себестоимость, и настрою отчёт под ваши вопросы.</p>
+    <p class="blog-lead-price">От 2 700 ₽/час</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="#zayavka" class="btn btn-accent" data-lead-fill="@">Разобрать отчёт</a>
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB1%D0%A1%3A%20%D0%BE%D1%82%D1%87%D0%B5%D1%82%20%C2%AB%D0%92%D0%B0%D0%BB%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BF%D1%80%D0%B8%D0%B1%D1%8B%D0%BB%D1%8C%C2%BB%20%D0%BD%D0%B5%20%D1%81%D1%85%D0%BE%D0%B4%D0%B8%D1%82%D1%81%D1%8F%2C%20%D0%B3%D0%B4%D0%B5%20%D0%B8%D1%81%D0%BA%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%B8%D1%87%D0%B8%D0%BD%D1%83%C2%BB.%20%D0%A1%D0%B2%D0%B5%D0%B4%D1%83%20%D0%B2%D0%B0%D0%BB%D0%BE%D0%B2%D1%83%D1%8E%20%D0%BF%D1%80%D0%B8%D0%B1%D1%8B%D0%BB%D1%8C%20%D0%B2%20%D0%B2%D0%B0%D1%88%D0%B5%D0%B9%201%D0%A1%3A%20%D1%85%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%80%D0%BE%D0%BA%20%D0%B8%20%D1%86%D0%B5%D0%BD%D1%83." target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее</a>
+  </div>
+</aside>
+
+<p>Когда в 1С отчет «Валовая прибыль» не сходится с бухгалтерией, таблицей или вчерашней распечаткой, причину обычно находят в одном из четырёх мест: разные отборы, ещё не рассчитанная себестоимость, возвраты и исправления задним числом или разный состав цифр. Саму программу чинить приходится реже. Нужно найти строку, на которой начинается разница, и открыть её документ. Ниже порядок, по которому я бы шёл.</p>
+
+<h2 id="s-chem">С чем именно не сходится</h2>
+<p>Отчёт только показывает данные, и открывать его с разными настройками безопасно. Перед экспериментами сохраните текущий результат в файл, чтобы было с чем сравнить. Затем выпишите две цифры: ту, что в отчёте, и ту, которой вы верите. Для второй нужно знать, откуда она взята.</p>
+<p>Проверьте, что у обеих сторон совпадают:</p>
+<ul>
+<li>период, включая последний день;</li>
+<li>организация, если их несколько;</li>
+<li>склады, подразделения и виды цен;</li>
+<li>выручка с НДС или без него;</li>
+<li>отборы, сохранённые в варианте отчёта.</li>
+</ul>
+<p>Последний пункт часто пропускают: кто-то из коллег сохранил вариант с отбором по группе товаров, и часть продаж исчезла из итога. Откройте стандартный вариант без пользовательских отборов и сравните.</p>
+
+<h2 id="chto-vnutri">Что входит в отчет «Валовая прибыль» в 1С</h2>
+<h3>Бухгалтерия 3.0</h3>
+<p>По <a href="https://buh.ru/articles/faq/97359/" target="_blank" rel="noopener">описанию на БУХ.1С</a>, отчёт находится в разделе «Руководителю». Выручку он берёт из оборота по кредиту счёта 90.01, себестоимость по дебету счёта 90.02 с учётом кредитовых оборотов счетов 41, 10 и 43. Прочие доходы со счёта 91.01 в него не входят, косвенные расходы не вычитаются. Поэтому сравнивать итог с чистой прибылью или с поступлениями на расчётный счёт бессмысленно. Если на 90.02 у вас есть суммы с других счетов, например затраты по услугам, сверьте их отдельно по ведомости счёта 90.</p>
+<h3>Управление торговлей 11</h3>
+<p>Здесь важно, был ли окончательный расчёт себестоимости за период. В <a href="https://its.1c.ru/db/content/updinfo/src/trade/11.5.7.203/index.htm" target="_blank" rel="noopener">описании изменений релиза 11.5.7</a> фирма «1С» пишет о полях «Себестоимость (предварительная)» и «Себестоимость (отклонения)», а при предварительном расчёте отчёт выводит предупреждение, что данные могут измениться. Если видите такое предупреждение, не подписывайте эту цифру как итог месяца.</p>
+<h3>УНФ</h3>
+<p>Фирма «1С» описывает отчёт как способ увидеть выручку, прямую себестоимость и прибыль, <a href="https://v8.1c.ru/metod/article/costs-anti-crizis-tools.htm" target="_blank" rel="noopener">не дожидаясь конца периода</a>. Услуги поставщиков, доставка и прочие расходы могут оказаться в себестоимости запасов или в отдельных статьях расходов, это зависит от того, как оформлен документ. Аренда и зарплата офиса в валовую прибыль обычно не входят.</p>
+
+<h2 id="priznaki">Признак, причина и что делать</h2>
+<div class="blog-table"><table>
+<thead><tr><th>Признак</th><th>Вероятная причина</th><th>Что делать</th></tr></thead>
+<tbody>
+<tr><td>Прибыль равна выручке по части товаров</td><td>Себестоимость не рассчитана, приход не введён или стоит позже продажи</td><td>Проверить расчёт за месяц и даты прихода по позиции</td></tr>
+<tr><td>Отрицательная прибыль по товару с обычной наценкой</td><td>Неверная цена или упаковка в приходе, ошибка в цене продажи</td><td>Открыть накладную поставщика и реализацию</td></tr>
+<tr><td>Прошлый месяц показывает другие суммы</td><td>Документы меняли задним числом и перепроводили</td><td>Сравнить с копией базы или с сохранённым отчётом</td></tr>
+<tr><td>Выручка расходится с ведомостью по счёту</td><td>НДС, ручные операции, продажи вне отбора отчёта</td><td>Сравнить по документам-регистраторам за один день</td></tr>
+<tr><td>Возвраты искажают итог</td><td>Возврат без связи с продажей или в другом периоде</td><td>Проверить документ-основание и способ определения себестоимости</td></tr>
+<tr><td>Расхождение с таблицей руководителя</td><td>В таблице вычтены доставка, комиссии или скидки, которых нет в отчёте</td><td>Договориться о формуле и составе расходов</td></tr>
+<tr><td>Часть продаж вообще отсутствует</td><td>Документы не проведены, обмен с кассой или сайтом не дошёл</td><td>Сверить список продаж за день с источником</td></tr>
+</tbody>
+</table></div>
+
+<h3>Как найти строку, где начинается разница</h3>
+<p>Идите сверху вниз. Сначала сравните цифры по месяцам и выберите месяц с разницей. В нём разложите отчёт по дням или по складам, затем по номенклатуре. Когда останется несколько позиций, добавьте в группировку документ продажи. Так вы придёте к конкретной реализации, возврату или отчёту о розничных продажах.</p>
+<p>Помогает проверка по одному дню. Выберите дату, за которую разница видна, и выпишите все продажи и возвраты из журналов документов. Затем отметьте, какие из них попали в отчёт и с какой себестоимостью. Документ, который есть в журнале и отсутствует в отчёте, или стоит там с нулём, и есть начало разбора. Запишите его номер, чтобы после исправления проверить тот же день повторно.</p>
+<p>По найденной позиции проверьте движения: был ли товар на складе на дату продажи и по какой цене пришёл. Минусы разбираются отдельно, порядок есть в статье <a href="/blog/otricatelnye-ostatki-v-1s-kak-nayti-i-ispravit-2027/">про отрицательные остатки</a>. Если сама стоимость списания странная, переходите к разбору <a href="/blog/sebestoimost-v-1s-ne-schitaetsya-ili-nevernaya-2027/">себестоимости в 1С</a>. Если расчёт месяца останавливается с ошибкой, смотрите <a href="/blog/ne-zakryvaetsya-mesyac-v-1s-chto-proverit-2027/">что проверить при закрытии месяца</a>.</p>
+<p>Перед исправлением документов сделайте копию базы. Перепроведение меняет движения и себестоимость других продаж, а у сданного периода могут измениться налоги и отчётность. Согласуйте это с бухгалтером. Не подгоняйте цифру ручными корректировками: при следующем расчёте разница вернётся.</p>
+
+<h3>Договоритесь о формуле</h3>
+<p>Часто обе цифры верны по своим правилам. Руководитель вычитает комиссию <a href="https://chimitdorzhi.tech/services/web-development/" class="blog-inline-link">эквайринга</a>, доставку клиенту и бонусы менеджеров, отчёт их не видит. Запишите одну строку: что считается валовой прибылью в вашей компании и на какую дату она окончательная. Разницу между маржей и наценкой разбирает статья <a href="/blog/marzha-i-nacenka-raznica-2026/">маржа и наценка</a>. Если нужный состав расходов типовой отчёт не показывает, это задача на настройку отчёта, о чём есть текст <a href="/blog/otchety-v-1s-na-zakaz-nastroyka-otchetov-2027/">про отчёты в 1С на заказ</a>.</p>
+
+<h2 id="specialist">Когда звать специалиста</h2>
+<ul>
+<li>разница есть, отборы совпадают, а документ, с которого она начинается, найти не получается;</li>
+<li>отчёт или конфигурация доработаны, и никто не помнит, что в них меняли;</li>
+<li>цифры за закрытые месяцы меняются сами по себе или после обмена;</li>
+<li>нужно сопоставить две базы, например торговую и бухгалтерскую;</li>
+<li>минусы и нулевая себестоимость идут по сотням позиций.</li>
+</ul>
+<p>Я работаю с копией базы удалённо. Сначала нахожу, где расходятся цифры, и показываю на документах причину. Исправления согласуем после этого.</p>
+
+<h2 id="cena">Сколько это стоит</h2>
+<p>Работы по 1С по моему прайсу идут от 2 700 ₽ за час. Отчёты для собственника, когда нужна сводка из нескольких источников, от 60 000 ₽. Сопровождение 1С от 15 000 ₽ в месяц. Лицензии 1С оплачиваются отдельно.</p>
+<p>Одна неверная накладная или сохранённый отбор находятся быстро. Расхождения за несколько лет лучше разбирать по кускам: сначала один месяц и один склад, чтобы увидеть тип причины, затем решать, что делать с остальными.</p>
+
+<section class="lead lead-art" id="zayavka" aria-labelledby="leadH">
+  <div class="lead-intro">
+    <p class="lead-h" id="leadH" role="heading" aria-level="2">Сведу валовую прибыль в вашей 1С</p>
+    <p>От 2 700 ₽/час. Сначала посмотрю вашу ситуацию и назову точную сумму и срок, потом решаете вы.</p>
+  </div>
+  <form class="lead-form" action="https://ai.chimitdorzhi.tech/api/site-lead" method="post" novalidate data-source="Статья: 1С: отчет «Валовая прибыль» не сходится, где искать причину" data-tg="Здравствуйте! Пишу после статьи «1С: отчет «Валовая прибыль» не сходится, где искать причину»." data-btn="Разобрать отчёт">
+    <div class="lead-field">
+      <label class="lead-label" for="leadMsg">Что случилось или что нужно</label>
+      <textarea id="leadMsg" name="message" rows="3" maxlength="2000" placeholder="Какая 1С, с чем сравниваете и где расхождение"></textarea>
+    </div>
+    <div class="lead-field">
+      <label class="lead-label" for="leadContact">Телефон, Telegram или MAX</label>
+      <input id="leadContact" name="contact" type="text" autocomplete="tel" maxlength="160" required aria-describedby="leadContactErr" placeholder="+7 900 000-00-00 или @username">
+      <span class="lead-err" id="leadContactErr" hidden>Оставьте контакт, иначе я не смогу ответить</span>
+    </div>
+    <div class="lead-hp" aria-hidden="true"><input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
+    <label class="lead-consent">
+      <input name="consent" type="checkbox" required aria-describedby="leadConsentErr">
+      <span>Согласен на обработку персональных данных по <a href="/privacy_policy.html" target="_blank" rel="noopener">политике конфиденциальности</a></span>
+    </label>
+    <span class="lead-err" id="leadConsentErr" hidden>Без согласия я не могу принять заявку</span>
+    <div class="lead-actions">
+      <button type="submit" class="btn btn-accent lead-submit"><span>Разобрать отчёт</span></button>
+      <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max">Написать в MAX</a>
+    </div>
+    <div class="lead-status" role="status" aria-live="polite"></div>
+  </form>
+</section>
+<h2 id="faq">Частые вопросы</h2>
+<h3>Почему отчёт за прошлый месяц изменился?</h3>
+<p>Значит, после вашей прошлой проверки изменились данные: исправили или догрузили документы, выполнили расчёт себестоимости. Дата запрета изменений помогает такие правки остановить.</p>
+<h3>Должна ли валовая прибыль совпадать с отчётом о финансовых результатах?</h3>
+<p>Не обязательно. Состав строк зависит от конфигурации и учётной политики. В Бухгалтерии сравнивайте с оборотами 90.01 и 90.02 за тот же период и помните про НДС.</p>
+<h3>Можно ли смотреть прибыль в середине месяца?</h3>
+<p>Можно как оперативную оценку. Окончательной она станет после расчёта себестоимости и закрытия месяца.</p>
+<h3>Поможет ли обновление конфигурации?</h3>
+<p>Если причина в документах или отборах, нет. Обновляйте по плану и после копии, отдельно от разбора расхождения.</p>
+
+<h2 id="vyvody">Что написать мне для оценки</h2>
+<p>Напишите конфигурацию и релиз, с чем сравниваете отчёт, за какой период разница и примерно какая, сколько организаций и складов, есть ли обмен с кассой или сайтом, доработан ли отчёт. Приложите снимок отчёта с настройками и вашу контрольную цифру. Пароли и базу в первом сообщении присылать не нужно. Форма есть на странице <a href="/ceny/#dorabotka-1s">цен на работы по 1С</a>.</p>
+
+                    </div>
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    <section class="blog-related">
+  <h2>Читайте также</h2>
+  <div class="blog-grid"><a class="blog-card" href="/blog/sebestoimost-v-1s-ne-schitaetsya-ili-nevernaya-2027/" data-category="development" data-clicks="0">
+  <span class="blog-card-fresh">Свежее</span>
+  <div class="blog-card-icon"><i class="ph-fill ph-calculator"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Расчет себестоимости в 1С: не считается или считается неверно</h3>
+  <p>Почему себестоимость в 1С пустая, нулевая или не та, как разобрать одну позицию и что нельзя исправлять без копии базы.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 26 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 6 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/otricatelnye-ostatki-v-1s-kak-nayti-i-ispravit-2027/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-minus-circle"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Отрицательные остатки в 1С: как найти и исправить</h3>
+  <p>Как найти первый минус по дате, разобрать причину и исправить документы без оприходования из воздуха.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 26 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 6 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/otchety-v-1s-na-zakaz-nastroyka-otchetov-2027/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-chart-bar"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Настройка отчетов в 1С: что сделать самому и когда заказывать отчет</h3>
+  <p>Что в отчётах 1С пользователь настраивает сам, как получать их по расписанию, когда нужен отдельный отчёт и как принять его по проверочной цифре.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 25 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 7 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/marzha-i-nacenka-raznica-2026/" data-category="biznes-krugozor" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-percent"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Бизнес-кругозор</span>
+  <h3>Маржа и наценка: в чём разница (с примерами)</h3>
+  <p>Путать маржу и наценку — значит недозарабатывать. На простом примере с цифрами показываю разницу, даю формулы и таблицу соответствия, чтобы правильно ставить цены.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 17 июня 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 8 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a></div>
+</section>
+                    
+                    <section class="blog-subscribe">
+  <div class="blog-subscribe-body">
+    <strong>Пишу о разработке, ИИ и законах для бизнеса</strong>
+    <p>Разборы, кейсы и практика — без воды. Выходит регулярно, читать 3–5 минут.</p>
+  </div>
+  <div class="blog-subscribe-actions">
+    <a href="https://t.me/chimitdorzhi_studio" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/channel_chimitdorzhi" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-broadcast" aria-hidden="true"></i> MAX</a>
+  </div>
+</section>
+                    
+                    
+                    
+                    
+                    
+                    <a class="blog-offer-cta" href="/predlozheniya/">
+                        <span class="blog-offer-cta-body">
+                            <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">474 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">474 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">474 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">474 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 474 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
+                        </span>
+                        <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
+                    </a>
+                </article>
+
+                <aside class="blog-toc" aria-label="Оглавление">
+  <h2><i class="ph ph-list-bullets" aria-hidden="true"></i> Содержание</h2>
+  <ol><li><a href="#s-chem"><span class="blog-toc-num">01</span> С чем именно не сходится</a></li>
+<li><a href="#chto-vnutri"><span class="blog-toc-num">02</span> Что входит в отчет «Валовая прибыль» в 1С</a></li>
+<li><a href="#priznaki"><span class="blog-toc-num">03</span> Признак, причина и что делать</a></li>
+<li><a href="#specialist"><span class="blog-toc-num">04</span> Когда звать специалиста</a></li>
+<li><a href="#cena"><span class="blog-toc-num">05</span> Сколько это стоит</a></li>
+<li><a href="#faq"><span class="blog-toc-num">06</span> Частые вопросы</a></li>
+<li><a href="#vyvody"><span class="blog-toc-num">07</span> Что написать мне для оценки</a></li></ol>
+</aside>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+    <div class="container footer-inner">
+        <div class="footer-cta">
+            <span class="section-label" data-i18n="footer.label">КОНТАКТ</span>
+            <h2 data-i18n="footer.h1">ЕСТЬ ЗАДАЧА?</h2>
+            <h2 class="text-gradient" data-i18n="footer.h2">ДАВАЙТЕ РЕШИМ.</h2>
+            <div class="footer-actions">
+                <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+                <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+                <a href="mailto:chimitdorzhi26@gmail.com" class="btn btn-ghost">chimitdorzhi26@gmail.com</a>
+                <a href="tel:+971563369591" class="btn btn-ghost"><i class="ph ph-phone" aria-hidden="true"></i> +971 56 336 9591</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 <span data-i18n="footer.copy">Дарижапов Чимитдоржи. Все права защищены.</span></p>
+            <div class="footer-legal">
+                <p class="footer-legal-name" data-i18n="footer.legal_name">RA Standard - F.Z.E</p>
+                <p class="footer-legal-details">
+                    <span data-i18n="footer.legal_licence">Лицензия 57033</span><span> · </span><span data-i18n="footer.legal_authority">Free Zones Authority of Ajman</span>
+                </p>
+                <p class="footer-legal-details" data-i18n="footer.legal_address">Эмират Аджман, ОАЭ</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about/" class="footer-policy-link">Об авторе</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/cases/" class="footer-policy-link">Кейсы</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/slovar/" class="footer-policy-link">Словарь терминов</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/privacy_policy.html" class="footer-policy-link" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/oferta.html" class="footer-policy-link" data-i18n="footer.oferta">Публичная оферта</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/terms.html" class="footer-policy-link" data-i18n="footer.terms">Пользовательское соглашение</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/accessibility/" class="footer-policy-link" data-i18n="footer.a11y">Доступность</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="/i18n.js?v=44" defer></script>
+<script src="/services-i18n.js?v=44" defer></script>
+<script src="/script.js?v=41" defer></script>
+<script src="/search-widget.js?v=1" defer></script>
+    <script>
+    (function(){
+      var bar=document.getElementById('readingProgress');
+      var art=document.querySelector('.blog-article');
+      if(!bar||!art)return;
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){bar.style.display='none';return;}
+      function upd(){
+        var r=art.getBoundingClientRect();
+        var total=art.offsetHeight-window.innerHeight;
+        var passed=Math.min(Math.max(-r.top,0),total);
+        bar.style.width=(total>0?(passed/total*100):0)+'%';
+      }
+      window.addEventListener('scroll',upd,{passive:true});
+      window.addEventListener('resize',upd,{passive:true});
+      upd();
+    })();
+    </script>
+    <script>
+    (function(){
+      var toc=document.querySelector('.blog-toc');
+      if(!toc)return;
+      var links=[].slice.call(toc.querySelectorAll('a[href^="#"]'));
+      if(!links.length)return;
+      var map={};
+      var targets=links.map(function(l){
+        var id=l.getAttribute('href').slice(1);
+        var el=document.getElementById(id);
+        if(el)map[id]=l;
+        return el;
+      }).filter(Boolean);
+      if(!targets.length)return;
+      var current=null;
+      function setActive(id){
+        if(current===id)return;
+        current=id;
+        links.forEach(function(l){l.classList.remove('active');});
+        if(map[id])map[id].classList.add('active');
+      }
+      var obs=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting)setActive(e.target.id);
+        });
+      },{rootMargin:'-20% 0px -70% 0px',threshold:0});
+      targets.forEach(function(t){obs.observe(t);});
+    })();
+    </script>
+<script src="/assets/lead-form.js?v=2" defer></script></body>
+</html>
