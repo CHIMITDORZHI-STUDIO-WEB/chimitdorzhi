@@ -92,7 +92,7 @@
     "@id": "https://chimitdorzhi.tech/blog/kak-rabotaet-elektronnaya-pochta-2027/"
   },
   "datePublished": "2026-07-01",
-  "dateModified": "2026-12-25",
+  "dateModified": "2026-12-26",
   "keywords": "электронная почта, SMTP, IT-инфраструктура, научпоп",
   "articleSection": "Экспертный блог",
   "inLanguage": "ru",
@@ -471,6 +471,7 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 <p>DKIM (DomainKeys Identified Mail) работает иначе: он добавляет к каждому письму <a href="/blog/kak-rabotaet-shifrovanie-prostymi-slovami-2027/">цифровую подпись</a>, зашифрованную специальным ключом. Публичная часть этого ключа хранится в DNS-записи домена. Получатель берёт подпись из письма, сверяет её с публичным ключом и убеждается, что письмо не было изменено по дороге и действительно подписано владельцем домена. Если SPF проверяет «откуда пришло письмо», то DKIM проверяет «не подделано ли содержимое».</p>
 <p>DMARC (Domain-based Message Authentication, Reporting and Conformance) — это надстройка над первыми двумя механизмами. Он говорит принимающим серверам, что делать с письмом, если проверки SPF или DKIM не прошли: пропустить как есть, отправить в спам или отклонить полностью. Также DMARC присылает владельцу домена отчёты о том, кто и как пытался отправлять письма от имени его домена — это полезно, чтобы вовремя заметить попытки мошенников выдать себя за вашу компанию.</p>
 <p>Вместе эти три записи закрывают главный вопрос: как получателю поверить, что письмо от info@vashafirma.ru действительно отправлено вашей компанией, а не злоумышленником, подставившим ваш адрес в поле «От кого». Без них подделать адрес отправителя технически несложно, и именно поэтому современные почтовые сервисы всё жёстче требуют правильной настройки этих записей.</p>
+<div class="blog-callout blog-callout-info blog-read-next"><i class="ph-fill ph-book-open" aria-hidden="true"></i><div><strong>Читайте дальше по теме</strong><ul><li><a href="/blog/kak-ustroen-poisk-iznutri-2027/">Как устроен поиск изнутри: что решает, кто окажется в топе</a></li><li><a href="/blog/obyasnyayu-prostymi-slovami-bez-zhargona-2026/">Почему я объясняю клиенту простыми словами, без техножаргона</a></li></ul></div></div>
 <h2 id="chto-eto-znachit-biznesu">Что это значит для бизнеса</h2>
 <p>Для владельца компании вся эта техническая механика сводится к одному практическому выводу: если у домена компании не настроены MX, SPF, DKIM и DMARC записи, часть переписки с клиентами теряется — и вы об этом даже не узнаете, потому что письмо просто не появится в чужих «Входящих». Это особенно критично для писем, которые важны здесь и сейчас: подтверждение заказа, счёт на оплату, ссылка для восстановления пароля, уведомление о статусе заявки. Свои письма я, например, получаю прямо в мессенджере, об этом кейс <a href="/blog/lichnaya-pochta-v-telegram-s-knopkami-keys-2026/">про почту в Telegram с кнопками</a>.</p>
 <p>Здесь работает простая логика доверия. Крупные почтовые сервисы — Gmail, Яндекс, Mail.ru — стали значительно строже к письмам с недостаточно настроенных доменов именно из-за роста фишинга и спама. Домен без SPF, DKIM и DMARC воспринимается ими как потенциально ненадёжный источник, даже если вы отправляете абсолютно легитимные письма клиентам. В результате доставляемость падает не из-за содержания писем, а из-за отсутствия нескольких строк в DNS-настройках, которые можно один раз прописать и забыть.</p>
@@ -536,18 +537,6 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
   </div>
   <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
 </a>
-<a class="blog-card" href="/blog/kak-ustroen-poisk-iznutri-2027/" data-category="expert" data-clicks="0">
-  
-  <div class="blog-card-icon"><i class="ph-fill ph-magnifying-glass"></i></div>
-  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Экспертный блог</span>
-  <h3>Как устроен поиск изнутри: что решает, кто окажется в топе</h3>
-  <p>Вы вводите запрос — и за долю секунды получаете миллионы ответов в нужном порядке. Как это устроено? Разбираю простыми словами индекс, ранжирование и то, как поиск меняет ИИ.</p>
-  <div class="blog-card-meta">
-    <span><i class="ph ph-calendar" aria-hidden="true"></i> 30 июня 2026</span>
-    <span><i class="ph ph-clock" aria-hidden="true"></i> 7 мин</span>
-  </div>
-  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
-</a>
 <a class="blog-card" href="/blog/lichnaya-pochta-v-telegram-s-knopkami-keys-2026/" data-category="cases" data-clicks="0">
   
   <div class="blog-card-icon"><i class="ph-fill ph-paper-plane-tilt"></i></div>
@@ -557,6 +546,18 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
   <div class="blog-card-meta">
     <span><i class="ph ph-calendar" aria-hidden="true"></i> 19 декабря 2026</span>
     <span><i class="ph ph-clock" aria-hidden="true"></i> 6 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/ne-gonyus-za-trendami-v-steke-2026/" data-category="expert" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-compass"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Экспертный блог</span>
+  <h3>Почему я не гонюсь за трендами в стеке: мода против стабильности</h3>
+  <p>Каждый год — новый «убийца» предыдущих технологий. Я не гонюсь за модой в стеке и объясняю, почему: цену ранних внедрений платит клиент. Как отличить реальную пользу от хайпа — и не застрять при этом в прошлом.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 25 июня 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 9 мин</span>
   </div>
   <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
 </a></div>
