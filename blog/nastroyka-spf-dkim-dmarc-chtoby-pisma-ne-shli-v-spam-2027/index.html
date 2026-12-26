@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Настройка DKIM, SPF и DMARC для домена</title>
+    <meta name="description" content="Настройка DKIM, SPF и DMARC: список отправителей, порядок записей в DNS, разбор заголовков писем, требования Gmail и частые ошибки.">
+    <meta name="keywords" content="SPF, DKIM, DMARC, настройка DKIM SPF, почта домена">
+    <meta name="author" content="Дарижапов Чимитдоржи">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="canonical" href="https://chimitdorzhi.tech/blog/nastroyka-spf-dkim-dmarc-chtoby-pisma-ne-shli-v-spam-2027/">
+    <link rel="alternate" hreflang="ru" href="https://chimitdorzhi.tech/blog/nastroyka-spf-dkim-dmarc-chtoby-pisma-ne-shli-v-spam-2027/">
+    <link rel="alternate" hreflang="x-default" href="https://chimitdorzhi.tech/blog/nastroyka-spf-dkim-dmarc-chtoby-pisma-ne-shli-v-spam-2027/">
+    <link rel="alternate" type="application/rss+xml" title="Блог Чимитдоржи Дарижапова" href="https://chimitdorzhi.tech/blog/feed.xml">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chimitdorzhi.tech/blog/nastroyka-spf-dkim-dmarc-chtoby-pisma-ne-shli-v-spam-2027/">
+    <meta property="og:title" content="Настройка DKIM, SPF и DMARC для домена">
+    <meta property="og:description" content="Настройка DKIM, SPF и DMARC: список отправителей, порядок записей в DNS, разбор заголовков писем, требования Gmail и частые ошибки.">
+    <meta property="og:image" content="https://chimitdorzhi.tech/blog/nastroyka-spf-dkim-dmarc-chtoby-pisma-ne-shli-v-spam-2027/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="CHIMITDORZHI.TECH">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Настройка DKIM, SPF и DMARC для домена">
+    <meta name="twitter:description" content="Настройка DKIM, SPF и DMARC: список отправителей, порядок записей в DNS, разбор заголовков писем, требования Gmail и частые ошибки.">
+    <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/nastroyka-spf-dkim-dmarc-chtoby-pisma-ne-shli-v-spam-2027/cover.jpg">
+
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+    <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/phosphor/fill.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/phosphor/regular.css">
+        <link rel="stylesheet" href="/assets/phosphor/fill.css">
+    </noscript>
+    <link rel="stylesheet" href="/style.css?v=79">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Настройка DKIM, SPF и DMARC, чтобы письма не шли в спам",
+  "description": "Настройка DKIM, SPF и DMARC: список отправителей, порядок записей в DNS, разбор заголовков писем, требования Gmail и частые ошибки.",
+  "image": "https://chimitdorzhi.tech/blog/nastroyka-spf-dkim-dmarc-chtoby-pisma-ne-shli-v-spam-2027/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://chimitdorzhi.tech/#person",
+    "name": "Чимитдоржи Дарижапов",
+    "url": "https://chimitdorzhi.tech/about/",
+    "jobTitle": "IT-предприниматель, AI/ML-эксперт, специалист по 152-ФЗ",
+    "sameAs": [
+      "https://t.me/chimitdorzhi",
+      "https://t.me/chimitdorzhi_studio",
+      "https://max.ru/channel_chimitdorzhi",
+      "https://vk.com/chimitdorzhi",
+      "https://www.youtube.com/@chimitdorzhi_studio",
+      "https://github.com/chimitdorzhi",
+      "https://chimitdorzhi.tech/about/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Vanderbilt University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "MongoDB Inc."
+        }
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://chimitdorzhi.tech/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://chimitdorzhi.tech/#website"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chimitdorzhi.tech/blog/nastroyka-spf-dkim-dmarc-chtoby-pisma-ne-shli-v-spam-2027/"
+  },
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "keywords": "SPF, DKIM, DMARC, настройка DKIM SPF, почта домена",
+  "articleSection": "Разработка",
+  "inLanguage": "ru",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-lead",
+      ".blog-tldr"
+    ]
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://chimitdorzhi.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://chimitdorzhi.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Настройка DKIM, SPF и DMARC, чтобы письма не шли в спам",
+      "item": "https://chimitdorzhi.tech/blog/nastroyka-spf-dkim-dmarc-chtoby-pisma-ne-shli-v-spam-2027/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Можно ли настроить всё самому?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да, если отправитель один и есть доступ к DNS: возьмите значения из справки почтового сервиса и проверьте письмо после обновления записей. Сложности начинаются с несколькими сервисами и своим сервером."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Почему проверка показывает старую запись?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ответы DNS кэшируются. Подождите и проверьте снова, а заодно убедитесь, что правили ту зону, которая обслуживает домен."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Обязательно ли доходить до reject?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Нет обязанности спешить. Режим наблюдения даёт отчёты, но не просит отклонять подделки. Ужесточать политику стоит тогда, когда все законные письма проходят проверку."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Что присылают в отчётах DMARC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Сводку по адресам отправки, числу писем и результатам проверок, обычно в виде XML-файлов. Для них заведите отдельный ящик, чтобы отчёты не смешивались с обычной перепиской."
+      }
+    }
+  ]
+}
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+var inject=function(){for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)};
+var go=function(){('requestIdleCallback' in window)?requestIdleCallback(inject,{timeout:5000}):setTimeout(inject,3000)};var run=function(){var c=null;try{c=JSON.parse(localStorage.getItem('cookieConsent'))}catch(_){}if(c&&c.analytics){go()}else{m.addEventListener('cookieConsent',function(ev){if(ev.detail&&ev.detail.analytics)go()})}};
+(e.readyState==='complete')?run():m.addEventListener('load',run);})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<!-- Цели Метрики: клики по контактам и услугам -->
+<script type="text/javascript">
+(function(){
+  var GOALS = [
+    { re: /t\.me\//i,                     goal: 'tg_click' },
+    { re: /max\.ru\//i,                    goal: 'max_click' },
+    { re: /audit\.chimitdorzhi\.tech/i,    goal: 'audit_click' },
+    { re: /chimitdorzhi\.tech\/services\//i, goal: 'service_click' },
+    { re: /chimitdorzhi\.tech\/predlozheniya\//i, goal: 'offer_click' }
+  ];
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
+    for (var i = 0; i < GOALS.length; i++) {
+      if (GOALS[i].re.test(href)) {
+        try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+<link rel="stylesheet" href="/assets/lead-form.css?v=2">
+</head>
+<body class="wx-read">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+
+    <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo">CHIMITDORZHI<span class="logo-dot">.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" data-i18n="nav.home">Главная</a></li>
+            <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+            <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+            <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+            <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+            <li class="nav-dropdown">
+                <a href="/cases/" class="nav-dropdown-toggle"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i></a>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-label" data-i18n="nav.proj.label">Наши продукты</div>
+                    <a href="https://gerel.space" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title">Gerel.space</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/universe_buryat/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/arey/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.arey">AREY</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </li>
+            <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-search-btn js-search-open" type="button" aria-label="Поиск по сайту"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+            <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Выбор языка">
+                <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+                <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+                <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">
+                <i class="ph ph-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://t.me/chimitdorzhi" target="_blank" class="btn btn-accent nav-cta" data-i18n="nav.cta">СВЯЗАТЬСЯ</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="/" data-i18n="nav.home">Главная</a></li>
+        <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+        <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+        <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+        <li class="mobile-has-submenu">
+            <details>
+                <summary aria-label="Проекты — развернуть"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down" aria-hidden="true"></i></summary>
+                <ul class="mobile-submenu">
+                    <li>
+                        <a href="https://gerel.space" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title">Gerel.space</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/universe_buryat/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/arey/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.arey">AREY</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                    </li>
+                </ul>
+            </details>
+        </li>
+        <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+    </ul>
+    <div class="mobile-controls">
+        <div class="mobile-lang-switcher" role="group" aria-label="Выбор языка">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+            <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle" aria-label="Переключить тему" aria-pressed="false">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-modal-backdrop js-search-close"></div>
+  <div class="search-modal-box">
+    <div class="search-modal-bar">
+      <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+      <input id="navSearchInput" type="search" placeholder="Поиск по статьям и предложениям…" autocomplete="off" aria-label="Поиск по сайту">
+      <button class="search-modal-close js-search-close" type="button" aria-label="Закрыть поиск"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="search-modal-results" id="navSearchResults"></div>
+  </div>
+</div>
+<style>
+.nav-search-btn{background:none;border:none;cursor:pointer;color:var(--text);font-size:1.2rem;padding:8px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;transition:color .2s;}
+.nav-search-btn:hover{color:var(--accent);}
+.search-modal{position:fixed;inset:0;z-index:10010;}
+.search-modal[hidden]{display:none;}
+.search-modal-backdrop{position:absolute;inset:0;background:rgba(10,12,16,.55);}
+.search-modal-box{position:relative;max-width:680px;margin:8vh auto 0;background:var(--bg-card);border:1.5px solid var(--border);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.3);overflow:hidden;}
+.search-modal-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--border);}
+.search-modal-bar i{color:var(--text-secondary);font-size:1.3rem;}
+.search-modal-bar input{flex:1;border:none;background:none;color:var(--text);font-family:inherit;font-size:1.05rem;outline:none;}
+.search-modal-close{background:none;border:none;color:var(--text-secondary);font-size:1.1rem;cursor:pointer;padding:4px 8px;line-height:1;}
+.search-modal-results{max-height:60vh;overflow:auto;}
+.search-modal-results .search-item{display:block;padding:12px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);}
+.search-modal-results .search-item:last-child{border-bottom:none;}
+.search-modal-results .search-item:hover{background:var(--bg-card-hover);}
+.search-modal-results .search-kind{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);}
+.search-modal-results .search-t{display:block;font-weight:700;font-size:.98rem;line-height:1.3;margin-top:1px;}
+.search-modal-results .search-d{display:block;color:var(--text-secondary);font-size:.85rem;line-height:1.4;margin-top:2px;}
+.search-modal-results .search-empty{padding:16px;color:var(--text-secondary);}
+@media(max-width:600px){.search-modal-box{margin:0;border-radius:0;height:100%;max-width:none;}.search-modal-results{max-height:calc(100vh - 62px);}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('searchModal');if(!modal)return;
+  var inp=document.getElementById('navSearchInput'),box=document.getElementById('navSearchResults');
+  var idx=null,loading=false,pending=null;
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function load(cb){if(idx)return cb();if(loading){pending=cb;return;}loading=true;fetch('/search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;cb();if(pending){var p=pending;pending=null;p();}}).catch(function(){});}
+  function render(q){var t=q.trim().toLowerCase();if(t.length<2){box.innerHTML='<div class="search-empty">Введите минимум 2 символа</div>';return;}var w=t.split(/\s+/);var res=idx.filter(function(it){var hay=(it.t+' '+it.d+' '+(it.g||'')+' '+(it.c||'')).toLowerCase();return w.every(function(x){return hay.indexOf(x)>=0;});});var n=res.length;res=res.slice(0,20);if(!n){box.innerHTML='<div class="search-empty">Ничего не найдено</div>';return;}box.innerHTML=res.map(function(it){return '<a class="search-item" href="'+it.u+'"><span class="search-kind">'+esc(it.k)+(it.c?' · '+esc(it.c):'')+'</span><span class="search-t">'+esc(it.t)+'</span><span class="search-d">'+esc(it.d).slice(0,110)+'</span></a>';}).join('')+(n>20?'<div class="search-empty">+ ещё '+(n-20)+' — уточните запрос</div>':'');}
+  function open(){modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){inp.focus();},30);load(function(){render(inp.value);});}
+  function close(){modal.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){if(e.target.closest('.js-search-open')){e.preventDefault();open();}else if(e.target.closest('.js-search-close')){close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)close();});
+  var deb;inp.addEventListener('input',function(){clearTimeout(deb);var q=inp.value;deb=setTimeout(function(){load(function(){render(q);});},110);});
+})();
+</script>
+
+    <main id="main" class="blog-article-wrap">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <a href="/">Главная</a>
+                <span class="breadcrumbs-sep">›</span>
+                <a href="/blog/">Блог</a>
+                <span class="breadcrumbs-sep">›</span>
+                <span aria-current="page">Настройка DKIM, SPF и DMARC, чтобы письма не шли в спам</span>
+            </nav>
+
+            <div class="blog-article-layout">
+                <article class="blog-article">
+                    <div class="blog-meta">
+                        <a class="blog-meta-cat" href="/blog/category/development/"><i class="ph ph-bookmark" aria-hidden="true"></i> Разработка</a>
+                        <span><i class="ph ph-clock" aria-hidden="true"></i> 6 мин чтения</span>
+                        <time datetime="2026-12-26"><i class="ph ph-calendar" aria-hidden="true"></i> 26 декабря 2026</time>
+                    </div>
+
+                    <h1 class="blog-h1">Настройка DKIM, SPF и DMARC, чтобы письма не шли в спам</h1>
+
+                    <p class="blog-lead">Порядок настройки для домена, с которого пишут почта, сайт и CRM, и таблица ошибок по заголовкам письма.</p>
+
+                    <div class="blog-tags"><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>SPF</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>DKIM</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>DMARC</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>настройка DKIM SPF</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>почта домена</span></div>
+
+                    <div class="blog-body">
+                        
+<div class="blog-tldr"><h3>Коротко (TL;DR)</h3><ul>
+<li>Настройка DKIM, SPF и DMARC начинается со списка всех, кто отправляет письма с вашего домена: почта, сайт, CRM, рассылки, 1С.</li>
+<li>SPF у домена должен быть один, DKIM включают у каждого отправителя, DMARC сначала ставят в режиме наблюдения.</li>
+<li>Записи убирают одну из причин спама. Репутацию домена и содержание писем они не исправляют.</li>
+</ul></div>
+<aside class="blog-inline-tg blog-lead-offer" style="grid-template-columns:minmax(0,1fr)" aria-label="Предложение по теме статьи">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Настрою почту, чтобы письма доходили</p>
+    <p>SPF, DKIM и DMARC для вашего домена и проверка на настоящих ящиках.</p>
+    <p class="blog-lead-price">От 3 000 ₽/час</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="#zayavka" class="btn btn-accent" data-lead-fill="@">Настроить почту</a>
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0%20DKIM%2C%20SPF%20%D0%B8%20DMARC%2C%20%D1%87%D1%82%D0%BE%D0%B1%D1%8B%20%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%B0%20%D0%BD%D0%B5%20%D1%88%D0%BB%D0%B8%20%D0%B2%20%D1%81%D0%BF%D0%B0%D0%BC%C2%BB.%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%8E%20%D0%BF%D0%BE%D1%87%D1%82%D1%83%2C%20%D1%87%D1%82%D0%BE%D0%B1%D1%8B%20%D0%BF%D0%B8%D1%81%D1%8C%D0%BC%D0%B0%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%D0%B8%D0%BB%D0%B8%3A%20%D1%85%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%80%D0%BE%D0%BA%20%D0%B8%20%D1%86%D0%B5%D0%BD%D1%83." target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее</a>
+  </div>
+</aside>
+
+<p>Настройка DKIM, SPF и DMARC это три записи в DNS домена, по которым получатель проверяет, что письмо действительно отправили вы. SPF перечисляет, откуда можно слать почту, DKIM подписывает письмо, DMARC говорит, что делать при неудачной проверке, и присылает отчёты. Если у вас уже пропадают заявки с формы, начните с разбора <a href="/blog/pisma-v-spam-spf-dkim-dmarc-2026/">про заявку с сайта в спаме</a>: там объяснены сами проверки. Здесь порядок для домена, с которого пишут сразу несколько сервисов, и поиск ошибок.</p>
+
+<h2 id="kto-shlet">Кто отправляет письма с вашего домена</h2>
+<p>Это главный документ всей работы. Пропущенный отправитель после ужесточения политики начнёт получать отказы. Пройдитесь по списку:</p>
+<ul>
+<li>почтовый сервис с ящиками сотрудников;</li>
+<li>сайт: формы, заказы, сброс пароля;</li>
+<li>CRM, сервис заявок, онлайн-касса, бухгалтерия и 1С;</li>
+<li>сервисы рассылок;</li>
+<li>принтеры и сканеры, которые отправляют файлы на почту.</li>
+</ul>
+<p>Для каждого запишите, с какого адреса он пишет, через какой сервер отправляет и есть ли в его настройках раздел с DKIM. Удобно открыть письмо от каждого и посмотреть служебные заголовки: там видны фактический отправитель и результаты проверок. Адрес сервера и домен конверта могут отличаться от того, что написано в поле «От кого».</p>
+<p>До правки сделайте выгрузку всей DNS-зоны или хотя бы снимки экрана. Записи MX не трогайте, если переезд почты не планируется: ошибка в них остановит входящие письма. Выясните, где вообще редактируется зона: у регистратора, на хостинге или в кабинете почты. Правка в неактивной панели ни на что не повлияет.</p>
+
+<h2 id="nastroyka">Настройка SPF, DKIM и DMARC по порядку</h2>
+<h3>SPF: одна запись на домен</h3>
+<p>SPF это TXT-запись, которая начинается с v=spf1. Для Яндекс 360 <a href="https://yandex.ru/support/business/dns/spf.html" target="_blank" rel="noopener">справка сервиса</a> даёт значение v=spf1 redirect=_spf.yandex.net, а для случая с дополнительными серверами показывает запись с их адресами и include:_spf.yandex.net. Для другого провайдера значение берут из его кабинета или справки.</p>
+<p>Две частые ошибки описаны в стандарте SPF (RFC 7208). Две записи v=spf1 у одного имени дают постоянную ошибку проверки, поэтому новый сервис дописывают в существующую строку. Число обращений к DNS при проверке ограничено десятью: каждый include тратит их, а вложенные include тоже считаются. Отжившие сервисы из записи убирают после проверки, что ими никто не пользуется.</p>
+<h3>DKIM: подпись у каждого отправителя</h3>
+<p>Каждый сервис выдаёт своё имя записи (селектор) и открытый ключ. Их добавляют в DNS и затем включают подпись в самом сервисе. У Яндекс 360, если домен делегирован на серверы Яндекса, подпись настраивается автоматически. При сторонней зоне ключ берут на странице «Домены» в кабинете организации по кнопке настройки DKIM, запись называется mail._domainkey. По той же справке изменения DNS могут вступать в силу до 72 часов.</p>
+<p>Если панель DNS режет длинный ключ или добавляет домен в имя второй раз, получается запись вроде mail._domainkey.домен.ru.домен.ru. После сохранения проверьте, под каким именем она реально опубликована.</p>
+<h3>DMARC: сначала наблюдение</h3>
+<p>Это TXT-запись на имени _dmarc. Начальный вариант: v=DMARC1; p=none; rua=mailto:ваш адрес для отчётов. С политикой none получателя не просят наказывать письма. Зато по отчётам видно, кто шлёт почту от вашего домена. Действующий стандарт <a href="https://www.rfc-editor.org/rfc/rfc9989.html" target="_blank" rel="noopener">RFC 9989</a> вышел в мае 2026 года и заменил RFC 7489.</p>
+<p>DMARC проходит, когда SPF или DKIM успешен и проверенный домен согласуется с доменом из поля «От кого». Поэтому сервис может показывать spf=pass и всё равно проваливать DMARC: SPF прошёл для его собственного домена. Обычно это лечится DKIM-подписью вашим доменом.</p>
+<p>Когда все свои отправители проходят проверку, политику меняют на quarantine, позже при желании на reject. Торопиться с этим не стоит, отчёты нужно посмотреть за несколько полных рабочих циклов, включая месячные рассылки и счета.</p>
+
+<h2 id="proverka">Проверка и разбор ошибок</h2>
+<p>Отправьте по письму от каждого отправителя на ящики разных почтовых сервисов и найдите в заголовках строку Authentication-Results.</p>
+<div class="blog-table"><table>
+<thead><tr><th>Признак в заголовках</th><th>Вероятная причина</th><th>Что делать</th></tr></thead>
+<tbody>
+<tr><td>spf=fail или softfail</td><td>Сервер отправки не указан в SPF</td><td>Определить, кто слал, и добавить его по инструкции сервиса</td></tr>
+<tr><td>spf=permerror</td><td>Две SPF-записи, ошибка синтаксиса или превышен лимит обращений</td><td>Объединить записи и убрать лишние include</td></tr>
+<tr><td>dkim=none</td><td>Подпись не включена у этого отправителя</td><td>Включить DKIM в сервисе или слать через подписывающий SMTP</td></tr>
+<tr><td>dkim=fail</td><td>Ключ в DNS не совпадает или письмо изменили по дороге</td><td>Сверить ключ и селектор, проверить подписи и пересылки</td></tr>
+<tr><td>spf=pass, dmarc=fail</td><td>Домены не согласуются с адресом «От кого»</td><td>Подписывать своим доменом</td></tr>
+<tr><td>Все pass, письмо в спаме</td><td>Репутация, жалобы или содержимое</td><td>Проверить список получателей и текст писем</td></tr>
+</tbody>
+</table></div>
+<p>У крупных почт есть свои требования. <a href="https://support.google.com/mail/answer/81126?hl=ru" target="_blank" rel="noopener">Google для личных ящиков Gmail</a> просит у всех отправителей SPF или DKIM, обратную DNS-запись сервера и передачу по TLS. От тех, кто шлёт больше 5000 писем в день, нужны оба механизма и DMARC, а для рекламных писем ещё отписка в один клик. Долю жалоб на спам требуют держать ниже 0,3 процента.</p>
+<p>Если письма не приходят именно с сайта, проверьте, не отправляет ли он их функцией хостинга. Надёжнее SMTP вашего почтового сервиса. Разбор самой формы есть в статье <a href="/blog/ne-prihodyat-zayavki-s-sayta-2026/">про заявки, которые не доходят</a>. При смене почтовика полезен порядок из текста <a href="/blog/pereezd-pochty-na-yandeks-360-s-hostinga-ili-google-bez-poteri-pisem-2027/">о переезде на Яндекс 360</a>, а общий путь письма описан в статье <a href="/blog/kak-rabotaet-elektronnaya-pochta-2027/">как работает электронная почта</a>.</p>
+
+<h2 id="kogda-zvat">Когда звать специалиста</h2>
+<ul>
+<li>отправителей больше двух и непонятно, какие ещё живы;</li>
+<li>в отчётах DMARC незнакомые серверы, а вы не знаете, свои это или нет;</li>
+<li>после правки перестали приходить или уходить письма;</li>
+<li>зона домена оформлена на прежнего подрядчика, тогда сначала <a href="/blog/kak-vernut-domen-u-razrabotchika-2026/">возвращают домен</a>;</li>
+<li>почтовый сервер свой и нужно настраивать подпись и обратную запись.</li>
+</ul>
+
+<h2 id="cena">Сколько стоит настройка</h2>
+<p>Для обычного домена это разработка и правки по часам от 3 000 ₽. Объём зависит от числа отправителей и от того, есть ли доступы. Если вместе с почтой проверять защиту компании, это <a href="https://chimitdorzhi.tech/services/cybersecurity/" class="blog-inline-link">кибербезопасность</a> от 40 000 ₽. Дальнейший присмотр за почтой и учётными записями можно включить в приходящего администратора от 10 000 ₽ в месяц. Домен, тариф почты и сервис рассылок оплачиваются отдельно.</p>
+
+<section class="lead lead-art" id="zayavka" aria-labelledby="leadH">
+  <div class="lead-intro">
+    <p class="lead-h" id="leadH" role="heading" aria-level="2">Настрою почту, чтобы письма доходили</p>
+    <p>От 3 000 ₽/час. Сначала посмотрю вашу ситуацию и назову точную сумму и срок, потом решаете вы.</p>
+  </div>
+  <form class="lead-form" action="https://ai.chimitdorzhi.tech/api/site-lead" method="post" novalidate data-source="Статья: Настройка DKIM, SPF и DMARC, чтобы письма не шли в спам" data-tg="Здравствуйте! Пишу после статьи «Настройка DKIM, SPF и DMARC, чтобы письма не шли в спам»." data-btn="Настроить почту">
+    <div class="lead-field">
+      <label class="lead-label" for="leadMsg">Что случилось или что нужно</label>
+      <textarea id="leadMsg" name="message" rows="3" maxlength="2000" placeholder="Ваш домен, где почта и что сейчас происходит"></textarea>
+    </div>
+    <div class="lead-field">
+      <label class="lead-label" for="leadContact">Телефон, Telegram или MAX</label>
+      <input id="leadContact" name="contact" type="text" autocomplete="tel" maxlength="160" required aria-describedby="leadContactErr" placeholder="+7 900 000-00-00 или @username">
+      <span class="lead-err" id="leadContactErr" hidden>Оставьте контакт, иначе я не смогу ответить</span>
+    </div>
+    <div class="lead-hp" aria-hidden="true"><input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
+    <label class="lead-consent">
+      <input name="consent" type="checkbox" required aria-describedby="leadConsentErr">
+      <span>Согласен на обработку персональных данных по <a href="/privacy_policy.html" target="_blank" rel="noopener">политике конфиденциальности</a></span>
+    </label>
+    <span class="lead-err" id="leadConsentErr" hidden>Без согласия я не могу принять заявку</span>
+    <div class="lead-actions">
+      <button type="submit" class="btn btn-accent lead-submit"><span>Настроить почту</span></button>
+      <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max">Написать в MAX</a>
+    </div>
+    <div class="lead-status" role="status" aria-live="polite"></div>
+  </form>
+</section>
+<h2 id="faq">Частые вопросы</h2>
+<h3>Можно ли настроить всё самому?</h3>
+<p>Да, если отправитель один и есть доступ к DNS: возьмите значения из справки почтового сервиса и проверьте письмо после обновления записей. Сложности начинаются с несколькими сервисами и своим сервером.</p>
+<h3>Почему проверка показывает старую запись?</h3>
+<p>Ответы DNS кэшируются. Подождите и проверьте снова, а заодно убедитесь, что правили ту зону, которая обслуживает домен.</p>
+<h3>Обязательно ли доходить до reject?</h3>
+<p>Нет обязанности спешить. Режим наблюдения даёт отчёты, но не просит отклонять подделки. Ужесточать политику стоит тогда, когда все законные письма проходят проверку.</p>
+<h3>Что присылают в отчётах DMARC?</h3>
+<p>Сводку по адресам отправки, числу писем и результатам проверок, обычно в виде XML-файлов. Для них заведите отдельный ящик, чтобы отчёты не смешивались с обычной перепиской.</p>
+
+<h2 id="vyvody">Что прислать для оценки</h2>
+<p>Напишите домен, где редактируется DNS, каким почтовым сервисом пользуетесь и какие программы шлют письма. Приложите служебные заголовки одного письма, попавшего в спам, закрыв адреса людей. Пароли в первом сообщении не нужны. Я отвечу, какие записи проверить, кого не хватает в списке отправителей и что потребуется от вас для правки.</p>
+
+                    </div>
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    <section class="blog-related">
+  <h2>Читайте также</h2>
+  <div class="blog-grid"><a class="blog-card" href="/blog/pisma-v-spam-spf-dkim-dmarc-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-envelope-simple-open"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Заявка с сайта не пришла: письмо в спаме из-за SPF и DKIM</h3>
+  <p>Клиент оставил заявку, а у вас пусто: письмо ушло в спам или отклонено. Разбираем, что такое SPF, DKIM и DMARC, как проверить домен за 10 минут и в каком порядке настраивать записи, чтобы не сломать почту.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 1 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/ne-prihodyat-zayavki-s-sayta-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-envelope-simple-open"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Не приходят заявки с сайта: причины и как починить</h3>
+  <p>Почему не приходят заявки с сайта (форма, спам, сломанная интеграция, нет уведомлений), как проверить каждую причину и как больше не терять лиды.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 22 июля 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/pereezd-pochty-na-yandeks-360-s-hostinga-ili-google-bez-poteri-pisem-2027/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-envelope-simple"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Переезд почты на Яндекс 360 с хостинга или Google (Гугл) без потерь</h3>
+  <p>Письма теряются при переезде из-за порядка шагов. Разбираю по справке Яндекс 360: домен и DNS-записи, миграция писем с хостинга по IMAP и из Google Workspace, когда менять MX, что сказать сотрудникам и сколько стоит работа.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 11 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 9 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/kak-rabotaet-elektronnaya-pochta-2027/" data-category="expert" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-envelope-simple"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Экспертный блог</span>
+  <h3>Как работает электронная почта под капотом</h3>
+  <p>Письмо улетает за секунду — но что происходит внутри? Разбираю по шагам, как почта путешествует от отправителя до получателя, почему письма попадают в спам и как проверяется отправитель.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 1 июля 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 6 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a></div>
+</section>
+                    
+                    <section class="blog-subscribe">
+  <div class="blog-subscribe-body">
+    <strong>Пишу о разработке, ИИ и законах для бизнеса</strong>
+    <p>Разборы, кейсы и практика — без воды. Выходит регулярно, читать 3–5 минут.</p>
+  </div>
+  <div class="blog-subscribe-actions">
+    <a href="https://t.me/chimitdorzhi_studio" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/channel_chimitdorzhi" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-broadcast" aria-hidden="true"></i> MAX</a>
+  </div>
+</section>
+                    
+                    
+                    
+                    
+                    
+                    <a class="blog-offer-cta" href="/predlozheniya/">
+                        <span class="blog-offer-cta-body">
+                            <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">474 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">474 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">474 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">474 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 474 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
+                        </span>
+                        <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
+                    </a>
+                </article>
+
+                <aside class="blog-toc" aria-label="Оглавление">
+  <h2><i class="ph ph-list-bullets" aria-hidden="true"></i> Содержание</h2>
+  <ol><li><a href="#kto-shlet"><span class="blog-toc-num">01</span> Кто отправляет письма с вашего домена</a></li>
+<li><a href="#nastroyka"><span class="blog-toc-num">02</span> Настройка SPF, DKIM и DMARC по порядку</a></li>
+<li><a href="#proverka"><span class="blog-toc-num">03</span> Проверка и разбор ошибок</a></li>
+<li><a href="#kogda-zvat"><span class="blog-toc-num">04</span> Когда звать специалиста</a></li>
+<li><a href="#cena"><span class="blog-toc-num">05</span> Сколько стоит настройка</a></li>
+<li><a href="#faq"><span class="blog-toc-num">06</span> Частые вопросы</a></li>
+<li><a href="#vyvody"><span class="blog-toc-num">07</span> Что прислать для оценки</a></li></ol>
+</aside>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+    <div class="container footer-inner">
+        <div class="footer-cta">
+            <span class="section-label" data-i18n="footer.label">КОНТАКТ</span>
+            <h2 data-i18n="footer.h1">ЕСТЬ ЗАДАЧА?</h2>
+            <h2 class="text-gradient" data-i18n="footer.h2">ДАВАЙТЕ РЕШИМ.</h2>
+            <div class="footer-actions">
+                <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+                <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+                <a href="mailto:chimitdorzhi26@gmail.com" class="btn btn-ghost">chimitdorzhi26@gmail.com</a>
+                <a href="tel:+971563369591" class="btn btn-ghost"><i class="ph ph-phone" aria-hidden="true"></i> +971 56 336 9591</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 <span data-i18n="footer.copy">Дарижапов Чимитдоржи. Все права защищены.</span></p>
+            <div class="footer-legal">
+                <p class="footer-legal-name" data-i18n="footer.legal_name">RA Standard - F.Z.E</p>
+                <p class="footer-legal-details">
+                    <span data-i18n="footer.legal_licence">Лицензия 57033</span><span> · </span><span data-i18n="footer.legal_authority">Free Zones Authority of Ajman</span>
+                </p>
+                <p class="footer-legal-details" data-i18n="footer.legal_address">Эмират Аджман, ОАЭ</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about/" class="footer-policy-link">Об авторе</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/cases/" class="footer-policy-link">Кейсы</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/slovar/" class="footer-policy-link">Словарь терминов</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/privacy_policy.html" class="footer-policy-link" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/oferta.html" class="footer-policy-link" data-i18n="footer.oferta">Публичная оферта</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/terms.html" class="footer-policy-link" data-i18n="footer.terms">Пользовательское соглашение</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/accessibility/" class="footer-policy-link" data-i18n="footer.a11y">Доступность</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="/i18n.js?v=44" defer></script>
+<script src="/services-i18n.js?v=44" defer></script>
+<script src="/script.js?v=41" defer></script>
+<script src="/search-widget.js?v=1" defer></script>
+    <script>
+    (function(){
+      var bar=document.getElementById('readingProgress');
+      var art=document.querySelector('.blog-article');
+      if(!bar||!art)return;
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){bar.style.display='none';return;}
+      function upd(){
+        var r=art.getBoundingClientRect();
+        var total=art.offsetHeight-window.innerHeight;
+        var passed=Math.min(Math.max(-r.top,0),total);
+        bar.style.width=(total>0?(passed/total*100):0)+'%';
+      }
+      window.addEventListener('scroll',upd,{passive:true});
+      window.addEventListener('resize',upd,{passive:true});
+      upd();
+    })();
+    </script>
+    <script>
+    (function(){
+      var toc=document.querySelector('.blog-toc');
+      if(!toc)return;
+      var links=[].slice.call(toc.querySelectorAll('a[href^="#"]'));
+      if(!links.length)return;
+      var map={};
+      var targets=links.map(function(l){
+        var id=l.getAttribute('href').slice(1);
+        var el=document.getElementById(id);
+        if(el)map[id]=l;
+        return el;
+      }).filter(Boolean);
+      if(!targets.length)return;
+      var current=null;
+      function setActive(id){
+        if(current===id)return;
+        current=id;
+        links.forEach(function(l){l.classList.remove('active');});
+        if(map[id])map[id].classList.add('active');
+      }
+      var obs=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting)setActive(e.target.id);
+        });
+      },{rootMargin:'-20% 0px -70% 0px',threshold:0});
+      targets.forEach(function(t){obs.observe(t);});
+    })();
+    </script>
+<script src="/assets/lead-form.js?v=2" defer></script></body>
+</html>
