@@ -11256,4 +11256,13 @@ require('./mwr-cleanup-2026-11.js').apply(ALL_ARTICLES);
 // --- Коммерческие запросы Search Console (26.11.2026) ---------------------
 require('./seo-gsc-2026-11.js').apply(ALL_ARTICLES);
 
+// --- Заголовки статей, которые показывались в Google без кликов (26.12.2026) ---
+(function applyDecemberSnippets() {
+  const overrides = require('./snippet-overrides-2026-12.js');
+  for (const a of ALL_ARTICLES) {
+    const o = a && overrides[a.slug];
+    if (o) Object.assign(a, o);
+  }
+})();
+
 module.exports = ALL_ARTICLES;
