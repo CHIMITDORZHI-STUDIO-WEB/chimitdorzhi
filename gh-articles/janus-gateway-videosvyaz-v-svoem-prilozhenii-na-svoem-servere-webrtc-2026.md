@@ -1,6 +1,6 @@
 ---
 title: "Janus Gateway: видеосвязь в своём приложении на своём сервере"
-description: "Janus Gateway: WebRTC-сервер для видеозвонков внутри вашего сайта. Лицензия GPL-3.0, плагины, SIP-мост, TURN, что нужно разработчику."
+description: "Janus (Янус) принимает видео и звук из браузера: комнаты, SIP-звонки, трансляции. Лицензия GPL-3.0, готового интерфейса нет, нужен разработчик."
 date: 2026-10-17
 category: development
 canonical: https://chimitdorzhi.tech/blog/janus-gateway-videosvyaz-v-svoem-prilozhenii-na-svoem-servere-webrtc-2026/

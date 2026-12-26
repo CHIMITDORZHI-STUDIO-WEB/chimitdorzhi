@@ -1,6 +1,6 @@
 ---
 title: "FIRE: движение финансовой независимости (и его варианты)"
-description: "FIRE (финансовая независимость и ранний выход на пенсию) простыми словами: правило 4%, «число FIRE» (расходы × 25) как концепция."
+description: "Финансовая независимость и ранняя пенсия: число FIRE (годовые расходы × 25), правило 4%, варианты Lean, Fat, Coast, Barista. Без обещаний дохода."
 date: 2026-06-17
 category: biznes-krugozor
 canonical: https://chimitdorzhi.tech/blog/fire-finansovaya-nezavisimost-2026/

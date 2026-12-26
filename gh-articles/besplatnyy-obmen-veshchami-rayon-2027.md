@@ -1,6 +1,6 @@
 ---
 title: "Buy Nothing Project по-русски: бесплатный обмен вещами внутри района"
-description: "Buy Nothing Project: соседи бесплатно отдают ненужные вещи вместо свалки. Почему в России идея размазана по группам и каким было бы приложение."
+description: "Как соседи за рубежом бесплатно отдают ненужные вещи и каким мог бы быть такой сервис в России: лента по району, категории, бронь и риски."
 date: 2026-07-02
 category: industries
 canonical: https://chimitdorzhi.tech/blog/besplatnyy-obmen-veshchami-rayon-2027/

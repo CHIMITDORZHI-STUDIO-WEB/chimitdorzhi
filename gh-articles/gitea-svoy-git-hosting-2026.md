@@ -1,6 +1,6 @@
 ---
 title: "Gitea и Forgejo: свой Git-хостинг для команды на своём сервере"
-description: "Gitea и Forgejo — свой Git-хостинг на своём сервере: репозитории, pull requests, code review, CI/CD. Код компании не уходит наружу, 152-ФЗ соблюдён."
+description: "Gitea это бесплатный Git-хостинг на своём сервере: репозитории, pull request, ревью и CI/CD. Чем близок форк Forgejo и что нужно для запуска."
 date: 2026-06-15
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/gitea-svoy-git-hosting-2026/

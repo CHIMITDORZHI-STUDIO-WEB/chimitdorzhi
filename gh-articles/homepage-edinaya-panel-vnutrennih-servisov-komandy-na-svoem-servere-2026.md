@@ -1,6 +1,6 @@
 ---
 title: "Где ссылка на вики: единая панель сервисов команды на Homepage"
-description: "Homepage собирает CRM, вики, почту и мониторинг на одну страницу со статусом. Разбираю ключи API, вход, Docker-сокет и чего в панели нет."
+description: "Homepage собирает ссылки на сервисы команды на одну страницу с живым статусом. Docker и YAML, ключи API, вход по паролю и чего в панели нет."
 date: 2026-10-12
 category: development
 canonical: https://chimitdorzhi.tech/blog/homepage-edinaya-panel-vnutrennih-servisov-komandy-na-svoem-servere-2026/

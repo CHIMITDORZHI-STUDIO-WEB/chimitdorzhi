@@ -1,6 +1,6 @@
 ---
 title: "Wazuh: мониторинг безопасности (SIEM/XDR) для инфраструктуры на своём сервере"
-description: "Wazuh — open-source SIEM и XDR на своём сервере: сбор логов, обнаружение вторжений, контроль целостности файлов и помощь с требованиями 152-ФЗ."
+description: "Wazuh это open-source SIEM и XDR: собирает логи, обнаруживает вторжения, следит за целостностью файлов. Установка по шагам и подключение агентов."
 date: 2026-06-15
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/wazuh-monitoring-bezopasnosti-2026/

@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT Dots: ИИ-агент как сотрудник и чему в нём не верить"
-description: "OpenAI представила Dots 29 сентября 2026: круглосуточные ИИ-агенты в ChatGPT. Что это даёт малому бизнесу и чему в них доверять нельзя."
+description: "Dots это круглосуточные ИИ-агенты OpenAI, представленные 29 сентября 2026. Что они дают малому бизнесу и почему деньги им без проверки не отдавать."
 date: 2026-10-01
 category: expert
 canonical: https://chimitdorzhi.tech/blog/chatgpt-personalnye-agenty-dots-malyy-biznes-2026/

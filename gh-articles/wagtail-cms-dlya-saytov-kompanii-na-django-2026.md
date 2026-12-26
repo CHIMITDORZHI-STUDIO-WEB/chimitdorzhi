@@ -1,6 +1,6 @@
 ---
 title: "Wagtail: CMS на Django для сайта компании без плагинов"
-description: "Wagtail: бесплатная CMS на Django с удобной админкой, правами и согласованием публикации. Когда лучше WordPress и Tilda, а когда нужен разработчик."
+description: "Wagtail это бесплатная CMS на Django: черновики, права и согласование без набора плагинов. Где она не подойдёт и зачем нужен Python-разработчик."
 date: 2026-10-04
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/wagtail-cms-dlya-saytov-kompanii-na-django-2026/

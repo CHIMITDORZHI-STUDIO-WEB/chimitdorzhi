@@ -1,6 +1,6 @@
 ---
 title: "Rocket.Chat: корпоративный мессенджер на своём сервере под ключ"
-description: "Rocket.Chat это открытый корпоративный мессенджер на своём сервере или в закрытой сети без интернета. Переписка компании остаётся у вас. Разворачиваем под ключ."
+description: "Корпоративный мессенджер на своём сервере. Community-версия бесплатна (MIT), платите за сервер и настройку. Лимиты и работа без интернета."
 date: 2026-09-27
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/rocketchat-korporativnyy-messendzher-2026/

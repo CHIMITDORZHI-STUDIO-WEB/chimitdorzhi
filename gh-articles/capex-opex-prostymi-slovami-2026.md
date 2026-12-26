@@ -1,6 +1,6 @@
 ---
 title: "CapEx и OpEx простыми словами"
-description: "CapEx (капитальные затраты) и OpEx (операционные затраты) простыми словами: чем отличаются, как влияют на бюджет и налоги."
+description: "Капекс это разовые вложения в активы: оборудование, недвижимость, своё ПО. Опекс это регулярные расходы: аренда, зарплаты, подписки. В чём разница."
 date: 2026-06-17
 category: biznes-krugozor
 canonical: https://chimitdorzhi.tech/blog/capex-opex-prostymi-slovami-2026/

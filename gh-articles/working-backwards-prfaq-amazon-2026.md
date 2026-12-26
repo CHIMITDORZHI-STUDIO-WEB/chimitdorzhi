@@ -1,6 +1,6 @@
 ---
 title: "Working Backwards и PRFAQ: метод Amazon начинать с пресс-релиза"
-description: "Метод Amazon: продукт проектируют от будущего пресс-релиза для клиента, а не от фич. Как написать PRFAQ по шагам, пример и типичные ошибки."
+description: "PRFAQ это пресс-релиз о будущем продукте плюс вопросы и ответы. Его пишут до разработки. Как составить по шагам и какие ошибки встречаются."
 date: 2026-06-17
 category: biznes-krugozor
 canonical: https://chimitdorzhi.tech/blog/working-backwards-prfaq-amazon-2026/

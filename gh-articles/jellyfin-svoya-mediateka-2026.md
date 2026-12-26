@@ -1,6 +1,6 @@
 ---
 title: "Jellyfin: своя медиатека и ТВ для заведения на своём сервере"
-description: "Jellyfin — open-source медиасервер (аналог Plex): своя медиатека видео и музыки, стриминг на ТВ и устройства."
+description: "Jellyfin это бесплатный аналог Plex: видео, музыка и фото со своего сервера на телевизоры заведения. Кому подходит и что нужно для запуска."
 date: 2026-06-15
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/jellyfin-svoya-mediateka-2026/

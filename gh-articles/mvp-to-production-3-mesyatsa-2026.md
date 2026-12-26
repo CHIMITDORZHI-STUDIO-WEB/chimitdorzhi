@@ -1,6 +1,6 @@
 ---
 title: "От MVP до Production за 3 месяца: реальный roadmap для стартапа 2026"
-description: "План запуска MVP за 3 месяца по неделям: дискавери, фундамент, биллинг, аналитика, soft и public launch. Стек, бюджет, юрформа, кейс RAG."
+description: "От MVP до production по неделям: discovery, чек-лист перед разработкой, биллинг, аналитика, soft и public launch. Стек, команда и бюджет."
 date: 2026-05-22
 category: sales
 canonical: https://chimitdorzhi.tech/blog/mvp-to-production-3-mesyatsa-2026/

@@ -1,6 +1,6 @@
 ---
 title: "Leaflet: интерактивные карты на сайте (филиалы, зоны доставки)"
-description: "Leaflet: карты филиалов, пунктов выдачи и зон доставки на сайте без оплаты за запросы к API Яндекс и Google. Open-source на данных OpenStreetMap."
+description: "Leaflet это лёгкая open-source библиотека карт на OpenStreetMap: филиалы, пункты выдачи и зоны доставки на сайте без оплаты за запросы к API."
 date: 2026-06-16
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/leaflet-interaktivnye-karty-2026/

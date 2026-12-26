@@ -1,6 +1,6 @@
 ---
 title: "Matomo: веб-аналитика, полный аналог Google Analytics на своём сервере"
-description: "Matomo — open-source веб-аналитика, полный аналог Google Analytics: посещаемость, источники, цели, карты кликов, без передачи данных Google."
+description: "Matomo это открытая замена Google Analytics: источники, цели, карты кликов, данные на вашем сервере. Что нужно для запуска и как учесть 152-ФЗ."
 date: 2026-06-15
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/matomo-veb-analitika-2026/

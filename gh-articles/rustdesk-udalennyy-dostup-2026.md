@@ -1,6 +1,6 @@
 ---
 title: "RustDesk: удалённый доступ на своём сервере вместо TeamViewer"
-description: "RustDesk — open-source аналог TeamViewer/AnyDesk: удалённый доступ к компьютерам со своим сервером."
+description: "RustDesk это бесплатная open-source программа удалённого доступа к компьютерам, аналог TeamViewer и AnyDesk. Можно поднять свой сервер."
 date: 2026-06-15
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/rustdesk-udalennyy-dostup-2026/

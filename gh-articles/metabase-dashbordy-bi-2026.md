@@ -1,6 +1,6 @@
 ---
 title: "Metabase: что это и как сделать дашборды и BI без дорогих лицензий"
-description: "Metabase — бесплатная open-source BI-система: подключается к базе данных, строит дашборды и отчёты без SQL и ставится на ваш сервер. Что умеет и как запустить."
+description: "Metabase это open-source BI-система: подключается к вашей базе данных, строит дашборды и отчёты без знания SQL и ставится на свой сервер."
 date: 2026-06-14
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/metabase-dashbordy-bi-2026/

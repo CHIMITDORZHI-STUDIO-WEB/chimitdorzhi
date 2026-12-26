@@ -1,6 +1,6 @@
 ---
 title: "Как принимать Alipay в России в 2026: оплата от туристов из Китая"
-description: "Как принимать Alipay и WeChat Pay в России в 2026 году: статус на октябрь, UnionPay и санкции, как платит китайский турист и что сделать продавцу."
+description: "На октябрь 2026 принять WeChat Pay и Alipay у российского продавца почти негде. Что с UnionPay, чем платит турист из Китая и что делать продавцу."
 date: 2026-10-10
 category: industries
 canonical: https://chimitdorzhi.tech/blog/kak-prinimat-alipay-i-wechat-pay-v-rossii-2026/

@@ -1,6 +1,6 @@
 ---
 title: "GLPI: ITSM и учёт ИТ-активов на своём сервере"
-description: "GLPI — open-source система ITSM и учёта ИТ-активов: служба поддержки (тикеты), инвентаризация техники и ПО, SLA, база знаний."
+description: "GLPI это открытая ITSM-система на своём сервере: заявки сотрудников, SLA, учёт техники и ПО, база знаний. Кому подходит и что нужно для запуска."
 date: 2026-06-15
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/glpi-itsm-uchet-aktivov-2026/

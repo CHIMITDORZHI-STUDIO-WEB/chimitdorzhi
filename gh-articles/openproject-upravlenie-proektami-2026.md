@@ -1,6 +1,6 @@
 ---
 title: "OpenProject: управление проектами на своём сервере под ключ"
-description: "OpenProject — open-source система управления проектами: задачи, диаграммы Ганта, спринты и учёт времени без оплаты за пользователя. Что умеет и как поставить."
+description: "OpenProject это задачи, диаграммы Ганта, спринты и учёт времени на своём сервере без оплаты за пользователя. Замена MS Project и отчасти Jira."
 date: 2026-06-15
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/openproject-upravlenie-proektami-2026/

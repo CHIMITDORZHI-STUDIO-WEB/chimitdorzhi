@@ -1,6 +1,6 @@
 ---
 title: "NL International (НЛ Интернешнл): что это за компания и реально ли заработать"
-description: "НЛ Интернешнл (NL International) — что это за компания: производитель Energy Diet и косметики из Новосибирска, как устроены бизнес и доход, плюсы и риски."
+description: "NL International это компания из Новосибирска: питание Energy Diet, косметика, сетевые продажи. Откуда берётся доход, плюсы и на что смотреть."
 date: 2026-06-13
 category: marketing
 canonical: https://chimitdorzhi.tech/blog/nl-international-obzor-2026/

@@ -1,6 +1,6 @@
 ---
 title: "Mattermost: корпоративный мессенджер на своём сервере вместо Slack"
-description: "Mattermost — open-source корпоративный мессенджер (аналог Slack/Teams): каналы, треды, файлы, интеграции, на своём сервере."
+description: "Mattermost это open-source корпоративный мессенджер вместо Slack или Teams: каналы, треды, файлы. Ставится на свой сервер без платы за сотрудника."
 date: 2026-06-14
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/mattermost-korporativnyy-messenger-2026/

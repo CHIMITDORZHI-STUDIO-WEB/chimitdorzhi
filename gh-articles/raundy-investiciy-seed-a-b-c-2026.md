@@ -1,6 +1,6 @@
 ---
 title: "Раунды инвестиций: seed, A, B, C — кто, когда, сколько"
-description: "Раунды финансирования стартапа простыми словами: Pre-seed, Seed, Series A/B/C."
+description: "Pre-seed, seed и раунды A, B, C простыми словами: кто даёт деньги на каждой стадии, как растёт оценка стартапа и что такое размытие доли."
 date: 2026-06-17
 category: biznes-krugozor
 canonical: https://chimitdorzhi.tech/blog/raundy-investiciy-seed-a-b-c-2026/

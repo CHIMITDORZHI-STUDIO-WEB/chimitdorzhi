@@ -1,6 +1,6 @@
 ---
 title: "WhisperX: автоматическая транскрибация речи на своём сервере"
-description: "WhisperX — open-source распознавание речи с точными таймкодами и определением говорящих: расшифровка совещаний, интервью, подкастов, субтитры."
+description: "WhisperX переводит аудио и видео в текст с таймкодами по словам и разметкой говорящих. Работает на своём сервере с GPU без поминутной оплаты."
 date: 2026-06-16
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/whisperx-transkribaciya-rechi-2026/

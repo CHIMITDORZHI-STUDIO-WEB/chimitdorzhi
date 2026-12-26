@@ -1,6 +1,6 @@
 ---
 title: "Радикальная прямота (Radical Candor): забота + честность"
-description: "Радикальная прямота (Radical Candor, Ким Скотт) простыми словами: сочетание личной заботы и прямого вызова."
+description: "Подход Ким Скотт к обратной связи: личная забота и прямой разговор о проблемах. Четыре квадранта, как применить у себя и частые ошибки."
 date: 2026-06-17
 category: biznes-krugozor
 canonical: https://chimitdorzhi.tech/blog/radikalnaya-pryamota-radical-candor-2026/

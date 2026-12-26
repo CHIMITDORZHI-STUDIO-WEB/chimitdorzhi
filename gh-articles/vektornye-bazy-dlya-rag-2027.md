@@ -1,6 +1,6 @@
 ---
 title: "Векторные базы данных для RAG: что это и как выбрать в 2027"
-description: "Векторные базы и эмбеддинги простыми словами: зачем нужны для RAG и поиска по смыслу. Сравниваю Qdrant, Chroma, pgvector, Weaviate и Milvus."
+description: "Зачем в RAG нужна векторная база и что выбрать: pgvector или Chroma для старта, Qdrant для продакшена, Milvus или Weaviate для больших нагрузок."
 date: 2026-07-07
 category: ai-dev
 canonical: https://chimitdorzhi.tech/blog/vektornye-bazy-dlya-rag-2027/

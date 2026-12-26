@@ -1,6 +1,6 @@
 ---
 title: "Value Proposition Canvas: карта ценностного предложения простыми словами"
-description: "Value Proposition Canvas простыми словами: как состыковать продукт с задачами, болями и выгодами клиента. Дополнение к Business Model Canvas."
+description: "Две половины карты: задачи, боли и выгоды клиента против продукта, обезболивающих и выгод. Как их состыковать и не заполнять по догадкам."
 date: 2026-07-03
 category: biznes-krugozor
 canonical: https://chimitdorzhi.tech/blog/value-proposition-canvas-2027/

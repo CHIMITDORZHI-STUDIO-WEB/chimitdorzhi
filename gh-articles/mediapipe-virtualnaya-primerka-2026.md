@@ -1,6 +1,6 @@
 ---
 title: "MediaPipe: виртуальная примерка и AR-маски в браузере"
-description: "MediaPipe — open-source компьютерное зрение от Google в браузере (лицо, руки, поза): виртуальная примерка очков, украшений, головных уборов и макияжа."
+description: "MediaPipe это открытая библиотека Google: видит лицо, руки и позу через камеру. Примерка очков и макияжа на сайте, видео не уходит на сервер."
 date: 2026-06-16
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/mediapipe-virtualnaya-primerka-2026/

@@ -1,6 +1,6 @@
 ---
 title: "RICE и ICE: как приоритизировать задачи и фичи"
-description: "RICE и ICE простыми словами: формулы приоритизации задач с примером расчёта, когда какой фреймворк брать, связь с матрицей Эйзенхауэра и ошибки."
+description: "RICE = Reach × Impact × Confidence ÷ Effort, ICE = Impact × Confidence × Ease. Пример расчёта задач, когда какой метод брать и частые ошибки."
 date: 2026-06-17
 category: biznes-krugozor
 canonical: https://chimitdorzhi.tech/blog/rice-ice-prioritizaciya-2026/

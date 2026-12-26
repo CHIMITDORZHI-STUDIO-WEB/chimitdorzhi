@@ -1,6 +1,6 @@
 ---
 title: "Свой SMS-шлюз на Android: где разумен, где опасен"
-description: "Android SMS Gateway превращает телефон в SMS-шлюз с API и вебхуками. Режимы, что видит облако, лимиты оператора, риски и нормы РФ для уведомлений."
+description: "SMS Gateway for Android превращает телефон с SIM в SMS-шлюз с HTTP API и вебхуками. Три режима, что видит облако, лимиты оператора и риски."
 date: 2026-10-22
 category: development
 canonical: https://chimitdorzhi.tech/blog/android-sms-gateway-svoy-sms-shlyuz-na-telefone-s-api-dlya-uvedomleniy-klientam-2026/

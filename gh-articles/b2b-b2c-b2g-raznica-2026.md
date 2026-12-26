@@ -1,6 +1,6 @@
 ---
 title: "B2B, B2C, B2G: в чём разница"
-description: "B2B, B2C и B2G простыми словами: бизнес для бизнеса, для потребителя и для государства."
+description: "B2B это продажи компаниям, B2C обычным людям, B2G государству. Чем отличается покупатель и принятие решения, как применить это у себя."
 date: 2026-06-17
 category: biznes-krugozor
 canonical: https://chimitdorzhi.tech/blog/b2b-b2c-b2g-raznica-2026/

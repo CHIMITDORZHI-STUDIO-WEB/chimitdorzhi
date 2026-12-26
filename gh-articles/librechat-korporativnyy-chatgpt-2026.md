@@ -1,6 +1,6 @@
 ---
 title: "LibreChat: корпоративный ChatGPT для команды"
-description: "LibreChat — open-source веб-кабинет для работы команды с разными LLM в одном месте (аналог ChatGPT Team): общий доступ, свои ключи или локальные модели."
+description: "LibreChat это открытый веб-кабинет, где команда работает с разными нейросетями: свои API-ключи или локальные модели, роли и история переписки."
 date: 2026-06-14
 category: opensource
 canonical: https://chimitdorzhi.tech/blog/librechat-korporativnyy-chatgpt-2026/
