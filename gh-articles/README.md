@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3185**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3188**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -37,6 +37,9 @@
 
 ## AI для разработчиков
 
+- [Внедрение ИИ в бизнес: этапы, сроки и сколько стоит](./vnedrenie-ii-v-biznes-etapy-sroki-stoimost-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnedrenie-ii-v-biznes-etapy-sroki-stoimost-2027/)
+- [ИИ в 1С: что уже можно сделать и с чего начать](./ii-v-1s-chto-mozhno-sdelat-i-s-chego-nachat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-v-1s-chto-mozhno-sdelat-i-s-chego-nachat-2027/)
+- [ИИ для производства: где окупается, контроль качества камерой](./ii-dlya-proizvodstva-gde-okupaetsya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-proizvodstva-gde-okupaetsya-2027/)
 - [Как обучить ИИ-агента под свою компанию: правила, правки, база ответов](./kak-obuchit-ii-agenta-pod-svoyu-kompaniyu-pravila-pravki-vladelca-baza-otvetov-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-obuchit-ii-agenta-pod-svoyu-kompaniyu-pravila-pravki-vladelca-baza-otvetov-2026/)
 - [ИИ-бот поддержки отвечает неправильно: как сделать, чтобы он не врал](./ii-bot-podderzhki-bez-vydumok-ne-znayu-vopros-sohranili-i-popolnenie-bazy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-bot-podderzhki-bez-vydumok-ne-znayu-vopros-sohranili-i-popolnenie-bazy-2026/)
 - [T-Pro и T-Lite на своём сервере: железо, лицензия, задачи](./t-pro-i-t-lite-nejroseti-t-banka-na-servere-kompanii-zhelezo-licenziya-zadachi-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/t-pro-i-t-lite-nejroseti-t-banka-na-servere-kompanii-zhelezo-licenziya-zadachi-2026/)
