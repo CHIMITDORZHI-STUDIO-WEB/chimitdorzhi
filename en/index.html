@@ -1351,9 +1351,9 @@
         <div class="cookie-inner">
             <div class="cookie-header">
                 <span class="cookie-icon"><i class="ph-fill ph-cookie" aria-hidden="true"></i></span>
-                <h3 data-i18n="cookie.title">We use cookies</h3>
+                <h3 data-i18n="cookie.title">May we count your visit?</h3>
             </div>
-            <p class="cookie-text" data-i18n="cookie.text">This site uses cookies. Essential cookies are always on — they are required for the site to work. Analytics and marketing cookies can be enabled or disabled below. See <a href="/privacy_policy.html">Privacy Policy</a> for details.</p>
+            <p class="cookie-text" data-i18n="cookie.text">It shows us which pages help and where people get stuck. Yandex Metrica does the counting: it sets cookies and records actions on the page. The site works either way. <a href="/privacy_policy.html">Details</a>.</p>
 
             <div class="cookie-options" id="cookieOptions" hidden>
                 <label class="cookie-option cookie-option-locked">
@@ -1380,8 +1380,8 @@
             </div>
 
             <div class="cookie-actions">
-                <button class="cookie-btn cookie-btn-ghost" id="cookieEssentialOnly" data-i18n="cookie.essential_only">Essential only</button>
-                <button class="cookie-btn cookie-btn-primary" id="cookieAcceptAll" data-i18n="cookie.accept_all">Accept all</button>
+                <button class="cookie-btn cookie-btn-ghost" id="cookieEssentialOnly" data-i18n="cookie.essential_only">No, thanks</button>
+                <button class="cookie-btn cookie-btn-primary" id="cookieAcceptAll" data-i18n="cookie.accept_all">Yes, you can</button>
                 <button class="cookie-btn cookie-btn-link" id="cookieCustomize" data-i18n="cookie.customize">Customize</button>
                 <button class="cookie-btn cookie-btn-primary" id="cookieSave" data-i18n="cookie.save" hidden>Save choices</button>
             </div>
@@ -1486,13 +1486,20 @@
                 setTimeout(function () { banner.classList.add('active'); }, 600);
             }
 
-            var stored = getStored();
-            if (stored && stored.version === CONSENT_VERSION) return;
+            // Спрашиваем, когда человек уже начал читать: после экрана с небольшим или через 15 секунд. Пока он заполняет форму, не мешаем.
+            function whenReading(fn) {
+                var done = false, t = setTimeout(go, 15000);
+                function busy() { var a = document.activeElement, z = document.getElementById('zayavka'), r = z && z.getBoundingClientRect(); return !!(a && a.closest && a.closest('form')) || !!(r && r.top < innerHeight && r.bottom > 0); }
+                function onScroll() { if (scrollY > innerHeight * 1.2) go(); }
+                function go() { if (done) return; if (busy()) { clearTimeout(t); t = setTimeout(go, 4000); return; } done = true; clearTimeout(t); removeEventListener('scroll', onScroll); fn(); }
+                addEventListener('scroll', onScroll, { passive: true });
+            }
 
-            show();
+            var stored = getStored();
+            if (!(stored && stored.version === CONSENT_VERSION)) whenReading(show);
 
             btnAll.addEventListener('click', function () {
-                save({ essential: true, analytics: true, marketing: true });
+                save({ essential: true, analytics: true, marketing: false });
             });
             btnEssential.addEventListener('click', function () {
                 save({ essential: true, analytics: false, marketing: false });
@@ -1514,6 +1521,8 @@
 
             // Re-open mechanism: window.openCookieSettings()
             window.openCookieSettings = function () {
+                var cur = getStored();
+                if (optAnalytics) optAnalytics.checked = !!(cur && cur.analytics);
                 btnCustomize && btnCustomize.click();
                 show();
             };

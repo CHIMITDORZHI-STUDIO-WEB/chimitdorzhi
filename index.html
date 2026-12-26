@@ -1353,9 +1353,9 @@
         <div class="cookie-inner">
             <div class="cookie-header">
                 <span class="cookie-icon"><i class="ph-fill ph-cookie" aria-hidden="true"></i></span>
-                <h3 data-i18n="cookie.title">Мы используем cookie</h3>
+                <h3 data-i18n="cookie.title">Можно посчитать ваш визит?</h3>
             </div>
-            <p class="cookie-text" data-i18n="cookie.text">Сайт использует файлы cookie. Необходимые cookie всегда включены — они нужны для работы сайта. Аналитические и маркетинговые cookie вы можете включить или отключить ниже. Подробнее — в <a href="/privacy_policy.html">Политике конфиденциальности</a>.</p>
+            <p class="cookie-text" data-i18n="cookie.text">Так мы видим, какие страницы полезны, а где людям неудобно. Считает Яндекс Метрика: она ставит cookie и записывает действия на странице. Сайт работает при любом ответе. <a href="/privacy_policy.html">Подробнее</a>.</p>
 
             <div class="cookie-options" id="cookieOptions" hidden>
                 <label class="cookie-option cookie-option-locked">
@@ -1382,8 +1382,8 @@
             </div>
 
             <div class="cookie-actions">
-                <button class="cookie-btn cookie-btn-ghost" id="cookieEssentialOnly" data-i18n="cookie.essential_only">Только необходимые</button>
-                <button class="cookie-btn cookie-btn-primary" id="cookieAcceptAll" data-i18n="cookie.accept_all">Принять всё</button>
+                <button class="cookie-btn cookie-btn-ghost" id="cookieEssentialOnly" data-i18n="cookie.essential_only">Нет, спасибо</button>
+                <button class="cookie-btn cookie-btn-primary" id="cookieAcceptAll" data-i18n="cookie.accept_all">Да, можно</button>
                 <button class="cookie-btn cookie-btn-link" id="cookieCustomize" data-i18n="cookie.customize">Настроить</button>
                 <button class="cookie-btn cookie-btn-primary" id="cookieSave" data-i18n="cookie.save" hidden>Сохранить выбор</button>
             </div>
@@ -1488,13 +1488,20 @@
                 setTimeout(function () { banner.classList.add('active'); }, 600);
             }
 
-            var stored = getStored();
-            if (stored && stored.version === CONSENT_VERSION) return;
+            // Спрашиваем, когда человек уже начал читать: после экрана с небольшим или через 15 секунд. Пока он заполняет форму, не мешаем.
+            function whenReading(fn) {
+                var done = false, t = setTimeout(go, 15000);
+                function busy() { var a = document.activeElement, z = document.getElementById('zayavka'), r = z && z.getBoundingClientRect(); return !!(a && a.closest && a.closest('form')) || !!(r && r.top < innerHeight && r.bottom > 0); }
+                function onScroll() { if (scrollY > innerHeight * 1.2) go(); }
+                function go() { if (done) return; if (busy()) { clearTimeout(t); t = setTimeout(go, 4000); return; } done = true; clearTimeout(t); removeEventListener('scroll', onScroll); fn(); }
+                addEventListener('scroll', onScroll, { passive: true });
+            }
 
-            show();
+            var stored = getStored();
+            if (!(stored && stored.version === CONSENT_VERSION)) whenReading(show);
 
             btnAll.addEventListener('click', function () {
-                save({ essential: true, analytics: true, marketing: true });
+                save({ essential: true, analytics: true, marketing: false });
             });
             btnEssential.addEventListener('click', function () {
                 save({ essential: true, analytics: false, marketing: false });
@@ -1516,6 +1523,8 @@
 
             // Re-open mechanism: window.openCookieSettings()
             window.openCookieSettings = function () {
+                var cur = getStored();
+                if (optAnalytics) optAnalytics.checked = !!(cur && cur.analytics);
                 btnCustomize && btnCustomize.click();
                 show();
             };

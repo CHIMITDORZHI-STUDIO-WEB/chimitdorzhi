@@ -1347,9 +1347,9 @@
         <div class="cookie-inner">
             <div class="cookie-header">
                 <span class="cookie-icon"><i class="ph-fill ph-cookie" aria-hidden="true"></i></span>
-                <h3 data-i18n="cookie.title">我们使用 cookie</h3>
+                <h3 data-i18n="cookie.title">可以统计您的访问吗？</h3>
             </div>
-            <p class="cookie-text" data-i18n="cookie.text">本网站使用 cookie。必要 cookie 始终启用——它们是网站运行所必需的。分析与营销 cookie 可在下方启用或关闭。详情见<a href="/privacy_policy.html">隐私政策</a>。</p>
+            <p class="cookie-text" data-i18n="cookie.text">这能让我们了解哪些页面有用、哪里不方便。统计由 Yandex Metrica 完成：它会设置 cookie 并记录页面上的操作。无论您如何选择，网站都能正常使用。<a href="/privacy_policy.html">详情</a>。</p>
 
             <div class="cookie-options" id="cookieOptions" hidden>
                 <label class="cookie-option cookie-option-locked">
@@ -1376,8 +1376,8 @@
             </div>
 
             <div class="cookie-actions">
-                <button class="cookie-btn cookie-btn-ghost" id="cookieEssentialOnly" data-i18n="cookie.essential_only">仅必要</button>
-                <button class="cookie-btn cookie-btn-primary" id="cookieAcceptAll" data-i18n="cookie.accept_all">全部接受</button>
+                <button class="cookie-btn cookie-btn-ghost" id="cookieEssentialOnly" data-i18n="cookie.essential_only">不用了</button>
+                <button class="cookie-btn cookie-btn-primary" id="cookieAcceptAll" data-i18n="cookie.accept_all">可以</button>
                 <button class="cookie-btn cookie-btn-link" id="cookieCustomize" data-i18n="cookie.customize">自定义</button>
                 <button class="cookie-btn cookie-btn-primary" id="cookieSave" data-i18n="cookie.save" hidden>保存选择</button>
             </div>
@@ -1482,13 +1482,20 @@
                 setTimeout(function () { banner.classList.add('active'); }, 600);
             }
 
-            var stored = getStored();
-            if (stored && stored.version === CONSENT_VERSION) return;
+            // Спрашиваем, когда человек уже начал читать: после экрана с небольшим или через 15 секунд. Пока он заполняет форму, не мешаем.
+            function whenReading(fn) {
+                var done = false, t = setTimeout(go, 15000);
+                function busy() { var a = document.activeElement, z = document.getElementById('zayavka'), r = z && z.getBoundingClientRect(); return !!(a && a.closest && a.closest('form')) || !!(r && r.top < innerHeight && r.bottom > 0); }
+                function onScroll() { if (scrollY > innerHeight * 1.2) go(); }
+                function go() { if (done) return; if (busy()) { clearTimeout(t); t = setTimeout(go, 4000); return; } done = true; clearTimeout(t); removeEventListener('scroll', onScroll); fn(); }
+                addEventListener('scroll', onScroll, { passive: true });
+            }
 
-            show();
+            var stored = getStored();
+            if (!(stored && stored.version === CONSENT_VERSION)) whenReading(show);
 
             btnAll.addEventListener('click', function () {
-                save({ essential: true, analytics: true, marketing: true });
+                save({ essential: true, analytics: true, marketing: false });
             });
             btnEssential.addEventListener('click', function () {
                 save({ essential: true, analytics: false, marketing: false });
@@ -1510,6 +1517,8 @@
 
             // Re-open mechanism: window.openCookieSettings()
             window.openCookieSettings = function () {
+                var cur = getStored();
+                if (optAnalytics) optAnalytics.checked = !!(cur && cur.analytics);
                 btnCustomize && btnCustomize.click();
                 show();
             };

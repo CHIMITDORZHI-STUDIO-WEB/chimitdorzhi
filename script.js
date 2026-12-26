@@ -466,15 +466,15 @@ document.addEventListener('click', function(e){
     b.setAttribute('role','dialog'); b.setAttribute('aria-live','polite'); b.setAttribute('aria-label','Согласие на использование cookie');
     b.innerHTML=
       '<div class="cookie-inner">'+
-        '<div class="cookie-header"><span class="cookie-icon"><i class="ph-fill ph-cookie" aria-hidden="true"></i></span><h3>Мы используем cookie</h3></div>'+
-        '<p class="cookie-text">Необходимые cookie нужны для работы сайта и включены всегда. Статистику посещений (Яндекс Метрика) включаем только с вашего согласия. Подробнее в <a href="/privacy_policy.html">политике конфиденциальности</a>.</p>'+
+        '<div class="cookie-header"><span class="cookie-icon"><i class="ph-fill ph-cookie" aria-hidden="true"></i></span><h3>Можно посчитать ваш визит?</h3></div>'+
+        '<p class="cookie-text">Так мы видим, какие страницы полезны, а где людям неудобно. Считает Яндекс Метрика: она ставит cookie и записывает действия на странице. Сайт работает при любом ответе. <a href="/privacy_policy.html">Подробнее</a>.</p>'+
         '<div class="cookie-options" id="cookieOptions" hidden>'+
           '<label class="cookie-option cookie-option-locked"><input type="checkbox" checked disabled><span class="cookie-option-info"><strong>Необходимые</strong><small>Язык, тема оформления, ваш выбор по cookie. Не отключаются.</small></span></label>'+
           '<label class="cookie-option"><input type="checkbox" id="cookieAnalytics"><span class="cookie-option-info"><strong>Аналитика</strong><small>Яндекс Метрика: статистика посещений, карта кликов и запись действий на странице (Вебвизор). Помогает улучшать сайт.</small></span></label>'+
         '</div>'+
         '<div class="cookie-actions">'+
-          '<button type="button" class="cookie-btn cookie-btn-ghost" id="cookieEssentialOnly">Только необходимые</button>'+
-          '<button type="button" class="cookie-btn cookie-btn-primary" id="cookieAcceptAll">Разрешить аналитику</button>'+
+          '<button type="button" class="cookie-btn cookie-btn-ghost" id="cookieEssentialOnly">Нет, спасибо</button>'+
+          '<button type="button" class="cookie-btn cookie-btn-primary" id="cookieAcceptAll">Да, можно</button>'+
           '<button type="button" class="cookie-btn cookie-btn-link" id="cookieCustomize">Настроить</button>'+
           '<button type="button" class="cookie-btn cookie-btn-primary" id="cookieSave" hidden>Сохранить выбор</button>'+
         '</div>'+
@@ -497,6 +497,14 @@ document.addEventListener('click', function(e){
     $('cookieSave').addEventListener('click',function(){ save({essential:true,analytics:$('cookieAnalytics').checked,marketing:false}); });
     return b;
   }
+  // Спрашиваем, когда человек уже начал читать: после экрана с небольшим или через 15 секунд. Пока он заполняет форму, не мешаем.
+  function whenReading(fn) {
+      var done = false, t = setTimeout(go, 15000);
+      function busy() { var a = document.activeElement, z = document.getElementById('zayavka'), r = z && z.getBoundingClientRect(); return !!(a && a.closest && a.closest('form')) || !!(r && r.top < innerHeight && r.bottom > 0); }
+      function onScroll() { if (scrollY > innerHeight * 1.2) go(); }
+      function go() { if (done) return; if (busy()) { clearTimeout(t); t = setTimeout(go, 4000); return; } done = true; clearTimeout(t); removeEventListener('scroll', onScroll); fn(); }
+      addEventListener('scroll', onScroll, { passive: true });
+  }
   function open(customize){
     var b=document.getElementById('cookieBanner')||build();
     setTimeout(function(){ b.classList.add('active'); if(customize){ var c=document.getElementById('cookieCustomize'); if(c && !c.hidden) c.click(); } }, customize?0:600);
@@ -508,6 +516,6 @@ document.addEventListener('click', function(e){
     if(t){ e.preventDefault(); open(true); }
   });
   if(!stored()){
-    if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',function(){ open(false); }); else open(false);
+    whenReading(function(){ if(!stored()) open(false); });
   }
 })();
