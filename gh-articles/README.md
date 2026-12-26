@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3139**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3159**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -755,6 +755,7 @@
 ## Безопасность
 
 - [Настройка UserGate: удалённый доступ, правила и журналы](./nastrojka-usergate-na-zakaz-mezhsetevoj-ekran-i-udalennyj-dostup-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-usergate-na-zakaz-mezhsetevoj-ekran-i-udalennyj-dostup-2026/)
+- [Настройка удаленного видеонаблюдения: камеры на телефоне](./udalennoe-videonablyudenie-dostup-k-kameram-s-telefona-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/udalennoe-videonablyudenie-dostup-k-kameram-s-telefona-2027/)
 - [Если Яндекс Клауд (Yandex Cloud) не работает: запасной план](./yandex-klaud-ne-rabotaet-zapasnoy-plan-dlya-sayta-i-bota-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandex-klaud-ne-rabotaet-zapasnoy-plan-dlya-sayta-i-bota-2027/)
 - [Уволился системный администратор: что делать и как принять дела](./uvolilsya-sisadmin-kak-prinyat-servery-paroli-i-kopii-poryadok-dejstvij-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uvolilsya-sisadmin-kak-prinyat-servery-paroli-i-kopii-poryadok-dejstvij-2026/)
 - [Атаки ИИ-агентов на серверы малого бизнеса: приманки и правила обнаружения](./ataki-ii-agentov-na-servery-primanki-i-pravila-obnaruzheniya-dlya-malogo-biznesa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ataki-ii-agentov-na-servery-primanki-i-pravila-obnaruzheniya-dlya-malogo-biznesa-2026/)
@@ -1405,6 +1406,7 @@
 - [Программа для швейного производства: пачки кроя, операции и зарплата](./programma-dlya-shveynogo-proizvodstva-uchet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-shveynogo-proizvodstva-uchet-2027/)
 - [Программа для зуботехнической лаборатории: наряды, этапы и сроки](./programma-dlya-zubotehnicheskoy-laboratorii-naryady-i-sroki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-zubotehnicheskoy-laboratorii-naryady-i-sroki-2027/)
 - [Программа для испытательной лаборатории: образцы, приборы, протоколы](./programma-dlya-ispytatelnoy-laboratorii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ispytatelnoy-laboratorii-2027/)
+- [Система контроля топлива: датчики, сливы и отчет на своем сервере](./sistema-kontrolya-topliva-datchiki-slivy-i-otchet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sistema-kontrolya-topliva-datchiki-slivy-i-otchet-2027/)
 - [Настройка МойСклад под ключ: склады, касса и маркетплейсы](./nastrojka-mojsklad-na-zakaz-sklad-kassa-i-marketplejsy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-mojsklad-na-zakaz-sklad-kassa-i-marketplejsy-2026/)
 - [Настройка 1С Розница для магазина: касса, маркировка, обмен](./nastroyka-1s-roznica-dlya-magazina-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-roznica-dlya-magazina-2027/)
 - [Интеграция iiko с 1С: выручка и списания без двойного ввода](./integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-iiko-s-1s-vyruchka-i-spisaniya-bez-dvojnogo-vvoda-2026/)
@@ -2220,6 +2222,24 @@
 - [Программа учета огнетушителей: сроки проверки, перезарядка, журнал](./programma-ucheta-ognetushiteley-sroki-proverki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-ognetushiteley-sroki-proverki-2027/)
 - [Программа учета ключей: выдача, возврат и права доступа](./programma-ucheta-vydachi-klyuchey-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-vydachi-klyuchey-2027/)
 - [Программа учета картриджей и заправок: что записывать и что выбрать](./programma-ucheta-kartridzhey-i-zapravok-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-kartridzhey-i-zapravok-2027/)
+- [Регламентные задания 1С не запускаются или тормозят базу](./reglamentnye-zadaniya-1s-ne-zapuskayutsya-ili-tormozyat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/reglamentnye-zadaniya-1s-ne-zapuskayutsya-ili-tormozyat-2027/)
+- [Ошибка формата потока 1С: как исправить и не потерять базу](./oshibka-formata-potoka-1s-kak-ispravit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oshibka-formata-potoka-1s-kak-ispravit-2027/)
+- [Внешние печатные формы 1С: свой счет, УПД и договор](./vneshnie-pechatnye-formy-1s-schet-upd-dogovor-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vneshnie-pechatnye-formy-1s-schet-upd-dogovor-2027/)
+- [Перенос данных в 1С из другой базы или программы](./perenos-dannyh-v-1s-iz-drugoy-bazy-ili-programmy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perenos-dannyh-v-1s-iz-drugoy-bazy-ili-programmy-2027/)
+- [Электронная транспортная накладная в 1С: настройка и подпись](./etrn-v-1s-kak-nastroit-i-podpisat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/etrn-v-1s-kak-nastroit-i-podpisat-2027/)
+- [Свертка базы 1С: когда она нужна и чем вы рискуете](./svertka-bazy-1s-kogda-nuzhna-i-chem-riskuete-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svertka-bazy-1s-kogda-nuzhna-i-chem-riskuete-2027/)
+- [Загрузка в 1С из Excel: номенклатура, цены и документы](./zagruzka-iz-excel-v-1s-nomenklatura-ceny-dokumenty-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zagruzka-iz-excel-v-1s-nomenklatura-ceny-dokumenty-2027/)
+- [Настройка Альфа-Авто для автосервиса: порядок по шагам](./nastroyka-alfa-avto-dlya-avtoservisa-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-alfa-avto-dlya-avtoservisa-2027/)
+- [Ошибка соединения с сервером 1С: что проверить по порядку](./oshibka-soedineniya-s-serverom-1s-chto-proverit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oshibka-soedineniya-s-serverom-1s-chto-proverit-2027/)
+- [Настройка сканера штрих кода для 1С и Честного знака](./nastroyka-skanera-shtrihkodov-1s-i-chestnyy-znak-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-skanera-shtrihkodov-1s-i-chestnyy-znak-2027/)
+- [Ошибка ФН на кассе: коды 234 и 235, ресурс исчерпан](./oshibka-fn-na-kasse-kody-234-235-resurs-ischerpan-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oshibka-fn-na-kasse-kody-234-235-resurs-ischerpan-2027/)
+- [Настройка торговых весов: Штрих-Принт, CAS, Масса-К и 1С](./nastroyka-torgovyh-vesov-shtrih-cas-massa-k-i-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-torgovyh-vesov-shtrih-cas-massa-k-i-1s-2027/)
+- [Настройка Frontol 6: оборудование, обмен с 1С и маркировка](./nastroyka-frontol-obmen-s-1s-i-markirovka-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-frontol-obmen-s-1s-i-markirovka-2027/)
+- [Настройка Контур.Маркета: касса, маркировка и ЕГАИС](./nastroyka-kontur-marketa-kassa-markirovka-egais-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-kontur-marketa-kassa-markirovka-egais-2027/)
+- [Настройка r_keeper для ресторана: меню, кухня и копии](./nastroyka-r-keeper-dlya-restorana-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-r-keeper-dlya-restorana-2027/)
+- [Настройка СКУД: двери, пропуска и учет рабочего времени в 1С](./nastroyka-skud-propuska-dveri-i-uchet-vremeni-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-skud-propuska-dveri-i-uchet-vremeni-2027/)
+- [Настройка DKIM, SPF и DMARC, чтобы письма не шли в спам](./nastroyka-spf-dkim-dmarc-chtoby-pisma-ne-shli-v-spam-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-spf-dkim-dmarc-chtoby-pisma-ne-shli-v-spam-2027/)
+- [Восстановление сайта после сбоя, взлома или удаления](./vosstanovlenie-sayta-posle-sboya-vzloma-ili-udaleniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vosstanovlenie-sayta-posle-sboya-vzloma-ili-udaleniya-2027/)
 - [Настройка 1С:Бухгалтерии на заказ: учётная политика, права, обмены](./nastrojka-1s-buhgalterii-na-zakaz-uchet-prava-obmeny-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-buhgalterii-na-zakaz-uchet-prava-obmeny-2026/)
 - [Настройка 1С УНФ для малой фирмы: склад, продажи и касса](./nastrojka-1s-unf-dlya-maloj-firmy-sklad-prodazhi-kassa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-unf-dlya-maloj-firmy-sklad-prodazhi-kassa-2026/)
 - [Настройка 1С:Документооборота на заказ: маршруты, права, 1С](./nastrojka-1s-dokumentooborota-marshruty-soglasovaniya-na-zakaz-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-1s-dokumentooborota-marshruty-soglasovaniya-na-zakaz-2026/)
