@@ -104,7 +104,7 @@ canonical: https://chimitdorzhi.tech/blog/bot-ili-mini-prilozhenie-v-max-chto-vy
 
 - аккаунт, бот и токен оформляются на вас.
 
-Если бот уже есть на другой платформе, его логику часто можно перенести. Как вести одну кодовую базу в двух мессенджерах, описано в статье про [бот в Telegram и MAX](/blog/odin-bot-v-telegram-i-max-chto-obshchee-i-chto-raznoe-2026/).
+Если бот уже есть на другой платформе, его логику часто можно перенести. Как вести одну кодовую базу в двух мессенджерах, описано в статье про [бот в Telegram и MAX](/blog/odin-bot-v-telegram-i-max-chto-obshchee-i-chto-raznoe-2026/). Для сервиса знакомств выбор формы разобран отдельно: [бот знакомств или приложение](/blog/bot-znakomstv-ili-prilozhenie-2027/).
 
 ## Что у меня было на деле
 

@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3188**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3197**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2203,6 +2203,15 @@
 
 ## Разработка
 
+- [Как создать социальную сеть для своей аудитории](./kak-sozdat-socialnuyu-set-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-sozdat-socialnuyu-set-2027/)
+- [Как открыть клининговую компанию со своим сервисом заказа уборки](./kak-otkryt-kliningovuyu-kompaniyu-svoy-servis-zakaza-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-otkryt-kliningovuyu-kompaniyu-svoy-servis-zakaza-2027/)
+- [Как создать сайт знакомств: первая версия, цена и закон](./sozdat-sayt-znakomstv-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdat-sayt-znakomstv-2027/)
+- [Приложение для знакомств или бот: что выбрать и как запустить](./bot-znakomstv-ili-prilozhenie-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-znakomstv-ili-prilozhenie-2027/)
+- [Как открыть своё такси: парк при агрегаторе или своя служба заказа](./kak-otkryt-svoe-taksi-park-ili-svoya-sluzhba-zakaza-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-otkryt-svoe-taksi-park-ili-svoya-sluzhba-zakaza-2027/)
+- [Разработка приложения для такси: пассажир, водитель, диспетчер](./razrabotka-prilozheniya-dlya-taksi-passazhir-voditel-dispetcher-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniya-dlya-taksi-passazhir-voditel-dispetcher-2027/)
+- [Как создать агрегатор услуг: роли, комиссия и первые исполнители](./kak-sozdat-agregator-uslug-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-sozdat-agregator-uslug-2027/)
+- [Разработка приложения для доставки: что входит и сколько стоит](./razrabotka-prilozheniya-dlya-dostavki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniya-dlya-dostavki-2027/)
+- [Как открыть доставку еды: свой сервис заказа для кафе города](./kak-otkryt-dostavku-edy-svoy-servis-dlya-kafe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-otkryt-dostavku-edy-svoy-servis-dlya-kafe-2027/)
 - [Программа для учёта отходов на предприятии вместо Excel](./programma-ucheta-othodov-na-zakaz-zhurnal-nakopleniya-i-peredachi-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-othodov-na-zakaz-zhurnal-nakopleniya-i-peredachi-2026/)
 - [Программа для учёта посетителей: журнал на проходной и ресепшене](./programma-ucheta-posetitelej-zhurnal-na-prohodnoj-i-resepshene-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-posetitelej-zhurnal-na-prohodnoj-i-resepshene-2026/)
 - [Программа для учёта обучения сотрудников: сроки, протоколы, расходы](./programma-ucheta-obucheniya-i-attestacij-sotrudnikov-sroki-i-protokoly-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-obucheniya-i-attestacij-sotrudnikov-sroki-i-protokoly-2026/)
@@ -2746,7 +2755,7 @@
 - [Создать свой веб-сервис или SaaS под ваш процесс](./sozdat-svoy-veb-servis-saas-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdat-svoy-veb-servis-saas-2026/)
 - [Автоматизация Excel на заказ: от макросов до веб-таблиц](./avtomatizaciya-excel-na-zakaz-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/avtomatizaciya-excel-na-zakaz-2026/)
 - [Нанять программиста или заказать под ключ: что выгоднее](./nanyat-programmista-ili-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nanyat-programmista-ili-pod-klyuch-2026/)
-- [Разработка маркетплейса под ключ: смета и подводные камни](./razrabotka-marketpleysa-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-marketpleysa-pod-klyuch-2026/)
+- [Разработка маркетплейса: цена, первая версия и 289-ФЗ](./razrabotka-marketpleysa-pod-klyuch-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-marketpleysa-pod-klyuch-2026/)
 - [Разработка ERP для малого и среднего бизнеса: нужна ли она вам](./razrabotka-erp-dlya-msb-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-erp-dlya-msb-2026/)
 - [Личный кабинет для клиентов: зачем он нужен и что внутри](./lichnyy-kabinet-dlya-klientov-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/lichnyy-kabinet-dlya-klientov-2026/)
 - [SaaS или коробка: что выбрать для бизнеса](./saas-ili-korobka-chto-vybrat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/saas-ili-korobka-chto-vybrat-2026/)
