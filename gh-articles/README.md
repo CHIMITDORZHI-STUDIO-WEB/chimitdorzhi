@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3197**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3204**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1404,6 +1404,10 @@
 
 ## Отрасли
 
+- [Приложение для ресторана: что входит и сколько стоит](./prilozhenie-dlya-restorana-chto-vhodit-i-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-restorana-chto-vhodit-i-skolko-stoit-2027/)
+- [Приложение для салона красоты: что должно быть и когда нужно своё](./prilozhenie-dlya-salona-krasoty-zapis-i-klientskaya-baza-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-salona-krasoty-zapis-i-klientskaya-baza-2027/)
+- [Приложение для фитнес-клуба: абонементы, расписание и запись](./prilozhenie-dlya-fitnes-kluba-abonementy-i-raspisanie-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-fitnes-kluba-abonementy-i-raspisanie-2027/)
+- [Как открыть муж на час: заявки, мастера и оплата службы](./kak-otkryt-sluzhbu-muzh-na-chas-zayavki-mastera-i-oplata-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-otkryt-sluzhbu-muzh-na-chas-zayavki-mastera-i-oplata-2027/)
 - [Программа для учета нарядов-допусков: журнал, сроки и роли](./programma-ucheta-naryadov-dopuskov-zhurnal-sroki-i-otvetstvennye-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-naryadov-dopuskov-zhurnal-sroki-i-otvetstvennye-2026/)
 - [Настройка iiko для кафе и ресторана: склад, техкарты, касса](./nastroyka-iiko-dlya-kafe-i-restorana-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-iiko-dlya-kafe-i-restorana-2027/)
 - [Программа для швейного производства: пачки кроя, операции и зарплата](./programma-dlya-shveynogo-proizvodstva-uchet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-shveynogo-proizvodstva-uchet-2027/)
@@ -2203,6 +2207,9 @@
 
 ## Разработка
 
+- [Приложение для записи клиентов: готовое или своё, что выбрать](./prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027/)
+- [Приложение для интернет-магазина: когда оно нужно](./prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027/)
+- [Как создать музыкальное приложение: права на музыку и что внутри](./kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027/)
 - [Как создать социальную сеть для своей аудитории](./kak-sozdat-socialnuyu-set-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-sozdat-socialnuyu-set-2027/)
 - [Как открыть клининговую компанию со своим сервисом заказа уборки](./kak-otkryt-kliningovuyu-kompaniyu-svoy-servis-zakaza-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-otkryt-kliningovuyu-kompaniyu-svoy-servis-zakaza-2027/)
 - [Как создать сайт знакомств: первая версия, цена и закон](./sozdat-sayt-znakomstv-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdat-sayt-znakomstv-2027/)
