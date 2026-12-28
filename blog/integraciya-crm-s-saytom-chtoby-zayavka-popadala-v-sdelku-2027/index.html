@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интеграция CRM с сайтом: заявка сама попадает в сделку</title>
+    <meta name="description" content="Интеграция CRM с сайтом: готовая форма, модуль, вебхук или свой обработчик. Поля и UTM-метки, дубли, что делать, когда CRM недоступна.">
+    <meta name="keywords" content="CRM, интеграция с сайтом, Битрикс24, amoCRM">
+    <meta name="author" content="Дарижапов Чимитдоржи">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="canonical" href="https://chimitdorzhi.tech/blog/integraciya-crm-s-saytom-chtoby-zayavka-popadala-v-sdelku-2027/">
+    <link rel="alternate" hreflang="ru" href="https://chimitdorzhi.tech/blog/integraciya-crm-s-saytom-chtoby-zayavka-popadala-v-sdelku-2027/">
+    <link rel="alternate" hreflang="x-default" href="https://chimitdorzhi.tech/blog/integraciya-crm-s-saytom-chtoby-zayavka-popadala-v-sdelku-2027/">
+    <link rel="alternate" type="application/rss+xml" title="Блог Чимитдоржи Дарижапова" href="https://chimitdorzhi.tech/blog/feed.xml">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chimitdorzhi.tech/blog/integraciya-crm-s-saytom-chtoby-zayavka-popadala-v-sdelku-2027/">
+    <meta property="og:title" content="Интеграция CRM с сайтом: заявка сама попадает в сделку">
+    <meta property="og:description" content="Интеграция CRM с сайтом: готовая форма, модуль, вебхук или свой обработчик. Поля и UTM-метки, дубли, что делать, когда CRM недоступна.">
+    <meta property="og:image" content="https://chimitdorzhi.tech/blog/integraciya-crm-s-saytom-chtoby-zayavka-popadala-v-sdelku-2027/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="CHIMITDORZHI.TECH">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Интеграция CRM с сайтом: заявка сама попадает в сделку">
+    <meta name="twitter:description" content="Интеграция CRM с сайтом: готовая форма, модуль, вебхук или свой обработчик. Поля и UTM-метки, дубли, что делать, когда CRM недоступна.">
+    <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/integraciya-crm-s-saytom-chtoby-zayavka-popadala-v-sdelku-2027/cover.jpg">
+
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+    <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/phosphor/fill.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/phosphor/regular.css">
+        <link rel="stylesheet" href="/assets/phosphor/fill.css">
+    </noscript>
+    <link rel="stylesheet" href="/style.css?v=79">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Интеграция CRM с сайтом: чтобы заявка сама попадала в сделку",
+  "description": "Интеграция CRM с сайтом: готовая форма, модуль, вебхук или свой обработчик. Поля и UTM-метки, дубли, что делать, когда CRM недоступна.",
+  "image": "https://chimitdorzhi.tech/blog/integraciya-crm-s-saytom-chtoby-zayavka-popadala-v-sdelku-2027/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://chimitdorzhi.tech/#person",
+    "name": "Чимитдоржи Дарижапов",
+    "url": "https://chimitdorzhi.tech/about/",
+    "jobTitle": "IT-предприниматель, AI/ML-эксперт, специалист по 152-ФЗ",
+    "sameAs": [
+      "https://t.me/chimitdorzhi",
+      "https://t.me/chimitdorzhi_studio",
+      "https://max.ru/channel_chimitdorzhi",
+      "https://vk.com/chimitdorzhi",
+      "https://www.youtube.com/@chimitdorzhi_studio",
+      "https://github.com/chimitdorzhi",
+      "https://chimitdorzhi.tech/about/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Vanderbilt University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "MongoDB Inc."
+        }
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://chimitdorzhi.tech/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://chimitdorzhi.tech/#website"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chimitdorzhi.tech/blog/integraciya-crm-s-saytom-chtoby-zayavka-popadala-v-sdelku-2027/"
+  },
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28",
+  "keywords": "CRM, интеграция с сайтом, Битрикс24, amoCRM",
+  "articleSection": "Разработка",
+  "inLanguage": "ru",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-lead",
+      ".blog-tldr"
+    ]
+  },
+  "about": [
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://chimitdorzhi.tech/slovar/#crm",
+      "name": "CRM"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://chimitdorzhi.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://chimitdorzhi.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Интеграция CRM с сайтом: чтобы заявка сама попадала в сделку",
+      "item": "https://chimitdorzhi.tech/blog/integraciya-crm-s-saytom-chtoby-zayavka-popadala-v-sdelku-2027/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Сколько это стоит?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "В прайсе строка «Внедрение Битрикс24 или amoCRM» (воронки, роботы, интеграция с сайтом, телефонией, мессенджерами и 1С) стоит от 50 000 ₽ разово, лицензия CRM оплачивается отдельно. Если CRM уже настроена и нужна только передача заявок, цену считаю по описанию задачи."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Придётся ли переделывать сайт?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Чаще всего достаточно изменить обработку формы или вставить новую. Если сайт в конструкторе без доступа к серверу, выбор уже: форма CRM, встроенная интеграция конструктора или отдельный обработчик, когда конструктор умеет отдавать заявки наружу."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно ли сделать на нашем сервере или в нашей системе?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да, обработчик можно поставить на ваш сервер. Коробочную CRM или самописную учётную программу подключают, если у неё есть API или другой способ принять запись. Это проверяю до начала работ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Что спросить у исполнителя?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Где лежит заявка, если CRM не ответила. Что будет при повторном обращении. Кто узнает об ошибке. Какие доступы, код и инструкции останутся у вас после сдачи."
+      }
+    }
+  ]
+}
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+var inject=function(){for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)};
+var go=function(){('requestIdleCallback' in window)?requestIdleCallback(inject,{timeout:5000}):setTimeout(inject,3000)};var run=function(){var c=null;try{c=JSON.parse(localStorage.getItem('cookieConsent'))}catch(_){}if(c&&c.analytics){go()}else{m.addEventListener('cookieConsent',function(ev){if(ev.detail&&ev.detail.analytics)go()})}};
+(e.readyState==='complete')?run():m.addEventListener('load',run);})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<!-- Цели Метрики: клики по контактам и услугам -->
+<script type="text/javascript">
+(function(){
+  var GOALS = [
+    { re: /t\.me\//i,                     goal: 'tg_click' },
+    { re: /max\.ru\//i,                    goal: 'max_click' },
+    { re: /audit\.chimitdorzhi\.tech/i,    goal: 'audit_click' },
+    { re: /chimitdorzhi\.tech\/services\//i, goal: 'service_click' },
+    { re: /chimitdorzhi\.tech\/predlozheniya\//i, goal: 'offer_click' }
+  ];
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
+    for (var i = 0; i < GOALS.length; i++) {
+      if (GOALS[i].re.test(href)) {
+        try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+<link rel="stylesheet" href="/assets/lead-form.css?v=2">
+</head>
+<body class="wx-read">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+
+    <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo">CHIMITDORZHI<span class="logo-dot">.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" data-i18n="nav.home">Главная</a></li>
+            <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+            <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+            <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+            <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+            <li class="nav-dropdown">
+                <a href="/cases/" class="nav-dropdown-toggle"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i></a>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-label" data-i18n="nav.proj.label">Наши продукты</div>
+                    <a href="https://gerel.space" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title">Gerel.space</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/universe_buryat/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/arey/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.arey">AREY</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </li>
+            <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-search-btn js-search-open" type="button" aria-label="Поиск по сайту"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+            <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Выбор языка">
+                <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+                <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+                <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">
+                <i class="ph ph-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://t.me/chimitdorzhi" target="_blank" class="btn btn-accent nav-cta" data-i18n="nav.cta">СВЯЗАТЬСЯ</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="/" data-i18n="nav.home">Главная</a></li>
+        <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+        <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+        <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+        <li class="mobile-has-submenu">
+            <details>
+                <summary aria-label="Проекты — развернуть"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down" aria-hidden="true"></i></summary>
+                <ul class="mobile-submenu">
+                    <li>
+                        <a href="https://gerel.space" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title">Gerel.space</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/universe_buryat/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/arey/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.arey">AREY</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                    </li>
+                </ul>
+            </details>
+        </li>
+        <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+    </ul>
+    <div class="mobile-controls">
+        <div class="mobile-lang-switcher" role="group" aria-label="Выбор языка">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+            <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle" aria-label="Переключить тему" aria-pressed="false">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-modal-backdrop js-search-close"></div>
+  <div class="search-modal-box">
+    <div class="search-modal-bar">
+      <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+      <input id="navSearchInput" type="search" placeholder="Поиск по статьям и предложениям…" autocomplete="off" aria-label="Поиск по сайту">
+      <button class="search-modal-close js-search-close" type="button" aria-label="Закрыть поиск"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="search-modal-results" id="navSearchResults"></div>
+  </div>
+</div>
+<style>
+.nav-search-btn{background:none;border:none;cursor:pointer;color:var(--text);font-size:1.2rem;padding:8px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;transition:color .2s;}
+.nav-search-btn:hover{color:var(--accent);}
+.search-modal{position:fixed;inset:0;z-index:10010;}
+.search-modal[hidden]{display:none;}
+.search-modal-backdrop{position:absolute;inset:0;background:rgba(10,12,16,.55);}
+.search-modal-box{position:relative;max-width:680px;margin:8vh auto 0;background:var(--bg-card);border:1.5px solid var(--border);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.3);overflow:hidden;}
+.search-modal-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--border);}
+.search-modal-bar i{color:var(--text-secondary);font-size:1.3rem;}
+.search-modal-bar input{flex:1;border:none;background:none;color:var(--text);font-family:inherit;font-size:1.05rem;outline:none;}
+.search-modal-close{background:none;border:none;color:var(--text-secondary);font-size:1.1rem;cursor:pointer;padding:4px 8px;line-height:1;}
+.search-modal-results{max-height:60vh;overflow:auto;}
+.search-modal-results .search-item{display:block;padding:12px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);}
+.search-modal-results .search-item:last-child{border-bottom:none;}
+.search-modal-results .search-item:hover{background:var(--bg-card-hover);}
+.search-modal-results .search-kind{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);}
+.search-modal-results .search-t{display:block;font-weight:700;font-size:.98rem;line-height:1.3;margin-top:1px;}
+.search-modal-results .search-d{display:block;color:var(--text-secondary);font-size:.85rem;line-height:1.4;margin-top:2px;}
+.search-modal-results .search-empty{padding:16px;color:var(--text-secondary);}
+@media(max-width:600px){.search-modal-box{margin:0;border-radius:0;height:100%;max-width:none;}.search-modal-results{max-height:calc(100vh - 62px);}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('searchModal');if(!modal)return;
+  var inp=document.getElementById('navSearchInput'),box=document.getElementById('navSearchResults');
+  var idx=null,loading=false,pending=null;
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function load(cb){if(idx)return cb();if(loading){pending=cb;return;}loading=true;fetch('/search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;cb();if(pending){var p=pending;pending=null;p();}}).catch(function(){});}
+  function render(q){var t=q.trim().toLowerCase();if(t.length<2){box.innerHTML='<div class="search-empty">Введите минимум 2 символа</div>';return;}var w=t.split(/\s+/);var res=idx.filter(function(it){var hay=(it.t+' '+it.d+' '+(it.g||'')+' '+(it.c||'')).toLowerCase();return w.every(function(x){return hay.indexOf(x)>=0;});});var n=res.length;res=res.slice(0,20);if(!n){box.innerHTML='<div class="search-empty">Ничего не найдено</div>';return;}box.innerHTML=res.map(function(it){return '<a class="search-item" href="'+it.u+'"><span class="search-kind">'+esc(it.k)+(it.c?' · '+esc(it.c):'')+'</span><span class="search-t">'+esc(it.t)+'</span><span class="search-d">'+esc(it.d).slice(0,110)+'</span></a>';}).join('')+(n>20?'<div class="search-empty">+ ещё '+(n-20)+' — уточните запрос</div>':'');}
+  function open(){modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){inp.focus();},30);load(function(){render(inp.value);});}
+  function close(){modal.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){if(e.target.closest('.js-search-open')){e.preventDefault();open();}else if(e.target.closest('.js-search-close')){close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)close();});
+  var deb;inp.addEventListener('input',function(){clearTimeout(deb);var q=inp.value;deb=setTimeout(function(){load(function(){render(q);});},110);});
+})();
+</script>
+
+    <main id="main" class="blog-article-wrap">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <a href="/">Главная</a>
+                <span class="breadcrumbs-sep">›</span>
+                <a href="/blog/">Блог</a>
+                <span class="breadcrumbs-sep">›</span>
+                <span aria-current="page">Интеграция CRM с сайтом: чтобы заявка сама попадала в сделку</span>
+            </nav>
+
+            <div class="blog-article-layout">
+                <article class="blog-article">
+                    <div class="blog-meta">
+                        <a class="blog-meta-cat" href="/blog/category/development/"><i class="ph ph-bookmark" aria-hidden="true"></i> Разработка</a>
+                        <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин чтения</span>
+                        <time datetime="2026-12-28"><i class="ph ph-calendar" aria-hidden="true"></i> 28 декабря 2026</time>
+                    </div>
+
+                    <h1 class="blog-h1">Интеграция CRM с сайтом: чтобы заявка сама попадала в сделку</h1>
+
+                    <p class="blog-lead">Если заявки с сайта переносят в CRM руками, часть из них теряется вместе с источником. Разбираю четыре способа связать сайт и CRM, какие поля передавать, как быть с дублями и что происходит, когда CRM не отвечает.</p>
+
+                    <div class="blog-tags"><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>CRM</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>интеграция с сайтом</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>Битрикс24</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>amoCRM</span></div>
+
+                    <div class="blog-body">
+                        
+<div class="blog-tldr"><strong>Коротко.</strong> Интеграция CRM с сайтом нужна, чтобы заявка из формы сама становилась сделкой или лидом, с телефоном, источником и ответственным. До выбора способа решите, что делать с повторной заявкой и где она сохранится, если CRM не ответит.</div>
+<aside class="blog-inline-tg blog-lead-offer" style="grid-template-columns:minmax(0,1fr)" aria-label="Предложение по теме статьи">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Настрою CRM под ваш порядок работы</p>
+    <p>Подберу готовую или сделаю свою, перенесу клиентов из таблиц и подключу заявки. Пример: <a href="/blog/crm-logistiki-istochniki-zayavok-keys-2026/" data-goal="article_offer_case">CRM для логистической компании: откуда пришла каждая заявка</a>.</p>
+    <p class="blog-lead-price">От 50 000 ₽</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="#zayavka" class="btn btn-accent" data-lead-fill="@">Обсудить CRM</a>
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%98%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20CRM%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%BE%D0%BC%3A%20%D1%87%D1%82%D0%BE%D0%B1%D1%8B%20%D0%B7%D0%B0%D1%8F%D0%B2%D0%BA%D0%B0%20%D1%81%D0%B0%D0%BC%D0%B0%20%D0%BF%D0%BE%D0%BF%D0%B0%D0%B4%D0%B0%D0%BB%D0%B0%20%D0%B2%20%D1%81%D0%B4%D0%B5%D0%BB%D0%BA%D1%83%C2%BB.%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D1%8E%20CRM%20%D0%BF%D0%BE%D0%B4%20%D0%B2%D0%B0%D1%88%20%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B%3A%20%D1%85%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%80%D0%BE%D0%BA%20%D0%B8%20%D1%86%D0%B5%D0%BD%D1%83." target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="/services/business-automation/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее</a>
+  </div>
+</aside>
+
+
+<p>Человек заполнил форму на сайте, письмо упало на общую почту. Менеджер увидит его после обеда, перепечатает телефон в CRM, а рекламную кампанию пропустит. Через неделю вы спрашиваете, сколько заявок дала реклама и кому так и не позвонили, а точного ответа ни у кого нет.</p>
+
+<h2 id="pochemu-teryayutsya">Почему заявки переносят руками и теряют</h2>
+<p>Обычно причина одна из этих:</p>
+<ul>
+<li>форма шлёт только письмо, и CRM о нём ничего не знает;</li>
+<li>CRM купили после сайта, а связать их не поручили никому;</li>
+<li>форм несколько (главная, страница услуги, «Перезвоните мне», квиз), а подключили одну;</li>
+<li>связку настроили, потом сайт переделали, и передача молча остановилась.</li>
+</ul>
+<p>Отправьте из каждой формы тестовую заявку и проследите, куда она дошла. Если пока нужен только сигнал менеджеру, читайте про <a href="/blog/zayavki-s-sayta-v-telegram-i-celi-metriki-2026/">заявки с сайта в Telegram или MAX и цели в Метрике</a>.</p>
+
+<h2 id="sposoby">Четыре способа связать сайт и CRM</h2>
+<p><strong>Готовая форма CRM.</strong> В <a href="https://chimitdorzhi.tech/services/business-automation/" class="blog-inline-link">Битрикс24</a> CRM-форму можно поставить на сторонний сайт блоком или виджетом либо отправить клиенту ссылкой. Она создаёт лид, сделку или контакт, как настроите. Формы доступны не на всех тарифах (<a href="https://helpdesk.bitrix24.ru/open/28809760/" rel="nofollow noopener" target="_blank">справка Битрикс24</a>, проверено 28.12.2026). В amoCRM тоже есть свои формы. Это часто настраивают сами.</p>
+<p><strong>Модуль сайта.</strong> В «1С-Битрикс: Управление сайтом» у веб-форм есть вкладка CRM: поля формы сопоставляют с полями лида Битрикс24, отправка идёт автоматически или вручную (<a href="https://dev.1c-bitrix.ru/learning/course/index.php?COURSE_ID=48&amp;LESSON_ID=3642" rel="nofollow noopener" target="_blank">учебный курс 1С-Битрикс</a>). Повторная отправка того же результата создаст новый лид. Для другой CMS ищите модуль в её официальном каталоге.</p>
+<p><strong>Вебхук.</strong> Форма остаётся вашей, а код на сервере сайта передаёт данные в CRM. В Битрикс24 это входящий вебхук и метод вроде crm.item.add. Адрес вебхука открывает доступ к CRM, поэтому он хранится только на сервере и в страницу не попадает (<a href="https://apidocs.bitrix24.ru/tutorials/crm/how-to-add-crm-objects/how-to-add-lead.html" rel="nofollow noopener" target="_blank">пример из документации</a>). В облаке нужен доступ к REST API: подписка «BitrixGPT + Маркетплейс» или пробный режим (<a href="https://apidocs.bitrix24.ru/first-steps/access-to-rest-api.html" rel="nofollow noopener" target="_blank">условия доступа</a>, 28.12.2026). В amoCRM заявки передают через API. Её раздел WEB HOOKS работает в обратную сторону: <a href="https://www.amocrm.ru/developers/content/crm_platform/webhooks-format" rel="nofollow noopener" target="_blank">сообщает вашей программе о событиях в amoCRM</a>.</p>
+<p><strong>Свой обработчик.</strong> То же API плюс своя копия заявок, повторная отправка и проверка дублей.</p>
+
+<h2 id="polya">Какие поля, метки и источники передавать</h2>
+<p>Минимум для первой версии:</p>
+<ul>
+<li>имя, телефон, почта и текст обращения;</li>
+<li>название формы и адрес страницы, где её отправили;</li>
+<li>utm_source, utm_medium, utm_campaign, utm_content, utm_term и адрес, откуда человек пришёл;</li>
+<li>воронка, этап и ответственный;</li>
+<li>номер заявки на сайте и время отправки.</li>
+</ul>
+<p>Метки надо запомнить при первом заходе: после перехода по страницам они могут пропасть из адреса. В Битрикс24 у сделки есть <a href="https://apidocs.bitrix24.ru/api-reference/crm/deals/crm-deal-add.html" rel="nofollow noopener" target="_blank">поля UTM_SOURCE и соседние</a>, тип источника задаётся в SOURCE_ID. В amoCRM у сделок есть поля типа «Отслеживаемые данные», а при добавлении заявки из формы в «Неразобранное» можно передать <a href="https://www.amocrm.ru/developers/content/crm_platform/unsorted-api" rel="nofollow noopener" target="_blank">название формы, страницу и referer</a>. С готовой формой отправьте тестовую заявку по ссылке с метками и откройте карточку.</p>
+
+<h2 id="dubli">Дубли: правило нужно до запуска</h2>
+<p>Клиент нажал кнопку дважды или через месяц оставил новую заявку. Договоритесь, что считать новой сделкой, а что дополнением к открытой.</p>
+<p>В CRM-форме Битрикс24 дубли контактов и компаний можно разрешить, заменять или объединять. Совпадением считаются любые два параметра из трёх: имя или название компании, телефон, почта. Сделка по умолчанию каждый раз новая, а запись в последнюю активную сделку доступна при замене или объединении (<a href="https://helpdesk.bitrix24.ru/open/24730032/" rel="nofollow noopener" target="_blank">настройка CRM-формы</a>).</p>
+<p>При передаче через API дубли сами не отсеиваются. Метод <a href="https://apidocs.bitrix24.ru/api-reference/crm/duplicates/crm-duplicate-find-by-comm.html" rel="nofollow noopener" target="_blank">crm.duplicate.findbycomm</a> ищет по телефону и почте лиды, контакты и компании. Сделки он не ищет, их проверяют следующим шагом.</p>
+<p>В amoCRM <a href="https://www.amocrm.ru/developers/content/crm_platform/duplication-control" rel="nofollow noopener" target="_blank">контроль дублей</a> настраивают по воронкам. Для заявок по API телефон и почту проверяет метод leads/complex, если у интеграции включена поддержка контроля. Для добавления в «Неразобранное» он в документации значится только в планах (28.12.2026).</p>
+
+<h2 id="crm-nedostupna">Что происходит, когда CRM недоступна</h2>
+<p>CRM может не принять заявку: сбой связи, отозванный ключ, закончившаяся подписка, слишком частые запросы. На превышение лимита Битрикс24 отвечает <a href="https://apidocs.bitrix24.ru/limits.html" rel="nofollow noopener" target="_blank">ошибкой 503 QUERY_LIMIT_EXCEEDED</a>, amoCRM <a href="https://www.amocrm.ru/developers/content/api/recommendations" rel="nofollow noopener" target="_blank">кодом 429</a> (для одной интеграции не более 7 запросов в секунду).</p>
+<p>Прямая передача из формы может в этот момент потерять заявку: посетитель видит «Спасибо», а в CRM пусто. В своём обработчике я бы делал так:</p>
+<ol>
+<li>сначала записать заявку на своём сервере, потом отвечать посетителю;</li>
+<li>отправлять в CRM из очереди и при ошибке повторять с растущей паузой;</li>
+<li>после нескольких неудач писать ответственному в мессенджер или на почту;</li>
+<li>перед повтором проверять, не создана ли запись: ответ CRM мог потеряться по дороге. У сделки в Битрикс24 для этого есть поля ORIGINATOR_ID и ORIGIN_ID под идентификатор из внешней системы.</li>
+</ol>
+<p>С готовой формой CRM приём заявки зависит от самой CRM, поэтому оставьте на странице телефон.</p>
+
+<h2 id="pod-klyuch">Что входит в работу под ключ</h2>
+<p>Это <a href="/services/business-automation/">автоматизация бизнес-процесса</a>, и шаги такие:</p>
+<ol>
+<li>Разбор форм: какие есть, куда уходят, что переносят руками.</li>
+<li>Таблица соответствия: поле формы, поле CRM, воронка, ответственный, правило дублей.</li>
+<li>Выбор способа с учётом сайта и тарифа CRM.</li>
+<li>Настройка формы или модуля либо разработка обработчика.</li>
+<li>Пилот на одной форме: обычная заявка, повторная и заявка при отключённой передаче.</li>
+<li>Подключение остальных форм и уведомлений об ошибках.</li>
+<li>Инструкция: как проверить передачу и где смотреть непереданные заявки.</li>
+</ol>
+<p>Первой версии хватит основных форм, правила дублей и сигнала о сбое. Расходы на рекламу в отчётах и автоматические письма можно отложить. Если на обращение должен отвечать ИИ и сам заносить клиента в CRM, прочитайте про <a href="/blog/ii-agent-zayavki-s-sayta-crm-2027/">ИИ-агента для заявок с сайта</a>. Если сама amoCRM ещё не настроена, начните с <a href="/blog/nastrojka-amocrm-na-zakaz-voronki-integracii-i-perenos-2026/">настройки воронок и полей</a>.</p>
+<p>От вас нужны доступы к сайту и CRM отдельным пользователем и описание, кто берёт заявку. Аккаунты и платежи остаются у вас, обработчик разворачивается на вашем сервере или хостинге. Пароли и ключи в переписке не присылайте. Идём так: короткая переписка, пилот, запуск.</p>
+
+<h2 id="ne-nuzhno">Когда это вам не нужно</h2>
+<p>Если заявок единицы в неделю и их сразу заносят в CRM, хватит уведомления на почту. Если стандартная форма CRM устраивает по виду и полям, вставьте её сами. А если не решено, кто отвечает за новую сделку, сначала договоритесь об этом внутри отдела.</p>
+
+<section class="lead lead-art" id="zayavka" aria-labelledby="leadH">
+  <div class="lead-intro">
+    <p class="lead-h" id="leadH" role="heading" aria-level="2">Настрою CRM под ваш порядок работы</p>
+    <p>От 50 000 ₽. Сначала посмотрю вашу ситуацию и назову точную сумму и срок, потом решаете вы.</p>
+  </div>
+  <form class="lead-form" action="https://ai.chimitdorzhi.tech/api/site-lead" method="post" novalidate data-source="Статья: Интеграция CRM с сайтом: чтобы заявка сама попадала в сделку" data-tg="Здравствуйте! Пишу после статьи «Интеграция CRM с сайтом: чтобы заявка сама попадала в сделку»." data-btn="Обсудить CRM">
+    <div class="lead-field">
+      <label class="lead-label" for="leadMsg">Что случилось или что нужно</label>
+      <textarea id="leadMsg" name="message" rows="3" maxlength="2000" placeholder="Где клиенты сейчас и сколько человек с ними работает"></textarea>
+    </div>
+    <div class="lead-field">
+      <label class="lead-label" for="leadContact">Телефон, Telegram или MAX</label>
+      <input id="leadContact" name="contact" type="text" autocomplete="tel" maxlength="160" required aria-describedby="leadContactErr" placeholder="+7 900 000-00-00 или @username">
+      <span class="lead-err" id="leadContactErr" hidden>Оставьте контакт, иначе я не смогу ответить</span>
+    </div>
+    <div class="lead-hp" aria-hidden="true"><input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
+    <label class="lead-consent">
+      <input name="consent" type="checkbox" required aria-describedby="leadConsentErr">
+      <span>Согласен на обработку персональных данных по <a href="/privacy_policy.html" target="_blank" rel="noopener">политике конфиденциальности</a></span>
+    </label>
+    <span class="lead-err" id="leadConsentErr" hidden>Без согласия я не могу принять заявку</span>
+    <div class="lead-actions">
+      <button type="submit" class="btn btn-accent lead-submit"><span>Обсудить CRM</span></button>
+      <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max">Написать в MAX</a>
+    </div>
+    <div class="lead-status" role="status" aria-live="polite"></div>
+  </form>
+</section>
+<h2 id="faq">Частые вопросы</h2>
+<h3>Сколько это стоит?</h3>
+<p>В <a href="/ceny/">прайсе</a> строка «Внедрение Битрикс24 или amoCRM» (воронки, роботы, интеграция с сайтом, телефонией, мессенджерами и 1С) стоит от 50 000 ₽ разово, лицензия CRM оплачивается отдельно. Если CRM уже настроена и нужна только передача заявок, цену считаю по описанию задачи.</p>
+<h3>Придётся ли переделывать сайт?</h3>
+<p>Чаще всего достаточно изменить обработку формы или вставить новую. Если сайт в конструкторе без доступа к серверу, выбор уже: форма CRM, встроенная интеграция конструктора или отдельный обработчик, когда конструктор умеет отдавать заявки наружу.</p>
+<h3>Можно ли сделать на нашем сервере или в нашей системе?</h3>
+<p>Да, обработчик можно поставить на ваш сервер. Коробочную CRM или самописную учётную программу подключают, если у неё есть API или другой способ принять запись. Это проверяю до начала работ.</p>
+<h3>Что спросить у исполнителя?</h3>
+<p>Где лежит заявка, если CRM не ответила. Что будет при повторном обращении. Кто узнает об ошибке. Какие доступы, код и инструкции останутся у вас после сдачи.</p>
+
+<h2 id="vyvody">Коротко о главном</h2>
+<p>Интеграция CRM с сайтом начинается со списка форм и правил. Простую задачу закрывает готовая форма или модуль, свой обработчик нужен там, где потерянная заявка обходится дорого.</p>
+<p>Если заявки у вас переносят руками или они пропадают, напишите мне в Telegram, MAX или VK кодовое слово «ЗАЦЕПКА» и одной фразой опишите задачу.</p>
+
+                    </div>
+                    
+                    
+
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    <section class="blog-related">
+  <h2>Читайте также</h2>
+  <div class="blog-grid"><a class="blog-card" href="/blog/zayavki-s-sayta-v-telegram-i-celi-metriki-2026/" data-category="marketing" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-paper-plane-tilt"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Маркетинг и контент</span>
+  <h3>Заявки с сайта в Telegram или MAX и цели в Метрике: чтобы ни одна не потерялась</h3>
+  <p>Заявки с сайта теряются в почте, а откуда они пришли, неизвестно. Разбираю, как отправлять их в мессенджер и CRM и настроить цели, чтобы видеть источник каждой.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 19 сентября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/ii-agent-zayavki-s-sayta-crm-2027/" data-category="ai-dev" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-robot"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>AI для разработчиков</span>
+  <h3>ИИ-агент для заявок с сайта: отвечает 24/7 и заносит лида в CRM</h3>
+  <p>Заявка приходит ночью — и остывает до утра, пока менеджер спит. ИИ-агент отвечает клиенту сразу, уточняет детали и заносит контакт в CRM без участия человека. Разбираю, как это устроено и сколько стоит.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 4 июля 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 6 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/nastrojka-amocrm-na-zakaz-voronki-integracii-i-perenos-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-funnel"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Настройка amoCRM под ключ: воронки, поля, права и перенос базы</h3>
+  <p>amoCRM оплачена, а заявки всё ещё переносят руками и ведут в личных чатах. Разбираю, что входит в настройку под ключ, какие ошибки трудно отменить и как принять работу по проверочному списку.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 25 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/ne-prihodyat-zayavki-s-sayta-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-envelope-simple-open"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Не приходят заявки с сайта: причины и как починить</h3>
+  <p>Почему не приходят заявки с сайта (форма, спам, сломанная интеграция, нет уведомлений), как проверить каждую причину и как больше не терять лиды.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 22 июля 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a></div>
+</section>
+                    
+                    <section class="blog-subscribe">
+  <div class="blog-subscribe-body">
+    <strong>Пишу о разработке, ИИ и законах для бизнеса</strong>
+    <p>Разборы, кейсы и практика — без воды. Выходит регулярно, читать 3–5 минут.</p>
+  </div>
+  <div class="blog-subscribe-actions">
+    <a href="https://t.me/chimitdorzhi_studio" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/channel_chimitdorzhi" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-broadcast" aria-hidden="true"></i> MAX</a>
+  </div>
+</section>
+                    
+                    
+                    
+                    
+                    
+                    <a class="blog-offer-cta" href="/predlozheniya/">
+                        <span class="blog-offer-cta-body">
+                            <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">474 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">474 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">474 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">474 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 474 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
+                        </span>
+                        <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
+                    </a>
+                </article>
+
+                <aside class="blog-toc" aria-label="Оглавление">
+  <h2><i class="ph ph-list-bullets" aria-hidden="true"></i> Содержание</h2>
+  <ol><li><a href="#pochemu-teryayutsya"><span class="blog-toc-num">01</span> Почему заявки переносят руками и теряют</a></li>
+<li><a href="#sposoby"><span class="blog-toc-num">02</span> Четыре способа связать сайт и CRM</a></li>
+<li><a href="#polya"><span class="blog-toc-num">03</span> Какие поля, метки и источники передавать</a></li>
+<li><a href="#dubli"><span class="blog-toc-num">04</span> Дубли: правило нужно до запуска</a></li>
+<li><a href="#crm-nedostupna"><span class="blog-toc-num">05</span> Что происходит, когда CRM недоступна</a></li>
+<li><a href="#pod-klyuch"><span class="blog-toc-num">06</span> Что входит в работу под ключ</a></li>
+<li><a href="#ne-nuzhno"><span class="blog-toc-num">07</span> Когда это вам не нужно</a></li>
+<li><a href="#faq"><span class="blog-toc-num">08</span> Частые вопросы</a></li>
+<li><a href="#vyvody"><span class="blog-toc-num">09</span> Коротко о главном</a></li></ol>
+</aside>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+    <div class="container footer-inner">
+        <div class="footer-cta">
+            <span class="section-label" data-i18n="footer.label">КОНТАКТ</span>
+            <h2 data-i18n="footer.h1">ЕСТЬ ЗАДАЧА?</h2>
+            <h2 class="text-gradient" data-i18n="footer.h2">ДАВАЙТЕ РЕШИМ.</h2>
+            <div class="footer-actions">
+                <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+                <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+                <a href="mailto:chimitdorzhi26@gmail.com" class="btn btn-ghost">chimitdorzhi26@gmail.com</a>
+                <a href="tel:+971563369591" class="btn btn-ghost"><i class="ph ph-phone" aria-hidden="true"></i> +971 56 336 9591</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 <span data-i18n="footer.copy">Дарижапов Чимитдоржи. Все права защищены.</span></p>
+            <div class="footer-legal">
+                <p class="footer-legal-name" data-i18n="footer.legal_name">RA Standard - F.Z.E</p>
+                <p class="footer-legal-details">
+                    <span data-i18n="footer.legal_licence">Лицензия 57033</span><span> · </span><span data-i18n="footer.legal_authority">Free Zones Authority of Ajman</span>
+                </p>
+                <p class="footer-legal-details" data-i18n="footer.legal_address">Эмират Аджман, ОАЭ</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about/" class="footer-policy-link">Об авторе</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/cases/" class="footer-policy-link">Кейсы</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/slovar/" class="footer-policy-link">Словарь терминов</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/privacy_policy.html" class="footer-policy-link" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/oferta.html" class="footer-policy-link" data-i18n="footer.oferta">Публичная оферта</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/terms.html" class="footer-policy-link" data-i18n="footer.terms">Пользовательское соглашение</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/accessibility/" class="footer-policy-link" data-i18n="footer.a11y">Доступность</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="/i18n.js?v=44" defer></script>
+<script src="/services-i18n.js?v=44" defer></script>
+<script src="/script.js?v=41" defer></script>
+<script src="/search-widget.js?v=1" defer></script>
+    <script>
+    (function(){
+      var bar=document.getElementById('readingProgress');
+      var art=document.querySelector('.blog-article');
+      if(!bar||!art)return;
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){bar.style.display='none';return;}
+      function upd(){
+        var r=art.getBoundingClientRect();
+        var total=art.offsetHeight-window.innerHeight;
+        var passed=Math.min(Math.max(-r.top,0),total);
+        bar.style.width=(total>0?(passed/total*100):0)+'%';
+      }
+      window.addEventListener('scroll',upd,{passive:true});
+      window.addEventListener('resize',upd,{passive:true});
+      upd();
+    })();
+    </script>
+    <script>
+    (function(){
+      var toc=document.querySelector('.blog-toc');
+      if(!toc)return;
+      var links=[].slice.call(toc.querySelectorAll('a[href^="#"]'));
+      if(!links.length)return;
+      var map={};
+      var targets=links.map(function(l){
+        var id=l.getAttribute('href').slice(1);
+        var el=document.getElementById(id);
+        if(el)map[id]=l;
+        return el;
+      }).filter(Boolean);
+      if(!targets.length)return;
+      var current=null;
+      function setActive(id){
+        if(current===id)return;
+        current=id;
+        links.forEach(function(l){l.classList.remove('active');});
+        if(map[id])map[id].classList.add('active');
+      }
+      var obs=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting)setActive(e.target.id);
+        });
+      },{rootMargin:'-20% 0px -70% 0px',threshold:0});
+      targets.forEach(function(t){obs.observe(t);});
+    })();
+    </script>
+<script src="/assets/lead-form.js?v=2" defer></script></body>
+</html>
