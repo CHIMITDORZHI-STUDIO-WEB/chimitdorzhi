@@ -128,6 +128,7 @@ Object.assign(MAP, require('./article-lead-map-8.js')({ os, LLM }));
 Object.assign(MAP, require('./article-lead-map-9.js')({ os, LLM }));
 Object.assign(MAP, require('./article-lead-map-10.js')({ os, LLM }));
 Object.assign(MAP, require('./article-lead-map-11.js')({ os, LLM }));
+Object.assign(MAP, require('./article-lead-map-12.js')({ os, LLM }));
 const priceOf = (p) => {
   if (/₽/.test(p)) return p;
   const it = PRICES.find((x) => x.id === p);
