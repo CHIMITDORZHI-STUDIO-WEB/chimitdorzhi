@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3273**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3281**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2276,6 +2276,14 @@
 - [Программа для согласования документов: маршрут, сроки, замечания и кто задерживает](./programma-dlya-soglasovaniya-dokumentov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-soglasovaniya-dokumentov-2027/)
 - [Программа для прайс-листов: цены из учета, свои для каждого клиента, PDF и ссылка](./programma-dlya-prays-listov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-prays-listov-2027/)
 - [Программа для ценников: печать пачкой из своей базы, переоценка и штрихкод](./programma-dlya-cennikov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-cennikov-2027/)
+- [Разработка приложения на Android на заказ: что входит, RuStore, APK и цена](./razrabotka-prilozheniya-na-android-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniya-na-android-2027/)
+- [Разработка приложения для бизнеса: какие задачи оно решает и когда хватит бота](./razrabotka-prilozheniya-dlya-biznesa-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniya-dlya-biznesa-2027/)
+- [Разработка дизайна приложения: что получает заказчик и как принять макеты](./razrabotka-dizayna-prilozheniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-dizayna-prilozheniya-2027/)
+- [Разработка и поддержка приложений: что входит в сопровождение по месяцам](./soprovozhdenie-prilozheniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/soprovozhdenie-prilozheniya-2027/)
+- [Разработка приложения для iOS: что выбрать российскому бизнесу](./prilozhenie-dlya-iphone-v-rossii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-iphone-v-rossii-2027/)
+- [Разработка приложений с ИИ: что реально сделать и из чего цена](./razrabotka-prilozheniya-s-ii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniya-s-ii-2027/)
+- [Разработка приложения чата: переписка клиентов и сотрудников](./chat-v-prilozhenii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chat-v-prilozhenii-2027/)
+- [Разработка сервера приложения: что получает заказчик](./server-dlya-prilozheniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/server-dlya-prilozheniya-2027/)
 - [Приложение для записи клиентов: готовое или своё, что выбрать](./prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027/)
 - [Приложение для интернет-магазина: когда оно нужно](./prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027/)
 - [Как создать музыкальное приложение: права на музыку и что внутри](./kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027/)

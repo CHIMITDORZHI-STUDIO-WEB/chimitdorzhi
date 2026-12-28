@@ -32,7 +32,7 @@ canonical: https://chimitdorzhi.tech/blog/mobilnoe-prilozhenie-dlya-1s-chto-mozh
 
 **Отдельное приложение или бот.** Свои экраны, а с базой обмен по HTTP. Это может быть приложение для App Store и Google Play, сайт со значком на экране телефона или бот в Telegram и MAX. Технически обмен строят через [HTTP-сервис в 1С](/blog/http-servis-1c-dlya-prilozheniya-2026/) или через [стандартный интерфейс OData](/blog/odata-1s-podklyuchit-prilozhenie-bez-rasshireniya-2026/), там разница разобрана подробно. Интерфейс любой, но появляется вторая программа, которую надо поддерживать вместе с 1С.
 
-Если задача складская, с терминалом и сканером, выбор другой, о нём статья про [приложение для ТСД](/blog/svoe-prilozhenie-tsd-ili-gotovoe-reshenie-2026/).
+Если задача складская, с терминалом и сканером, выбор другой, о нём статья про [приложение для ТСД](/blog/svoe-prilozhenie-tsd-ili-gotovoe-reshenie-2026/). Про сборку под телефоны сотрудников, RuStore и файл APK есть статья о [приложении на Android на заказ](/blog/razrabotka-prilozheniya-na-android-2027/).
 
 ## Что смогут сотрудник и клиент
 
