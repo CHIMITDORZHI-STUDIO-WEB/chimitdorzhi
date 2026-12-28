@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3285**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3288**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2288,6 +2288,9 @@
 - [Разработка приложений с ИИ: что реально сделать и из чего цена](./razrabotka-prilozheniya-s-ii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniya-s-ii-2027/)
 - [Разработка приложения чата: переписка клиентов и сотрудников](./chat-v-prilozhenii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chat-v-prilozhenii-2027/)
 - [Разработка сервера приложения: что получает заказчик](./server-dlya-prilozheniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/server-dlya-prilozheniya-2027/)
+- [Виджет MAX (Макс) на сайт: кнопка, чат-бот и переписка с ответами из MAX](./vidzhet-max-na-sayt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vidzhet-max-na-sayt-2027/)
+- [Виджет формы на сайт: заявки в мессенджер и CRM, защита от спама и 152-ФЗ](./vidzhet-formy-zayavki-na-sayt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vidzhet-formy-zayavki-na-sayt-2027/)
+- [Создать виджет на экран телефона для своего приложения: Android, iPhone и смета](./vidzhet-na-ekran-telefona-dlya-prilozheniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vidzhet-na-ekran-telefona-dlya-prilozheniya-2027/)
 - [Приложение для записи клиентов: готовое или своё, что выбрать](./prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027/)
 - [Приложение для интернет-магазина: когда оно нужно](./prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027/)
 - [Как создать музыкальное приложение: права на музыку и что внутри](./kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027/)
