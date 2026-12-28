@@ -16,6 +16,16 @@ const OUT_SITEMAP = path.join(ROOT, 'sitemap.xml');
 const TODAY = new Date().toISOString().slice(0, 10);
 const TG = 'https://t.me/chimitdorzhi';
 const { METRIKA, maxBtn } = require('./metrika-snippet.js');
+const { leadForm, leadFormHead, leadFormScript } = require('./lead-form.js');
+// Форма заявки прямо на странице услуги (пока только «Разработка игр»).
+const LEAD = {
+  games: {
+    source: 'Услуга: Разработка игр',
+    title: 'Обсудим вашу игру?',
+    sub: 'Опишите в двух строках, для чего игра и кто будет играть. Заявка сразу придёт мне: уточню задачу, назову цену и срок. Ни к чему не обязывает.',
+    tgText: 'Здравствуйте! Нужна игра на заказ.',
+  },
+};
 const { casesSection } = require('./related-cases-html.js');
 // Маркировка запрещённых/заблокированных в РФ площадок: метки «*»/«**» в видимом тексте <main> и сноска внизу
 const RP = require('./restricted-platforms.js');
@@ -377,7 +387,7 @@ ${faqJsonLd(svc.faq)}
     <script type="application/ld+json">
 ${breadcrumbJsonLd(breadcrumbs)}
     </script>
-${METRIKA}</head>
+${LEAD[svc.slug] ? leadFormHead() : ''}${METRIKA}</head>
 <body>
     <div class="noise-overlay"></div>
     <div class="gradient-blob blob-1"></div>
@@ -400,7 +410,8 @@ ${METRIKA}</head>
                 <p class="dev-hero-sub">${esc(svc.heroSubtitle)}</p>
                 <div class="dev-simple"><strong>Простыми словами.</strong> ${esc(svc.simpleExplainer)}</div>
                 <div class="dev-hero-actions">
-                    <a href="${TG}" target="_blank" rel="noopener" class="btn btn-accent btn-big"><i class="ph ph-telegram-logo"></i> Написать в Telegram</a>
+                    ${LEAD[svc.slug] ? '<a href="#zayavka" class="btn btn-accent btn-big">Оставить заявку</a>' : ''}
+                    <a href="${TG}" target="_blank" rel="noopener" class="btn ${LEAD[svc.slug] ? 'btn-ghost' : 'btn-accent'} btn-big"><i class="ph ph-telegram-logo"></i> Написать в Telegram</a>
                     ${maxBtn('btn btn-ghost btn-big')}
                     <a href="#pricing" class="btn btn-ghost btn-big">Тарифы</a>
                 </div>
@@ -450,6 +461,12 @@ ${faqHtml(svc.faq)}
             </div>
         </section>
 
+        ${LEAD[svc.slug] ? `<section class="section section-tight">
+            <div class="container">
+                ${leadForm(LEAD[svc.slug])}
+            </div>
+        </section>` : ''}
+
         <section class="section">
             <div class="container">
                 <div class="dev-cta-block">
@@ -473,6 +490,7 @@ ${faqHtml(svc.faq)}
     </main>
 
     ${footer()}
+    ${LEAD[svc.slug] ? leadFormScript() : ''}
 </body>
 </html>`;
 }
