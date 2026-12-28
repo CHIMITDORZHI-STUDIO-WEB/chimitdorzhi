@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3293**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3300**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2039,6 +2039,7 @@
 
 ## Продажи
 
+- [Автоматизация отдела продаж: заявки, воронка, задачи и отчеты](./avtomatizaciya-otdela-prodazh-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/avtomatizaciya-otdela-prodazh-2027/)
 - [Настройка воронки Битрикс24 и бизнес-процессов под свою работу](./voronka-i-biznes-processy-v-bitriks24-nastroyka-pod-rabotu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/voronka-i-biznes-processy-v-bitriks24-nastroyka-pod-rabotu-2027/)
 - [Услуги по настройке Битрикс24: что входит и в каком порядке](./uslugi-po-nastroyke-bitriks24-chto-vhodit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uslugi-po-nastroyke-bitriks24-chto-vhodit-2027/)
 - [CRM для магазина: что должна уметь и что выбрать](./crm-dlya-magazina-chto-dolzhna-umet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-dlya-magazina-chto-dolzhna-umet-2027/)
@@ -2218,6 +2219,12 @@
 
 ## Разработка
 
+- [Настройка ЭДО для маркировки «Честный знак»: что подключить и как принять первый УПД](./nastroyka-edo-dlya-markirovki-chestnyy-znak-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-edo-dlya-markirovki-chestnyy-znak-2027/)
+- [Тильда интеграция с 1С: что передается штатно и когда нужна своя связка](./integraciya-tildy-s-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-tildy-s-1s-2027/)
+- [Доработка 1С ЗУП: выработка, расчетные листки и отчеты под ваши правила](./dorabotka-1s-zup-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-zup-2027/)
+- [Доработка 1С Бухгалтерии: контроль расхода, сверки и отчеты поверх типового учета](./dorabotka-1s-buhgalterii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-buhgalterii-2027/)
+- [Доработка 1С УТ: продажи, закупки, склад и обмены по участкам](./dorabotka-1s-ut-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-ut-2027/)
+- [Доработка 1С УНФ: заказ-наряд, зарплата мастеров и калькуляция для малой фирмы](./dorabotka-1s-unf-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-unf-2027/)
 - [Услуги по сопровождению программного обеспечения: что в договоре](./soprovozhdenie-programmy-po-dogovoru-chto-zapisat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/soprovozhdenie-programmy-po-dogovoru-chto-zapisat-2026/)
 - [Разработка MVP под ключ: что в первой версии и как принять](./razrabotka-mvp-pod-klyuch-pervaya-versiya-i-priemka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-mvp-pod-klyuch-pervaya-versiya-i-priemka-2026/)
 - [Аутстаффинг разработчиков или проект под ключ: что выбрать](./autstaffing-razrabotchikov-ili-proekt-pod-klyuch-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/autstaffing-razrabotchikov-ili-proekt-pod-klyuch-2027/)
