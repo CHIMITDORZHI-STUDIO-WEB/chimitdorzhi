@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3281**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3285**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2213,6 +2213,10 @@
 
 ## Разработка
 
+- [Услуги по сопровождению программного обеспечения: что в договоре](./soprovozhdenie-programmy-po-dogovoru-chto-zapisat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/soprovozhdenie-programmy-po-dogovoru-chto-zapisat-2026/)
+- [Разработка MVP под ключ: что в первой версии и как принять](./razrabotka-mvp-pod-klyuch-pervaya-versiya-i-priemka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-mvp-pod-klyuch-pervaya-versiya-i-priemka-2026/)
+- [Аутстаффинг разработчиков или проект под ключ: что выбрать](./autstaffing-razrabotchikov-ili-proekt-pod-klyuch-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/autstaffing-razrabotchikov-ili-proekt-pod-klyuch-2027/)
+- [Услуги по настройке VPS-сервера: что сделать и как принять](./uslugi-po-nastrojke-vps-servera-chto-sdelat-i-kak-prinyat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uslugi-po-nastrojke-vps-servera-chto-sdelat-i-kak-prinyat-2026/)
 - [Виджет для сайта на заказ: когда готового из конструктора мало](./vidzhet-dlya-sayta-na-zakaz-kogda-gotovogo-malo-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vidzhet-dlya-sayta-na-zakaz-kogda-gotovogo-malo-2027/)
 - [Разработка плагина на заказ: WordPress, браузер, CRM](./razrabotka-plagina-na-zakaz-wordpress-brauzer-crm-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-plagina-na-zakaz-wordpress-brauzer-crm-2027/)
 - [Разработка API для своей системы: что входит в работу](./razrabotka-api-dlya-svoey-sistemy-chto-vhodit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-api-dlya-svoey-sistemy-chto-vhodit-2027/)
