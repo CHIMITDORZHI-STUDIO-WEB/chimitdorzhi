@@ -82,6 +82,8 @@ module.exports = `
 
 <p>Отдельная история, если не бьются только карточные поступления с банком: это <a href="/blog/sverka-reestrov-ekvayringa-sberbank-alfa-v-1s-bp-2026/">сверка реестров эквайринга в 1С</a>.</p>
 
+<p>Отдельно разобрано: <a href="/blog/yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026/">Интеграция Яндекс Еды с iiko и 1С: заказы без ручного ввода</a>.</p>
+
 <h2 id="faq">Частые вопросы</h2>
 
 <h3>Выгрузка идёт автоматически?</h3>
