@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3244**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3253**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1231,6 +1231,7 @@
 
 ## Маркетинг
 
+- [Заказать аудит сайта под ИИ-поиск: что проверяют и как принять](./audit-sayta-pod-ii-poisk-chto-proveryayut-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/audit-sayta-pod-ii-poisk-chto-proveryayut-2027/)
 - [Настройка Яндекс Метрики на заказ: цели, заявки и приёмка](./nastrojka-yandeks-metriki-na-zakaz-celi-zayavki-i-otchety-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-yandeks-metriki-na-zakaz-celi-zayavki-i-otchety-2026/)
 - [О чём писать в канале MAX (Макс): 30 тем по сферам бизнеса](./o-chem-pisat-v-kanale-max-30-tem-po-sferam-biznesa-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/o-chem-pisat-v-kanale-max-30-tem-po-sferam-biznesa-2027/)
 - [Реклама в Яндексе для мастера без агентства: бюджет и ошибки](./reklama-v-yandekse-dlya-mastera-bez-agentstva-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/reklama-v-yandekse-dlya-mastera-bez-agentstva-2027/)
@@ -1893,6 +1894,7 @@
 
 ## Право и 152-ФЗ
 
+- [Внедрение электронного документооборота в компании: с чего начать](./vnedrenie-elektronnogo-dokumentooborota-s-chego-nachat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnedrenie-elektronnogo-dokumentooborota-s-chego-nachat-2027/)
 - [Программа для учёта претензий: сроки ответов и ответственные](./programma-ucheta-pretenzij-sroki-otvetov-i-otvetstvennye-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-pretenzij-sroki-otvetov-i-otvetstvennye-2026/)
 - [Программа для учёта судебных дел: заседания, сроки и документы](./programma-ucheta-sudebnyh-del-zasedaniya-sroki-i-dokumenty-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-sudebnyh-del-zasedaniya-sroki-i-dokumenty-2026/)
 - [Маркировка посуды и товаров для уборки с 2027 года: что сделать магазину и производителю](./markirovka-posudy-i-tovarov-dlya-uborki-s-2027-chto-sdelat-magazinu-i-proizvoditelyu-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/markirovka-posudy-i-tovarov-dlya-uborki-s-2027-chto-sdelat-magazinu-i-proizvoditelyu-2026/)
@@ -2032,6 +2034,7 @@
 
 ## Продажи
 
+- [Настройка воронки Битрикс24 и бизнес-процессов под свою работу](./voronka-i-biznes-processy-v-bitriks24-nastroyka-pod-rabotu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/voronka-i-biznes-processy-v-bitriks24-nastroyka-pod-rabotu-2027/)
 - [Услуги по настройке Битрикс24: что входит и в каком порядке](./uslugi-po-nastroyke-bitriks24-chto-vhodit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uslugi-po-nastroyke-bitriks24-chto-vhodit-2027/)
 - [CRM для магазина: что должна уметь и что выбрать](./crm-dlya-magazina-chto-dolzhna-umet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-dlya-magazina-chto-dolzhna-umet-2027/)
 - [Разработка CRM-системы на заказ: когда готовой уже мало](./razrabotka-crm-sistemy-na-zakaz-kogda-gotovoy-malo-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-crm-sistemy-na-zakaz-kogda-gotovoy-malo-2027/)
@@ -2210,6 +2213,12 @@
 
 ## Разработка
 
+- [Услуги системного администратора: разовая задача или договор](./uslugi-sistemnogo-administratora-razovo-ili-po-dogovoru-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uslugi-sistemnogo-administratora-razovo-ili-po-dogovoru-2027/)
+- [Миграция сервера: переезд на новый без потери данных](./migraciya-servera-pereezd-bez-poteri-dannyh-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/migraciya-servera-pereezd-bez-poteri-dannyh-2027/)
+- [Разработка дашборда: что заказывать и из чего складывается цена](./razrabotka-dashborda-chto-zakazyvat-i-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-dashborda-chto-zakazyvat-i-skolko-stoit-2027/)
+- [Защита сайта от DDoS-атак: что сделать заранее и в момент атаки](./zashchita-sayta-ot-ddos-atak-chto-delat-zaranee-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zashchita-sayta-ot-ddos-atak-chto-delat-zaranee-2027/)
+- [Настройка почты для домена: записи DNS и выбор сервиса](./nastroyka-pochty-dlya-domena-zapisi-dns-i-vybor-servisa-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-pochty-dlya-domena-zapisi-dns-i-vybor-servisa-2027/)
+- [Битрикс24, настройка прав: кто что видит в CRM, задачах и на диске](./prava-dostupa-v-bitriks24-kto-chto-vidit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prava-dostupa-v-bitriks24-kto-chto-vidit-2027/)
 - [Доработка сайта на Тильде: что можно добавить и когда пора уходить](./dorabotka-sayta-na-tilde-chto-mozhno-dobavit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-sayta-na-tilde-chto-mozhno-dobavit-2027/)
 - [Интеграция CRM с сайтом: чтобы заявка сама попадала в сделку](./integraciya-crm-s-saytom-chtoby-zayavka-popadala-v-sdelku-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-crm-s-saytom-chtoby-zayavka-popadala-v-sdelku-2027/)
 - [Разработка сайта для услуг: что на нём должно быть](./sayt-dlya-kompanii-uslug-chto-na-nem-dolzhno-byt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-dlya-kompanii-uslug-chto-na-nem-dolzhno-byt-2027/)
