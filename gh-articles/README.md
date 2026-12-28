@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3224**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3234**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2227,6 +2227,16 @@
 - [Программа для учета услуг: что оказано, кому и оплачено ли](./programma-dlya-ucheta-uslug-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-uslug-2027/)
 - [Программа для учета ремонтов: заявки, мастер, запчасти и история](./programma-dlya-ucheta-remontov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-remontov-2027/)
 - [Программа для учета оборудования: место, ответственный, сроки](./programma-dlya-ucheta-oborudovaniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-oborudovaniya-2027/)
+- [Программа для составления актов: выполненных работ, приема-передачи, списания и сверки](./programma-dlya-sostavleniya-aktov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sostavleniya-aktov-2027/)
+- [Программа для составления графика работы: смены, замены и нормы по ТК](./programma-dlya-sostavleniya-grafika-raboty-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sostavleniya-grafika-raboty-2027/)
+- [Программа для расчета стоимости заказа, работ и услуг по своим расценкам](./programma-dlya-rascheta-stoimosti-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-rascheta-stoimosti-2027/)
+- [Программа для составления расписания: группы, кабинеты и мастера без накладок](./programma-dlya-sostavleniya-raspisaniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sostavleniya-raspisaniya-2027/)
+- [Программа для составления отчетов, которые собираются из данных и приходят сами](./programma-dlya-sostavleniya-otchetov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sostavleniya-otchetov-2027/)
+- [Программа для составления договоров: из карточки клиента в готовый файл](./programma-dlya-sostavleniya-dogovorov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sostavleniya-dogovorov-2027/)
+- [Программа для расчета премий: ваши правила, KPI и расшифровка для сотрудника](./programma-dlya-rascheta-premiy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-rascheta-premiy-2027/)
+- [Программа для составления технологических карт: общепит и производство](./programma-dlya-sostavleniya-tehnologicheskih-kart-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sostavleniya-tehnologicheskih-kart-2027/)
+- [Программа для контроля качества: проверки с фото и замечания до исправления](./programma-dlya-kontrolya-kachestva-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-kontrolya-kachestva-2027/)
+- [Программа для контроля исполнения поручений: сроки, приемка, напоминания](./programma-dlya-kontrolya-ispolneniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-kontrolya-ispolneniya-2027/)
 - [Приложение для записи клиентов: готовое или своё, что выбрать](./prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027/)
 - [Приложение для интернет-магазина: когда оно нужно](./prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027/)
 - [Как создать музыкальное приложение: права на музыку и что внутри](./kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027/)
