@@ -94,6 +94,8 @@ canonical: https://chimitdorzhi.tech/blog/integraciya-iiko-s-1s-vyruchka-i-spisa
 
 Отдельная история, если не бьются только карточные поступления с банком: это [сверка реестров эквайринга в 1С](/blog/sverka-reestrov-ekvayringa-sberbank-alfa-v-1s-bp-2026/).
 
+Отдельно разобрано: [Интеграция Яндекс Еды с iiko и 1С: заказы без ручного ввода](/blog/yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026/).
+
 ## Частые вопросы
 
 ### Выгрузка идёт автоматически?

@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3300**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3309**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1410,6 +1410,7 @@
 
 ## Отрасли
 
+- [Интеграция Яндекс Еды с iiko и 1С: заказы без ручного ввода](./yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026/)
 - [Разработка сайта для строительной компании: что на нём должно быть](./sayt-stroitelnoy-kompanii-chto-dolzhno-byt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-stroitelnoy-kompanii-chto-dolzhno-byt-2027/)
 - [Разработка приложения для производства: что видит цех с телефона](./prilozhenie-dlya-proizvodstva-chto-vidit-ceh-s-telefona-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-proizvodstva-chto-vidit-ceh-s-telefona-2027/)
 - [Приложение для автосервиса: что получает клиент](./prilozhenie-dlya-avtoservisa-chto-poluchaet-klient-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-avtoservisa-chto-poluchaet-klient-2027/)
@@ -2219,6 +2220,14 @@
 
 ## Разработка
 
+- [Деловые Линии и 1С: заявка, накладная и статус груза из заказа](./delovye-linii-i-1c-nakladnaya-i-status-gruza-iz-zakaza-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/delovye-linii-i-1c-nakladnaya-i-status-gruza-iz-zakaza-2026/)
+- [СДЭК в 1С: накладные, статусы и учёт наложенного платежа](./sdek-v-1c-nakladnye-i-nalozhennyy-platezh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sdek-v-1c-nakladnye-i-nalozhennyy-platezh-2026/)
+- [Чат-бот для Авито: отвечает покупателям про наличие, цену и доставку](./chat-bot-dlya-avito-otvety-pokupatelyam-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chat-bot-dlya-avito-otvety-pokupatelyam-2026/)
+- [Интеграция 1С с Почтой России: трек-номера без ручного ввода](./pochta-rossii-i-1c-trek-nomera-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/pochta-rossii-i-1c-trek-nomera-bez-ruchnogo-vvoda-2026/)
+- [Интеграция YCLIENTS с 1С, amoCRM и Битрикс24 без ручного ввода](./yclients-s-1c-i-crm-zapisi-i-oplaty-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yclients-s-1c-i-crm-zapisi-i-oplaty-2026/)
+- [Яндекс Доставка из 1С: вызвать курьера прямо из заказа клиента](./yandeks-dostavka-iz-1c-zakaz-kurera-i-status-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandeks-dostavka-iz-1c-zakaz-kurera-i-status-2026/)
+- [Обмен 1С с WooCommerce: товары, остатки и заказы без ручного ввода](./woocommerce-i-1c-obmen-dlya-internet-magazina-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/woocommerce-i-1c-obmen-dlya-internet-magazina-2026/)
+- [Загрузка прайса поставщика в 1С без ручного разбора Excel](./zagruzka-prays-lista-postavshchika-v-1c-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zagruzka-prays-lista-postavshchika-v-1c-2026/)
 - [Настройка ЭДО для маркировки «Честный знак»: что подключить и как принять первый УПД](./nastroyka-edo-dlya-markirovki-chestnyy-znak-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-edo-dlya-markirovki-chestnyy-znak-2027/)
 - [Тильда интеграция с 1С: что передается штатно и когда нужна своя связка](./integraciya-tildy-s-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-tildy-s-1s-2027/)
 - [Доработка 1С ЗУП: выработка, расчетные листки и отчеты под ваши правила](./dorabotka-1s-zup-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-zup-2027/)
