@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3263**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3273**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2213,6 +2213,16 @@
 
 ## Разработка
 
+- [Виджет для сайта на заказ: когда готового из конструктора мало](./vidzhet-dlya-sayta-na-zakaz-kogda-gotovogo-malo-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vidzhet-dlya-sayta-na-zakaz-kogda-gotovogo-malo-2027/)
+- [Разработка плагина на заказ: WordPress, браузер, CRM](./razrabotka-plagina-na-zakaz-wordpress-brauzer-crm-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-plagina-na-zakaz-wordpress-brauzer-crm-2027/)
+- [Разработка API для своей системы: что входит в работу](./razrabotka-api-dlya-svoey-sistemy-chto-vhodit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-api-dlya-svoey-sistemy-chto-vhodit-2027/)
+- [Виджет amoCRM на заказ: когда из маркетплейса не подходит](./vidzhet-dlya-amocrm-na-zakaz-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vidzhet-dlya-amocrm-na-zakaz-2027/)
+- [Написать программу на заказ: как описать задачу для оценки](./napisat-programmu-na-zakaz-kak-opisat-zadachu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/napisat-programmu-na-zakaz-kak-opisat-zadachu-2027/)
+- [Разработка расширения 1С на заказ: что передать и как принять](./rasshirenie-1s-na-zakaz-chto-peredat-razrabotchiku-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rasshirenie-1s-na-zakaz-chto-peredat-razrabotchiku-2027/)
+- [Разработка приложения для Windows: когда нужна программа на ПК](./prilozhenie-dlya-windows-na-zakaz-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-windows-na-zakaz-2027/)
+- [Разработка внешней обработки 1С на заказ и отличие от расширения](./vneshnyaya-obrabotka-1s-na-zakaz-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vneshnyaya-obrabotka-1s-na-zakaz-2027/)
+- [Разработка модулей Битрикс на заказ: сайт и Битрикс24](./modul-dlya-bitriks-na-zakaz-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/modul-dlya-bitriks-na-zakaz-2027/)
+- [Доработка программы после другого разработчика: с чего начать](./dorabotka-programmy-posle-drugogo-razrabotchika-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-programmy-posle-drugogo-razrabotchika-2027/)
 - [Услуги системного администратора: разовая задача или договор](./uslugi-sistemnogo-administratora-razovo-ili-po-dogovoru-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uslugi-sistemnogo-administratora-razovo-ili-po-dogovoru-2027/)
 - [Миграция сервера: переезд на новый без потери данных](./migraciya-servera-pereezd-bez-poteri-dannyh-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/migraciya-servera-pereezd-bez-poteri-dannyh-2027/)
 - [Разработка дашборда: что заказывать и из чего складывается цена](./razrabotka-dashborda-chto-zakazyvat-i-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-dashborda-chto-zakazyvat-i-skolko-stoit-2027/)
