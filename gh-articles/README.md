@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3208**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3218**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2211,6 +2211,16 @@
 - [Разработка приложения для услуг: что нужно мастерам и компаниям](./prilozhenie-dlya-uslug-chto-nuzhno-masteram-i-kompaniyam-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-uslug-chto-nuzhno-masteram-i-kompaniyam-2027/)
 - [Разработка приложений для 1С: что можно и сколько стоит](./mobilnoe-prilozhenie-dlya-1s-chto-mozhno-i-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/mobilnoe-prilozhenie-dlya-1s-chto-mozhno-i-skolko-stoit-2027/)
 - [Разработка приложения для мероприятий: программа, билеты, вход](./prilozhenie-dlya-meropriyatiya-programma-bilety-uvedomleniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-meropriyatiya-programma-bilety-uvedomleniya-2027/)
+- [Программа для расчета себестоимости продукции, изделий и услуг](./programma-dlya-rascheta-sebestoimosti-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-rascheta-sebestoimosti-2027/)
+- [Программа для учета материалов: строительных, расходных и списания](./programma-dlya-ucheta-materialov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-materialov-2027/)
+- [Программа для учета производства на малом предприятии](./programma-dlya-ucheta-proizvodstva-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-proizvodstva-2027/)
+- [Программа для учета закупок у поставщиков](./programma-dlya-ucheta-zakupok-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-zakupok-2027/)
+- [Программа для учета отпусков: график, заявления и напоминания](./programma-dlya-ucheta-otpuskov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-otpuskov-2027/)
+- [Программа для учета самозанятых: договоры, акты, чеки и выплаты](./programma-dlya-ucheta-samozanyatyh-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-samozanyatyh-2027/)
+- [Программа для учета платежей: кто, кому, сколько и когда](./programma-dlya-ucheta-platezhey-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-platezhey-2027/)
+- [Программа для учета услуг: что оказано, кому и оплачено ли](./programma-dlya-ucheta-uslug-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-uslug-2027/)
+- [Программа для учета ремонтов: заявки, мастер, запчасти и история](./programma-dlya-ucheta-remontov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-remontov-2027/)
+- [Программа для учета оборудования: место, ответственный, сроки](./programma-dlya-ucheta-oborudovaniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-oborudovaniya-2027/)
 - [Приложение для записи клиентов: готовое или своё, что выбрать](./prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027/)
 - [Приложение для интернет-магазина: когда оно нужно](./prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027/)
 - [Как создать музыкальное приложение: права на музыку и что внутри](./kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027/)
