@@ -21,7 +21,7 @@ module.exports = [
     slug: 'konkurs-priglasheniy-max-virusnyy-rost-2027', kind: 'article',
     label: 'МАРКЕТИНГ И РОСТ', pill: 'MAX · РОСТ', hero: 'Конкурс приглашений в MAX',
     tagline: 'Клиенты приводят клиентов',
-    points: ['Реферальные ссылки', 'Живой рейтинг', 'Защита от накрутки', 'Запуск за 2 недели'],
+    points: ['Реферальные ссылки', 'Живой рейтинг', 'Защита от накрутки', 'Запуск от 3 дней'],
     description: 'Вирусный рост — это когда аудиторию приводят сами клиенты, а не реклама. Главная механика для мессенджеров: конкурс приглашений с личными ссылками, живым рейтингом и призами топу — плюс защита от накрутки и аналитика вовлечения.',
     relatedArticles: ['sistemy-loyalnosti-2027', 'marketing-i-trafik-2027', 'kak-kreatoru-postavit-kontent-na-potok-2027'],
     relatedOffers: ['geymifikaciya-kanala-max', 'programma-loyalnosti'],

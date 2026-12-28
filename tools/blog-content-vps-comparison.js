@@ -233,7 +233,7 @@ echo "Backup $DATE OK"
 <div class="blog-cta-card">
   <div class="blog-cta-card-body">
     <h3>Настрою вам VPS под ключ — от 40 000 ₽</h3>
-    <p>SSH-ключи, UFW, fail2ban, автообновления, Docker, Caddy с Let's Encrypt, бэкапы на резервный сервер, мониторинг через Uptime Kuma. Получаете готовый production-сервер за 1-2 дня. Сам живу на стеке Selectel + RuVDS пять лет, прошёл все грабли.</p>
+    <p>SSH-ключи, UFW, fail2ban, автообновления, Docker, Caddy с Let's Encrypt, бэкапы на резервный сервер, мониторинг через Uptime Kuma. Получаете готовый production-сервер в срок от 3 дней. Сам живу на стеке Selectel + RuVDS пять лет, прошёл все грабли.</p>
   </div>
   <div class="blog-cta-card-actions">
     <a href="https://chimitdorzhi.tech/services/it-infrastructure/" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-hard-drives"></i> Заказать настройку VPS-инфраструктуры</a>

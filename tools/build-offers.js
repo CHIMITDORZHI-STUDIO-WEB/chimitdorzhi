@@ -259,7 +259,7 @@ function offerPage(o) {
             <div class="offer-step">
                 <div class="offer-step-num">${i + 1}</div>
                 <div class="offer-step-body">
-                    <div class="offer-step-title">${esc(s.title)}${s.days ? ` <span class="offer-step-days">(${esc(s.days)})</span>` : ''}</div>
+                    <div class="offer-step-title">${esc(s.title)}</div>
                     <p>${esc(s.detail)}</p>
                 </div>
             </div>`).join('\n');

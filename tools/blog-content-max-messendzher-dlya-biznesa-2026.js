@@ -24,7 +24,7 @@ module.exports = `<div class="blog-tldr">
 
 <h2 id="razrabotka">Разработка ботов и мини-аппов</h2>
 <ul>
-  <li><a href="/blog/magazin-bot-max-2026/"><strong>Магазин в МАХ за неделю: каталог, корзина и оплата без своего сайта</strong></a> — Запуск магазина в МАХ-боте быстрее и дешевле чем сайт: от 80 тыс.</li>
+  <li><a href="/blog/magazin-bot-max-2026/"><strong>Магазин в МАХ от 3 дней: каталог, корзина и оплата без своего сайта</strong></a> — Запуск магазина в МАХ-боте быстрее и дешевле чем сайт: от 80 тыс.</li>
   <li><a href="/blog/chatbot-telegram-max-vk-2026/"><strong>Чат-бот для бизнеса 2026: Telegram, MAX или VK — где не прогадать</strong></a> — Telegram, MAX или VK — на какой платформе делать чат-бота для бизнеса в 2026.</li>
   <li><a href="/blog/zarabotok-na-botah-v-max-2026/"><strong>Как заработать на создании ботов в MAX в 2026</strong></a> — MAX — молодой российский мессенджер, ботов в нём мало, а спрос растёт — удачный момент, чтобы зайти.</li>
   <li><a href="/blog/mini-app-magazin-telegram-max-2026/"><strong>Mini App магазин в Telegram и MAX: интернет-магазин внутри мессенджера</strong></a> — Mini App — полноценный магазин внутри Telegram и MAX: каталог, корзина, оплата, без отдельного приложения.</li>

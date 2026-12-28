@@ -134,7 +134,7 @@ const main = `<section class="section md-page pr-page"><div class="container">
     <label class="md-search"><i class="ph ph-magnifying-glass" aria-hidden="true"></i><input id="prQ" type="search" placeholder="Бот, интеграция с 1С, распознавание документов…" autocomplete="off" aria-label="Поиск по ценам"></label>
     <div class="md-selects">
       ${sel('prBudget', 'Бюджет', [['b1', 'до 50 000 ₽'], ['b2', '50–150 тыс. ₽'], ['b3', '150–500 тыс. ₽'], ['project', 'по проекту']])}
-      ${sel('prTerm', 'Срок', [['t1', 'до недели'], ['t2', 'до месяца'], ['t3', 'дольше месяца'], ['ongoing', 'постоянная работа']])}
+
       ${sel('prUnit', 'Оплата', [['once', 'разово'], ['month', 'ежемесячно'], ['hour', 'почасово']])}
     </div>
     <div class="md-toggles">
@@ -195,14 +195,14 @@ const js = `<script type="application/json" id="prData">${JSON.stringify({ rows:
   var D=JSON.parse($('prData').textContent), rows=[].slice.call(list.querySelectorAll('.pr-row'));
   var groups=[].slice.call(list.querySelectorAll('.pr-group'));
   var chips=[].slice.call(document.querySelectorAll('.md-chips .md-chip')), group='';
-  var q=$('prQ'), budget=$('prBudget'), term=$('prTerm'), unit=$('prUnit'), monthly=$('prMonthly'), reset=$('prReset');
+  var q=$('prQ'), budget=$('prBudget'), unit=$('prUnit'), monthly=$('prMonthly'), reset=$('prReset');
   var fmt=function(n){return n.toLocaleString('ru-RU')+'\\u00a0\\u20bd';};
   function stems(v){return v.toLowerCase().replace(/ё/g,'е').replace(/[^a-zа-я0-9]+/g,' ').trim().split(/\\s+/).filter(Boolean).map(function(w){return w.length>5?w.slice(0,w.length-2):w;});}
   function apply(){
-    var t=stems(q.value), n=0, active=!!(group||t.length||budget.value||term.value||unit.value);
+    var t=stems(q.value), n=0, active=!!(group||t.length||budget.value||unit.value);
     rows.forEach(function(r){
       var ok=(!group||r.dataset.group===group)&&(!budget.value||r.dataset.budget===budget.value)
-        &&(!term.value||r.dataset.term===term.value)&&(!unit.value||r.dataset.unit===unit.value)
+        &&(!unit.value||r.dataset.unit===unit.value)
         &&t.every(function(w){return r.dataset.q.indexOf(' '+w)>-1;});
       r.hidden=!ok; if(ok) n++;
     });
@@ -210,7 +210,7 @@ const js = `<script type="application/json" id="prData">${JSON.stringify({ rows:
       var any=[].some.call(g.querySelectorAll('.pr-row'),function(r){return !r.hidden;});
       var inGroup=!group||g.dataset.group===group;
       // Роли цифрового сотрудника без цен: показываем карточку целиком, если группа выбрана или фильтров нет.
-      var pkg=g.dataset.group==='employee'&&inGroup&&!(t.length||budget.value||term.value||unit.value);
+      var pkg=g.dataset.group==='employee'&&inGroup&&!(t.length||budget.value||unit.value);
       g.hidden=!(any||pkg);
     });
     $('prCount').textContent='Показано '+n+' из '+rows.length;
@@ -221,9 +221,9 @@ const js = `<script type="application/json" id="prData">${JSON.stringify({ rows:
     c.classList.add('is-on'); c.setAttribute('aria-pressed','true'); group=c.dataset.group||''; apply();
   }); });
   [q].forEach(function(e){e.addEventListener('input',apply);});
-  [budget,term,unit].forEach(function(e){e.addEventListener('change',apply);});
+  [budget,unit].forEach(function(e){e.addEventListener('change',apply);});
   monthly.addEventListener('change',function(){ list.classList.toggle('pr-show-monthly',monthly.checked); });
-  reset.addEventListener('click',function(){ q.value=''; budget.value=''; term.value=''; unit.value=''; chips[0].click(); q.focus(); });
+  reset.addEventListener('click',function(){ q.value=''; budget.value=''; unit.value=''; chips[0].click(); q.focus(); });
 
   // --- Смета ---
   var picked=[];

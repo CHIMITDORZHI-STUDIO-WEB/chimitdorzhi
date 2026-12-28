@@ -111,7 +111,7 @@ const _ALL_OFFERS = [
     title: 'Digital-платформа для кофейни под ключ',
     tagline: 'PWA + программа лояльности, аналитика поведения клиентов и мессенджер-каналы (MAX, Telegram) — привлечение, удержание и рост среднего чека.',
     priceFrom: 'Бесплатная консультация',
-    timeline: 'MVP за 2–3 недели',
+    timeline: 'MVP от 3 дней',
     bodyHtml: kofeynyaBody,
     relatedServices: [
       { url: '/services/business-automation/', label: 'Автоматизация бизнеса' },
@@ -139,7 +139,7 @@ const _ALL_OFFERS = [
     title: 'Программа лояльности для цветочного магазина (бот MAX)',
     tagline: 'Бот в MAX: накопительные баллы, автонапоминания к праздникам и важным датам, реферальная программа — клиенты возвращаются сами.',
     priceFrom: 'Бесплатная консультация',
-    timeline: 'от 2 недель',
+    timeline: 'от 3 дней',
     bodyHtml: cvetochnyyBody,
     relatedServices: [
       { url: '/development/telegram-bots/', label: 'Чат-боты' },
@@ -167,7 +167,7 @@ const _ALL_OFFERS = [
     title: 'Цифровизация автосервиса под ключ',
     tagline: 'Онлайн-запись, CRM, напоминания клиентам и учёт работ — чтобы сервис не терял заявки и время механиков.',
     priceFrom: 'Бесплатная консультация',
-    timeline: 'от 2 недель',
+    timeline: 'от 3 дней',
     bodyHtml: avtoservisBody,
     relatedServices: [
       { url: '/services/business-automation/', label: 'Автоматизация бизнеса' },
@@ -178,12 +178,12 @@ const _ALL_OFFERS = [
       { url: '/blog/crm-dlya-malogo-biznesa-2026/', label: 'CRM для малого бизнеса' },
     ],
     faq: [
-      { q: 'Сколько времени занимает внедрение?', a: 'Базовый запуск — около двух недель. Сроки зависят от количества интеграций и готовности ваших данных.' },
+      { q: 'Сколько времени занимает внедрение?', a: 'Базовый запуск — от 3 дней. Сроки зависят от количества интеграций и готовности ваших данных.' },
       { q: 'Нужно ли менять текущую программу учёта?', a: 'Не обязательно. Чаще всего мы добавляем недостающие модули и при необходимости интегрируемся с тем, что уже работает, включая 1С.' },
       { q: 'На какой платформе делается бот записи?', a: 'Под вашу аудиторию: Telegram, МАКС или виджет на сайте. Можно несколько каналов сразу.' },
     ],
     metaTitle: 'Цифровизация автосервиса под ключ | Чимитдоржи Дарижапов',
-    metaDescription: 'Готовое решение для автосервиса и СТО: онлайн-запись, CRM, напоминания и учёт работ. Российский стек, 152-ФЗ. Внедрение от 2 недель, бесплатная консультация.',
+    metaDescription: 'Готовое решение для автосервиса и СТО: онлайн-запись, CRM, напоминания и учёт работ. Российский стек, 152-ФЗ. Внедрение от 3 дней, бесплатная консультация.',
   },
   {
     slug: 'obshchepit',
@@ -194,7 +194,7 @@ const _ALL_OFFERS = [
     title: 'IT-решение для кафе и общепита',
     tagline: 'Бот для заказов и брони, программа лояльности и автоматизация рутины — больше повторных гостей и меньше ручной работы.',
     priceFrom: 'Бесплатная консультация',
-    timeline: 'от 10 дней',
+    timeline: 'от 3 дней',
     bodyHtml: obshchepitBody,
     relatedServices: [
       { url: '/services/business-automation/', label: 'Автоматизация бизнеса' },
@@ -221,7 +221,7 @@ const _ALL_OFFERS = [
     title: 'Чат-бот для бизнеса: Telegram, МАКС, VK',
     tagline: 'Бот, который принимает заявки, отвечает на вопросы и работает 24/7 — с подключением нейросети по желанию.',
     priceFrom: 'Бесплатная консультация',
-    timeline: 'от 1 недели',
+    timeline: 'от 3 дней',
     bodyHtml: botBody,
     relatedServices: [
       { url: '/development/telegram-bots/', label: 'Чат-боты' },
@@ -248,7 +248,7 @@ const _ALL_OFFERS = [
     title: 'Геймификация канала в МАКС: бот «Конкурс приглашений»',
     tagline: 'Рост подписчиков силами самих участников: реферальный конкурс с баллами, живым рейтингом и защитой от накруток — платите за реальных людей, а не за рекламу.',
     priceFrom: 'Бесплатная консультация',
-    timeline: 'готовая система, запуск за дни',
+    timeline: 'готовая система, запуск от 3 дней',
     bodyHtml: konkursBody,
     relatedServices: [
       { url: '/development/telegram-bots/', label: 'Чат-боты' },
@@ -300,7 +300,7 @@ const _ALL_OFFERS = [
     niche: 'Салон красоты и барбершоп', icon: 'ph-scissors',
     title: 'Онлайн-запись для салонов красоты и барбершопов',
     tagline: 'Бот записи, расписание мастеров, напоминания и лояльность — меньше неявок и звонков, мастера загружены.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 10 дней', bodyHtml: salonBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: salonBody,
     relatedServices: [{ url: '/services/business-automation/', label: 'Автоматизация бизнеса' }, { url: '/development/telegram-bots/', label: 'Чат-боты' }],
     relatedBlog: [{ url: '/blog/it-dlya-salonov-krasoty-2026/', label: 'IT для салона красоты' }, { url: '/blog/crm-dlya-malogo-biznesa-2026/', label: 'CRM для малого бизнеса' }],
     faq: [
@@ -316,7 +316,7 @@ const _ALL_OFFERS = [
     niche: 'Стоматология и медцентр', icon: 'ph-tooth',
     title: 'IT для стоматологии и медцентра',
     tagline: 'Онлайн-запись, карта пациента, напоминания о приёме и согласия по 152-ФЗ — порядок в записи и защита данных пациентов.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 2 недель', bodyHtml: stomatologiyaBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: stomatologiyaBody,
     relatedServices: [{ url: '/services/clinics-digitalization/', label: 'Цифровизация клиник' }, { url: '/services/business-automation/', label: 'Автоматизация бизнеса' }],
     relatedBlog: [{ url: '/blog/it-dlya-stomatologiy-medcentrov-2026/', label: 'IT для стоматологий и медцентров' }, { url: '/blog/soglasie-na-obrabotku-pd-2026/', label: 'Согласие на обработку ПД' }],
     faq: [
@@ -332,7 +332,7 @@ const _ALL_OFFERS = [
     niche: 'Любой бизнес', icon: 'ph-headset',
     title: 'AI-консультант 24/7 для сайта и мессенджеров',
     tagline: 'Отвечает на вопросы по вашей базе знаний (RAG) на GigaChat/YandexGPT, принимает заявки и работает круглосуточно — без нагрузки на менеджеров.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 2 недель', bodyHtml: aiKonsultantBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: aiKonsultantBody,
     relatedServices: [{ url: '/services/ai-agents/', label: 'AI-агенты' }, { url: '/services/rag-systems/', label: 'RAG-системы' }],
     relatedBlog: [{ url: '/blog/ai-chatbot-na-sayt-bez-programmirovaniya-2026/', label: 'AI-чатбот на сайт' }, { url: '/blog/rag-sistemy-dlya-biznesa-2026/', label: 'RAG-системы для бизнеса' }],
     faq: [
@@ -341,7 +341,7 @@ const _ALL_OFFERS = [
       { q: 'А если AI не знает ответ?', a: 'Передаёт диалог живому оператору и собирает заявку — клиент не остаётся без ответа.' },
     ],
     metaTitle: 'Онлайн-консультант для сайта с ИИ под ключ: от 50 000 ₽',
-    metaDescription: 'Консультант отвечает по вашей базе знаний на сайте и в мессенджерах круглосуточно и собирает заявки. От 50 000 ₽, срок от недели, данные в РФ.',
+    metaDescription: 'Консультант отвечает по вашей базе знаний на сайте и в мессенджерах круглосуточно и собирает заявки. От 50 000 ₽, срок от 3 дней, данные в РФ.',
   },
   {
     slug: 'lichnyy-kabinet-klienta', published: true, segment: 'Автоматизация',
@@ -364,7 +364,7 @@ const _ALL_OFFERS = [
     niche: 'Ритейл и услуги', icon: 'ph-medal',
     title: 'Программа лояльности для бизнеса (баллы и кэшбэк в боте)',
     tagline: 'Цифровая карта, баллы и кэшбэк, уровни и реферальная программа в боте — клиенты возвращаются чаще и приводят друзей.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 2 недель', bodyHtml: loyalnostBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: loyalnostBody,
     relatedServices: [{ url: '/services/business-automation/', label: 'Автоматизация бизнеса' }, { url: '/development/telegram-bots/', label: 'Чат-боты' }],
     relatedBlog: [{ url: '/blog/geymifikaciya-saas-2026/', label: 'Геймификация в бизнесе' }, { url: '/blog/email-push-rassylki-rf-2026/', label: 'Рассылки в РФ' }],
     faq: [
@@ -378,25 +378,25 @@ const _ALL_OFFERS = [
   {
     slug: 'bystryy-start-sayt', published: true, segment: 'Автоматизация',
     niche: 'Малый бизнес', icon: 'ph-rocket-launch',
-    title: 'Быстрый старт: сайт + Яндекс Карты + квиз за неделю',
-    tagline: 'Лендинг с квизом, карточки в Яндекс Картах и 2ГИС, мессенджеры и локальное SEO — присутствие в онлайне и первые заявки за неделю.',
-    priceFrom: 'Бесплатная консультация', timeline: 'около недели', bodyHtml: bystryyStartBody,
+    title: 'Быстрый старт: сайт + Яндекс Карты + квиз от 3 дней',
+    tagline: 'Лендинг с квизом, карточки в Яндекс Картах и 2ГИС, мессенджеры и локальное SEO — присутствие в онлайне и запуск от 3 дней.',
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: bystryyStartBody,
     relatedServices: [{ url: '/services/web-development/', label: 'Разработка сайтов' }, { url: '/services/digital-marketing/', label: 'Маркетинг' }],
     relatedBlog: [{ url: '/blog/skolko-stoit-sayt-2026/', label: 'Сколько стоит сайт' }, { url: '/blog/lokalnoe-prodvizhenie-chita-ulan-ude-2026/', label: 'Локальное продвижение' }],
     faq: [
-      { q: 'Правда за неделю?', a: 'Да, за счёт готовых проверенных блоков. От вас — тексты, фото и доступы; остальное беру на себя.' },
+      { q: 'Правда за 3 дня?', a: 'Да, за счёт готовых проверенных блоков. От вас — тексты, фото и доступы; остальное беру на себя.' },
       { q: 'Что входит, кроме сайта?', a: 'Квиз для заявок, карточки в Яндекс Картах и 2ГИС, подключение мессенджеров, базовое локальное SEO и аналитика.' },
       { q: 'А если нужен магазин с каталогом?', a: 'Это уже отдельное решение — обсудим. «Быстрый старт» рассчитан на услуги и локальный бизнес.' },
     ],
-    metaTitle: 'Быстрый старт в онлайн: сайт, Яндекс Карты, квиз за неделю | Чимитдоржи Дарижапов',
-    metaDescription: 'Пакет «Быстрый старт» для малого бизнеса: лендинг с квизом, карточки в Яндекс Картах и 2ГИС, мессенджеры, локальное SEO. Присутствие в онлайне и заявки за неделю.',
+    metaTitle: 'Быстрый старт в онлайн: сайт, Яндекс Карты, квиз от 3 дней | Чимитдоржи Дарижапов',
+    metaDescription: 'Пакет «Быстрый старт» для малого бизнеса: лендинг с квизом, карточки в Яндекс Картах и 2ГИС, мессенджеры, локальное SEO. Присутствие в онлайне, запуск от 3 дней.',
   },
   {
     slug: 'avtomatizaciya-fitnesa', published: true, segment: 'Автоматизация',
     niche: 'Фитнес-клуб и студия', icon: 'ph-barbell',
     title: 'Автоматизация фитнес-клуба и студии',
     tagline: 'Абонементы со списанием занятий и заморозкой, запись на тренировки, расписание и напоминания — порядок в учёте и меньше оттока.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 2 недель', bodyHtml: fitnesBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: fitnesBody,
     relatedServices: [{ url: '/services/business-automation/', label: 'Автоматизация бизнеса' }, { url: '/development/telegram-bots/', label: 'Чат-боты' }],
     relatedBlog: [{ url: '/blog/cifrovizaciya-fitnes-kluba-2026/', label: 'Цифровизация фитнес-клуба' }, { url: '/blog/crm-dlya-malogo-biznesa-2026/', label: 'CRM для малого бизнеса' }],
     faq: [
@@ -428,7 +428,7 @@ const _ALL_OFFERS = [
     niche: 'Любой сайт с формой', icon: 'ph-shield-check',
     title: '«152-ФЗ под ключ»: защита от штрафов за персональные данные',
     tagline: 'Аудит, политика, согласия, уведомление в РКН и cookie-баннер — приводим сайт и бизнес в соответствие закону и снижаем риск штрафов.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 1–3 дней', bodyHtml: fz152Body,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: fz152Body,
     relatedServices: [{ url: 'https://audit.chimitdorzhi.tech/', label: 'Аудит 152-ФЗ' }, { url: '/services/rkn-audit/', label: 'Аудит РКН' }],
     relatedBlog: [{ url: '/blog/audit-152-fz-2026/', label: 'Аудит сайта по 152-ФЗ' }, { url: '/blog/uvedomlenie-rkn-2026/', label: 'Уведомление в РКН' }, { url: '/blog/oborotnye-shtrafy-utechki-pd-2026/', label: 'Оборотные штрафы за утечки' }],
     faq: [
@@ -460,7 +460,7 @@ const _ALL_OFFERS = [
     niche: 'Отель и глэмпинг', icon: 'ph-bed',
     title: 'Онлайн-бронирование для отеля, гостевого дома и глэмпинга',
     tagline: 'Модуль брони с календарём занятости, онлайн-оплата и бот — прямые брони без комиссий агрегаторов и без двойных бронирований.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 2 недель', bodyHtml: otelBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: otelBody,
     relatedServices: [{ url: '/services/business-automation/', label: 'Автоматизация бизнеса' }, { url: '/services/web-development/', label: 'Разработка веб-приложений' }],
     relatedBlog: [{ url: '/blog/it-dlya-turizma-otelei-2026/', label: 'IT для туризма и отелей' }, { url: '/blog/glamping-bazy-otdyha-2026/', label: 'IT для глэмпинга и баз отдыха' }],
     faq: [
@@ -476,7 +476,7 @@ const _ALL_OFFERS = [
     niche: 'Магазин и торговля', icon: 'ph-shopping-bag',
     title: 'Бот-магазин: заказы и оплата в мессенджере',
     tagline: 'Витрина с каталогом, корзиной и онлайн-оплатой прямо в Telegram/МАКС/VK — продажи без отдельного сайта.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 10 дней', bodyHtml: botMagazinBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: botMagazinBody,
     relatedServices: [{ url: '/development/telegram-bots/', label: 'Чат-боты' }, { url: '/services/business-automation/', label: 'Автоматизация бизнеса' }],
     relatedBlog: [{ url: '/blog/magazin-bot-max-2026/', label: 'Магазин-бот в МАКС' }, { url: '/blog/svoy-magazin-vs-wildberries-ozon-2026/', label: 'Свой магазин vs маркетплейсы' }],
     faq: [
@@ -492,7 +492,7 @@ const _ALL_OFFERS = [
     niche: 'Агентство недвижимости', icon: 'ph-house-line',
     title: 'CRM и бот для агентства недвижимости',
     tagline: 'База объектов с подбором под клиента, бот-подбор, CRM сделок и напоминания о показах — заявки не теряются, подбор за секунды.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 2 недель', bodyHtml: nedvizhimostBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: nedvizhimostBody,
     relatedServices: [{ url: '/services/business-automation/', label: 'Автоматизация бизнеса' }, { url: '/development/telegram-bots/', label: 'Чат-боты' }],
     relatedBlog: [{ url: '/blog/max-bot-rieltor-2026/', label: 'МАКС-бот для риелтора' }, { url: '/blog/crm-dlya-malogo-biznesa-2026/', label: 'CRM для малого бизнеса' }],
     faq: [
@@ -508,7 +508,7 @@ const _ALL_OFFERS = [
     niche: 'Автошкола', icon: 'ph-steering-wheel',
     title: 'IT для автошколы: запись, теория, оплата',
     tagline: 'Запись на занятия и экзамены, расписание инструкторов и машин, бот-тренажёр ПДД и оплата с рассрочкой — порядок в потоке учеников.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 2 недель', bodyHtml: avtoshkolaBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: avtoshkolaBody,
     relatedServices: [{ url: '/services/business-automation/', label: 'Автоматизация бизнеса' }, { url: '/development/telegram-bots/', label: 'Чат-боты' }],
     relatedBlog: [{ url: '/blog/cifrovizaciya-avtoshkol-2026/', label: 'Цифровизация автошколы' }, { url: '/blog/avtomatizaciya-onlayn-shkoly-2026/', label: 'Автоматизация онлайн-школы' }],
     faq: [
@@ -540,7 +540,7 @@ const _ALL_OFFERS = [
     niche: 'Клининг и выездные услуги', icon: 'ph-broom',
     title: 'Заявки и расписание для клининга и выездных услуг',
     tagline: 'Приём заказов через бот/сайт, распределение по бригадам, маршруты и напоминания — ни одна заявка не теряется, бригады загружены ровно.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 2 недель', bodyHtml: kliningBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: kliningBody,
     relatedServices: [{ url: '/services/business-automation/', label: 'Автоматизация бизнеса' }, { url: '/development/telegram-bots/', label: 'Чат-боты' }],
     relatedBlog: [{ url: '/blog/it-dlya-kliningovoy-kompanii-2026/', label: 'IT для клининговой компании' }, { url: '/blog/crm-dlya-malogo-biznesa-2026/', label: 'CRM для малого бизнеса' }],
     faq: [
@@ -572,7 +572,7 @@ const _ALL_OFFERS = [
     niche: 'Доставка воды и продуктов', icon: 'ph-truck',
     title: 'Доставка воды и продуктов: бот повторных заказов',
     tagline: 'Заказ в один тап, подписка и автоповтор, напоминания «пора заказать» и маршрут курьера — регулярность и удержание клиентов.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 10 дней', bodyHtml: dostavkaBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: dostavkaBody,
     relatedServices: [{ url: '/services/business-automation/', label: 'Автоматизация бизнеса' }, { url: '/development/telegram-bots/', label: 'Чат-боты' }],
     relatedBlog: [{ url: '/blog/dostavka-vody-produktov-2026/', label: 'IT для доставки воды и продуктов' }, { url: '/blog/crm-dlya-malogo-biznesa-2026/', label: 'CRM для малого бизнеса' }],
     faq: [
@@ -620,7 +620,7 @@ const _ALL_OFFERS = [
     niche: 'Ветеринарная клиника', icon: 'ph-paw-print',
     title: 'IT для ветеринарной клиники',
     tagline: 'Онлайн-запись, карта питомца и автонапоминания о вакцинации и приёме — меньше неявок, клиенты возвращаются вовремя.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 2 недель', bodyHtml: vetklinikaBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: vetklinikaBody,
     relatedServices: [{ url: '/services/business-automation/', label: 'Автоматизация бизнеса' }, { url: '/development/telegram-bots/', label: 'Чат-боты' }],
     relatedBlog: [{ url: '/blog/cifrovizaciya-vetklinik-2026/', label: 'Цифровизация ветклиники' }, { url: '/blog/crm-dlya-malogo-biznesa-2026/', label: 'CRM для малого бизнеса' }],
     faq: [
@@ -636,7 +636,7 @@ const _ALL_OFFERS = [
     niche: 'Коворкинг и площадки', icon: 'ph-armchair',
     title: 'Бронирование коворкинга, залов и площадок',
     tagline: 'Онлайн-бронирование по слотам с календарём занятости и оплатой — почасовая аренда без двойных броней и простоев.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 2 недель', bodyHtml: kovorkingBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: kovorkingBody,
     relatedServices: [{ url: '/services/web-development/', label: 'Разработка веб-приложений' }, { url: '/services/business-automation/', label: 'Автоматизация бизнеса' }],
     relatedBlog: [{ url: '/blog/it-dlya-turizma-otelei-2026/', label: 'IT для туризма' }, { url: '/blog/crm-dlya-malogo-biznesa-2026/', label: 'CRM для малого бизнеса' }],
     faq: [
@@ -652,7 +652,7 @@ const _ALL_OFFERS = [
     niche: 'Типография и полиграфия', icon: 'ph-printer',
     title: 'Приём заказов для типографии и полиграфии',
     tagline: 'Форма заказа с расчётом стоимости, загрузкой макетов и статусами — заявки не теряются, повторный заказ в один клик.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 2 недель', bodyHtml: tipografiyaBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: tipografiyaBody,
     relatedServices: [{ url: '/services/web-development/', label: 'Разработка веб-приложений' }, { url: '/services/business-automation/', label: 'Автоматизация бизнеса' }],
     relatedBlog: [{ url: '/blog/crm-dlya-malogo-biznesa-2026/', label: 'CRM для малого бизнеса' }, { url: '/blog/skolko-stoit-sayt-2026/', label: 'Сколько стоит сайт' }],
     faq: [
@@ -668,7 +668,7 @@ const _ALL_OFFERS = [
     niche: 'Химчистка и прачечная', icon: 'ph-t-shirt',
     title: 'Химчистка и прачечная: заказы и статусы',
     tagline: 'Приём заказов, статус по номеру квитанции, уведомления «готово» и вызов доставки — без звонков «готово ли?» и потерянных клиентов.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 2 недель', bodyHtml: himchistkaBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: himchistkaBody,
     relatedServices: [{ url: '/services/business-automation/', label: 'Автоматизация бизнеса' }, { url: '/development/telegram-bots/', label: 'Чат-боты' }],
     relatedBlog: [{ url: '/blog/it-dlya-kliningovoy-kompanii-2026/', label: 'IT для клининга' }, { url: '/blog/crm-dlya-malogo-biznesa-2026/', label: 'CRM для малого бизнеса' }],
     faq: [
@@ -732,7 +732,7 @@ const _ALL_OFFERS = [
     niche: 'Частная практика', icon: 'ph-user-focus',
     title: 'Запись и кабинет для частной практики',
     tagline: 'Онлайн-запись на сессии, оплата и пакеты, личный кабинет клиента — больше времени на работу, а не на администрирование.',
-    priceFrom: 'Бесплатная консультация', timeline: 'от 10 дней', bodyHtml: praktikaBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'от 3 дней', bodyHtml: praktikaBody,
     relatedServices: [{ url: '/services/business-automation/', label: 'Автоматизация бизнеса' }, { url: '/services/web-development/', label: 'Разработка веб-приложений' }],
     relatedBlog: [{ url: '/blog/it-dlya-yazykovoy-shkoly-repetitorov-2026/', label: 'IT для репетиторов' }, { url: '/blog/crm-dlya-malogo-biznesa-2026/', label: 'CRM для малого бизнеса' }],
     faq: [
@@ -812,7 +812,7 @@ const _ALL_OFFERS = [
     niche: 'SaaS-продукт', icon: 'ph-cloud-arrow-up',
     title: 'Запуск SaaS-продукта под ключ',
     tagline: 'Свой онлайн-сервис с подписками, кабинетами и оплатами — от идеи до работающего продукта с регулярной выручкой.',
-    priceFrom: 'Бесплатная консультация', timeline: 'MVP за несколько недель', bodyHtml: saasBody,
+    priceFrom: 'Бесплатная консультация', timeline: 'MVP от 3 дней', bodyHtml: saasBody,
     relatedServices: [{ url: '/services/web-development/', label: 'Разработка веб-приложений' }, { url: '/services/cto-as-a-service/', label: 'CTO-as-a-service' }],
     relatedBlog: [{ url: '/blog/mvp-to-production-3-mesyatsa-2026/', label: 'MVP за 3 месяца' }, { url: '/blog/saas-pricing-2026/', label: 'Ценообразование SaaS' }],
     faq: [
@@ -917,7 +917,7 @@ const _ALL_OFFERS = [
       { q: 'Лицензии вы покупаете?', a: 'Лицензии оформляете вы; я подбираю аналоги, переношу данные и настраиваю.' },
     ],
     metaTitle: 'Импортозамещение IT-инфраструктуры под ключ: от 150 000 ₽',
-    metaDescription: 'Перевод серверов, почты, облака и софта на российские решения под ключ, поэтапно и по 152-ФЗ. От 150 000 ₽, срок от месяца.',
+    metaDescription: 'Перевод серверов, почты, облака и софта на российские решения под ключ, поэтапно и по 152-ФЗ. От 150 000 ₽, срок от 3 дней.',
   },
   {
     slug: 'cto-as-a-service', published: true, segment: 'Флагманы',

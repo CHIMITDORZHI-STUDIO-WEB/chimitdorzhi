@@ -128,7 +128,7 @@ ARR         = MRR * 12
 <div class="blog-cta-card">
   <div class="blog-cta-card-body">
     <h3>Помогу рассчитать unit-экономику и поставить правильные цены для SaaS</h3>
-    <p>Полный анализ юнит-экономики вашего SaaS-проекта: CAC, LTV, Payback Period, MRR, Churn, NRR — с конкретными цифрами и сравнением с рынком. Подбор оптимальной модели pricing (flat-rate, per-seat, tiered, usage-based) под ваш продукт и сегмент. Расчёт тарифов с обоснованием каждой цены. Рекомендации по повышению конверсии и снижению churn. Срок — 5–10 рабочих дней, стоимость от 80 000 ₽. По итогу — Excel-модель, презентация с рекомендациями и план внедрения изменений.</p>
+    <p>Полный анализ юнит-экономики вашего SaaS-проекта: CAC, LTV, Payback Period, MRR, Churn, NRR — с конкретными цифрами и сравнением с рынком. Подбор оптимальной модели pricing (flat-rate, per-seat, tiered, usage-based) под ваш продукт и сегмент. Расчёт тарифов с обоснованием каждой цены. Рекомендации по повышению конверсии и снижению churn. Срок — от 3 дней, стоимость от 80 000 ₽. По итогу — Excel-модель, презентация с рекомендациями и план внедрения изменений.</p>
   </div>
   <div class="blog-cta-card-actions">
     <a href="https://chimitdorzhi.tech/services/business-analytics-unit-economics/" class="btn btn-accent"><i class="ph ph-currency-circle-dollar"></i> Заказать расчёт unit-экономики</a>

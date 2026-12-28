@@ -214,6 +214,6 @@ module.exports = `
 <div class="blog-callout blog-callout-success">
   <i class="ph-fill ph-paper-plane-tilt"></i>
   <div>
-    <strong>Хочешь построить B2B-воронку с AI-автоматизацией за месяц?</strong> Напиши мне в <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener">Telegram</a> — разберём вашу текущую воронку, посчитаем потенциал роста, подберём стек под ваш ICP и бюджет. Делаю под ключ от 80 тыс. ₽, с гарантией результата.
+    <strong>Хочешь построить B2B-воронку с AI-автоматизацией в срок от 3 дней?</strong> Напиши мне в <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener">Telegram</a> — разберём вашу текущую воронку, посчитаем потенциал роста, подберём стек под ваш ICP и бюджет. Делаю под ключ от 80 тыс. ₽, с гарантией результата.
   </div>
 </div>`;

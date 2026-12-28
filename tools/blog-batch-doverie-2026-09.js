@@ -81,12 +81,12 @@ module.exports = [
     relatedSlugs: ['dogovor-na-razrabotku-chto-propisat-2026', 'podryadchik-sorval-srok-chto-delat-2026', 'razrabotchik-propal-zabrat-sayt-2026'] }),
 
   E({ slug: 'chto-mozhno-sdelat-za-nedelyu-2026', heroIcon: 'ph-fill ph-lightning',
-    ctaInternal: { url: `${S}/predlozheniya/razovye-zadachi-skripty-parsery/`, label: 'Выбрать задачу на неделю' },
+    ctaInternal: { url: `${S}/predlozheniya/razovye-zadachi-skripty-parsery/`, label: 'Выбрать короткую задачу' },
     inlineTg: TG('Нужен быстрый результат?', 'Здравствуйте! Хочу что-то запустить быстро. Задача: '),
-    title: 'Что реально можно сделать за неделю: список задач с результатом',
-    metaTitle: 'Что можно сделать за неделю: список задач',
-    metaDescription: 'Бот приёма заявок, запись, магазин в мессенджере, парсер, выгрузка, калькулятор на сайт. Что получается за неделю и что за неделю не делается.',
-    excerpt: 'Не каждая задача — это проект на месяцы. Показываю, что реально запускается за неделю, и честно говорю, что за неделю не сделать.',
+    title: 'Что реально можно сделать в срок от 3 дней: список задач с результатом',
+    metaTitle: 'Что можно сделать в срок от 3 дней: список задач',
+    metaDescription: 'Бот приёма заявок, запись, магазин в мессенджере, парсер, выгрузка, калькулятор на сайт. Что получается в срок от 3 дней и что так быстро не делается.',
+    excerpt: 'Не каждая задача — это проект на месяцы. Показываю, что реально запускается в срок от 3 дней, и честно говорю, что так быстро не сделать.',
     tags: ['быстрый старт', 'разовые задачи', 'разработка', 'боты'],
     relatedSlugs: ['prostoy-bot-na-odnu-zadachu-2026', 'magazin-v-telegram-ili-max-bez-sayta-2026', 'vosem-proektov-za-nedelyu-2026'] }),
 

@@ -1368,7 +1368,7 @@ function relatedHtml(a, published) {
       <div class="blog-card-icon"><i class="ph-fill ph-shield-check" aria-hidden="true"></i></div>
       <span class="blog-card-cat">Услуга</span>
       <h3>Аудит 152-ФЗ под ключ</h3>
-      <p>От 15 000 ₽. Отчёт с приоритетами и готовые документы. Срок 1–3 дня.</p>
+      <p>От 15 000 ₽. Отчёт с приоритетами и готовые документы. Срок от 3 дней.</p>
       <span class="blog-card-link">Подробнее <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
     </a>
     <a class="blog-card blog-card-svc" href="/services/rkn-audit/">
@@ -3153,7 +3153,7 @@ const LLMS_TAIL = `## Услуги
 
 ## Готовые решения под ключ
 - [Все предложения](https://chimitdorzhi.tech/predlozheniya/): пакетные решения под ключ с фиксированным результатом и сроком.
-- [ИИ-внедрение за 90 дней](https://chimitdorzhi.tech/predlozheniya/ai-vnedrenie-90-dney/)
+- [ИИ-внедрение под ключ, от 3 дней](https://chimitdorzhi.tech/predlozheniya/ai-vnedrenie-90-dney/)
 - [Open-source под ключ](https://chimitdorzhi.tech/predlozheniya/open-source-pod-klyuch/)
 - [Защита от шифровальщиков](https://chimitdorzhi.tech/predlozheniya/zashchita-ot-shifrovalshchikov/)
 

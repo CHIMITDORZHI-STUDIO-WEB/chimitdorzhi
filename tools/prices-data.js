@@ -18,8 +18,8 @@ module.exports = [
     },
     "priceRaw": "от 2 700 ₽/час",
     "term": {
-      "days": 1,
-      "label": "от 1 дня"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -37,8 +37,8 @@ module.exports = [
     },
     "priceRaw": "от 40 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -113,8 +113,8 @@ module.exports = [
     },
     "priceRaw": "от 10 000 ₽",
     "term": {
-      "days": 1,
-      "label": "от 1 дня"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "тариф ЭДО от 3 000 ₽/год"
   },
@@ -170,8 +170,8 @@ module.exports = [
     },
     "priceRaw": "от 200 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -189,8 +189,8 @@ module.exports = [
     },
     "priceRaw": "от 80 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 1 000 ₽"
   },
@@ -208,8 +208,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -265,8 +265,8 @@ module.exports = [
     },
     "priceRaw": "от 60 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -303,8 +303,8 @@ module.exports = [
     },
     "priceRaw": "от 40 000 ₽",
     "term": {
-      "days": 5,
-      "label": "от 5 дней"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "хостинг и домен от 500 ₽"
   },
@@ -322,8 +322,8 @@ module.exports = [
     },
     "priceRaw": "от 100 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "хостинг и домен от 500 ₽"
   },
@@ -341,8 +341,8 @@ module.exports = [
     },
     "priceRaw": "от 200 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -359,8 +359,8 @@ module.exports = [
     },
     "priceRaw": "от 500 000 ₽",
     "term": {
-      "days": 90,
-      "label": "от 3 месяцев"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 5 000 ₽"
   },
@@ -378,8 +378,8 @@ module.exports = [
     },
     "priceRaw": "от 30 000 ₽",
     "term": {
-      "days": 5,
-      "label": "от 5 дней"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "хостинг от 500 ₽"
   },
@@ -454,8 +454,8 @@ module.exports = [
     },
     "priceRaw": "настройка от 25 000 ₽",
     "term": {
-      "days": 5,
-      "label": "от 5 дней"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "ведение от 20 000 ₽ + бюджет"
   },
@@ -473,8 +473,8 @@ module.exports = [
     },
     "priceRaw": "от 30 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервис аналитики от 5 000 ₽"
   },
@@ -530,8 +530,8 @@ module.exports = [
     },
     "priceRaw": "от 30 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервис рассылок от 1 000 ₽"
   },
@@ -587,8 +587,8 @@ module.exports = [
     },
     "priceRaw": "от 10 000 ₽",
     "term": {
-      "days": 1,
-      "label": "от 1 дня"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "ОРД от 5 000 ₽"
   },
@@ -625,8 +625,8 @@ module.exports = [
     },
     "priceRaw": "от 50 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -644,8 +644,8 @@ module.exports = [
     },
     "priceRaw": "от 30 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 500 ₽"
   },
@@ -663,8 +663,8 @@ module.exports = [
     },
     "priceRaw": "от 80 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 1 000 ₽"
   },
@@ -682,8 +682,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -701,8 +701,8 @@ module.exports = [
     },
     "priceRaw": "от 50 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -720,8 +720,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -739,8 +739,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -758,8 +758,8 @@ module.exports = [
     },
     "priceRaw": "от 200 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер и видео от 3 000 ₽"
   },
@@ -776,8 +776,8 @@ module.exports = [
     },
     "priceRaw": "от 800 000 ₽",
     "term": {
-      "days": 90,
-      "label": "от 3 месяцев"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер и карты от 10 000 ₽"
   },
@@ -795,8 +795,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -852,8 +852,8 @@ module.exports = [
     },
     "priceRaw": "от 30 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 1 000 ₽"
   },
@@ -871,8 +871,8 @@ module.exports = [
     },
     "priceRaw": "от 50 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 1 000 ₽"
   },
@@ -890,8 +890,8 @@ module.exports = [
     },
     "priceRaw": "от 40 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -909,8 +909,8 @@ module.exports = [
     },
     "priceRaw": "от 300 000 ₽",
     "term": {
-      "days": 60,
-      "label": "от 2 месяцев"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "комиссия оператора ЦФА"
   },
@@ -928,8 +928,8 @@ module.exports = [
     },
     "priceRaw": "от 50 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -947,8 +947,8 @@ module.exports = [
     },
     "priceRaw": "от 50 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "модель от 3 000 ₽"
   },
@@ -966,8 +966,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "модель от 5 000 ₽"
   },
@@ -985,8 +985,8 @@ module.exports = [
     },
     "priceRaw": "от 100 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "модель от 3 000 ₽"
   },
@@ -1004,8 +1004,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "модель от 5 000 ₽"
   },
@@ -1023,8 +1023,8 @@ module.exports = [
     },
     "priceRaw": "от 100 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер с видеокартой от 15 000 ₽"
   },
@@ -1042,8 +1042,8 @@ module.exports = [
     },
     "priceRaw": "от 80 000 ₽",
     "term": {
-      "days": 1,
-      "label": "от 1 дня"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -1061,8 +1061,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "модель и сервер от 5 000 ₽"
   },
@@ -1080,8 +1080,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "модель от 3 000 ₽"
   },
@@ -1099,8 +1099,8 @@ module.exports = [
     },
     "priceRaw": "от 80 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "модель от 3 000 ₽"
   },
@@ -1137,8 +1137,8 @@ module.exports = [
     },
     "priceRaw": "от 100 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "модель от 3 000 ₽"
   },
@@ -1156,8 +1156,8 @@ module.exports = [
     },
     "priceRaw": "от 100 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "модель от 3 000 ₽"
   },
@@ -1175,8 +1175,8 @@ module.exports = [
     },
     "priceRaw": "от 200 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 5 000 ₽"
   },
@@ -1194,8 +1194,8 @@ module.exports = [
     },
     "priceRaw": "от 200 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 3 000 ₽"
   },
@@ -1213,8 +1213,8 @@ module.exports = [
     },
     "priceRaw": "от 200 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 3 000 ₽"
   },
@@ -1251,8 +1251,8 @@ module.exports = [
     },
     "priceRaw": "от 50 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -1270,8 +1270,8 @@ module.exports = [
     },
     "priceRaw": "от 100 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -1289,8 +1289,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер с видеокартой от 10 000 ₽"
   },
@@ -1308,8 +1308,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 5 000 ₽"
   },
@@ -1327,8 +1327,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 5 000 ₽"
   },
@@ -1346,8 +1346,8 @@ module.exports = [
     },
     "priceRaw": "от 100 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 3 000 ₽"
   },
@@ -1365,8 +1365,8 @@ module.exports = [
     },
     "priceRaw": "от 300 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 5 000 ₽"
   },
@@ -1384,8 +1384,8 @@ module.exports = [
     },
     "priceRaw": "от 300 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер с видеокартой от 10 000 ₽"
   },
@@ -1402,8 +1402,8 @@ module.exports = [
     },
     "priceRaw": "от 500 000 ₽",
     "term": {
-      "days": 60,
-      "label": "от 2 месяцев"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер с видеокартой от 15 000 ₽"
   },
@@ -1421,8 +1421,8 @@ module.exports = [
     },
     "priceRaw": "от 60 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "модель от 3 000 ₽"
   },
@@ -1440,8 +1440,8 @@ module.exports = [
     },
     "priceRaw": "от 100 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "минуты от 6 ₽"
   },
@@ -1478,8 +1478,8 @@ module.exports = [
     },
     "priceRaw": "от 300 000 ₽",
     "term": {
-      "days": 60,
-      "label": "от 2 месяцев"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 5 000 ₽"
   },
@@ -1496,8 +1496,8 @@ module.exports = [
     },
     "priceRaw": "от 500 000 ₽",
     "term": {
-      "days": 60,
-      "label": "от 2 месяцев"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер с видеокартой от 15 000 ₽"
   },
@@ -1515,8 +1515,8 @@ module.exports = [
     },
     "priceRaw": "от 300 000 ₽",
     "term": {
-      "days": 60,
-      "label": "от 2 месяцев"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 5 000 ₽"
   },
@@ -1534,8 +1534,8 @@ module.exports = [
     },
     "priceRaw": "от 300 000 ₽",
     "term": {
-      "days": 60,
-      "label": "от 2 месяцев"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "снимки и сервер от 10 000 ₽"
   },
@@ -1553,8 +1553,8 @@ module.exports = [
     },
     "priceRaw": "от 300 000 ₽",
     "term": {
-      "days": 60,
-      "label": "от 2 месяцев"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер с видеокартой от 15 000 ₽"
   },
@@ -1572,8 +1572,8 @@ module.exports = [
     },
     "priceRaw": "от 100 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "модель от 3 000 ₽"
   },
@@ -1590,8 +1590,8 @@ module.exports = [
     },
     "priceRaw": "от 1 000 000 ₽",
     "term": {
-      "days": 90,
-      "label": "от 3 месяцев"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "по проекту"
   },
@@ -1610,7 +1610,7 @@ module.exports = [
     "priceRaw": "от 30 000 ₽",
     "term": {
       "days": 3,
-      "label": "3 дня"
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -1791,8 +1791,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -1810,8 +1810,8 @@ module.exports = [
     },
     "priceRaw": "от 400 000 ₽",
     "term": {
-      "days": 60,
-      "label": "от 2 месяцев"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 5 000 ₽"
   },
@@ -1829,8 +1829,8 @@ module.exports = [
     },
     "priceRaw": "от 300 000 ₽",
     "term": {
-      "days": 60,
-      "label": "от 2 месяцев"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер и магазины от 3 000 ₽"
   },
@@ -1848,8 +1848,8 @@ module.exports = [
     },
     "priceRaw": "от 30 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -1867,8 +1867,8 @@ module.exports = [
     },
     "priceRaw": "от 50 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -1886,8 +1886,8 @@ module.exports = [
     },
     "priceRaw": "от 300 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 3 000 ₽"
   },
@@ -1905,8 +1905,8 @@ module.exports = [
     },
     "priceRaw": "от 50 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "лицензия CRM от 2 500 ₽"
   },
@@ -1924,8 +1924,8 @@ module.exports = [
     },
     "priceRaw": "от 15 000 ₽",
     "term": {
-      "days": 2,
-      "label": "от 2 дней"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 1 000 ₽"
   },
@@ -1943,8 +1943,8 @@ module.exports = [
     },
     "priceRaw": "от 80 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -1962,8 +1962,8 @@ module.exports = [
     },
     "priceRaw": "от 60 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 1 000 ₽"
   },
@@ -1981,8 +1981,8 @@ module.exports = [
     },
     "priceRaw": "от 80 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 1 000 ₽"
   },
@@ -2000,8 +2000,8 @@ module.exports = [
     },
     "priceRaw": "от 30 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервис подписи по тарифу"
   },
@@ -2019,8 +2019,8 @@ module.exports = [
     },
     "priceRaw": "от 80 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -2038,8 +2038,8 @@ module.exports = [
     },
     "priceRaw": "от 40 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -2095,8 +2095,8 @@ module.exports = [
     },
     "priceRaw": "от 15 000 ₽",
     "term": {
-      "days": 2,
-      "label": "от 2 дней"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -2114,8 +2114,8 @@ module.exports = [
     },
     "priceRaw": "от 30 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -2133,8 +2133,8 @@ module.exports = [
     },
     "priceRaw": "от 50 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -2171,8 +2171,8 @@ module.exports = [
     },
     "priceRaw": "от 40 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "антивирус и защита от 1 500 ₽"
   },
@@ -2190,8 +2190,8 @@ module.exports = [
     },
     "priceRaw": "от 40 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -2228,8 +2228,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "по тарифам новых сервисов"
   },
@@ -2247,8 +2247,8 @@ module.exports = [
     },
     "priceRaw": "от 100 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -2285,8 +2285,8 @@ module.exports = [
     },
     "priceRaw": "от 3 000 ₽/час",
     "term": {
-      "days": 1,
-      "label": "от 1 дня"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -2304,8 +2304,8 @@ module.exports = [
     },
     "priceRaw": "от 80 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 500 ₽"
   },
@@ -2361,8 +2361,8 @@ module.exports = [
     },
     "priceRaw": "от 60 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "модель от 2 000 ₽"
   },
@@ -2380,8 +2380,8 @@ module.exports = [
     },
     "priceRaw": "от 50 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "модель от 2 000 ₽"
   },
@@ -2399,8 +2399,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "хостинг и домен от 500 ₽"
   },
@@ -2418,8 +2418,8 @@ module.exports = [
     },
     "priceRaw": "от 60 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сообщения по тарифу WhatsApp"
   },
@@ -2437,8 +2437,8 @@ module.exports = [
     },
     "priceRaw": "от 250 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "хостинг и сервисы от 3 000 ₽"
   },
@@ -2456,8 +2456,8 @@ module.exports = [
     },
     "priceRaw": "от 60 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "хостинг от 500 ₽"
   },
@@ -2475,8 +2475,8 @@ module.exports = [
     },
     "priceRaw": "от 40 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -2494,8 +2494,8 @@ module.exports = [
     },
     "priceRaw": "от 60 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -2513,8 +2513,8 @@ module.exports = [
     },
     "priceRaw": "от 50 000 ₽",
     "term": {
-      "days": 5,
-      "label": "от 5 дней"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -2532,8 +2532,8 @@ module.exports = [
     },
     "priceRaw": "от 30 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -2551,8 +2551,8 @@ module.exports = [
     },
     "priceRaw": "от 15 000 ₽",
     "term": {
-      "days": 2,
-      "label": "от 2 дней"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -2570,8 +2570,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -2589,8 +2589,8 @@ module.exports = [
     },
     "priceRaw": "от 250 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 3 000 ₽"
   },
@@ -2608,8 +2608,8 @@ module.exports = [
     },
     "priceRaw": "от 300 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 3 000 ₽"
   },
@@ -2627,8 +2627,8 @@ module.exports = [
     },
     "priceRaw": "от 80 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 1 000 ₽"
   },
@@ -2646,8 +2646,8 @@ module.exports = [
     },
     "priceRaw": "от 200 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -2665,8 +2665,8 @@ module.exports = [
     },
     "priceRaw": "от 200 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -2684,8 +2684,8 @@ module.exports = [
     },
     "priceRaw": "от 50 000 ₽",
     "term": {
-      "days": 7,
-      "label": "от 1 недели"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 500 ₽"
   },
@@ -2703,8 +2703,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "данные и сервер от 3 000 ₽"
   },
@@ -2722,8 +2722,8 @@ module.exports = [
     },
     "priceRaw": "от 60 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "данные по тарифу источника"
   },
@@ -2741,8 +2741,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 3 000 ₽"
   },
@@ -2760,8 +2760,8 @@ module.exports = [
     },
     "priceRaw": "от 120 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 1 000 ₽"
   },
@@ -2779,8 +2779,8 @@ module.exports = [
     },
     "priceRaw": "от 250 000 ₽",
     "term": {
-      "days": 30,
-      "label": "от 1 месяца"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 3 000 ₽"
   },
@@ -2798,8 +2798,8 @@ module.exports = [
     },
     "priceRaw": "от 150 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 2 000 ₽"
   },
@@ -2817,8 +2817,8 @@ module.exports = [
     },
     "priceRaw": "от 60 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "сервер от 500 ₽"
   },
@@ -2893,8 +2893,8 @@ module.exports = [
     },
     "priceRaw": "от 80 000 ₽",
     "term": {
-      "days": 14,
-      "label": "от 2 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   },
@@ -2912,8 +2912,8 @@ module.exports = [
     },
     "priceRaw": "от 120 000 ₽",
     "term": {
-      "days": 21,
-      "label": "от 3 недель"
+      "days": 3,
+      "label": "от 3 дней"
     },
     "monthly": "нет"
   }
