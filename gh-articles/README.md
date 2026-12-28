@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3204**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3208**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2207,6 +2207,10 @@
 
 ## Разработка
 
+- [Доработка приложения: что делать, если разработчик пропал](./dorabotka-prilozheniya-esli-razrabotchik-propal-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-prilozheniya-esli-razrabotchik-propal-2027/)
+- [Разработка приложения для услуг: что нужно мастерам и компаниям](./prilozhenie-dlya-uslug-chto-nuzhno-masteram-i-kompaniyam-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-uslug-chto-nuzhno-masteram-i-kompaniyam-2027/)
+- [Разработка приложений для 1С: что можно и сколько стоит](./mobilnoe-prilozhenie-dlya-1s-chto-mozhno-i-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/mobilnoe-prilozhenie-dlya-1s-chto-mozhno-i-skolko-stoit-2027/)
+- [Разработка приложения для мероприятий: программа, билеты, вход](./prilozhenie-dlya-meropriyatiya-programma-bilety-uvedomleniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-meropriyatiya-programma-bilety-uvedomleniya-2027/)
 - [Приложение для записи клиентов: готовое или своё, что выбрать](./prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027/)
 - [Приложение для интернет-магазина: когда оно нужно](./prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027/)
 - [Как создать музыкальное приложение: права на музыку и что внутри](./kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027/)
