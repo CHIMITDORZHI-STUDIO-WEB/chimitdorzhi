@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3253**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3263**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2256,6 +2256,16 @@
 - [Программа для составления технологических карт: общепит и производство](./programma-dlya-sostavleniya-tehnologicheskih-kart-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sostavleniya-tehnologicheskih-kart-2027/)
 - [Программа для контроля качества: проверки с фото и замечания до исправления](./programma-dlya-kontrolya-kachestva-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-kontrolya-kachestva-2027/)
 - [Программа для контроля исполнения поручений: сроки, приемка, напоминания](./programma-dlya-kontrolya-ispolneniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-kontrolya-ispolneniya-2027/)
+- [Программа для составления смет по своим расценкам: замер, материалы и смета клиенту с телефона](./programma-dlya-sostavleniya-smet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sostavleniya-smet-2027/)
+- [Программа для ведения журнала работ, инструктажей и регистрации: что можно перенести в телефон](./programma-dlya-vedeniya-zhurnala-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-vedeniya-zhurnala-2027/)
+- [Программа для инвентаризации: пересчет телефоном по штрихкоду и QR, расхождения и опись](./programma-dlya-inventarizacii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-inventarizacii-2027/)
+- [Программа для накладных: документ из заказа без повторного набора](./programma-dlya-nakladnyh-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-nakladnyh-2027/)
+- [Программа для выставления счетов: из заявки до отметки об оплате и напоминания должнику](./programma-dlya-vystavleniya-schetov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-vystavleniya-schetov-2027/)
+- [Программа для раскроя: ЛДСП и металл, учет обрезков и связка с заказами](./programma-dlya-raskroya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-raskroya-2027/)
+- [Программа для опроса клиентов и сотрудников: форма, бот или своя система](./programma-dlya-oprosa-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-oprosa-2027/)
+- [Программа для согласования документов: маршрут, сроки, замечания и кто задерживает](./programma-dlya-soglasovaniya-dokumentov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-soglasovaniya-dokumentov-2027/)
+- [Программа для прайс-листов: цены из учета, свои для каждого клиента, PDF и ссылка](./programma-dlya-prays-listov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-prays-listov-2027/)
+- [Программа для ценников: печать пачкой из своей базы, переоценка и штрихкод](./programma-dlya-cennikov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-cennikov-2027/)
 - [Приложение для записи клиентов: готовое или своё, что выбрать](./prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-zapisi-klientov-gotovoe-ili-svoe-2027/)
 - [Приложение для интернет-магазина: когда оно нужно](./prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-internet-magazina-kogda-ono-nuzhno-2027/)
 - [Как создать музыкальное приложение: права на музыку и что внутри](./kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-sozdat-muzykalnoe-prilozhenie-prava-na-muzyku-i-funkcii-2027/)
