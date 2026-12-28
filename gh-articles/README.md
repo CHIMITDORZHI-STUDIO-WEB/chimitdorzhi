@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3234**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3244**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1404,6 +1404,7 @@
 
 ## Отрасли
 
+- [Разработка сайта для строительной компании: что на нём должно быть](./sayt-stroitelnoy-kompanii-chto-dolzhno-byt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-stroitelnoy-kompanii-chto-dolzhno-byt-2027/)
 - [Разработка приложения для производства: что видит цех с телефона](./prilozhenie-dlya-proizvodstva-chto-vidit-ceh-s-telefona-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-proizvodstva-chto-vidit-ceh-s-telefona-2027/)
 - [Приложение для автосервиса: что получает клиент](./prilozhenie-dlya-avtoservisa-chto-poluchaet-klient-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-avtoservisa-chto-poluchaet-klient-2027/)
 - [Приложение для ресторана: что входит и сколько стоит](./prilozhenie-dlya-restorana-chto-vhodit-i-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-restorana-chto-vhodit-i-skolko-stoit-2027/)
@@ -2209,6 +2210,15 @@
 
 ## Разработка
 
+- [Доработка сайта на Тильде: что можно добавить и когда пора уходить](./dorabotka-sayta-na-tilde-chto-mozhno-dobavit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-sayta-na-tilde-chto-mozhno-dobavit-2027/)
+- [Интеграция CRM с сайтом: чтобы заявка сама попадала в сделку](./integraciya-crm-s-saytom-chtoby-zayavka-popadala-v-sdelku-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-crm-s-saytom-chtoby-zayavka-popadala-v-sdelku-2027/)
+- [Разработка сайта для услуг: что на нём должно быть](./sayt-dlya-kompanii-uslug-chto-na-nem-dolzhno-byt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-dlya-kompanii-uslug-chto-na-nem-dolzhno-byt-2027/)
+- [Разработка корпоративного портала: с чего начать и что брать готовым](./razrabotka-korporativnogo-portala-s-chego-nachat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-korporativnogo-portala-s-chego-nachat-2027/)
+- [Разработка личного кабинета: что заказывать и сколько стоит](./razrabotka-lichnogo-kabineta-chto-zakazyvat-i-skolko-stoit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-lichnogo-kabineta-chto-zakazyvat-i-skolko-stoit-2027/)
+- [Автоматизация обработки заявок: от звонка до отчёта](./avtomatizaciya-obrabotki-zayavok-ot-zvonka-do-otcheta-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/avtomatizaciya-obrabotki-zayavok-ot-zvonka-do-otcheta-2027/)
+- [Разработка сайта для производства: что нужно оптовому покупателю](./sayt-dlya-proizvodstva-chto-nuzhno-optovomu-pokupatelyu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-dlya-proizvodstva-chto-nuzhno-optovomu-pokupatelyu-2027/)
+- [СДЭК интеграция с сайтом: расчёт доставки, пункты выдачи и статусы](./integraciya-sdek-s-saytom-raschet-pvz-i-statusy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-sdek-s-saytom-raschet-pvz-i-statusy-2027/)
+- [Разработка бота для ВКонтакте: что он умеет и как заказать](./bot-vkontakte-dlya-biznesa-chto-umeet-i-kak-zakazat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-vkontakte-dlya-biznesa-chto-umeet-i-kak-zakazat-2027/)
 - [Разработка приложения для автоматизации работы: с чего начать](./prilozhenie-dlya-avtomatizacii-raboty-s-chego-nachat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-avtomatizacii-raboty-s-chego-nachat-2027/)
 - [Приложение для приёма заказов: как перестать собирать их по чатам](./prilozhenie-dlya-priema-zakazov-vmesto-chatov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-priema-zakazov-vmesto-chatov-2027/)
 - [Разработка приложения для сотрудников: объявления, заявки, задачи](./prilozhenie-dlya-sotrudnikov-zadachi-obyavleniya-i-zayavki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-sotrudnikov-zadachi-obyavleniya-i-zayavki-2027/)
