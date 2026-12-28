@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3288**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3293**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1143,6 +1143,11 @@
 
 ## Игры для бизнеса
 
+- [Геймификация персонала: мотивация, обучение и адаптация без самообмана](./geymifikaciya-personala-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/geymifikaciya-personala-2027/)
+- [Разработка игр на заказ: этапы, что прислать и из чего складывается цена](./razrabotka-igr-na-zakaz-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-igr-na-zakaz-2027/)
+- [Разработка обучающих игр для сотрудников, учебных центров и клиентов](./razrabotka-obuchayushchih-igr-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-obuchayushchih-igr-2027/)
+- [Разработка виртуального тренажера: в браузере, на телефоне или в VR-шлеме](./razrabotka-virtualnyh-trenazherov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-virtualnyh-trenazherov-2027/)
+- [Разработка Telegram Mini App с игрой: форматы, платежи и ограничения в России](./razrabotka-igry-v-telegram-mini-app-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-igry-v-telegram-mini-app-2027/)
 - [Игра на настоящей карте города или района: как сделать в 2026 году](./igra-na-realnoy-karte-goroda-ili-rayona-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/igra-na-realnoy-karte-goroda-ili-rayona-2026/)
 - [Античит в бренд-игре: как защитить призы от накрутки](./antichit-v-brend-igre-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/antichit-v-brend-igre-2026/)
 - [Игра вместо анкеты: отбор кандидатов через короткое задание](./igra-vmesto-ankety-podbor-personala-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/igra-vmesto-ankety-podbor-personala-2026/)
@@ -1171,7 +1176,7 @@
 - [Геймификация в личном кабинете сервиса: как удержать подписчика](./geymifikaciya-v-lichnom-kabinete-servisa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/geymifikaciya-v-lichnom-kabinete-servisa-2026/)
 - [Аркада с падающими блоками под брендом: зачем бизнесу и почему не «Тетрис»](./brendirovannaya-arkada-padayushchie-bloki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/brendirovannaya-arkada-padayushchie-bloki-2026/)
 - [Игра для бизнеса в Telegram и MAX: без установки и с каналом связи в придачу](./igra-v-telegram-i-max-dlya-biznesa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/igra-v-telegram-i-max-dlya-biznesa-2026/)
-- [Колесо фортуны и скретч-карты: популярная игра для бизнеса и её юридическая сторона](./koleso-fortuny-i-skretch-karty-zakon-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/koleso-fortuny-i-skretch-karty-zakon-2026/)
+- [Колесо фортуны на сайт: готовый виджет или своё, закон и налог на призы](./koleso-fortuny-i-skretch-karty-zakon-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/koleso-fortuny-i-skretch-karty-zakon-2026/)
 - [QR на упаковке ведёт в игру: как связать офлайн-точку с цифровым клиентом](./qr-igra-na-upakovke-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/qr-igra-na-upakovke-2026/)
 - [Тапалка для местного бизнеса: что взять из хайпа Hamster Kombat, а что оставить](./tapalka-dlya-mestnogo-biznesa-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/tapalka-dlya-mestnogo-biznesa-2026/)
 - [Онлайн-настолка про ваш город вместо «Монополии»: игра, за клетки которой платят партнёры](./nastolka-pro-gorod-vmesto-monopolii-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastolka-pro-gorod-vmesto-monopolii-2026/)
@@ -2742,7 +2747,7 @@
 - [Сделать самому на конструкторе или заказать: честное сравнение для сайта и бота](./konstruktor-ili-zakazat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/konstruktor-ili-zakazat-2026/)
 - [Кому не нужна автоматизация: признаки, что рано](./komu-ne-nuzhna-avtomatizaciya-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/komu-ne-nuzhna-avtomatizaciya-2026/)
 - [Как принять работу у подрядчика: чек-лист приёмки сайта, бота и интеграции](./priemka-raboty-podryadchika-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/priemka-raboty-podryadchika-2026/)
-- [Что реально можно сделать за неделю: список задач с результатом](./chto-mozhno-sdelat-za-nedelyu-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chto-mozhno-sdelat-za-nedelyu-2026/)
+- [Что реально можно сделать в срок от 3 дней: список задач с результатом](./chto-mozhno-sdelat-za-nedelyu-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chto-mozhno-sdelat-za-nedelyu-2026/)
 - [Мы уже пробовали, не сработало: бот без заявок, CRM без записей, сайт без клиентов](./uzhe-probovali-ne-srabotalo-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uzhe-probovali-ne-srabotalo-2026/)
 - [МойСклад: когда его хватает вместо 1С и как связать его с сайтом, ботом и маркетплейсами](./moysklad-vmesto-1c-integraciya-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/moysklad-vmesto-1c-integraciya-2026/)
 - [Выгрузка из CRM в таблицу: отчёт, который обновляется сам](./vygruzka-iz-crm-v-tablicu-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vygruzka-iz-crm-v-tablicu-2026/)
@@ -2876,7 +2881,7 @@
 - [Форматы сотрудничества: проект, часы, подписка или внешний IT-отдел](./formaty-sotrudnichestva-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/formaty-sotrudnichestva-2026/)
 - [Внешний IT-директор (CTO as a Service): кому нужен и сколько стоит](./vneshniy-it-direktor-cto-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vneshniy-it-direktor-cto-2026/)
 - [Внешний IT-отдел для компании без своих айтишников](./vneshniy-it-otdel-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vneshniy-it-otdel-2026/)
-- [Пилотный проект за 2 недели: проверить подрядчика малой кровью](./pilotnyy-proekt-2-nedeli-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/pilotnyy-proekt-2-nedeli-2026/)
+- [Пилотный проект от 3 дней: проверить подрядчика малой кровью](./pilotnyy-proekt-2-nedeli-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/pilotnyy-proekt-2-nedeli-2026/)
 - [Как я работаю: процесс от задачи до релиза и поддержки](./kak-ya-rabotayu-process-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-ya-rabotayu-process-2026/)
 - [IT-стратегия для малого бизнеса: план на год без лишних трат](./it-strategiya-malyy-biznes-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/it-strategiya-malyy-biznes-2026/)
 - [Почему я беру не все проекты — и почему это в ваших интересах](./pochemu-beru-ne-vse-proekty-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/pochemu-beru-ne-vse-proekty-2026/)
@@ -3143,7 +3148,7 @@
 - [Приложение водителя для транспортной компании: смена, чекпоинты, фото ТТН, офлайн](./prilozhenie-voditelya-dlya-transportnoy-kompanii-smena-chekpointy-foto-ttn-oflayn-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-voditelya-dlya-transportnoy-kompanii-smena-chekpointy-foto-ttn-oflayn-2026/)
 - [Ремонт Битрикс24 или своя система: что выбрать транспортной компании](./remont-bitriks24-ili-svoya-sistema-chto-vybrat-transportnoy-kompanii-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/remont-bitriks24-ili-svoya-sistema-chto-vybrat-transportnoy-kompanii-2026/)
 - [Система без документации: что делать, если разработчик ушёл](./razobrat-sistemu-bez-dokumentacii-esli-razrabotchik-ushyol-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razobrat-sistemu-bez-dokumentacii-esli-razrabotchik-ushyol-2026/)
-- [Разведка чужой системы перед проектом: объём и риск за 1-3 дня](./razvedka-chuzhoy-sistemy-pered-proektom-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razvedka-chuzhoy-sistemy-pered-proektom-2026/)
+- [Разведка чужой системы перед проектом: объём и риск в срок от 3 дней](./razvedka-chuzhoy-sistemy-pered-proektom-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razvedka-chuzhoy-sistemy-pered-proektom-2026/)
 - [Как подключиться к старой программе без API: пять способов](./podklyuchit-staruyu-programmu-bez-api-pyat-sposobov-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/podklyuchit-staruyu-programmu-bez-api-pyat-sposobov-2026/)
 - [Как забрать свои данные из закрытой системы без экспорта](./zabrat-dannye-iz-zakrytoy-sistemy-bez-eksporta-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zabrat-dannye-iz-zakrytoy-sistemy-bez-eksporta-2026/)
 - [Когда реверс-инжиниринг законен: ст. 1280 ГК РФ для бизнеса](./kogda-reverse-inzhiniring-zakonen-st-1280-gk-rf-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kogda-reverse-inzhiniring-zakonen-st-1280-gk-rf-2026/)

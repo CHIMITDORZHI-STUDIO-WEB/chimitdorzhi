@@ -279,7 +279,7 @@ echo "Backup $DATE OK"
 
 ### Настрою вам VPS под ключ — от 40 000 ₽
 
-SSH-ключи, UFW, fail2ban, автообновления, Docker, Caddy с Let's Encrypt, бэкапы на резервный сервер, мониторинг через Uptime Kuma. Получаете готовый production-сервер за 1-2 дня. Сам живу на стеке Selectel + RuVDS пять лет, прошёл все грабли.
+SSH-ключи, UFW, fail2ban, автообновления, Docker, Caddy с Let's Encrypt, бэкапы на резервный сервер, мониторинг через Uptime Kuma. Получаете готовый production-сервер в срок от 3 дней. Сам живу на стеке Selectel + RuVDS пять лет, прошёл все грабли.
 
     [ Заказать настройку VPS-инфраструктуры](https://chimitdorzhi.tech/services/it-infrastructure/)
     [ Написать в Telegram](https://t.me/chimitdorzhi)
