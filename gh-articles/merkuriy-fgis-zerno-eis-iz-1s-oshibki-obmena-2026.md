@@ -70,6 +70,8 @@ canonical: https://chimitdorzhi.tech/blog/merkuriy-fgis-zerno-eis-iz-1s-oshibki-
 
 Родственные задачи по государственным системам разобраны в статьях про [ЕГАИС](/blog/egais-magazin-kafe-alkogol-chto-nuzhno-2026/), [Честный знак для оптовика](/blog/chestnyy-znak-u-optovika-s-tsd-2026/) и [весовой товар и сроки годности в 1С](/blog/vesovoy-tovar-i-sroki-godnosti-v-1c-2026/).
 
+Соседние задачи разобраны отдельно: [Программа для птицефабрики: учёт партий, падежа, корма и яйца](/blog/programma-dlya-pticefabriki-2027/) и [Программа для учёта скота и молочной фермы: что вести и что сдавать](/blog/programma-ucheta-skota-i-molochnoy-fermy-2027/).
+
 ## Частые вопросы
 
 ### Можно ли гасить ВСД вручную, пока 1С не работает?

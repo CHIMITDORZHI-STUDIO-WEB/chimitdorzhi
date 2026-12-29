@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3385**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3388**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1411,6 +1411,9 @@
 
 ## Отрасли
 
+- [Программа для металлообработки: расчёт заказа, цех и сроки](./programma-dlya-metalloobrabotki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-metalloobrabotki-2027/)
+- [Программа для птицефабрики: учёт партий, падежа, корма и яйца](./programma-dlya-pticefabriki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-pticefabriki-2027/)
+- [Программа для учёта скота и молочной фермы: что вести и что сдавать](./programma-ucheta-skota-i-molochnoy-fermy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-skota-i-molochnoy-fermy-2027/)
 - [Агрегация кодов маркировки в 1С и на ТСД: когда обязательна](./agregaciya-kodov-markirovki-v-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/agregaciya-kodov-markirovki-v-1s-2027/)
 - [Система андон на производстве: сигнал, табло и реакция мастера](./andon-sistema-na-proizvodstve-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/andon-sistema-na-proizvodstve-2027/)
 - [Электронные ценники для магазинов: как работают и что купить](./elektronnye-cenniki-dlya-magazina-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/elektronnye-cenniki-dlya-magazina-2027/)
