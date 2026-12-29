@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3365**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3385**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2246,6 +2246,26 @@
 - [YMS система управления двором: очередь машин у склада](./yms-sistema-ochered-mashin-na-sklade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yms-sistema-ochered-mashin-na-sklade-2027/)
 - [Вебхук Битрикс24: настройка входящего и исходящего вебхука](./vebhuk-bitriks24-nastroyka-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vebhuk-bitriks24-nastroyka-2027/)
 - [Яндекс Маркет API: остатки, заказы и отчёты без ручной выгрузки](./api-yandeks-marketa-ostatki-i-zakazy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/api-yandeks-marketa-ostatki-i-zakazy-2027/)
+- [Программа для учета электроэнергии по арендаторам: счетчики, доли и счета](./programma-ucheta-elektroenergii-po-arendatoram-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-elektroenergii-po-arendatoram-2027/)
+- [Программа для входного контроля материалов: партии, замеры, карантин и претензии](./programma-vhodnogo-kontrolya-materialov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-vhodnogo-kontrolya-materialov-2027/)
+- [Программа для внутреннего контроля: план проверок, замечания и повторные нарушения](./programma-vnutrennego-kontrolya-proverki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-vnutrennego-kontrolya-proverki-2027/)
+- [Программа для строительного контроля: замечания на плане, предписания и приемка](./programma-stroitelnogo-kontrolya-zamechaniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-stroitelnogo-kontrolya-zamechaniya-2027/)
+- [Программа для учета несчастных случаев и микротравм: сроки, комиссия и меры](./programma-ucheta-neschastnyh-sluchaev-mikrotravm-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-neschastnyh-sluchaev-mikrotravm-2027/)
+- [Программа для ОТК: операционный и приемочный контроль, брак и паспорт изделия](./programma-dlya-otk-priemka-i-brak-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-otk-priemka-i-brak-2027/)
+- [Программа для учета питания сотрудников: заказы обедов, лимиты и расчеты](./programma-ucheta-pitaniya-sotrudnikov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-pitaniya-sotrudnikov-2027/)
+- [Программа для учета вагонов: подача и уборка, простой и плата за пользование](./programma-ucheta-vagonov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-vagonov-2027/)
+- [Программа учета корреспонденции: входящие и исходящие письма, номера и сроки](./programma-ucheta-vhodyashchih-i-ishodyashchih-pisem-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-vhodyashchih-i-ishodyashchih-pisem-2027/)
+- [Программа для учета доверенностей: журнал, сроки, отзыв и кто что получил](./programma-ucheta-doverennostey-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-doverennostey-2027/)
+- [Программа для элеватора: приемка, весовая, лаборатория, силосы и учет зерна](./programma-dlya-elevatora-uchet-zerna-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-elevatora-uchet-zerna-2027/)
+- [Перенос данных из 1С ЗУП: из 2.5 в 3.1 и между базами без сюрпризов в зарплате](./perenos-dannyh-iz-1s-zup-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perenos-dannyh-iz-1s-zup-2027/)
+- [Выгрузка из 1С в XML: УПД, обмен между базами и своя обработка](./vygruzka-iz-1s-v-xml-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vygruzka-iz-1s-v-xml-2027/)
+- [Выгрузка из 1С в Excel: отчет и список по шагам, поломки и расписание](./vygruzka-iz-1s-v-excel-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vygruzka-iz-1s-v-excel-2027/)
+- [Переход с 1С УПП на ERP: сроки поддержки, перенос данных и сверка](./perehod-s-1s-upp-na-erp-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perehod-s-1s-upp-na-erp-2027/)
+- [Перенос данных из бухгалтерии в бухгалтерию 1С: из базы в базу](./perenos-buhgalterii-1s-iz-bazy-v-bazu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perenos-buhgalterii-1s-iz-bazy-v-bazu-2027/)
+- [Переход на 1С Комплексную автоматизацию из УТ, Бухгалтерии, КА и УНФ](./perehod-na-1s-kompleksnuyu-avtomatizaciyu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perehod-na-1s-kompleksnuyu-avtomatizaciyu-2027/)
+- [УНФ и интеграция с сайтом: штатный обмен 1С и где его мало](./1s-unf-i-sayt-integraciya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-unf-i-sayt-integraciya-2027/)
+- [Программа для учета приказов: журналы, нумерация, ознакомление и сроки хранения](./programma-ucheta-prikazov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-prikazov-2027/)
+- [Программа для учета давальческого сырья: остатки по давальцам и отчет переработчика](./programma-ucheta-davalcheskogo-syrya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-davalcheskogo-syrya-2027/)
 - [Перевод программы на русский язык: переводчик или доработка](./perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026/)
 - [Переписать программу или доработать старую: как не потерять данные](./perepisat-staruyu-programmu-bez-poteri-dannyh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perepisat-staruyu-programmu-bez-poteri-dannyh-2026/)
 - [Перевод интерфейса приложения на другой язык: если тексты в коде](./perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026/)
