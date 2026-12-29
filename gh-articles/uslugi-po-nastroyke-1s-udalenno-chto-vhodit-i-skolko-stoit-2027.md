@@ -33,7 +33,7 @@ canonical: https://chimitdorzhi.tech/blog/uslugi-po-nastroyke-1s-udalenno-chto-v
 Отчёты и рассылкаВарианты отчётов под роли, отправка по расписанию на почтуКто и что хочет видеть каждый день или неделю
 Обслуживание базыРегламентные задания, резервные копии, проверка восстановленияДоступ к компьютеру или серверу с базой
 
-Если задача про конкретную программу, посмотрите отдельные разборы: [настройка 1С:Управление торговлей под склад и продажи](/blog/nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027/), [настройка 1С:Розницы для магазина](/blog/nastroyka-1s-roznica-dlya-magazina-2027/) и [настройка 1С:ЗУП перед первым расчётом зарплаты](/blog/nastroyka-1s-zup-pered-pervym-raschetom-zarplaty-2027/).
+Если задача про конкретную программу, посмотрите отдельные разборы: [настройка 1С:Управление торговлей под склад и продажи](/blog/nastroyka-1s-upravlenie-torgovley-pod-sklad-i-prodazhi-2027/), [настройка 1С:Розницы для магазина](/blog/nastroyka-1s-roznica-dlya-magazina-2027/) и [настройка 1С:ЗУП перед первым расчётом зарплаты](/blog/nastroyka-1s-zup-pered-pervym-raschetom-zarplaty-2027/). Для государственных учреждений есть отдельный разбор: [настройка 1С БГУ](/blog/nastroyka-1s-bgu-dlya-byudzhetnyh-uchrezhdeniy-2027/).
 
 ### Что в настройку не входит
 

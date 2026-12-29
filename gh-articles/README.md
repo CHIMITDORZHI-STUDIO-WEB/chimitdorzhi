@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3319**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3329**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1413,6 +1413,10 @@
 - [1С ГИС ЖКХ: интеграция и выгрузка без ручного ввода для УК и ТСЖ](./vygruzka-iz-1c-v-gis-zhkh-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vygruzka-iz-1c-v-gis-zhkh-bez-ruchnogo-vvoda-2026/)
 - [ГЛОНАСС и 1С: пробег и заправки в путевые листы без ручного ввода](./glonass-i-1c-probeg-i-putevye-listy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/glonass-i-1c-probeg-i-putevye-listy-2026/)
 - [Интеграция Яндекс Еды с iiko и 1С: заказы без ручного ввода](./yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026/)
+- [1С TMS Логистика: настройка заявок, рейсов и тарифов перевозок](./1s-tms-logistika-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-tms-logistika-2027/)
+- [Настройка 1С:Медицина: поликлиника, больница и больничная аптека](./nastroyka-1s-medicina-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-medicina-2027/)
+- [Настройка 1С:Общепит: рецептуры, чеки из кассы и остатки кухни](./nastroyka-1s-obshchepit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-obshchepit-2027/)
+- [Настройка 1С:Отель: номера, тарифы, брони и туристический налог 2027](./nastroyka-1s-otel-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-otel-2027/)
 - [Разработка сайта для строительной компании: что на нём должно быть](./sayt-stroitelnoy-kompanii-chto-dolzhno-byt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-stroitelnoy-kompanii-chto-dolzhno-byt-2027/)
 - [Разработка приложения для производства: что видит цех с телефона](./prilozhenie-dlya-proizvodstva-chto-vidit-ceh-s-telefona-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-proizvodstva-chto-vidit-ceh-s-telefona-2027/)
 - [Приложение для автосервиса: что получает клиент](./prilozhenie-dlya-avtoservisa-chto-poluchaet-klient-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-avtoservisa-chto-poluchaet-klient-2027/)
@@ -2244,6 +2248,12 @@
 - [Доработка 1С Бухгалтерии: контроль расхода, сверки и отчеты поверх типового учета](./dorabotka-1s-buhgalterii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-buhgalterii-2027/)
 - [Доработка 1С УТ: продажи, закупки, склад и обмены по участкам](./dorabotka-1s-ut-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-ut-2027/)
 - [Доработка 1С УНФ: заказ-наряд, зарплата мастеров и калькуляция для малой фирмы](./dorabotka-1s-unf-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-unf-2027/)
+- [Контур интеграция с 1С: маркировка, EDI и перевозочные документы](./integraciya-kontur-s-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-kontur-s-1s-2027/)
+- [Настройка 1С БГУ для бюджетных учреждений: что задать до первой операции](./nastroyka-1s-bgu-dlya-byudzhetnyh-uchrezhdeniy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-bgu-dlya-byudzhetnyh-uchrezhdeniy-2027/)
+- [Настройка 1С для УСН в 2027 году: доходы и доходы минус расходы](./nastroyka-1s-dlya-usn-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-dlya-usn-2027/)
+- [1С:Аренда и управление недвижимостью: что настроить под свои договоры](./1s-arenda-i-upravlenie-nedvizhimostyu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-arenda-i-upravlenie-nedvizhimostyu-2027/)
+- [Доработка 1С ERP: производство, себестоимость и обмены без лишних правок](./dorabotka-1s-erp-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-erp-2027/)
+- [Доработка 1С:Документооборота: что решается без кода и что дописывают](./dorabotka-1s-dokumentooborot-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-dokumentooborot-2027/)
 - [Услуги по сопровождению программного обеспечения: что в договоре](./soprovozhdenie-programmy-po-dogovoru-chto-zapisat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/soprovozhdenie-programmy-po-dogovoru-chto-zapisat-2026/)
 - [Разработка MVP под ключ: что в первой версии и как принять](./razrabotka-mvp-pod-klyuch-pervaya-versiya-i-priemka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-mvp-pod-klyuch-pervaya-versiya-i-priemka-2026/)
 - [Аутстаффинг разработчиков или проект под ключ: что выбрать](./autstaffing-razrabotchikov-ili-proekt-pod-klyuch-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/autstaffing-razrabotchikov-ili-proekt-pod-klyuch-2027/)
