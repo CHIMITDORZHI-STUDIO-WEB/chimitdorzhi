@@ -78,6 +78,8 @@ canonical: https://chimitdorzhi.tech/blog/vebhuki-sdek-otklyuchayutsya-sami-stat
 
 4. Заведите ночную сверку, пусть сначала просто пишет расхождения в журнал. Основа цепочки описана в статье [про автоматическую передачу заказов в доставку](/blog/avtomaticheskaya-peredacha-zakazov-v-dostavku-2026/). Сам контур подписки с очередью и сверкой я собираю в [автоматизации логистики](/services/logistics-automation/).
 
+Отдельно разобрано: [Вебхук Битрикс24: настройка входящего и исходящего вебхука](/blog/vebhuk-bitriks24-nastroyka-2027/).
+
 ## Частые вопросы
 
 ### Сколько подписок можно создать?

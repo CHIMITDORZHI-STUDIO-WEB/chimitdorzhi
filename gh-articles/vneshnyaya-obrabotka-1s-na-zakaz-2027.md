@@ -88,6 +88,8 @@ canonical: https://chimitdorzhi.tech/blog/vneshnyaya-obrabotka-1s-na-zakaz-2027/
 
 Для бухгалтерии, где руками идёт весь поток первички, одной обработки мало. Тогда смотрите услугу [автоматизации бухгалтерии](/services/accounting-automation/).
 
+Отдельно разобрано: [Защита от опасных действий в 1С 8.3: что это и как отключить](/blog/zashchita-ot-opasnyh-deystviy-1s-2027/).
+
 ## Частые вопросы
 
 ### Сколько это стоит?

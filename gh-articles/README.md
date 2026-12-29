@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3345**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3365**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -757,6 +757,7 @@
 
 ## Безопасность
 
+- [Защита от опасных действий в 1С 8.3: что это и как отключить](./zashchita-ot-opasnyh-deystviy-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zashchita-ot-opasnyh-deystviy-1s-2027/)
 - [Настройка UserGate: удалённый доступ, правила и журналы](./nastrojka-usergate-na-zakaz-mezhsetevoj-ekran-i-udalennyj-dostup-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-usergate-na-zakaz-mezhsetevoj-ekran-i-udalennyj-dostup-2026/)
 - [Настройка удаленного видеонаблюдения: камеры на телефоне](./udalennoe-videonablyudenie-dostup-k-kameram-s-telefona-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/udalennoe-videonablyudenie-dostup-k-kameram-s-telefona-2027/)
 - [Если Яндекс Клауд (Yandex Cloud) не работает: запасной план](./yandex-klaud-ne-rabotaet-zapasnoy-plan-dlya-sayta-i-bota-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandex-klaud-ne-rabotaet-zapasnoy-plan-dlya-sayta-i-bota-2027/)
@@ -1410,6 +1411,11 @@
 
 ## Отрасли
 
+- [Агрегация кодов маркировки в 1С и на ТСД: когда обязательна](./agregaciya-kodov-markirovki-v-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/agregaciya-kodov-markirovki-v-1s-2027/)
+- [Система андон на производстве: сигнал, табло и реакция мастера](./andon-sistema-na-proizvodstve-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/andon-sistema-na-proizvodstve-2027/)
+- [Электронные ценники для магазинов: как работают и что купить](./elektronnye-cenniki-dlya-magazina-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/elektronnye-cenniki-dlya-magazina-2027/)
+- [Учёт простоев оборудования: программа или журнал простоев](./uchet-prostoev-oborudovaniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-prostoev-oborudovaniya-2027/)
+- [Видеофиксация упаковки товара: как доказать, что всё положили](./videofiksaciya-upakovki-zakazov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/videofiksaciya-upakovki-zakazov-2027/)
 - [1С ГИС ЖКХ: интеграция и выгрузка без ручного ввода для УК и ТСЖ](./vygruzka-iz-1c-v-gis-zhkh-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vygruzka-iz-1c-v-gis-zhkh-bez-ruchnogo-vvoda-2026/)
 - [ГЛОНАСС и 1С: пробег и заправки в путевые листы без ручного ввода](./glonass-i-1c-probeg-i-putevye-listy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/glonass-i-1c-probeg-i-putevye-listy-2026/)
 - [Интеграция Яндекс Еды с iiko и 1С: заказы без ручного ввода](./yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026/)
@@ -2226,6 +2232,20 @@
 
 ## Разработка
 
+- [Зависла 1С: как снять зависшие сеансы и что делать сейчас](./1s-zavisaet-seansy-i-dokumenty-chto-delat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-zavisaet-seansy-i-dokumenty-chto-delat-2027/)
+- [1С вылетает при работе и запуске: что проверить](./1s-vyletaet-pri-rabote-i-zapuske-chto-proverit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-vyletaet-pri-rabote-i-zapuske-chto-proverit-2027/)
+- [1С не печатает чек, документ, этикетку или ценник: что проверить](./1s-ne-pechataet-chek-dokument-etiketku-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-ne-pechataet-chek-dokument-etiketku-2027/)
+- [Информационная база не обнаружена в 1С: где искать причину](./informacionnaya-baza-ne-obnaruzhena-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/informacionnaya-baza-ne-obnaruzhena-1s-2027/)
+- [Не отправляется ЭДО в 1С: почему документ не уходит и что проверить](./1s-ne-otpravlyaet-dokument-po-edo-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-ne-otpravlyaet-dokument-po-edo-2027/)
+- [Конфигурация базы данных не соответствует сохранённой в 1С](./konfiguraciya-bazy-ne-sootvetstvuet-sohranennoy-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/konfiguraciya-bazy-ne-sootvetstvuet-sohranennoy-1s-2027/)
+- [Как уменьшить размер базы 1С: что занимает место и что делать](./umenshit-razmer-bazy-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/umenshit-razmer-bazy-1s-2027/)
+- [Объединить базы 1С в одну: что переносится и когда лучше обмен](./obedinit-dve-bazy-1s-v-odnu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obedinit-dve-bazy-1s-v-odnu-2027/)
+- [Переход с 1С 7.7 на 8.3: что перенести и что делать заново](./perehod-s-1s-7-7-na-8-3-perenos-dannyh-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perehod-s-1s-7-7-na-8-3-perenos-dannyh-2027/)
+- [Кассовая смена превысила 24 часа: что делать на АТОЛ и Штрих-М](./smena-prevysila-24-chasa-kassa-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/smena-prevysila-24-chasa-kassa-2027/)
+- [Программа для весовой: автомобильные весы, талоны и 1С](./programma-dlya-vesovoy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-vesovoy-2027/)
+- [YMS система управления двором: очередь машин у склада](./yms-sistema-ochered-mashin-na-sklade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yms-sistema-ochered-mashin-na-sklade-2027/)
+- [Вебхук Битрикс24: настройка входящего и исходящего вебхука](./vebhuk-bitriks24-nastroyka-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vebhuk-bitriks24-nastroyka-2027/)
+- [Яндекс Маркет API: остатки, заказы и отчёты без ручной выгрузки](./api-yandeks-marketa-ostatki-i-zakazy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/api-yandeks-marketa-ostatki-i-zakazy-2027/)
 - [Перевод программы на русский язык: переводчик или доработка](./perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026/)
 - [Переписать программу или доработать старую: как не потерять данные](./perepisat-staruyu-programmu-bez-poteri-dannyh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perepisat-staruyu-programmu-bez-poteri-dannyh-2026/)
 - [Перевод интерфейса приложения на другой язык: если тексты в коде](./perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026/)
