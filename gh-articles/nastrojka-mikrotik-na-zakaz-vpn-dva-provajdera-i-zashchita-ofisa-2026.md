@@ -108,6 +108,8 @@ canonical: https://chimitdorzhi.tech/blog/nastrojka-mikrotik-na-zakaz-vpn-dva-pr
 
 Если все работают в офисе, резерв не нужен и заводской firewall никто не менял, заказывать большую настройку незачем: обновите RouterOS и поставьте сильный пароль. Если доступ нужен к одному компьютеру, сначала сравните более простые способы из статьи про [доступ к офису без белого IP](/blog/nps-dostup-k-ustroystvam-ofisa-bez-belogo-ip-riski-i-alternativy-2026/).
 
+Отдельно разобрано: [WireGuard для офиса: доступ к 1С из дома и филиалов](/blog/wireguard-dlya-ofisa-dostup-k-1s-iz-doma-2027/).
+
 ## Частые вопросы
 
 ### Сколько это стоит?

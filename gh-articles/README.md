@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3398**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3417**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2245,6 +2245,25 @@
 
 ## Разработка
 
+- [Консоль кластера серверов 1С: настройка и что делать, если сервер не виден](./konsol-klastera-serverov-1s-nastrojka-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/konsol-klastera-serverov-1s-nastrojka-2027/)
+- [Обновление сервера 1С: порядок, откат и когда отдать на заказ](./obnovlenie-servera-1s-platformy-poryadok-i-otkat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obnovlenie-servera-1s-platformy-poryadok-i-otkat-2027/)
+- [Перенос сервера 1С на новый сервер: базы, лицензии и пользователи](./perenos-servera-1s-na-novyj-server-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perenos-servera-1s-na-novyj-server-2027/)
+- [Asterisk и 1С: карточка клиента при звонке и запись разговоров](./asterisk-i-1s-kartochka-klienta-pri-zvonke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/asterisk-i-1s-kartochka-klienta-pri-zvonke-2027/)
+- [Grafana поверх 1С: продажи, склад и долги на одном экране](./grafana-i-1s-dashbord-rukovoditelya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/grafana-i-1s-dashbord-rukovoditelya-2027/)
+- [WireGuard для офиса: доступ к 1С из дома и филиалов](./wireguard-dlya-ofisa-dostup-k-1s-iz-doma-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/wireguard-dlya-ofisa-dostup-k-1s-iz-doma-2027/)
+- [OpenVPN в компании: настройка на заказ и когда переходить на WireGuard](./nastrojka-openvpn-v-kompanii-i-perehod-na-wireguard-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-openvpn-v-kompanii-i-perehod-na-wireguard-2027/)
+- [Файловый сервер на Samba: права по отделам и корзина](./fajlovyj-server-na-samba-prava-po-otdelam-i-korzina-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/fajlovyj-server-na-samba-prava-po-otdelam-i-korzina-2027/)
+- [Active Directory в офисе: пользователи, права и групповые политики](./active-directory-v-ofise-polzovateli-prava-gruppovye-politiki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/active-directory-v-ofise-polzovateli-prava-gruppovye-politiki-2027/)
+- [Прокси Squid в офисе: кто куда ходит и что закрыть](./proksi-squid-v-ofise-kto-kuda-hodit-i-chto-zakryt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/proksi-squid-v-ofise-kto-kuda-hodit-i-chto-zakryt-2027/)
+- [Свой RustDesk вместо TeamViewer и AnyDesk для компании](./svoj-rustdesk-dlya-kompanii-vmesto-teamviewer-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoj-rustdesk-dlya-kompanii-vmesto-teamviewer-2027/)
+- [Переезд из Confluence на свой сервер: страницы, права и вложения](./perehod-s-confluence-na-svoj-server-stranicy-i-prava-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perehod-s-confluence-na-svoj-server-stranicy-i-prava-2027/)
+- [С VMware на Proxmox: перенос виртуальных машин по шагам](./perehod-s-vmware-na-proxmox-perenos-virtualnyh-mashin-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perehod-s-vmware-na-proxmox-perenos-virtualnyh-mashin-2027/)
+- [Свой сервер для офиса под ключ: Nextcloud для файлов и Zabbix, который за ним следит](./ofisnyj-server-pod-klyuch-nextcloud-i-zabbix-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ofisnyj-server-pod-klyuch-nextcloud-i-zabbix-2027/)
+- [Veeam в небольшой компании: копии, из которых правда можно восстановиться](./veeam-v-nebolshoj-kompanii-kopii-i-vosstanovlenie-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/veeam-v-nebolshoj-kompanii-kopii-i-vosstanovlenie-2027/)
+- [GitLab на своем сервере под ключ](./svoj-gitlab-na-servere-pod-klyuch-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoj-gitlab-na-servere-pod-klyuch-2027/)
+- [CI/CD для небольшой команды: выкладка одной кнопкой](./ci-cd-dlya-nebolshoj-komandy-vykladka-odnoj-knopkoj-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ci-cd-dlya-nebolshoj-komandy-vykladka-odnoj-knopkoj-2027/)
+- [HAProxy: два сервера вместо одного, чтобы сайт не падал](./haproxy-dva-servera-vmesto-odnogo-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/haproxy-dva-servera-vmesto-odnogo-2027/)
+- [ClickHouse для отчетов, когда обычная база не справляется](./clickhouse-dlya-otchetov-kogda-baza-ne-spravlyaetsya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/clickhouse-dlya-otchetov-kogda-baza-ne-spravlyaetsya-2027/)
 - [Зависла 1С: как снять зависшие сеансы и что делать сейчас](./1s-zavisaet-seansy-i-dokumenty-chto-delat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-zavisaet-seansy-i-dokumenty-chto-delat-2027/)
 - [1С вылетает при работе и запуске: что проверить](./1s-vyletaet-pri-rabote-i-zapuske-chto-proverit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-vyletaet-pri-rabote-i-zapuske-chto-proverit-2027/)
 - [1С не печатает чек, документ, этикетку или ценник: что проверить](./1s-ne-pechataet-chek-dokument-etiketku-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-ne-pechataet-chek-dokument-etiketku-2027/)

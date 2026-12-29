@@ -86,6 +86,8 @@ Test-NetConnection -ComputerName SERVER1C -Port 1541
 
 Отдельно разобрано: [Информационная база не обнаружена в 1С: где искать причину](/blog/informacionnaya-baza-ne-obnaruzhena-1s-2027/).
 
+Отдельно разобрано: [Консоль кластера серверов 1С: настройка и что делать, если сервер не виден](/blog/konsol-klastera-serverov-1s-nastrojka-2027/).
+
 ## Частые вопросы
 
 ### Можно ли починить сервер 1С удалённо?
