@@ -64,6 +64,7 @@ module.exports = `
 
 <p>Родственные задачи по государственным системам разобраны в статьях про <a href="/blog/egais-magazin-kafe-alkogol-chto-nuzhno-2026/">ЕГАИС</a>, <a href="/blog/chestnyy-znak-u-optovika-s-tsd-2026/">Честный знак для оптовика</a> и <a href="/blog/vesovoy-tovar-i-sroki-godnosti-v-1c-2026/">весовой товар и сроки годности в 1С</a>.</p>
 
+<p>Соседние задачи разобраны отдельно: <a href="/blog/programma-dlya-pticefabriki-2027/">Программа для птицефабрики: учёт партий, падежа, корма и яйца</a> и <a href="/blog/programma-ucheta-skota-i-molochnoy-fermy-2027/">Программа для учёта скота и молочной фермы: что вести и что сдавать</a>.</p>
 <h2 id="faq">Частые вопросы</h2>
 
 <h3>Можно ли гасить ВСД вручную, пока 1С не работает?</h3>
