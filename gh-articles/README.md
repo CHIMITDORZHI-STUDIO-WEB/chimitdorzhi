@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3388**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3398**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1419,6 +1419,16 @@
 - [Электронные ценники для магазинов: как работают и что купить](./elektronnye-cenniki-dlya-magazina-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/elektronnye-cenniki-dlya-magazina-2027/)
 - [Учёт простоев оборудования: программа или журнал простоев](./uchet-prostoev-oborudovaniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-prostoev-oborudovaniya-2027/)
 - [Видеофиксация упаковки товара: как доказать, что всё положили](./videofiksaciya-upakovki-zakazov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/videofiksaciya-upakovki-zakazov-2027/)
+- [Программа для СНТ: участки, взносы, выписка банка и должники](./programma-dlya-snt-vznosy-uchastki-dolzhniki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-snt-vznosy-uchastki-dolzhniki-2027/)
+- [Реестр членов СНТ: что в нем обязано быть, структура таблицы и выписка](./reestr-chlenov-snt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/reestr-chlenov-snt-2027/)
+- [Долг по взносам СНТ: учет, пени, претензия, судебный приказ и давность](./dolgi-po-vznosam-v-snt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dolgi-po-vznosam-v-snt-2027/)
+- [Бухгалтерия ТСЖ: программа, 1С и учет по помещениям](./buhgalteriya-tszh-programma-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/buhgalteriya-tszh-programma-2027/)
+- [Программа для ТСЖ: лицевые счета, расчет платы и квитанции](./programma-dlya-tszh-uchet-i-raschety-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-tszh-uchet-i-raschety-2027/)
+- [Реестр собственников помещений в многоквартирном доме: кто ведет и образец таблицы](./reestr-sobstvennikov-pomeshcheniy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/reestr-sobstvennikov-pomeshcheniy-2027/)
+- [Программа для столовой: меню и техкарты, склад, питание по спискам и санитарные журналы](./programma-dlya-stolovoy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-stolovoy-2027/)
+- [Квитанции СНТ: что писать по взносам и электроэнергии, QR-код, рассылка и учет оплат](./kvitancii-snt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kvitancii-snt-2027/)
+- [Показания счетчика в СНТ: как передать, проверить и посчитать по участкам с потерями](./pokazaniya-schetchikov-v-snt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/pokazaniya-schetchikov-v-snt-2027/)
+- [Электронное собрание собственников и электронное голосование в СНТ: два разных порядка](./elektronnoe-sobranie-sobstvennikov-i-golosovanie-snt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/elektronnoe-sobranie-sobstvennikov-i-golosovanie-snt-2027/)
 - [1С ГИС ЖКХ: интеграция и выгрузка без ручного ввода для УК и ТСЖ](./vygruzka-iz-1c-v-gis-zhkh-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vygruzka-iz-1c-v-gis-zhkh-bez-ruchnogo-vvoda-2026/)
 - [ГЛОНАСС и 1С: пробег и заправки в путевые листы без ручного ввода](./glonass-i-1c-probeg-i-putevye-listy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/glonass-i-1c-probeg-i-putevye-listy-2026/)
 - [Интеграция Яндекс Еды с iiko и 1С: заказы без ручного ввода](./yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026/)
