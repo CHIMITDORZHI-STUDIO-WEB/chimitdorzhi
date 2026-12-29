@@ -77,7 +77,7 @@ canonical: https://chimitdorzhi.tech/blog/peredacha-smeny-zhurnal-v-bote-2026/
 
 - Если пропуски продолжаются, а чат превратился в кладбище, тогда бот с напоминаниями и кнопкой «принял» окупится. Что он стоит, смотрите на странице [цен](/ceny/) или напишите мне, обсудим под вашу точку.
 
-Настраиваю такие журналы как часть [ботов для бизнеса](/development/telegram-bots/) в Telegram и MAX.
+Настраиваю такие журналы как часть [ботов для бизнеса](/development/telegram-bots/) в Telegram и MAX. Если это пост охраны с обходами по меткам, посмотрите статью о [программе для охранного предприятия](/blog/programma-dlya-ohrannogo-predpriyatiya-posty-smeny-obhody-2027/).
 
 ## Частые вопросы
 

@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3417**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3427**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1429,6 +1429,12 @@
 - [Квитанции СНТ: что писать по взносам и электроэнергии, QR-код, рассылка и учет оплат](./kvitancii-snt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kvitancii-snt-2027/)
 - [Показания счетчика в СНТ: как передать, проверить и посчитать по участкам с потерями](./pokazaniya-schetchikov-v-snt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/pokazaniya-schetchikov-v-snt-2027/)
 - [Электронное собрание собственников и электронное голосование в СНТ: два разных порядка](./elektronnoe-sobranie-sobstvennikov-i-golosovanie-snt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/elektronnoe-sobranie-sobstvennikov-i-golosovanie-snt-2027/)
+- [Аналог YCLIENTS: когда своя онлайн-запись оправдана и как переехать](./analog-yclients-svoya-onlayn-zapis-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/analog-yclients-svoya-onlayn-zapis-2027/)
+- [Аналог GetCourse на своем сервере: что заменить и как перенести учеников](./analog-getcourse-na-svoem-servere-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/analog-getcourse-na-svoem-servere-2027/)
+- [Аналог iiko: когда кафе нужна своя система и что оставить готовым](./analog-iiko-kogda-nuzhna-svoya-sistema-dlya-kafe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/analog-iiko-kogda-nuzhna-svoya-sistema-dlya-kafe-2027/)
+- [Диспетчеризация котельной: что выводить на экран, аварии, журнал и нормы](./dispetcherizaciya-kotelnoy-udalennyy-kontrol-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dispetcherizaciya-kotelnoy-udalennyy-kontrol-2027/)
+- [Системы оплаты парковок: въезд, тарифы, QR, касса и своя программа](./sistema-oplaty-parkovki-svoya-programma-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sistema-oplaty-parkovki-svoya-programma-2027/)
+- [Зарядная станция для электромобилей в бизнесе: приложение, OCPP и оплата](./svoy-servis-zaryadnyh-stanciy-dlya-elektromobiley-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoy-servis-zaryadnyh-stanciy-dlya-elektromobiley-2027/)
 - [1С ГИС ЖКХ: интеграция и выгрузка без ручного ввода для УК и ТСЖ](./vygruzka-iz-1c-v-gis-zhkh-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vygruzka-iz-1c-v-gis-zhkh-bez-ruchnogo-vvoda-2026/)
 - [ГЛОНАСС и 1С: пробег и заправки в путевые листы без ручного ввода](./glonass-i-1c-probeg-i-putevye-listy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/glonass-i-1c-probeg-i-putevye-listy-2026/)
 - [Интеграция Яндекс Еды с iiko и 1С: заказы без ручного ввода](./yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026/)
@@ -2298,6 +2304,10 @@
 - [УНФ и интеграция с сайтом: штатный обмен 1С и где его мало](./1s-unf-i-sayt-integraciya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-unf-i-sayt-integraciya-2027/)
 - [Программа для учета приказов: журналы, нумерация, ознакомление и сроки хранения](./programma-ucheta-prikazov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-prikazov-2027/)
 - [Программа для учета давальческого сырья: остатки по давальцам и отчет переработчика](./programma-ucheta-davalcheskogo-syrya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-davalcheskogo-syrya-2027/)
+- [Программа для охранного предприятия 2027: посты, смены, обходы и отчет заказчику](./programma-dlya-ohrannogo-predpriyatiya-posty-smeny-obhody-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ohrannogo-predpriyatiya-posty-smeny-obhody-2027/)
+- [Программа для турникетов 2027: проходы, гости, подрядчики и табель в 1С:ЗУП](./programma-dlya-turniketov-prohody-tabel-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-turniketov-prohody-tabel-1s-2027/)
+- [Программы для электронного табло 2027: расписание, группы экранов и данные из своих систем](./programma-dlya-elektronnogo-tablo-upravlenie-ekranami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-elektronnogo-tablo-upravlenie-ekranami-2027/)
+- [Программа обслуживания лифтов 2027: заявки, осмотры, акты и отчет управляющей компании](./programma-obsluzhivaniya-liftov-zayavki-osmotry-akty-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-obsluzhivaniya-liftov-zayavki-osmotry-akty-2027/)
 - [Перевод программы на русский язык: переводчик или доработка](./perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026/)
 - [Переписать программу или доработать старую: как не потерять данные](./perepisat-staruyu-programmu-bez-poteri-dannyh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perepisat-staruyu-programmu-bez-poteri-dannyh-2026/)
 - [Перевод интерфейса приложения на другой язык: если тексты в коде](./perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026/)

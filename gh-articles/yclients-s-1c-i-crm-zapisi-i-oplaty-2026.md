@@ -87,7 +87,7 @@ canonical: https://chimitdorzhi.tech/blog/yclients-s-1c-i-crm-zapisi-i-oplaty-20
 
 ## Когда это вам не нужно
 
-Если бухгалтеру хватает дневного отчёта о продажах, включите штатную загрузку. Если нужны только сделки и статусы в CRM, попробуйте готовое приложение на пробном периоде. Если CRM вы завели ради напоминаний клиентам, сначала посмотрите, что умеет сам YCLIENTS, и разбор [YCLIENTS, Dikidi или свой бот](/blog/yclients-dikidi-ili-svoy-bot-2026/).
+Если бухгалтеру хватает дневного отчёта о продажах, включите штатную загрузку. Если нужны только сделки и статусы в CRM, попробуйте готовое приложение на пробном периоде. Если CRM вы завели ради напоминаний клиентам, сначала посмотрите, что умеет сам YCLIENTS, и разбор [YCLIENTS, Dikidi или свой бот](/blog/yclients-dikidi-ili-svoy-bot-2026/). Если вместо обмена вы решаете менять саму запись, посмотрите разбор про [аналог YCLIENTS и перенос записей](/blog/analog-yclients-svoya-onlayn-zapis-2027/).
 
 Соседние задачи разобраны отдельно: [напоминания через бота в MAX](/blog/yclients-bot-max-napominaniya-2026/), [связка с ботом и GetCourse](/blog/integraciya-yclients-s-botom-i-getcourse-bez-crm-2026/), [виджет записи или своя форма на сайте](/blog/onlayn-zapis-na-sayte-vidzhet-yclients-ili-svoya-forma-2026/).
 
