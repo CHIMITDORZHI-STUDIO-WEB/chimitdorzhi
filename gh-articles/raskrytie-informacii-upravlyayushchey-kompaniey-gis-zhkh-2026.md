@@ -135,6 +135,8 @@ canonical: https://chimitdorzhi.tech/blog/raskrytie-informacii-upravlyayushchey-
 
 Готовые сценарии для управляющих компаний собраны на странице [автоматизации ЖКХ и УК](/predlozheniya/zhkh-uk/).
 
+Отдельно разобрано: [1С ГИС ЖКХ: интеграция и выгрузка без ручного ввода для УК и ТСЖ](/blog/vygruzka-iz-1c-v-gis-zhkh-bez-ruchnogo-vvoda-2026/).
+
 ## Частые вопросы
 
 ### Нужно ли управляющей компании раскрывать информацию на своём сайте?

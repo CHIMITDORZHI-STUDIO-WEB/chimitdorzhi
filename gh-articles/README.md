@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3309**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3319**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1410,6 +1410,8 @@
 
 ## Отрасли
 
+- [1С ГИС ЖКХ: интеграция и выгрузка без ручного ввода для УК и ТСЖ](./vygruzka-iz-1c-v-gis-zhkh-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vygruzka-iz-1c-v-gis-zhkh-bez-ruchnogo-vvoda-2026/)
+- [ГЛОНАСС и 1С: пробег и заправки в путевые листы без ручного ввода](./glonass-i-1c-probeg-i-putevye-listy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/glonass-i-1c-probeg-i-putevye-listy-2026/)
 - [Интеграция Яндекс Еды с iiko и 1С: заказы без ручного ввода](./yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026/)
 - [Разработка сайта для строительной компании: что на нём должно быть](./sayt-stroitelnoy-kompanii-chto-dolzhno-byt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-stroitelnoy-kompanii-chto-dolzhno-byt-2027/)
 - [Разработка приложения для производства: что видит цех с телефона](./prilozhenie-dlya-proizvodstva-chto-vidit-ceh-s-telefona-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-proizvodstva-chto-vidit-ceh-s-telefona-2027/)
@@ -2220,6 +2222,14 @@
 
 ## Разработка
 
+- [EDI в 1С: заказы и накладные торговых сетей без перепечатывания](./edi-v-1c-zakazy-i-nakladnye-torgovyh-setey-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/edi-v-1c-zakazy-i-nakladnye-torgovyh-setey-2026/)
+- [Топливные карты в 1С: заправки сами попадают в учёт](./toplivnye-karty-v-1c-zagruzka-zapravok-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/toplivnye-karty-v-1c-zagruzka-zapravok-2026/)
+- [Интеграция ЮKassa с 1С: оплаты и чеки без ручной сверки реестров](./yukassa-i-1c-oplaty-i-cheki-v-uchet-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yukassa-i-1c-oplaty-i-cheki-v-uchet-2026/)
+- [Ламода и 1С: интеграция остатков, заказов и отчётов без перебивки](./lamoda-i-1c-zakazy-ostatki-otchety-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/lamoda-i-1c-zakazy-ostatki-otchety-2026/)
+- [Расчётные листки на электронную почту из 1С ЗУП и в мессенджер](./raschetnye-listki-iz-1c-zup-na-pochtu-i-v-messendzher-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raschetnye-listki-iz-1c-zup-na-pochtu-i-v-messendzher-2026/)
+- [Интеграция hh.ru с Битрикс24 и CRM: отклики сразу в воронке](./hh-ru-s-bitriks24-i-crm-otkliki-v-voronku-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/hh-ru-s-bitriks24-i-crm-otkliki-v-voronku-2026/)
+- [Выгрузка из Гранд-Сметы в 1С: смета в учёте без перенабора](./grand-smeta-i-1c-smeta-v-uchet-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/grand-smeta-i-1c-smeta-v-uchet-2026/)
+- [Отправка СМС из 1С: клиенту о заказе, долге и записи](./sms-klientam-iz-1c-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sms-klientam-iz-1c-2026/)
 - [Деловые Линии и 1С: заявка, накладная и статус груза из заказа](./delovye-linii-i-1c-nakladnaya-i-status-gruza-iz-zakaza-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/delovye-linii-i-1c-nakladnaya-i-status-gruza-iz-zakaza-2026/)
 - [СДЭК в 1С: накладные, статусы и учёт наложенного платежа](./sdek-v-1c-nakladnye-i-nalozhennyy-platezh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sdek-v-1c-nakladnye-i-nalozhennyy-platezh-2026/)
 - [Чат-бот для Авито: отвечает покупателям про наличие, цену и доставку](./chat-bot-dlya-avito-otvety-pokupatelyam-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chat-bot-dlya-avito-otvety-pokupatelyam-2026/)
