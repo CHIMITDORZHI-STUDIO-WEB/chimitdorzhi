@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3335**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3345**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2260,6 +2260,16 @@
 - [1С:Аренда и управление недвижимостью: что настроить под свои договоры](./1s-arenda-i-upravlenie-nedvizhimostyu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-arenda-i-upravlenie-nedvizhimostyu-2027/)
 - [Доработка 1С ERP: производство, себестоимость и обмены без лишних правок](./dorabotka-1s-erp-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-erp-2027/)
 - [Доработка 1С:Документооборота: что решается без кода и что дописывают](./dorabotka-1s-dokumentooborot-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-dokumentooborot-2027/)
+- [Программа для учета основных средств: ответственные, перемещения и QR](./programma-dlya-ucheta-osnovnyh-sredstv-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-osnovnyh-sredstv-2027/)
+- [Программа для авансовых отчетов: заполнение по чекам, подотчет и 1С](./programma-dlya-avansovyh-otchetov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-avansovyh-otchetov-2027/)
+- [Программа для учета командировок: заявка, приказ, суточные и табель](./programma-dlya-ucheta-komandirovok-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-komandirovok-2027/)
+- [Программа ТОиР: обслуживание и ремонт оборудования предприятия](./programma-toir-remont-i-obsluzhivanie-oborudovaniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-toir-remont-i-obsluzhivanie-oborudovaniya-2027/)
+- [Программа для АЗС: смены, резервуары, колонки и учет топлива](./programma-dlya-azs-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-azs-2027/)
+- [Программа для учета шин автопарка: установка, пробег и списание](./programma-dlya-ucheta-shin-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-shin-2027/)
+- [Программа учета спецтехники: моточасы, смены, топливо и ТО](./programma-dlya-ucheta-spectehniki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-spectehniki-2027/)
+- [Программа для учета посещаемости секций, курсов и учебных центров](./programma-dlya-ucheta-poseshchaemosti-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-poseshchaemosti-2027/)
+- [Программа для учета займов и кредитов: графики, проценты, сроки](./programma-dlya-ucheta-zaymov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-zaymov-2027/)
+- [Программа для учета арендных платежей: начисления, долги, индексация](./programma-dlya-ucheta-arendnyh-platezhey-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-arendnyh-platezhey-2027/)
 - [Услуги по сопровождению программного обеспечения: что в договоре](./soprovozhdenie-programmy-po-dogovoru-chto-zapisat-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/soprovozhdenie-programmy-po-dogovoru-chto-zapisat-2026/)
 - [Разработка MVP под ключ: что в первой версии и как принять](./razrabotka-mvp-pod-klyuch-pervaya-versiya-i-priemka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-mvp-pod-klyuch-pervaya-versiya-i-priemka-2026/)
 - [Аутстаффинг разработчиков или проект под ключ: что выбрать](./autstaffing-razrabotchikov-ili-proekt-pod-klyuch-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/autstaffing-razrabotchikov-ili-proekt-pod-klyuch-2027/)
