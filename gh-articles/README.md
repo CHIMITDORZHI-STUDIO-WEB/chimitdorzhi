@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3329**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3335**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2226,6 +2226,12 @@
 
 ## Разработка
 
+- [Перевод программы на русский язык: переводчик или доработка](./perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026/)
+- [Переписать программу или доработать старую: как не потерять данные](./perepisat-staruyu-programmu-bez-poteri-dannyh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perepisat-staruyu-programmu-bez-poteri-dannyh-2026/)
+- [Перевод интерфейса приложения на другой язык: если тексты в коде](./perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026/)
+- [Кроссплатформенная разработка приложений: одна программа или три](./krossplatformennaya-razrabotka-odno-prilozhenie-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/krossplatformennaya-razrabotka-odno-prilozhenie-2026/)
+- [Исходный код потерян: декомпиляция программы и другие пути](./ishodnyy-kod-poteryan-chto-delat-s-programmoy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ishodnyy-kod-poteryan-chto-delat-s-programmoy-2026/)
+- [Русификация китайской программы станка или линии: с чего начать](./rusifikaciya-kitayskoy-programmy-oborudovaniya-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rusifikaciya-kitayskoy-programmy-oborudovaniya-2026/)
 - [EDI в 1С: заказы и накладные торговых сетей без перепечатывания](./edi-v-1c-zakazy-i-nakladnye-torgovyh-setey-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/edi-v-1c-zakazy-i-nakladnye-torgovyh-setey-2026/)
 - [Топливные карты в 1С: заправки сами попадают в учёт](./toplivnye-karty-v-1c-zagruzka-zapravok-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/toplivnye-karty-v-1c-zagruzka-zapravok-2026/)
 - [Интеграция ЮKassa с 1С: оплаты и чеки без ручной сверки реестров](./yukassa-i-1c-oplaty-i-cheki-v-uchet-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yukassa-i-1c-oplaty-i-cheki-v-uchet-2026/)
