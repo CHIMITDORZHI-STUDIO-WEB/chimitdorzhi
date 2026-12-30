@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3518**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3542**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2399,6 +2399,30 @@
 - [Сайт для гостиницы в Калининграде и Светлогорске с бронированием](./sayt-dlya-gostinicy-v-kaliningradskoy-oblasti-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-dlya-gostinicy-v-kaliningradskoy-oblasti-2027/)
 - [Создание сайтов в Зеленоградске и Светлогорске: кафе, прокату, мастерам](./sozdanie-saytov-v-zelenogradske-i-svetlogorske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-zelenogradske-i-svetlogorske-2027/)
 - [Настройка 1С в Советске, Черняховске и Гусеве: удалённо](./nastroyka-1s-v-sovetske-chernyahovske-i-guseve-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-sovetske-chernyahovske-i-guseve-2027/)
+- [Приложение для торговых представителей в Новосибирске: заказ у прилавка](./razrabotka-prilozheniy-v-novosibirske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-novosibirske-2027/)
+- [Автоматизация бизнеса в Новосибирске: как найти, что автоматизировать первым](./avtomatizaciya-biznesa-v-novosibirske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/avtomatizaciya-biznesa-v-novosibirske-2027/)
+- [Сопровождение 1С в Новосибирске: очередь задач вместо поиска программиста](./soprovozhdenie-1s-v-novosibirske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/soprovozhdenie-1s-v-novosibirske-2027/)
+- [Честный знак в Красноярске: отгрузка по краю и на север](./chestnyy-znak-v-1s-v-krasnoyarske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-krasnoyarske-2027/)
+- [Автоматизация бизнеса в Красноярске: смета и факт по каждому объекту](./avtomatizaciya-biznesa-v-krasnoyarske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/avtomatizaciya-biznesa-v-krasnoyarske-2027/)
+- [Сопровождение 1С в Красноярске: как принять базу после другого программиста](./soprovozhdenie-1s-v-krasnoyarske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/soprovozhdenie-1s-v-krasnoyarske-2027/)
+- [Приложение для цеха в Омске: отметки по штрихкоду](./razrabotka-prilozheniy-v-omske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-omske-2027/)
+- [CRM в Омске для сезонных продаж: звонить до того, как клиент купит у других](./crm-v-omske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-omske-2027/)
+- [Бот в MAX в Омске: напоминания о записи и пустые окна](./bot-v-max-v-omske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-v-max-v-omske-2027/)
+- [Программист 1С в Омске: по часам, абонемент или в штат](./soprovozhdenie-1s-v-omske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/soprovozhdenie-1s-v-omske-2027/)
+- [Создание сайтов в Томске: приборам, медцентрам и курсам](./sozdanie-saytov-v-tomske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-tomske-2027/)
+- [CRM в Томске для учебного центра: от заявки до второго месяца](./crm-v-tomske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-tomske-2027/)
+- [Бот в MAX в Томске: предзаказ без очереди в час пик](./bot-v-max-v-tomske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-v-max-v-tomske-2027/)
+- [Честный знак в Томске: памятка продавцу, чтобы касса не вставала](./chestnyy-znak-v-1s-v-tomske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-tomske-2027/)
+- [Создание сайтов в Кемерове: починить старый или сделать новый](./sozdanie-saytov-v-kemerovo-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-kemerovo-2027/)
+- [Приложение для предсменных осмотров в Кемерове](./razrabotka-prilozheniy-v-kemerovo-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-kemerovo-2027/)
+- [Честный знак для сети магазинов в Кемерове: перемещения между точками](./chestnyy-znak-v-1s-v-kemerovo-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-kemerovo-2027/)
+- [Приложение для хозяйства в Барнауле: работы в поле без связи](./razrabotka-prilozheniy-v-barnaule-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-barnaule-2027/)
+- [Бот в MAX в Барнауле: заказы магазинов производителю продуктов](./bot-v-max-v-barnaule-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-v-max-v-barnaule-2027/)
+- [Бот в MAX в Иркутске: вопросы гостей турбазы на Байкале](./bot-v-max-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-v-max-v-irkutske-2027/)
+- [Приложение для водителей дальних рейсов в Иркутске](./razrabotka-prilozheniy-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-irkutske-2027/)
+- [Создание сайтов в Абакане: когда сайт нужен, а когда хватит объявления](./sozdanie-saytov-v-abakane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-abakane-2027/)
+- [Создание сайтов в Кызыле: лёгкая страница для телефона](./sozdanie-saytov-v-kyzyle-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-kyzyle-2027/)
+- [Создание сайтов в Горно-Алтайске: продажи мёда и трав после сезона](./sozdanie-saytov-v-gorno-altayske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-gorno-altayske-2027/)
 - [Перевод программы на русский язык: переводчик или доработка](./perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026/)
 - [Переписать программу или доработать старую: как не потерять данные](./perepisat-staruyu-programmu-bez-poteri-dannyh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perepisat-staruyu-programmu-bez-poteri-dannyh-2026/)
 - [Перевод интерфейса приложения на другой язык: если тексты в коде](./perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026/)
