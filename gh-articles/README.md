@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3507**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3518**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2388,6 +2388,17 @@
 - [Создание сайтов в Благовещенске: для своих и партнёров из Китая](./sozdanie-saytov-v-blagoveschenske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-blagoveschenske-2027/)
 - [Создание сайтов в Южно-Сахалинске: подрядчикам и услугам](./sozdanie-saytov-v-yuzhno-sahalinske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-yuzhno-sahalinske-2027/)
 - [Создание сайтов в Петропавловске-Камчатском: туры и продукция](./sozdanie-saytov-v-petropavlovske-kamchatskom-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-petropavlovske-kamchatskom-2027/)
+- [Настройка 1С в Калининграде: товар в пути, склад и себестоимость](./nastroyka-1s-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-kaliningrade-2027/)
+- [Создание сайтов в Калининграде: для города и для всей страны](./sozdanie-saytov-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-kaliningrade-2027/)
+- [Битрикс24 в Калининграде: заказы с поставкой и монтажом](./bitrix24-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-kaliningrade-2027/)
+- [CRM в Калининграде: одна карточка на каждого клиента](./crm-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-kaliningrade-2027/)
+- [Разработка приложений в Калининграде: для тех, кто работает с телефона](./razrabotka-prilozheniy-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-kaliningrade-2027/)
+- [Честный знак в 1С в Калининграде: приёмка поставки с материка](./chestnyy-znak-v-1s-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-kaliningrade-2027/)
+- [Боты для бизнеса в Калининграде: даты, заказы и статусы](./boty-dlya-biznesa-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/boty-dlya-biznesa-v-kaliningrade-2027/)
+- [1С для резидентов ОЭЗ в Калининграде: раздельный учёт по инвестпроекту](./1s-dlya-rezidentov-oez-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-dlya-rezidentov-oez-v-kaliningrade-2027/)
+- [Сайт для гостиницы в Калининграде и Светлогорске с бронированием](./sayt-dlya-gostinicy-v-kaliningradskoy-oblasti-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-dlya-gostinicy-v-kaliningradskoy-oblasti-2027/)
+- [Создание сайтов в Зеленоградске и Светлогорске: кафе, прокату, мастерам](./sozdanie-saytov-v-zelenogradske-i-svetlogorske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-zelenogradske-i-svetlogorske-2027/)
+- [Настройка 1С в Советске, Черняховске и Гусеве: удалённо](./nastroyka-1s-v-sovetske-chernyahovske-i-guseve-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-sovetske-chernyahovske-i-guseve-2027/)
 - [Перевод программы на русский язык: переводчик или доработка](./perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026/)
 - [Переписать программу или доработать старую: как не потерять данные](./perepisat-staruyu-programmu-bez-poteri-dannyh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perepisat-staruyu-programmu-bez-poteri-dannyh-2026/)
 - [Перевод интерфейса приложения на другой язык: если тексты в коде](./perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026/)
