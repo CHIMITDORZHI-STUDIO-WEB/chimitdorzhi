@@ -1,0 +1,30 @@
+// 30.12.2026: Сибирский округ, своё предложение и форма заявки в каждой.
+module.exports = () => {
+  const o = (p, u, t, x, q, b) => ({ p, u, t, x, q, b });
+  return {
+    'razrabotka-prilozheniy-v-novosibirske-2027': o('pwa-prilozhenie', '/development/native-mobile/', 'Сделаю приложение для представителей', 'Заказ, долг и прошлые покупки на телефоне в точке.', 'Как представитель оформляет заказ сейчас', 'Обсудить приложение'),
+    'avtomatizaciya-biznesa-v-novosibirske-2027': o('bot-dlya-biznesa', '/predlozheniya/integraciya-sistem/', 'Найду, что автоматизировать первым', 'Разберу вашу таблицу операций и назову самую выгодную.', 'Какие операции повторяются чаще всего', 'Обсудить автоматизацию'),
+    'soprovozhdenie-1s-v-novosibirske-2027': o('soprovozhdenie-1s', '/predlozheniya/integraciya-sistem/', 'Возьму вашу 1С на сопровождение', 'Понятные приоритеты, обновления через копию и список сделанного.', 'Конфигурация и три самые старые задачи', 'Обсудить сопровождение'),
+    'chestnyy-znak-v-1s-v-krasnoyarske-2027': o('markirovka-chestnyy-znak', '/predlozheniya/chestnyy-znak-markirovka/', 'Настрою отгрузку с проверкой кодов', 'Сверка до выезда, этикетки коробов и документы вперёд машины.', 'Группы товаров и куда возите', 'Обсудить маркировку'),
+    'avtomatizaciya-biznesa-v-krasnoyarske-2027': o('bot-dlya-biznesa', '/predlozheniya/integraciya-sistem/', 'Свяжу смету, закупки и факт', 'Прораб отмечает с телефона, расход сразу виден по объекту.', 'Как сейчас согласуют покупки', 'Обсудить автоматизацию'),
+    'soprovozhdenie-1s-v-krasnoyarske-2027': o('soprovozhdenie-1s', '/predlozheniya/integraciya-sistem/', 'Приму вашу базу на сопровождение', 'Сначала доступы и копия, потом список того, что настроено.', 'Конфигурация и что перестало работать', 'Обсудить сопровождение'),
+    'razrabotka-prilozheniy-v-omske-2027': o('pwa-prilozhenie', '/development/native-mobile/', 'Сделаю отметки по штрихкоду для цеха', 'Один участок на пробу, потом остальные.', 'Сколько участков и есть ли маршрутные листы', 'Обсудить приложение'),
+    'crm-v-omske-2027': o('vnedrenie-bitriks24-ili-amocrm', '/predlozheniya/vnedrenie-crm-1s-sklad-dlya-kompanii/', 'Настрою CRM под ваши сезоны', 'Кто что брал, когда звонить и почему отказались.', 'Ваши горячие месяцы и сколько покупателей', 'Обсудить CRM'),
+    'bot-v-max-v-omske-2027': o('bot-v-messendzhere', '/predlozheniya/bot-dlya-biznesa/', 'Сделаю бота с напоминаниями', 'Подтверждение, отмена и лист ожидания.', 'Сколько записей в день и какая программа', 'Обсудить бота'),
+    'soprovozhdenie-1s-v-omske-2027': o('soprovozhdenie-1s', '/predlozheniya/integraciya-sistem/', 'Подскажу, какой вариант дешевле', 'Посмотрю список задач и назову порядок цены.', 'Конфигурация и задачи за три месяца', 'Обсудить сопровождение'),
+    'sozdanie-saytov-v-tomske-2027': o('korporativnyy-sayt', '/development/sites/', 'Сделаю сайт с подробностями, которые ищут', 'Отдельные страницы под изделия, услуги или программы.', 'Кто ваш клиент и что он спрашивает', 'Обсудить сайт'),
+    'crm-v-tomske-2027': o('vnedrenie-bitriks24-ili-amocrm', '/predlozheniya/vnedrenie-crm-1s-sklad-dlya-kompanii/', 'Настрою воронку набора', 'Заявка, пробное занятие, договор и удержание.', 'Откуда заявки и где теряются', 'Обсудить CRM'),
+    'bot-v-max-v-tomske-2027': o('bot-v-messendzhere', '/predlozheniya/bot-dlya-biznesa/', 'Сделаю предзаказ в MAX', 'Одна точка на пробу: меню, время и стоп-лист.', 'Меню, часы пик и как принимаете заказы', 'Обсудить бота'),
+    'chestnyy-znak-v-1s-v-tomske-2027': o('markirovka-chestnyy-znak', '/predlozheniya/chestnyy-znak-markirovka/', 'Настрою кассу и напишу памятку', 'Разберу ваши отказы и опишу действия на одном листе.', 'Модель кассы, программа и фото ошибки', 'Обсудить маркировку'),
+    'sozdanie-saytov-v-kemerovo-2027': o('perenos-sayta-s-konstruktora', '/development/sites/', 'Посмотрю ваш сайт', 'Напишу, что мешает заявкам и что дешевле: чинить или переделать.', 'Адрес сайта и что беспокоит', 'Обсудить сайт'),
+    'razrabotka-prilozheniy-v-kemerovo-2027': o('pwa-prilozhenie', '/development/native-mobile/', 'Сделаю чек-листы для вашей техники', 'Осмотр, замечания и отчёт с фотографиями.', 'Бланк осмотра и сколько машин', 'Обсудить приложение'),
+    'chestnyy-znak-v-1s-v-kemerovo-2027': o('markirovka-chestnyy-znak', '/predlozheniya/chestnyy-znak-markirovka/', 'Настрою перемещения между точками', 'Сканирование на отправке и приёмке и сводка на утро.', 'Сколько точек и на кого оформлены', 'Обсудить маркировку'),
+    'razrabotka-prilozheniy-v-barnaule-2027': o('pwa-prilozhenie', '/development/native-mobile/', 'Сделаю учёт работ в телефоне', 'Поле, техника, материал и факт против плана.', 'Что записываете и кому это нужно', 'Обсудить приложение'),
+    'bot-v-max-v-barnaule-2027': o('bot-zakazov-s-1s', '/predlozheniya/bot-dlya-biznesa/', 'Сделаю приём заказов от точек', 'Повтор заказа в два нажатия и сводка на производство.', 'Сколько точек и позиций', 'Обсудить бота'),
+    'bot-v-max-v-irkutske-2027': o('bot-v-messendzhere', '/predlozheniya/bot-dlya-biznesa/', 'Сделаю бота для ваших гостей', 'Ответы на частые вопросы и памятка по расписанию.', 'Десять частых вопросов гостей', 'Обсудить бота'),
+    'razrabotka-prilozheniy-v-irkutske-2027': o('pwa-prilozhenie', '/development/native-mobile/', 'Сделаю приложение для водителей', 'Отметки, фото накладных и чеков, простои.', 'Какие бумаги водитель привозит', 'Обсудить приложение'),
+    'sozdanie-saytov-v-abakane-2027': o('lending', '/development/sites/', 'Скажу, нужен ли вам сайт', 'Посмотрю, откуда идут клиенты, и предложу самое простое.', 'Чем занимаетесь и откуда клиенты', 'Обсудить сайт'),
+    'sozdanie-saytov-v-kyzyle-2027': o('lending', '/development/sites/', 'Сделаю лёгкий сайт', 'Одна быстрая страница с ценами и связью.', 'Чем занимаетесь и на каком языке пишут', 'Обсудить сайт'),
+    'sozdanie-saytov-v-gorno-altayske-2027': o('lending', '/development/sites/', 'Сделаю страницу с заказом', 'Товары, доставка и форма, а магазин позже, если понадобится.', 'Список товаров и фото этикетки', 'Обсудить сайт'),
+  };
+};
