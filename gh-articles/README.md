@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3482**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3507**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2363,6 +2363,31 @@
 - [Битрикс24 во Владивостоке и Хабаровске: поставки по этапам](./bitrix24-vo-vladivostoke-i-habarovske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-vo-vladivostoke-i-habarovske-2027/)
 - [Битрикс24 в Томске и Абакане: что включать сначала](./bitrix24-v-tomske-i-abakane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-tomske-i-abakane-2027/)
 - [Битрикс24 в Якутске, Благовещенске и Южно-Сахалинске](./bitrix24-v-yakutske-blagoveshchenske-yuzhno-sahalinske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-yakutske-blagoveshchenske-yuzhno-sahalinske-2027/)
+- [Настройка 1С в Бийске: партии, рецептуры и сроки на производстве](./nastroyka-1s-v-biyske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-biyske-2027/)
+- [Создание сайтов в Бийске: сайт производителя для опта и розницы](./sozdanie-saytov-v-biyske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-biyske-2027/)
+- [1С и сайт в Рубцовске: каталог запчастей с остатками из учёта](./1s-i-sayty-v-rubcovske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-i-sayty-v-rubcovske-2027/)
+- [Создание сайтов в Ангарске и Братске: для подрядчиков и найма](./sozdanie-saytov-v-angarske-i-bratske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-angarske-i-bratske-2027/)
+- [Битрикс24 в Братске: заявки на отгрузку, машины и долги](./bitrix24-v-bratske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-bratske-2027/)
+- [Создание сайтов в Комсомольске-на-Амуре: заявки для услуг](./sozdanie-saytov-v-komsomolske-na-amure-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-komsomolske-na-amure-2027/)
+- [Настройка 1С в Бердске: цех в Бердске, офис в Новосибирске](./nastroyka-1s-v-berdske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-berdske-2027/)
+- [Битрикс24 и сайт в Бердске: заявки для отдыха и услуг](./bitrix24-i-sayty-v-berdske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-i-sayty-v-berdske-2027/)
+- [Настройка 1С в Артёме: склад ответственного хранения и счета клиентам](./nastroyka-1s-v-arteme-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-arteme-2027/)
+- [Битрикс24 и сайт в Уссурийске: опт и поставки из Китая](./bitrix24-i-sayty-v-ussuriyske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-i-sayty-v-ussuriyske-2027/)
+- [Создание сайтов в Находке: для портовых и судовых услуг](./sozdanie-saytov-v-nahodke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-nahodke-2027/)
+- [1С и сайт в Норильске: склад, товар в пути и наличие в городе](./1s-i-sayty-v-norilske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-i-sayty-v-norilske-2027/)
+- [Настройка 1С в Ачинске и Минусинске: поставки и приёмка на вес](./nastroyka-1s-v-achinske-i-minusinske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-achinske-i-minusinske-2027/)
+- [Настройка 1С в Прокопьевске и Киселёвске: ремонт и запчасти](./nastroyka-1s-v-prokopevske-i-kiselevske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-prokopevske-i-kiselevske-2027/)
+- [Создание сайтов в Юрге: первый сайт небольшой компании](./sozdanie-saytov-v-yurge-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-yurge-2027/)
+- [Настройка 1С в Северске: удалённо и на копии базы](./nastroyka-1s-v-severske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-severske-2027/)
+- [1С и сайт в Краснокаменске и Борзе: с чего начать небольшой точке](./1s-i-sayty-v-krasnokamenske-i-borze-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-i-sayty-v-krasnokamenske-i-borze-2027/)
+- [Настройка 1С в Свободном: объекты, вахта и снабжение](./nastroyka-1s-v-svobodnom-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-svobodnom-2027/)
+- [Настройка 1С в Белогорске и Тынде: перевозки, склад и долги](./nastroyka-1s-v-belogorske-i-tynde-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-belogorske-i-tynde-2027/)
+- [1С и сайт в Корсакове, Холмске и Невельске: рыба и снабжение судов](./1s-i-sayty-v-korsakove-holmske-i-nevelske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-i-sayty-v-korsakove-holmske-i-nevelske-2027/)
+- [1С и сайт в Елизове и Вилючинске: туры, торговля, услуги](./1s-i-sayty-v-elizovo-i-vilyuchinske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-i-sayty-v-elizovo-i-vilyuchinske-2027/)
+- [Создание сайтов в Новокузнецке: поставщикам и услугам](./sozdanie-saytov-v-novokuznecke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-novokuznecke-2027/)
+- [Создание сайтов в Благовещенске: для своих и партнёров из Китая](./sozdanie-saytov-v-blagoveschenske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-blagoveschenske-2027/)
+- [Создание сайтов в Южно-Сахалинске: подрядчикам и услугам](./sozdanie-saytov-v-yuzhno-sahalinske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-yuzhno-sahalinske-2027/)
+- [Создание сайтов в Петропавловске-Камчатском: туры и продукция](./sozdanie-saytov-v-petropavlovske-kamchatskom-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-petropavlovske-kamchatskom-2027/)
 - [Перевод программы на русский язык: переводчик или доработка](./perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026/)
 - [Переписать программу или доработать старую: как не потерять данные](./perepisat-staruyu-programmu-bez-poteri-dannyh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perepisat-staruyu-programmu-bez-poteri-dannyh-2026/)
 - [Перевод интерфейса приложения на другой язык: если тексты в коде](./perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026/)
