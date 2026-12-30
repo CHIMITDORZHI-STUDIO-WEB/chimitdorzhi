@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3445**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3451**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2326,6 +2326,12 @@
 - [Настройка 1С в Петропавловске-Камчатском: отчёты и выгрузки](./nastroyka-1s-v-petropavlovske-kamchatskom-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-petropavlovske-kamchatskom-2027/)
 - [Настройка 1С в Магадане: зарплата с северными выплатами и вахта](./nastroyka-1s-v-magadane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-magadane-2027/)
 - [Создание сайтов в Хабаровске: что заказать и сколько стоит](./sozdanie-saytov-v-habarovske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-habarovske-2027/)
+- [Настройка 1С во Владивостоке, Уссурийске и Находке](./nastroyka-1s-vo-vladivostoke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-vo-vladivostoke-2027/)
+- [Настройка 1С в Якутске и Нерюнгри: транспорт, завоз, зарплата](./nastroyka-1s-v-yakutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-yakutske-2027/)
+- [Настройка 1С в Чите: бухгалтерия, торговля и зарплата](./nastroyka-1s-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-chite-2027/)
+- [Настройка 1С в Биробиджане: учреждения, БГУ и зарплата](./nastroyka-1s-v-birobidzhane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-birobidzhane-2027/)
+- [Создание сайтов во Владивостоке: что заказать поставщику](./sozdanie-saytov-vo-vladivostoke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-vo-vladivostoke-2027/)
+- [Создание сайтов в Якутске: слабая связь, доставка, два языка](./sozdanie-saytov-v-yakutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-yakutske-2027/)
 - [Перевод программы на русский язык: переводчик или доработка](./perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026/)
 - [Переписать программу или доработать старую: как не потерять данные](./perepisat-staruyu-programmu-bez-poteri-dannyh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perepisat-staruyu-programmu-bez-poteri-dannyh-2026/)
 - [Перевод интерфейса приложения на другой язык: если тексты в коде](./perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026/)
