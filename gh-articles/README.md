@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3586**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3608**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2337,6 +2337,28 @@
 - [Честный знак в Уфе: разбор накопившихся расхождений по кодам](./chestnyy-znak-v-1s-v-ufe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-ufe-2027/)
 - [Битрикс24 в Волгограде для окон и потолков: замеры, монтажи и долгий город](./bitrix24-v-volgograde-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-volgograde-2027/)
 - [Честный знак в Волгограде с нуля: что сделать предпринимателю по шагам](./chestnyy-znak-v-1s-v-volgograde-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-volgograde-2027/)
+- [CRM в Екатеринбурге для поставщиков спецодежды: повторный заказ в срок](./crm-v-ekaterinburge-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-ekaterinburge-2027/)
+- [CRM в Краснодаре для питомников растений: предзаказы на сезон](./crm-v-krasnodare-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-krasnodare-2027/)
+- [CRM в Нижнем Новгороде для учебных центров: набор групп без потерь](./crm-v-nizhnem-novgorode-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-nizhnem-novgorode-2027/)
+- [CRM в Ростове-на-Дону для экспедиторов: заявки на перевозку и ставки](./crm-v-rostove-na-donu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-rostove-na-donu-2027/)
+- [CRM в Казани для мебели на заказ: проект, версии и сроки изготовления](./crm-v-kazani-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-kazani-2027/)
+- [CRM в Перми для стоматологий: план лечения, который доводят до конца](./crm-v-permi-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-permi-2027/)
+- [CRM в Челябинске для торговли металлопрокатом: ответ в тот же час](./crm-v-chelyabinske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-chelyabinske-2027/)
+- [CRM в Самаре для аренды складов и офисов: свободные площади и сроки договоров](./crm-v-samare-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-samare-2027/)
+- [CRM в Воронеже для продавцов сельхозтехники: долгая сделка с хозяйством](./crm-v-voronezhe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-voronezhe-2027/)
+- [CRM в Уфе для бухгалтерских и юридических фирм: сроки и абонентская плата](./crm-v-ufe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-ufe-2027/)
+- [CRM в Волгограде для доставки питьевой воды: график, бутыли и долги](./crm-v-volgograde-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-volgograde-2027/)
+- [Разработка приложений в Екатеринбурге: обходы оборудования на заводе без связи](./razrabotka-prilozheniy-v-ekaterinburge-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-ekaterinburge-2027/)
+- [Разработка приложений в Краснодаре: выработка сборщиков на уборке](./razrabotka-prilozheniy-v-krasnodare-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-krasnodare-2027/)
+- [Разработка приложений в Нижнем Новгороде: фиксация брака прямо у станка](./razrabotka-prilozheniy-v-nizhnem-novgorode-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-nizhnem-novgorode-2027/)
+- [Разработка приложений в Ростове-на-Дону: заказ у торгового представителя в точке](./razrabotka-prilozheniy-v-rostove-na-donu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-rostove-na-donu-2027/)
+- [Разработка приложений в Казани для сети кафе и пекарен: заказ и баллы](./razrabotka-prilozheniy-v-kazani-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-kazani-2027/)
+- [Разработка приложений в Перми: рейсы лесовозов и работа без сети](./razrabotka-prilozheniy-v-permi-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-permi-2027/)
+- [Разработка приложений в Челябинске: наряды и простои для мастера смены](./razrabotka-prilozheniy-v-chelyabinske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-chelyabinske-2027/)
+- [Разработка приложений в Самаре для жителей и управляющих компаний](./razrabotka-prilozheniy-v-samare-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-samare-2027/)
+- [Разработка приложений в Воронеже: осмотр полей с отметками на месте](./razrabotka-prilozheniy-v-voronezhe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-voronezhe-2027/)
+- [Разработка приложений в Уфе: инструктажи и допуск к смене](./razrabotka-prilozheniy-v-ufe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-ufe-2027/)
+- [Разработка приложений в Волгограде: поливы и насосы в хозяйстве](./razrabotka-prilozheniy-v-volgograde-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-volgograde-2027/)
 - [Программа для учета электроэнергии по арендаторам: счетчики, доли и счета](./programma-ucheta-elektroenergii-po-arendatoram-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-elektroenergii-po-arendatoram-2027/)
 - [Программа для входного контроля материалов: партии, замеры, карантин и претензии](./programma-vhodnogo-kontrolya-materialov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-vhodnogo-kontrolya-materialov-2027/)
 - [Программа для внутреннего контроля: план проверок, замечания и повторные нарушения](./programma-vnutrennego-kontrolya-proverki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-vnutrennego-kontrolya-proverki-2027/)
