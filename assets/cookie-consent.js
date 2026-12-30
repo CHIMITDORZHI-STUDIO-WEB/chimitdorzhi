@@ -6,7 +6,10 @@
   if (document.getElementById('cookieBanner')) return;
   function stored() { try { var c = JSON.parse(localStorage.getItem(KEY)); return c && c.version === VERSION ? c : null; } catch (_) { return null; } }
   var en = (document.documentElement.lang || 'ru').slice(0, 2) !== 'ru';
-  var T = en
+  var mn = (document.documentElement.lang || '').slice(0, 2) === 'mn';
+  var T = mn
+    ? { text: 'Сайт ажиллахад зайлшгүй cookie хэрэгтэй. Зочилсон тоог (Яндекс Метрика) зөвхөн таны зөвшөөрлөөр тоолно.', more: 'Нууцлалын бодлого', yes: 'Зөвшөөрөх', no: 'Зөвхөн шаардлагатайг' }
+    : en
     ? { text: 'Essential cookies keep the site working. Visit statistics (Yandex Metrica) are collected only with your permission.', more: 'Privacy policy', yes: 'Allow analytics', no: 'Essential only' }
     : { text: 'Необходимые cookie нужны для работы сайта. Статистику посещений (Яндекс Метрика, Вебвизор) включаем только с вашего согласия.', more: 'Политика конфиденциальности', yes: 'Разрешить аналитику', no: 'Только необходимые' };
   function save(analytics) {

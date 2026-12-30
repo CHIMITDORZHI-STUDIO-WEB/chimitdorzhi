@@ -229,6 +229,11 @@ function main() {
             // дописываем в sameAs персоны (однострочный JSON-LD с "@type":"Person")
             out = out.replace(/("@type":"Person"[\s\S]*?"sameAs":\[)([^\]]*)\]/, (m, a, list) => a + list + ',' + META.map(x => JSON.stringify(x[0])).join(',') + ']');
         }
+        if (cfg.code === 'mn') {
+            // У монгольской версии свой блог (tools/build-blog-mn.js) и связь через WhatsApp
+            out = out.replace(/href="\/blog\/"/g, 'href="/mn/blog/"');
+            out = out.replace(/(<div class="footer-actions">)/, '$1\n                    <a href="https://wa.me/79316053007" target="_blank" rel="noopener" class="btn btn-accent">WhatsApp</a>');
+        }
         fs.writeFileSync(outPath, out, 'utf8');
 
         console.log(
