@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3465**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3482**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2346,6 +2346,23 @@
 - [Создание сайтов в Новосибирске для опта и дистрибуции](./sozdanie-saytov-v-novosibirske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-novosibirske-2027/)
 - [Создание сайтов в Красноярске для производства и подрядчиков](./sozdanie-saytov-v-krasnoyarske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-krasnoyarske-2027/)
 - [Создание сайтов в Барнауле для производителей Алтая](./sozdanie-saytov-v-barnaule-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-barnaule-2027/)
+- [Честный знак в 1С в Новосибирске: приёмка и отгрузка на складе](./chestnyy-znak-v-1s-v-novosibirske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-novosibirske-2027/)
+- [CRM в Новосибирске: чтобы заявки не терялись между менеджерами](./crm-v-novosibirske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-novosibirske-2027/)
+- [Бот в MAX в Новосибирске: запись, заказы и статусы](./bot-v-max-v-novosibirske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-v-max-v-novosibirske-2027/)
+- [Мобильное приложение в Красноярске: для выездных и объектов](./razrabotka-prilozheniy-v-krasnoyarske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-krasnoyarske-2027/)
+- [CRM в Красноярске для производства и подряда](./crm-v-krasnoyarske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-krasnoyarske-2027/)
+- [Боты для бизнеса в Красноярске: заявки на ремонт и задания](./boty-dlya-biznesa-v-krasnoyarske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/boty-dlya-biznesa-v-krasnoyarske-2027/)
+- [Честный знак в 1С в Омске: касса магазина не пробивает товар](./chestnyy-znak-v-1s-v-omske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-omske-2027/)
+- [Создание сайтов в Омске для компаний услуг](./sozdanie-saytov-v-omske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-omske-2027/)
+- [Создание сайтов в Иркутске: туры, проживание и продукция](./sozdanie-saytov-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-irkutske-2027/)
+- [Честный знак в 1С в Иркутске для производителя](./chestnyy-znak-v-1s-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-irkutske-2027/)
+- [Честный знак в 1С в Барнауле: молочная продукция и сроки](./chestnyy-znak-v-1s-v-barnaule-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-barnaule-2027/)
+- [CRM в Барнауле для производителя с дилерами](./crm-v-barnaule-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-barnaule-2027/)
+- [Мобильное приложение в Томске: с чего начать](./razrabotka-prilozheniy-v-tomske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razrabotka-prilozheniy-v-tomske-2027/)
+- [CRM в Кемерове и Новокузнецке для поставщиков предприятиям](./crm-v-kemerovo-i-novokuznecke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/crm-v-kemerovo-i-novokuznecke-2027/)
+- [Битрикс24 во Владивостоке и Хабаровске: поставки по этапам](./bitrix24-vo-vladivostoke-i-habarovske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-vo-vladivostoke-i-habarovske-2027/)
+- [Битрикс24 в Томске и Абакане: что включать сначала](./bitrix24-v-tomske-i-abakane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-tomske-i-abakane-2027/)
+- [Битрикс24 в Якутске, Благовещенске и Южно-Сахалинске](./bitrix24-v-yakutske-blagoveshchenske-yuzhno-sahalinske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-yakutske-blagoveshchenske-yuzhno-sahalinske-2027/)
 - [Перевод программы на русский язык: переводчик или доработка](./perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026/)
 - [Переписать программу или доработать старую: как не потерять данные](./perepisat-staruyu-programmu-bez-poteri-dannyh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perepisat-staruyu-programmu-bez-poteri-dannyh-2026/)
 - [Перевод интерфейса приложения на другой язык: если тексты в коде](./perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026/)
