@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3691**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3698**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -37,6 +37,7 @@
 
 ## AI для разработчиков
 
+- [RAG система на заказ: цена, состав работ и расчет на 1200 файлов](./rag-sistema-na-zakaz-cena-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rag-sistema-na-zakaz-cena-2027/)
 - [Внедрение ИИ в бизнес: этапы, сроки и сколько стоит](./vnedrenie-ii-v-biznes-etapy-sroki-stoimost-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnedrenie-ii-v-biznes-etapy-sroki-stoimost-2027/)
 - [ИИ в 1С: что уже можно сделать и с чего начать](./ii-v-1s-chto-mozhno-sdelat-i-s-chego-nachat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-v-1s-chto-mozhno-sdelat-i-s-chego-nachat-2027/)
 - [ИИ для производства: где окупается, контроль качества камерой](./ii-dlya-proizvodstva-gde-okupaetsya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-proizvodstva-gde-okupaetsya-2027/)
@@ -1237,6 +1238,7 @@
 
 ## Маркетинг
 
+- [Внедрение программы лояльности: стоимость, касса, 1С и согласия](./programma-loyalnosti-na-zakaz-stoimost-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-loyalnosti-na-zakaz-stoimost-2027/)
 - [Заказать аудит сайта под ИИ-поиск: что проверяют и как принять](./audit-sayta-pod-ii-poisk-chto-proveryayut-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/audit-sayta-pod-ii-poisk-chto-proveryayut-2027/)
 - [Настройка Яндекс Метрики на заказ: цели, заявки и приёмка](./nastrojka-yandeks-metriki-na-zakaz-celi-zayavki-i-otchety-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastrojka-yandeks-metriki-na-zakaz-celi-zayavki-i-otchety-2026/)
 - [О чём писать в канале MAX (Макс): 30 тем по сферам бизнеса](./o-chem-pisat-v-kanale-max-30-tem-po-sferam-biznesa-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/o-chem-pisat-v-kanale-max-30-tem-po-sferam-biznesa-2027/)
@@ -1940,6 +1942,7 @@
 
 ## Право и 152-ФЗ
 
+- [Аудит сайта на соответствие требованиям закона: стоимость и состав](./audit-sayta-na-sootvetstvie-zakonu-stoimost-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/audit-sayta-na-sootvetstvie-zakonu-stoimost-2027/)
 - [Внедрение электронного документооборота в компании: с чего начать](./vnedrenie-elektronnogo-dokumentooborota-s-chego-nachat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnedrenie-elektronnogo-dokumentooborota-s-chego-nachat-2027/)
 - [Программа для учёта претензий: сроки ответов и ответственные](./programma-ucheta-pretenzij-sroki-otvetov-i-otvetstvennye-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-pretenzij-sroki-otvetov-i-otvetstvennye-2026/)
 - [Программа для учёта судебных дел: заседания, сроки и документы](./programma-ucheta-sudebnyh-del-zasedaniya-sroki-i-dokumenty-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-sudebnyh-del-zasedaniya-sroki-i-dokumenty-2026/)
@@ -2572,6 +2575,10 @@
 - [Создание сайтов в Абакане: когда сайт нужен, а когда хватит объявления](./sozdanie-saytov-v-abakane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-abakane-2027/)
 - [Создание сайтов в Кызыле: лёгкая страница для телефона](./sozdanie-saytov-v-kyzyle-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-kyzyle-2027/)
 - [Создание сайтов в Горно-Алтайске: продажи мёда и трав после сезона](./sozdanie-saytov-v-gorno-altayske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-gorno-altayske-2027/)
+- [1С Торговля и склад: настройка старой базы и переход в 2027 году](./1s-torgovlya-i-sklad-nastroyka-i-perehod-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/1s-torgovlya-i-sklad-nastroyka-i-perehod-2027/)
+- [Перенос из УТ 10.3 в УНФ 3.0: правила, порядок и проверка остатков](./perenos-iz-ut-10-3-v-unf-3-0-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perenos-iz-ut-10-3-v-unf-3-0-2027/)
+- [Разработка приложения для интернет-магазина: цена и состав работ](./prilozhenie-dlya-internet-magazina-cena-razrabotki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prilozhenie-dlya-internet-magazina-cena-razrabotki-2027/)
+- [CLM-система согласования и учета договоров: от заявки до продления](./sistema-soglasovaniya-i-ucheta-dogovorov-clm-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sistema-soglasovaniya-i-ucheta-dogovorov-clm-2027/)
 - [Перевод программы на русский язык: переводчик или доработка](./perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026/)
 - [Переписать программу или доработать старую: как не потерять данные](./perepisat-staruyu-programmu-bez-poteri-dannyh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perepisat-staruyu-programmu-bez-poteri-dannyh-2026/)
 - [Перевод интерфейса приложения на другой язык: если тексты в коде](./perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026/)
