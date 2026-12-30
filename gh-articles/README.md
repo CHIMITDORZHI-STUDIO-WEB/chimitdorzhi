@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3542**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3564**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2293,6 +2293,28 @@
 - [YMS система управления двором: очередь машин у склада](./yms-sistema-ochered-mashin-na-sklade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yms-sistema-ochered-mashin-na-sklade-2027/)
 - [Вебхук Битрикс24: настройка входящего и исходящего вебхука](./vebhuk-bitriks24-nastroyka-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vebhuk-bitriks24-nastroyka-2027/)
 - [Яндекс Маркет API: остатки, заказы и отчёты без ручной выгрузки](./api-yandeks-marketa-ostatki-i-zakazy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/api-yandeks-marketa-ostatki-i-zakazy-2027/)
+- [Настройка 1С в Екатеринбурге: позаказный учёт для металлообработки](./nastroyka-1s-v-ekaterinburge-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-ekaterinburge-2027/)
+- [Создание сайтов в Екатеринбурге для промышленных поставщиков](./sozdanie-saytov-v-ekaterinburge-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-ekaterinburge-2027/)
+- [Настройка 1С в Краснодаре для торговли овощами и фруктами](./nastroyka-1s-v-krasnodare-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-krasnodare-2027/)
+- [Создание сайтов в Краснодаре для застройки и ремонта](./sozdanie-saytov-v-krasnodare-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-krasnodare-2027/)
+- [Настройка 1С в Нижнем Новгороде для поставщиков автокомпонентов](./nastroyka-1s-v-nizhnem-novgorode-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-nizhnem-novgorode-2027/)
+- [Создание сайтов в Нижнем Новгороде для народных промыслов и сувениров](./sozdanie-saytov-v-nizhnem-novgorode-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-nizhnem-novgorode-2027/)
+- [Настройка 1С в Ростове-на-Дону для зерновых трейдеров и элеваторов](./nastroyka-1s-v-rostove-na-donu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-rostove-na-donu-2027/)
+- [Создание сайтов в Ростове-на-Дону для запчастей к сельхозтехнике](./sozdanie-saytov-v-rostove-na-donu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-rostove-na-donu-2027/)
+- [Настройка 1С в Казани для производителей халяльной продукции](./nastroyka-1s-v-kazani-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-kazani-2027/)
+- [Создание сайтов в Казани на двух языках для туризма и гостей](./sozdanie-saytov-v-kazani-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-kazani-2027/)
+- [Настройка 1С в Перми для лесопиления и деревообработки](./nastroyka-1s-v-permi-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-permi-2027/)
+- [Создание сайтов в Перми для услуг в вытянутом городе](./sozdanie-saytov-v-permi-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-permi-2027/)
+- [Настройка 1С в Челябинске для заводов металлоконструкций](./nastroyka-1s-v-chelyabinske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-chelyabinske-2027/)
+- [Создание сайтов в Челябинске для производителей металлоконструкций](./sozdanie-saytov-v-chelyabinske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-chelyabinske-2027/)
+- [Настройка 1С в Самаре для предприятий с гособоронзаказом и кооперацией](./nastroyka-1s-v-samare-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-samare-2027/)
+- [Создание сайтов в Самаре для прогулок по Волге и отдыха в Жигулях](./sozdanie-saytov-v-samare-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-samare-2027/)
+- [Настройка 1С в Воронеже для молочной переработки](./nastroyka-1s-v-voronezhe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-voronezhe-2027/)
+- [Создание сайтов в Воронеже для семеноводческих и агроснабжающих фирм](./sozdanie-saytov-v-voronezhe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-voronezhe-2027/)
+- [Настройка 1С в Уфе для сервисных компаний при нефтепереработке](./nastroyka-1s-v-ufe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-ufe-2027/)
+- [Создание сайтов в Уфе для пасек и производителей мёда](./sozdanie-saytov-v-ufe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-ufe-2027/)
+- [Настройка 1С в Волгограде для консервных и овощеперерабатывающих производств](./nastroyka-1s-v-volgograde-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-volgograde-2027/)
+- [Создание сайтов в Волгограде для кондиционеров и услуг в жару](./sozdanie-saytov-v-volgograde-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-volgograde-2027/)
 - [Программа для учета электроэнергии по арендаторам: счетчики, доли и счета](./programma-ucheta-elektroenergii-po-arendatoram-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-elektroenergii-po-arendatoram-2027/)
 - [Программа для входного контроля материалов: партии, замеры, карантин и претензии](./programma-vhodnogo-kontrolya-materialov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-vhodnogo-kontrolya-materialov-2027/)
 - [Программа для внутреннего контроля: план проверок, замечания и повторные нарушения](./programma-vnutrennego-kontrolya-proverki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-vnutrennego-kontrolya-proverki-2027/)
