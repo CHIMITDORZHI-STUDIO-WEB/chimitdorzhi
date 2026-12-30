@@ -4,7 +4,7 @@
 const fs = require('fs');
 const path = require('path');
 const MORE = require('./blog-mn-more.js');
-const ARTICLES = [...require('./blog-mn-data.js'), ...require('./blog-mn-data2.js'), ...require('./blog-mn-data3.js')].map((a) => {
+const ARTICLES = [...require('./blog-mn-data.js'), ...require('./blog-mn-data2.js'), ...require('./blog-mn-data3.js'), ...require('./blog-mn-data4.js')].map((a) => {
   // дополнительные разделы встают перед «Хэзээ хэрэггүй»
   const i = a.sections.findIndex(([id]) => id === 'heregguui');
   return { ...a, sections: [...a.sections.slice(0, i), ...(MORE[a.slug] || []), ...a.sections.slice(i)] };
