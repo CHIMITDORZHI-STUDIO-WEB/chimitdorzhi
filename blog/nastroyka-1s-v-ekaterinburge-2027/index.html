@@ -151,6 +151,22 @@
         "@type": "Answer",
         "text": "Отметка начала и конца по штрихкоду наряда занимает секунды, вручную набирать не придётся."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Как быть, если срочный заказ вклинился в очередь?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Переналадку и сверхурочные часы относите на срочный заказ, тогда видно, окупает ли его наценка."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Оператор отметил не тот наряд. Что делать?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Мастер переносит часы на правильный заказ, а в документе остаётся след, кто и когда исправил."
+      }
     }
   ]
 }
@@ -451,7 +467,43 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 
 <p>Обрезок листа может уйти в следующий заказ. Карточка остатка с размерами позволяет технологу найти его до того, как снабженец купит новый лист.</p>
 
+<h2 id="s4">Условный разбор партии фланцев</h2>
+
+<p>Допустим, участок взял партию из сорока фланцев. При расчёте цены заложили один лист, двенадцать часов токарки и покрытие на стороне. После сдачи программа кладёт рядом то, что получилось на деле. Цифры ниже выдуманы, чтобы показать сам принцип.</p>
+
+<div class="blog-table"><table>
+<thead><tr><th>Статья</th><th>Заложили</th><th>Вышло</th></tr></thead>
+<tbody>
+<tr><td>Металл</td><td>1 лист</td><td>1 лист и треть второго</td></tr>
+<tr><td>Токарные часы</td><td>12</td><td>17</td></tr>
+<tr><td>Пластины для резцов</td><td>2</td><td>3</td></tr>
+<tr><td>Покрытие</td><td>одна отправка</td><td>две отправки</td></tr>
+</tbody>
+</table></div>
+
+<p>По такой таблице видно, где искать причину: раскрой, режимы резания или возврат деталей гальваникам. Без неё заказ выглядит прибыльным, пока не закончится квартал.</p>
+
+<h2 id="s5">Переделка тоже часть заказа</h2>
+
+<p>Испорченную заготовку часто переделывают молча: берут новый кусок, станок отрабатывает ещё смену, а в учёте ничего не меняется. Заведите для переделки отдельный наряд с той же ссылкой на чертёж и короткой причиной.</p>
+
+<ul>
+<li>Ошибка в чертеже или изменение от заказчика: есть повод пересмотреть цену.</li>
+<li>Брак станочника: повод проверить оснастку и программу.</li>
+<li>Дефект металла: основание для претензии поставщику, нужна плавка из прихода.</li>
+</ul>
+
 <div class="blog-callout blog-callout-info blog-read-next"><i class="ph-fill ph-book-open" aria-hidden="true"></i><div><strong>Читайте дальше по теме</strong><ul><li><a href="/blog/sozdanie-saytov-v-ekaterinburge-2027/">Создание сайтов в Екатеринбурге для промышленных поставщиков</a></li><li><a href="/blog/nastroyka-1s-v-krasnodare-2027/">Настройка 1С в Краснодаре для торговли овощами и фруктами</a></li></ul></div></div>
+<h2 id="s6">Что подправить после отгрузки</h2>
+
+<p>Расхождение плана и факта полезно только тогда, когда из него что-то меняют. Раз в месяц технолог берёт три самых убыточных чертежа и решает: поднять норму, поменять последовательность операций или назвать при повторном обращении другую цену. Повторный заказ через полгода тогда считают по факту прошлого раза, а не по памяти.</p>
+
+<h2 id="s7">Что подготовить перед настройкой нарядов</h2>
+
+<p>Начать можно с малого набора, но он должен быть настоящим. Нужны список станков и участков, формы нарядов, которые сейчас печатают, и два-три чертежа с разной сложностью. Ещё понадобится правило, по которому вы считаете стоимость часа: одна ставка на всех или своя на каждый станок. Если такого правила нет, сначала договоритесь о нём с бухгалтером, иначе программа будет аккуратно считать неверные цифры.</p>
+
+<p>Первую неделю наряды стоит вести параллельно на бумаге и в базе, чтобы увидеть, где мастера пропускают отметки.</p>
+
 <section class="lead lead-art" id="zayavka" aria-labelledby="leadH">
   <div class="lead-intro">
     <p class="lead-h" id="leadH" role="heading" aria-level="2">Настрою учёт по заказам</p>
@@ -485,6 +537,10 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 <p>Участку из десяти человек обычно хватает УНФ с доработкой под наряды. Крупную систему берут, когда планируют загрузку по минутам.</p>
 <h3>Мастера не станут вносить часы.</h3>
 <p>Отметка начала и конца по штрихкоду наряда занимает секунды, вручную набирать не придётся.</p>
+<h3>Как быть, если срочный заказ вклинился в очередь?</h3>
+<p>Переналадку и сверхурочные часы относите на срочный заказ, тогда видно, окупает ли его наценка.</p>
+<h3>Оператор отметил не тот наряд. Что делать?</h3>
+<p>Мастер переносит часы на правильный заказ, а в документе остаётся след, кто и когда исправил.</p>
 
 <h2 id="s-chego-nachat">Проверьте на одном заказе</h2>
 <p>Возьмите недавно закрытый чертёж и выпишите все расходы по нему. Если на это уходит полдня, присылайте список, настроим автоматически. Общий порядок разобран в статье <a href="/blog/nastroyka-proizvodstva-v-1s-s-chego-nachat-2027/">про производство в 1С</a>.</p>
@@ -525,6 +581,30 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
     <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
   </div>
   <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/bitrix24-v-nizhnem-novgorode-2027/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-kanban"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Битрикс24 в Нижнем Новгороде для проектных и ИТ-компаний: часы и этапы</h3>
+  <p>Проект вроде прибыльный, а часов ушло вдвое больше плана.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 30 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/chestnyy-znak-v-1s-v-krasnodare-2027/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-barcode"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Честный знак в Краснодаре для производителей напитков и воды</h3>
+  <p>Линия не должна ждать, пока принтер и программа договорятся.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 30 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
 </a></div>
 </section>
                     
@@ -558,8 +638,12 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
   <ol><li><a href="#s1"><span class="blog-toc-num">01</span> Что прикрепить к заказу</a></li>
 <li><a href="#s2"><span class="blog-toc-num">02</span> Давальческий металл</a></li>
 <li><a href="#s3"><span class="blog-toc-num">03</span> Деловые отходы</a></li>
-<li><a href="#faq"><span class="blog-toc-num">04</span> Вопросы и ответы</a></li>
-<li><a href="#s-chego-nachat"><span class="blog-toc-num">05</span> Проверьте на одном заказе</a></li></ol>
+<li><a href="#s4"><span class="blog-toc-num">04</span> Условный разбор партии фланцев</a></li>
+<li><a href="#s5"><span class="blog-toc-num">05</span> Переделка тоже часть заказа</a></li>
+<li><a href="#s6"><span class="blog-toc-num">06</span> Что подправить после отгрузки</a></li>
+<li><a href="#s7"><span class="blog-toc-num">07</span> Что подготовить перед настройкой нарядов</a></li>
+<li><a href="#faq"><span class="blog-toc-num">08</span> Вопросы и ответы</a></li>
+<li><a href="#s-chego-nachat"><span class="blog-toc-num">09</span> Проверьте на одном заказе</a></li></ol>
 </aside>
             </div>
         </div>

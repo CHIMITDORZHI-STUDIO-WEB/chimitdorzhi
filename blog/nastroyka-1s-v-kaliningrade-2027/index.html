@@ -159,6 +159,14 @@
         "@type": "Answer",
         "text": "Конфигурацию, релиз и пример документа, где не сходится."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Кто меняет ожидаемую дату?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Тот, кто общается с перевозчиком, и в тот же день. Если дату правит кто угодно, ей перестают верить."
+      }
     }
   ]
 }
@@ -465,12 +473,48 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 <li>Обновление после доработок без потери изменений.</li>
 </ul>
 
-<div class="blog-callout blog-callout-info blog-read-next"><i class="ph-fill ph-book-open" aria-hidden="true"></i><div><strong>Читайте дальше по теме</strong><ul><li><a href="/blog/sozdanie-saytov-v-kaliningrade-2027/">Создание сайтов в Калининграде: для города и для всей страны</a></li><li><a href="/blog/chestnyy-znak-v-1s-v-kaliningrade-2027/">Честный знак в 1С в Калининграде: приёмка поставки с материка</a></li></ul></div></div>
 <h2 id="soprovozhdenie">Разовая задача или сопровождение</h2>
 
 <p>Разовую задачу удобно считать по часам. Если правки идут каждую неделю, выгоднее сопровождение с очередью задач.</p>
 
 <p>Для резидентов особой экономической зоны есть отдельный разбор <a href="/blog/1s-dlya-rezidentov-oez-v-kaliningrade-2027/">про раздельный учёт</a>.</p>
+
+<h2 id="s1">Паром задержался, а товар уже обещан</h2>
+
+<p>Условный пример: в пути сорок радиаторов, двадцать пять из них заказаны клиентами. Судно переносят. Менеджер должен за несколько минут увидеть, кому звонить и писать.</p>
+
+<div class="blog-table"><table>
+<thead><tr><th>Что нужно в учёте</th><th>Что это даёт</th></tr></thead>
+<tbody>
+<tr><td>Ожидаемая дата на партии</td><td>Виден новый срок</td></tr>
+<tr><td>Связь заказов клиентов с партией</td><td>Список тех, кого задержка касается</td></tr>
+<tr><td>Свободный остаток в городе</td><td>Можно закрыть срочный заказ</td></tr>
+</tbody>
+</table></div>
+
+<p>Без такой связи новости расходятся по памяти, и часть покупателей узнаёт о задержке сама.</p>
+
+<h2 id="s2">Счёт перевозчика пришёл позже товара</h2>
+
+<p>Груз уже на полке и даже частично продан, а расходы на дорогу ещё не известны. Договоритесь с бухгалтером о порядке: когда вносить счёт, по чему его распределять, по весу, объёму или стоимости, и что делать с уже проданной частью. Один и тот же счёт при разных базах распределения даст разную маржу по товарам, поэтому способ выбирают осознанно и не меняют без причины.</p>
+
+<div class="blog-callout blog-callout-info blog-read-next"><i class="ph-fill ph-book-open" aria-hidden="true"></i><div><strong>Читайте дальше по теме</strong><ul><li><a href="/blog/sozdanie-saytov-v-kaliningrade-2027/">Создание сайтов в Калининграде: для города и для всей страны</a></li><li><a href="/blog/chestnyy-znak-v-1s-v-kaliningrade-2027/">Честный знак в 1С в Калининграде: приёмка поставки с материка</a></li></ul></div></div>
+<h2 id="s3">Проверка на одной поставке</h2>
+
+<p>Прежде чем переносить настройку в рабочую базу, проведите на копии всю цепочку.</p>
+
+<ol>
+<li>Заказ поставщику на две позиции.</li>
+<li>Отгрузка с материка частично.</li>
+<li>Приход и расходы на перевозку.</li>
+<li>Продажа части товара.</li>
+</ol>
+
+<p>После этого сверьте остатки по состояниям и себестоимость с расчётом на листке. Расхождение легче найти на двух строках, чем на тысяче.</p>
+
+<h2 id="s4">Что видит менеджер, когда принимает заказ</h2>
+
+<p>Ему нужна не складская отчётность, а короткий ответ по позиции: сколько свободно сейчас, сколько свободного едет и когда ждать. Эти три значения выводят прямо в подбор товара. Тогда обещание покупателю опирается на учёт, а не на звонок кладовщику. Если дата ожидания уже прошла, а прихода нет, такую строку стоит выделять, чтобы на неё не ссылались.</p>
 
 <section class="lead lead-art" id="zayavka" aria-labelledby="leadH">
   <div class="lead-intro">
@@ -507,6 +551,8 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 <p>Да, в пределах того, что разрешает ваш тариф.</p>
 <h3>Что прислать?</h3>
 <p>Конфигурацию, релиз и пример документа, где не сходится.</p>
+<h3>Кто меняет ожидаемую дату?</h3>
+<p>Тот, кто общается с перевозчиком, и в тот же день. Если дату правит кто угодно, ей перестают верить.</p>
 
 <h2 id="s-chego-nachat">С чего начать</h2>
 <p>Напишите, чем торгуете или что производите и что не сходится сейчас. Связку систем описывает страница про <a href="/predlozheniya/integraciya-sistem/">интеграцию 1С</a>.</p>
@@ -525,7 +571,7 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
                     <section class="blog-related">
   <h2>Читайте также</h2>
   <div class="blog-grid"><a class="blog-card" href="/blog/1s-dlya-rezidentov-oez-v-kaliningrade-2027/" data-category="development" data-clicks="0">
-  <span class="blog-card-fresh">Свежее</span>
+  
   <div class="blog-card-icon"><i class="ph-fill ph-database"></i></div>
   <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
   <h3>1С для резидентов ОЭЗ в Калининграде: раздельный учёт по инвестпроекту</h3>
@@ -537,7 +583,7 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
   <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
 </a>
 <a class="blog-card" href="/blog/nastroyka-1s-v-sovetske-chernyahovske-i-guseve-2027/" data-category="development" data-clicks="0">
-  <span class="blog-card-fresh">Свежее</span>
+  
   <div class="blog-card-icon"><i class="ph-fill ph-database"></i></div>
   <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
   <h3>Настройка 1С в Советске, Черняховске и Гусеве: удалённо</h3>
@@ -581,8 +627,12 @@ ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:tr
 <li><a href="#sebestoimost"><span class="blog-toc-num">02</span> Себестоимость с доставкой</a></li>
 <li><a href="#chasto"><span class="blog-toc-num">03</span> Что ещё просят</a></li>
 <li><a href="#soprovozhdenie"><span class="blog-toc-num">04</span> Разовая задача или сопровождение</a></li>
-<li><a href="#faq"><span class="blog-toc-num">05</span> Частые вопросы</a></li>
-<li><a href="#s-chego-nachat"><span class="blog-toc-num">06</span> С чего начать</a></li></ol>
+<li><a href="#s1"><span class="blog-toc-num">05</span> Паром задержался, а товар уже обещан</a></li>
+<li><a href="#s2"><span class="blog-toc-num">06</span> Счёт перевозчика пришёл позже товара</a></li>
+<li><a href="#s3"><span class="blog-toc-num">07</span> Проверка на одной поставке</a></li>
+<li><a href="#s4"><span class="blog-toc-num">08</span> Что видит менеджер, когда принимает заказ</a></li>
+<li><a href="#faq"><span class="blog-toc-num">09</span> Частые вопросы</a></li>
+<li><a href="#s-chego-nachat"><span class="blog-toc-num">10</span> С чего начать</a></li></ol>
 </aside>
             </div>
         </div>
