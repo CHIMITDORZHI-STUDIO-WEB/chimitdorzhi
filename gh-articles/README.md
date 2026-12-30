@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3564**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3586**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2315,6 +2315,28 @@
 - [Создание сайтов в Уфе для пасек и производителей мёда](./sozdanie-saytov-v-ufe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-ufe-2027/)
 - [Настройка 1С в Волгограде для консервных и овощеперерабатывающих производств](./nastroyka-1s-v-volgograde-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-volgograde-2027/)
 - [Создание сайтов в Волгограде для кондиционеров и услуг в жару](./sozdanie-saytov-v-volgograde-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-volgograde-2027/)
+- [Битрикс24 в Екатеринбурге: очередь на инженерный расчёт в продажах оборудования](./bitrix24-v-ekaterinburge-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-ekaterinburge-2027/)
+- [Честный знак в Екатеринбурге: маркировка для продавцов на маркетплейсах](./chestnyy-znak-v-1s-v-ekaterinburge-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-ekaterinburge-2027/)
+- [Битрикс24 в Краснодаре для агентств недвижимости и переезжающих клиентов](./bitrix24-v-krasnodare-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-krasnodare-2027/)
+- [Честный знак в Краснодаре для производителей напитков и воды](./chestnyy-znak-v-1s-v-krasnodare-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-krasnodare-2027/)
+- [Битрикс24 в Нижнем Новгороде для проектных и ИТ-компаний: часы и этапы](./bitrix24-v-nizhnem-novgorode-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-nizhnem-novgorode-2027/)
+- [Честный знак в Нижнем Новгороде для магазинов одежды и обуви: возвраты и перемаркировка](./chestnyy-znak-v-1s-v-nizhnem-novgorode-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-nizhnem-novgorode-2027/)
+- [Битрикс24 в Ростове-на-Дону для дистрибьюторов: долг клиента прямо в сделке](./bitrix24-v-rostove-na-donu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-rostove-na-donu-2027/)
+- [Честный знак в Ростове-на-Дону для оптовых складов и мелких покупателей](./chestnyy-znak-v-1s-v-rostove-na-donu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-rostove-na-donu-2027/)
+- [Битрикс24 в Казани: обращения на двух языках и из нескольких каналов](./bitrix24-v-kazani-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-kazani-2027/)
+- [Честный знак в Казани для магазинов косметики и парфюмерии: тестеры и наборы](./chestnyy-znak-v-1s-v-kazani-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-kazani-2027/)
+- [Битрикс24 в Перми для служб выездного обслуживания: кто едет и куда](./bitrix24-v-permi-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-permi-2027/)
+- [Честный знак в Перми для шинных центров и автомагазинов](./chestnyy-znak-v-1s-v-permi-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-permi-2027/)
+- [Битрикс24 в Челябинске для участия в тендерах: сроки и комплект документов](./bitrix24-v-chelyabinske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-chelyabinske-2027/)
+- [Честный знак в Челябинске для зоомагазинов: корма и ветпрепараты](./chestnyy-znak-v-1s-v-chelyabinske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-chelyabinske-2027/)
+- [Битрикс24 в Самаре для автосервисов: повторные визиты и напоминания о ТО](./bitrix24-v-samare-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-samare-2027/)
+- [Честный знак в Самаре для интернет-магазинов с доставкой курьером](./chestnyy-znak-v-1s-v-samare-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-samare-2027/)
+- [Битрикс24 в Воронеже для гарантийной службы производителя оборудования](./bitrix24-v-voronezhe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-voronezhe-2027/)
+- [Честный знак в Воронеже для складов, где лежит чужой маркированный товар](./chestnyy-znak-v-1s-v-voronezhe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-voronezhe-2027/)
+- [Битрикс24 в Уфе для набора персонала в сервисные бригады](./bitrix24-v-ufe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-ufe-2027/)
+- [Честный знак в Уфе: разбор накопившихся расхождений по кодам](./chestnyy-znak-v-1s-v-ufe-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-ufe-2027/)
+- [Битрикс24 в Волгограде для окон и потолков: замеры, монтажи и долгий город](./bitrix24-v-volgograde-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bitrix24-v-volgograde-2027/)
+- [Честный знак в Волгограде с нуля: что сделать предпринимателю по шагам](./chestnyy-znak-v-1s-v-volgograde-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chestnyy-znak-v-1s-v-volgograde-2027/)
 - [Программа для учета электроэнергии по арендаторам: счетчики, доли и счета](./programma-ucheta-elektroenergii-po-arendatoram-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-elektroenergii-po-arendatoram-2027/)
 - [Программа для входного контроля материалов: партии, замеры, карантин и претензии](./programma-vhodnogo-kontrolya-materialov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-vhodnogo-kontrolya-materialov-2027/)
 - [Программа для внутреннего контроля: план проверок, замечания и повторные нарушения](./programma-vnutrennego-kontrolya-proverki-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-vnutrennego-kontrolya-proverki-2027/)
