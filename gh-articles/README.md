@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3427**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3437**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -1435,6 +1435,15 @@
 - [Диспетчеризация котельной: что выводить на экран, аварии, журнал и нормы](./dispetcherizaciya-kotelnoy-udalennyy-kontrol-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dispetcherizaciya-kotelnoy-udalennyy-kontrol-2027/)
 - [Системы оплаты парковок: въезд, тарифы, QR, касса и своя программа](./sistema-oplaty-parkovki-svoya-programma-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sistema-oplaty-parkovki-svoya-programma-2027/)
 - [Зарядная станция для электромобилей в бизнесе: приложение, OCPP и оплата](./svoy-servis-zaryadnyh-stanciy-dlya-elektromobiley-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoy-servis-zaryadnyh-stanciy-dlya-elektromobiley-2027/)
+- [Хорриот: вход, сроки и свой учет скота без двойного ввода](./horriot-i-uchet-skota-v-hozyaystve-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/horriot-i-uchet-skota-v-hozyaystve-2027/)
+- [СДИЗ ФГИС «Зерно» из учетной программы: сроки и настройка обмена](./fgis-zerno-i-sdiz-iz-uchetnoy-programmy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/fgis-zerno-i-sdiz-iz-uchetnoy-programmy-2027/)
+- [ФГИС «Сатурн» и журнал обработок полей с телефона агронома](./fgis-saturn-zhurnal-obrabotok-poley-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/fgis-saturn-zhurnal-obrabotok-poley-2027/)
+- [Путевой лист трактора в программе: когда нужен и что заполняется само](./putevoy-list-traktora-v-programme-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/putevoy-list-traktora-v-programme-2027/)
+- [Учетный лист тракториста и сдельная зарплата: нормы, расценки и перенос в 1С](./uchetnyy-list-traktorista-i-sdelnaya-zarplata-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchetnyy-list-traktorista-i-sdelnaya-zarplata-2027/)
+- [Сайт фермерского хозяйства с заказами: сезон, весовой товар и доставка](./sayt-fermerskogo-hozyaystva-s-zakazami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-fermerskogo-hozyaystva-s-zakazami-2027/)
+- [Автоматизация фермы: датчики, тревоги и контроль с телефона](./avtomatizaciya-fermy-datchiki-i-kontrol-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/avtomatizaciya-fermy-datchiki-i-kontrol-2027/)
+- [Автоматизация теплицы: полив, климат, тревоги и журнал](./avtomatizaciya-teplicy-poliv-i-klimat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/avtomatizaciya-teplicy-poliv-i-klimat-2027/)
+- [Программа для КФХ: учет расходов, урожая, склада и продаж](./programma-dlya-kfh-uchet-rashodov-i-urozhaya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-kfh-uchet-rashodov-i-urozhaya-2027/)
 - [1С ГИС ЖКХ: интеграция и выгрузка без ручного ввода для УК и ТСЖ](./vygruzka-iz-1c-v-gis-zhkh-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vygruzka-iz-1c-v-gis-zhkh-bez-ruchnogo-vvoda-2026/)
 - [ГЛОНАСС и 1С: пробег и заправки в путевые листы без ручного ввода](./glonass-i-1c-probeg-i-putevye-listy-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/glonass-i-1c-probeg-i-putevye-listy-2026/)
 - [Интеграция Яндекс Еды с iiko и 1С: заказы без ручного ввода](./yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandeks-eda-iiko-1c-zakazy-bez-ruchnogo-vvoda-2026/)
@@ -2308,6 +2317,7 @@
 - [Программа для турникетов 2027: проходы, гости, подрядчики и табель в 1С:ЗУП](./programma-dlya-turniketov-prohody-tabel-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-turniketov-prohody-tabel-1s-2027/)
 - [Программы для электронного табло 2027: расписание, группы экранов и данные из своих систем](./programma-dlya-elektronnogo-tablo-upravlenie-ekranami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-elektronnogo-tablo-upravlenie-ekranami-2027/)
 - [Программа обслуживания лифтов 2027: заявки, осмотры, акты и отчет управляющей компании](./programma-obsluzhivaniya-liftov-zayavki-osmotry-akty-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-obsluzhivaniya-liftov-zayavki-osmotry-akty-2027/)
+- [1С для сельского хозяйства: готовые решения и что дорабатывают](./dorabotka-1s-dlya-selhozpredpriyatiya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-dlya-selhozpredpriyatiya-2027/)
 - [Перевод программы на русский язык: переводчик или доработка](./perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026/)
 - [Переписать программу или доработать старую: как не потерять данные](./perepisat-staruyu-programmu-bez-poteri-dannyh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perepisat-staruyu-programmu-bez-poteri-dannyh-2026/)
 - [Перевод интерфейса приложения на другой язык: если тексты в коде](./perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026/)
