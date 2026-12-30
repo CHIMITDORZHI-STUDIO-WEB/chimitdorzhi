@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3452**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3465**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2333,6 +2333,19 @@
 - [Создание сайтов во Владивостоке: что заказать поставщику](./sozdanie-saytov-vo-vladivostoke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-vo-vladivostoke-2027/)
 - [Создание сайтов в Якутске: слабая связь, доставка, два языка](./sozdanie-saytov-v-yakutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-yakutske-2027/)
 - [Настройка 1С в Анадыре и на Чукотке: завоз и слабая связь](./nastroyka-1s-v-anadyre-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-anadyre-2027/)
+- [Настройка 1С в Новосибирске: склад, опт и маржа](./nastroyka-1s-v-novosibirske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-novosibirske-2027/)
+- [Настройка 1С в Красноярске: вахта, объекты и производство](./nastroyka-1s-v-krasnoyarske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-krasnoyarske-2027/)
+- [Настройка 1С в Барнауле: партии, сроки годности и госсистемы](./nastroyka-1s-v-barnaule-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-barnaule-2027/)
+- [Настройка 1С в Кемерове и Новокузнецке: наряды, техника, акты](./nastroyka-1s-v-kemerovo-i-novokuznecke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-kemerovo-i-novokuznecke-2027/)
+- [Настройка 1С в Омске: себестоимость и производство](./nastroyka-1s-v-omske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-omske-2027/)
+- [Настройка 1С в Томске: услуги, проекты и учёт времени](./nastroyka-1s-v-tomske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-tomske-2027/)
+- [Настройка 1С в Абакане: несколько точек, касса и зарплата](./nastroyka-1s-v-abakane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-abakane-2027/)
+- [Настройка 1С в Кызыле: с чего начать небольшой организации](./nastroyka-1s-v-kyzyle-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-kyzyle-2027/)
+- [Настройка 1С в Элисте: зарплата и учёт в хозяйстве](./nastroyka-1s-v-eliste-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-eliste-2027/)
+- [Настройка 1С в Горно-Алтайске: турбазы, предоплаты и сезон](./nastroyka-1s-v-gorno-altayske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-gorno-altayske-2027/)
+- [Создание сайтов в Новосибирске для опта и дистрибуции](./sozdanie-saytov-v-novosibirske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-novosibirske-2027/)
+- [Создание сайтов в Красноярске для производства и подрядчиков](./sozdanie-saytov-v-krasnoyarske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-krasnoyarske-2027/)
+- [Создание сайтов в Барнауле для производителей Алтая](./sozdanie-saytov-v-barnaule-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-barnaule-2027/)
 - [Перевод программы на русский язык: переводчик или доработка](./perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026/)
 - [Переписать программу или доработать старую: как не потерять данные](./perepisat-staruyu-programmu-bez-poteri-dannyh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perepisat-staruyu-programmu-bez-poteri-dannyh-2026/)
 - [Перевод интерфейса приложения на другой язык: если тексты в коде](./perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026/)
