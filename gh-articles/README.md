@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3437**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3445**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2318,6 +2318,14 @@
 - [Программы для электронного табло 2027: расписание, группы экранов и данные из своих систем](./programma-dlya-elektronnogo-tablo-upravlenie-ekranami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-elektronnogo-tablo-upravlenie-ekranami-2027/)
 - [Программа обслуживания лифтов 2027: заявки, осмотры, акты и отчет управляющей компании](./programma-obsluzhivaniya-liftov-zayavki-osmotry-akty-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-obsluzhivaniya-liftov-zayavki-osmotry-akty-2027/)
 - [1С для сельского хозяйства: готовые решения и что дорабатывают](./dorabotka-1s-dlya-selhozpredpriyatiya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-1s-dlya-selhozpredpriyatiya-2027/)
+- [Настройка 1С в Иркутске, Ангарске и Братске: услуги удалённо](./nastroyka-1s-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-irkutske-2027/)
+- [Настройка 1С в Хабаровске и Комсомольске: склад, ERP, зарплата](./nastroyka-1s-v-habarovske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-habarovske-2027/)
+- [Настройка 1С в Благовещенске: импорт из Китая, зерно, зарплата](./nastroyka-1s-v-blagoveshchenske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-blagoveshchenske-2027/)
+- [Настройка 1С в Улан-Удэ: маркировка, розница и зарплата](./nastroyka-1s-v-ulan-ude-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-ulan-ude-2027/)
+- [Настройка 1С на Сахалине: товары в пути, доставка и зарплата](./nastroyka-1s-na-sahaline-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-na-sahaline-2027/)
+- [Настройка 1С в Петропавловске-Камчатском: отчёты и выгрузки](./nastroyka-1s-v-petropavlovske-kamchatskom-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-petropavlovske-kamchatskom-2027/)
+- [Настройка 1С в Магадане: зарплата с северными выплатами и вахта](./nastroyka-1s-v-magadane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-v-magadane-2027/)
+- [Создание сайтов в Хабаровске: что заказать и сколько стоит](./sozdanie-saytov-v-habarovske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sozdanie-saytov-v-habarovske-2027/)
 - [Перевод программы на русский язык: переводчик или доработка](./perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-programmy-na-russkiy-perevodchik-ili-dorabotka-2026/)
 - [Переписать программу или доработать старую: как не потерять данные](./perepisat-staruyu-programmu-bez-poteri-dannyh-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perepisat-staruyu-programmu-bez-poteri-dannyh-2026/)
 - [Перевод интерфейса приложения на другой язык: если тексты в коде](./perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perevod-interfeysa-prilozheniya-stroki-i-yazyki-2026/)
