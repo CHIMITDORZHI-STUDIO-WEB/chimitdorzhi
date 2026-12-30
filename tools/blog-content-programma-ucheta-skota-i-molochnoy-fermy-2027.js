@@ -57,7 +57,7 @@ module.exports = `
 </tbody>
 </table></div>
 
-<p>На странице <a href="https://solutions.1c.ru/catalog/mes-krs/features">1С:Цифрового животноводства</a> среди доильного оборудования названы Dairy Plan, DeLaval и AfiMilk. Для связи с «Хорриотом» у 1С есть <a href="https://solutions.1c.ru/news/985096/">отдельный комплект расширений</a>, он подходит к обеим программам из таблицы. «Плинор» тоже <a href="https://plinor.ru/milking">заявляет обмен с «Хорриотом»</a>. Цены и комплектацию уточняйте у поставщиков.</p>
+<p>На странице <a href="https://solutions.1c.ru/catalog/mes-krs/features">1С:Цифрового животноводства</a> среди доильного оборудования названы Dairy Plan, DeLaval и AfiMilk. Для связи с «Хорриотом» у 1С есть <a href="https://solutions.1c.ru/news/985096/">отдельный комплект расширений</a>, он подходит к обеим программам из таблицы. «Плинор» тоже <a href="https://plinor.ru/milking">заявляет обмен с «Хорриотом»</a>. Цены и комплектацию уточняйте у поставщиков. Как передавать сведения без повторного набора животных, разобрано в статье <a href="/blog/horriot-i-uchet-skota-v-hozyaystve-2027/">про Хорриот и свой учёт стада</a>.</p>
 
 <p>Если кроме фермы у вас поля и техника, посмотрите <a href="/blog/crm-dlya-agrobiznesa-2026/">CRM для агробизнеса</a>. Для пастбищного стада пригодится <a href="/blog/gps-trekking-skota-osheyniki-2026/">GPS-трекинг скота</a>.</p>
 
