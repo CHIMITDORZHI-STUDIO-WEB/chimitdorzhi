@@ -43,8 +43,8 @@ const i18nServices = {
     cn: { n: 'AI 分析与报告', d: 'BI 仪表板、预测模型、AI 销售与财务分析。集成 1C、CRM 和数据库，自动生成管理报告。', pt: '起 80,000 ₽' },
   },
   'business-automation': {
-    en: { n: 'Business process automation', d: 'Sales funnels, automated mailings, document generation, service-to-service integrations, data sync. Reduce manual work by up to 80%.', pt: 'from 60,000 ₽' },
-    cn: { n: '业务流程自动化', d: '销售漏斗、自动邮件、文档生成、服务间集成、数据同步。减少人工工作量最高 80%。', pt: '起 60,000 ₽' },
+    en: { n: 'Business process automation', d: 'Sales funnels, automated mailings, document generation, service-to-service integrations, data sync. Less manual work and fewer data entry errors.', pt: 'from 60,000 ₽' },
+    cn: { n: '业务流程自动化', d: '销售漏斗、自动邮件、文档生成、服务间集成、数据同步。减少手工操作和录入错误。', pt: '起 60,000 ₽' },
   },
   'accounting-automation': {
     en: { n: 'Accounting automation', d: 'AI processing of primary documents, OCR, integration with 1C, banks and marketplaces. EDI, automatic counterparty reconciliation.', pt: 'from 100,000 ₽' },
