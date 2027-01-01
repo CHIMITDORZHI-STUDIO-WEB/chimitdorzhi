@@ -4,7 +4,7 @@ module.exports = [
   card('tinyasr', {
     name: 'TinyASR: распознавание речи на 75 языках в 30 МБ',
     developer: 'dkaraush (репозиторий TelegramMessenger)', country: 'не указана',
-    modality: ['asr'], sizes: '30–38 МБ на модель (около 46 МБ в памяти)', license: 'GPL-3.0: коммерция разрешена, но программа с этой библиотекой должна распространяться с открытым кодом на тех же условиях', commercial: 'conditional',
+    modality: ['asr'], sizes: '30–38 МБ на модель (около 46 МБ в памяти)', license: 'Apache 2.0 (с 29 декабря 2026 года, раньше была GPL-3.0)', commercial: 'yes',
     hardware: ['min'], cpu: true, ru: 'yes', industries: ['dev', 'support', 'media', 'office'],
     summary: 'Очень маленькая библиотека распознавания речи: 75 языков и вариантов письма, включая русский, татарский и монгольский. Работает прямо на телефоне, компьютере или в браузере без сервера, умеет расшифровывать поток на лету и определять язык. Авторы заявляют скорость в 39 раз быстрее реального времени на Galaxy Z Fold7.',
     tasks: ['расшифровка голосовых прямо на устройстве', 'живые субтитры без интернета', 'определение языка записи'],
@@ -17,7 +17,7 @@ module.exports = [
       summary: 'A very small speech recognition library: 75 languages and script variants, Russian, Tatar and Mongolian included. It runs right on a phone, a computer or in the browser with no server, transcribes a live stream and identifies the language. The author reports 39 times faster than real time on a Galaxy Z Fold7.',
       tasks: ['transcribing voice messages on the device', 'live captions without the internet', 'detecting the language of a recording'],
       where: ['mobile apps', 'web apps', 'places without a connection'],
-      license: 'GPL-3.0: commercial use allowed, but software shipped with the library must be released as open source under the same terms', sizes: '30 to 38 MB per model (about 46 MB in memory)', developer: 'dkaraush (TelegramMessenger repository)', country: 'not stated',
+      license: 'Apache 2.0 (since December 29, 2026, GPL-3.0 before that)', sizes: '30 to 38 MB per model (about 46 MB in memory)', developer: 'dkaraush (TelegramMessenger repository)', country: 'not stated',
     },
   }),
   card('pokka', {
