@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3698**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3722**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -164,6 +164,20 @@
 
 ## cases
 
+- [45 роликов о продукте и 24 урока: один ролик — одна боль](./kinly-45-rolikov-o-produkte-i-24-uroka-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kinly-45-rolikov-o-produkte-i-24-uroka-keys-2027/)
+- [Неделя доработок по отзывам: поездки, «Я на месте», помощь с делом и разбор договора](./kinly-poezdka-ya-na-meste-pomoshch-s-delom-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kinly-poezdka-ya-na-meste-pomoshch-s-delom-keys-2027/)
+- [Кто что видит в семейном приложении: ребёнок, бабушка, взрослые](./kinly-roli-v-seme-kto-chto-vidit-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kinly-roli-v-seme-kto-chto-vidit-keys-2027/)
+- [Проверка приложения на взлом перед приёмом денег: десять исправлений за день](./kinly-proverka-bezopasnosti-10-punktov-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kinly-proverka-bezopasnosti-10-punktov-keys-2027/)
+- [Лендинг по болям: 40 ситуаций в шести главах вместо списка функций](./kinly-lending-po-bolyam-40-situaciy-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kinly-lending-po-bolyam-40-situaciy-keys-2027/)
+- [Своя основа онлайн-записи: сайт, бот и панель владельца с одним календарём](./svoya-onlayn-zapis-sayt-bot-panel-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoya-onlayn-zapis-sayt-bot-panel-keys-2027/)
+- [Распознавание голосовых на своём сервере: замер четырёх моделей на 30 живых записях](./raspoznavanie-golosovyh-na-svoem-servere-zamer-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspoznavanie-golosovyh-na-svoem-servere-zamer-keys-2027/)
+- [Выход на Монголию: 37 статей на монгольском и отдельный канал для заявок](./blog-na-mongolskom-37-statey-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/blog-na-mongolskom-37-statey-keys-2027/)
+- [Монгольская империя на карте: границы по годам, походы и вопрос «где был твой род в 1206 году»](./mongolskaya-imperiya-na-karte-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/mongolskaya-imperiya-na-karte-keys-2027/)
+- [Сайт как приложение: иконка на телефоне и уведомления без магазина приложений](./sayt-kak-prilozhenie-ikonka-i-uvedomleniya-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-kak-prilozhenie-ikonka-i-uvedomleniya-keys-2027/)
+- [Сайт при плохой связи: пустой экран 21 секунда превратился в 0,2](./sayt-pri-plohoy-svyazi-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sayt-pri-plohoy-svyazi-keys-2027/)
+- [Две страницы-визитки на своих доменах: ссылки, оплата, почта и статьи](./dve-stranicy-vizitki-na-svoih-domenah-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dve-stranicy-vizitki-na-svoih-domenah-keys-2027/)
+- [Три презентации для переговоров за день: русский, английский и расчёт стоимости](./prezentacii-dlya-peregovorov-na-dvuh-yazykah-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/prezentacii-dlya-peregovorov-na-dvuh-yazykah-keys-2027/)
+- [Демо игры для занятий китайским: найди ошибку в иероглифе](./demo-igry-dlya-zanyatiy-kitayskim-keys-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/demo-igry-dlya-zanyatiy-kitayskim-keys-2027/)
 - [GPS-сервер парка: фильтр бросков на ходу, выбор карт и дополнение листов](./gps-parka-broski-na-hodu-dopolnenie-listov-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/gps-parka-broski-na-hodu-dopolnenie-listov-keys-2026/)
 - [Заказы покупателей, план-факт и перемещения на ТСД поверх 1С для оптовика](./zakazy-pokupateley-plan-fakt-peremeshcheniya-tsd-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zakazy-pokupateley-plan-fakt-peremeshcheniya-tsd-keys-2026/)
 - [Сервер клиента лежал три дня: вернули, сняли копию, выводы про продление](./server-klienta-lezhal-tri-dnya-kopiya-prodlenie-keys-2026.md) · [читать на сайте](https://chimitdorzhi.tech/blog/server-klienta-lezhal-tri-dnya-kopiya-prodlenie-keys-2026/)
@@ -2263,6 +2277,16 @@
 
 ## Разработка
 
+- [Программа для учета доходов и расходов: что выбрать малому бизнесу](./programma-dlya-ucheta-dohodov-i-rashodov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-dohodov-i-rashodov-2027/)
+- [Программа для учета расчетов с контрагентами: долги, сроки и акты сверки](./programma-dlya-ucheta-raschetov-s-kontragentami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-raschetov-s-kontragentami-2027/)
+- [Программа для учета НДС в 2027 году: что считать и где ошибаются](./programma-dlya-ucheta-nds-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-nds-2027/)
+- [Программа для учета запасов: остатки, себестоимость и когда заказывать](./programma-dlya-ucheta-zapasov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-zapasov-2027/)
+- [Программа для учета лекарств: клиника, пансионат и домашняя аптечка](./programma-dlya-ucheta-lekarstv-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-lekarstv-2027/)
+- [Программа для учета чеков: расходы сотрудников, семьи и своего бизнеса](./programma-dlya-ucheta-chekov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-chekov-2027/)
+- [Программа для учета амортизации: бухгалтерский и налоговый расчет](./programma-dlya-ucheta-amortizacii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-amortizacii-2027/)
+- [Программа для учета ТМЦ: склад, материально ответственные и списание](./programma-dlya-ucheta-tovarov-i-materialov-tmc-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-tovarov-i-materialov-tmc-2027/)
+- [Программа для учета проверок: нарушения, сроки и отметки об устранении](./programma-dlya-ucheta-proverok-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-proverok-2027/)
+- [Программа для учета готовой продукции: выпуск, партии и отгрузка](./programma-dlya-ucheta-gotovoy-produkcii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-gotovoy-produkcii-2027/)
 - [Консоль кластера серверов 1С: настройка и что делать, если сервер не виден](./konsol-klastera-serverov-1s-nastrojka-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/konsol-klastera-serverov-1s-nastrojka-2027/)
 - [Обновление сервера 1С: порядок, откат и когда отдать на заказ](./obnovlenie-servera-1s-platformy-poryadok-i-otkat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obnovlenie-servera-1s-platformy-poryadok-i-otkat-2027/)
 - [Перенос сервера 1С на новый сервер: базы, лицензии и пользователи](./perenos-servera-1s-na-novyj-server-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perenos-servera-1s-na-novyj-server-2027/)
