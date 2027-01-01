@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3722**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3732**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2287,6 +2287,16 @@
 - [Программа для учета ТМЦ: склад, материально ответственные и списание](./programma-dlya-ucheta-tovarov-i-materialov-tmc-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-tovarov-i-materialov-tmc-2027/)
 - [Программа для учета проверок: нарушения, сроки и отметки об устранении](./programma-dlya-ucheta-proverok-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-proverok-2027/)
 - [Программа для учета готовой продукции: выпуск, партии и отгрузка](./programma-dlya-ucheta-gotovoy-produkcii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-gotovoy-produkcii-2027/)
+- [CRM для анализа отказов клиентов: как узнать, где теряются заявки](./programma-dlya-analiza-otkazov-klientov-v-crm-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-analiza-otkazov-klientov-v-crm-2027/)
+- [Программа для расчета норм времени: замеры, нормы и сравнение с фактом](./programma-dlya-rascheta-norm-vremeni-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-rascheta-norm-vremeni-2027/)
+- [Программа для планирования производства: очередь заказов, загрузка и сроки](./programma-dlya-planirovaniya-proizvodstva-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-planirovaniya-proizvodstva-2027/)
+- [Программа для планирования закупок: что, когда и сколько заказывать](./programma-dlya-planirovaniya-zakupok-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-planirovaniya-zakupok-2027/)
+- [Программа для календарного планирования: этапы, зависимости и сроки проекта](./programma-dlya-kalendarnogo-planirovaniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-kalendarnogo-planirovaniya-2027/)
+- [Программа для ведения воинского учета в организации: карточки, сроки и сверки](./programma-dlya-vedeniya-voinskogo-ucheta-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-vedeniya-voinskogo-ucheta-2027/)
+- [Программа для расчета сверхурочных: часы, ставки и контроль годового предела](./programma-dlya-rascheta-sverhurochnyh-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-rascheta-sverhurochnyh-2027/)
+- [Программа для расчета НМЦК: источники цен, вариация и обоснование](./programma-dlya-rascheta-nmck-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-rascheta-nmck-2027/)
+- [Программа для составления бюджета компании: статьи, план и факт](./programma-dlya-sostavleniya-byudzheta-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sostavleniya-byudzheta-2027/)
+- [Программа для составления штатного расписания: должности, ставки и вакансии](./programma-dlya-sostavleniya-shtatnogo-raspisaniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sostavleniya-shtatnogo-raspisaniya-2027/)
 - [Консоль кластера серверов 1С: настройка и что делать, если сервер не виден](./konsol-klastera-serverov-1s-nastrojka-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/konsol-klastera-serverov-1s-nastrojka-2027/)
 - [Обновление сервера 1С: порядок, откат и когда отдать на заказ](./obnovlenie-servera-1s-platformy-poryadok-i-otkat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obnovlenie-servera-1s-platformy-poryadok-i-otkat-2027/)
 - [Перенос сервера 1С на новый сервер: базы, лицензии и пользователи](./perenos-servera-1s-na-novyj-server-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perenos-servera-1s-na-novyj-server-2027/)
