@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3732**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3746**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2297,6 +2297,20 @@
 - [Программа для расчета НМЦК: источники цен, вариация и обоснование](./programma-dlya-rascheta-nmck-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-rascheta-nmck-2027/)
 - [Программа для составления бюджета компании: статьи, план и факт](./programma-dlya-sostavleniya-byudzheta-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sostavleniya-byudzheta-2027/)
 - [Программа для составления штатного расписания: должности, ставки и вакансии](./programma-dlya-sostavleniya-shtatnogo-raspisaniya-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-sostavleniya-shtatnogo-raspisaniya-2027/)
+- [Программа для финансового анализа: коэффициенты, динамика и выводы](./programma-dlya-finansovogo-analiza-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-finansovogo-analiza-2027/)
+- [Программа для заполнения КС-2 и КС-3: акты из сметы и факта](./programma-dlya-zapolneniya-ks-2-i-ks-3-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-zapolneniya-ks-2-i-ks-3-2027/)
+- [Программа для ведения номенклатуры дел: индексы, сроки и передача в архив](./programma-dlya-vedeniya-nomenklatury-del-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-vedeniya-nomenklatury-del-2027/)
+- [Программа для расчета затрат: прямые, постоянные и распределение по заказам](./programma-dlya-rascheta-zatrat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-rascheta-zatrat-2027/)
+- [Программа для расчета материалов: нормы расхода, запас и список на закупку](./programma-dlya-rascheta-materialov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-rascheta-materialov-2027/)
+- [Программа для расчета численности персонала: нагрузка, смены и подмены](./programma-dlya-rascheta-chislennosti-personala-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-rascheta-chislennosti-personala-2027/)
+- [Программа для оценки персонала: критерии, анкеты и история развития](./programma-dlya-ocenki-personala-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ocenki-personala-2027/)
+- [Программа для организации мероприятий: задачи, подрядчики, участники и смета](./programma-dlya-organizacii-meropriyatiy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-organizacii-meropriyatiy-2027/)
+- [Программа для проверки смет: объемы, расценки и частые ошибки](./programma-dlya-proverki-smet-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-proverki-smet-2027/)
+- [Программа для анализа продаж: товары, клиенты, менеджеры и сезон](./programma-dlya-analiza-prodazh-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-analiza-prodazh-2027/)
+- [Программа для оценки профессиональных рисков: опасности, карты и меры](./programma-dlya-ocenki-professionalnyh-riskov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ocenki-professionalnyh-riskov-2027/)
+- [Программа для управления рисками: реестр, владельцы и план действий](./programma-dlya-upravleniya-riskami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-upravleniya-riskami-2027/)
+- [Программа для расчета вентиляции: воздухообмен, воздуховоды и предложение клиенту](./programma-dlya-rascheta-ventilyacii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-rascheta-ventilyacii-2027/)
+- [Программа для учета тендеров: сроки подачи, документы, обеспечение и результат](./programma-dlya-ucheta-tenderov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-tenderov-2027/)
 - [Консоль кластера серверов 1С: настройка и что делать, если сервер не виден](./konsol-klastera-serverov-1s-nastrojka-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/konsol-klastera-serverov-1s-nastrojka-2027/)
 - [Обновление сервера 1С: порядок, откат и когда отдать на заказ](./obnovlenie-servera-1s-platformy-poryadok-i-otkat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obnovlenie-servera-1s-platformy-poryadok-i-otkat-2027/)
 - [Перенос сервера 1С на новый сервер: базы, лицензии и пользователи](./perenos-servera-1s-na-novyj-server-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/perenos-servera-1s-na-novyj-server-2027/)
