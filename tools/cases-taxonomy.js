@@ -28,6 +28,20 @@ const INDUSTRIES = [
 
 // slug: [type, ind]
 const MAP = {
+  'kinly-45-rolikov-o-produkte-i-24-uroka-keys-2027': ['doc', 'it'],
+  'kinly-poezdka-ya-na-meste-pomoshch-s-delom-keys-2027': ['bot', 'it'],
+  'kinly-roli-v-seme-kto-chto-vidit-keys-2027': ['platform', 'it'],
+  'kinly-proverka-bezopasnosti-10-punktov-keys-2027': ['doc', 'it'],
+  'kinly-lending-po-bolyam-40-situaciy-keys-2027': ['site', 'it'],
+  'svoya-onlayn-zapis-sayt-bot-panel-keys-2027': ['platform', 'beauty'],
+  'raspoznavanie-golosovyh-na-svoem-servere-zamer-keys-2027': ['ai', 'it'],
+  'blog-na-mongolskom-37-statey-keys-2027': ['site', 'services'],
+  'mongolskaya-imperiya-na-karte-keys-2027': ['platform', 'culture'],
+  'sayt-kak-prilozhenie-ikonka-i-uvedomleniya-keys-2027': ['platform', 'culture'],
+  'sayt-pri-plohoy-svyazi-keys-2027': ['platform', 'culture'],
+  'dve-stranicy-vizitki-na-svoih-domenah-keys-2027': ['site', 'services'],
+  'prezentacii-dlya-peregovorov-na-dvuh-yazykah-keys-2027': ['doc', 'services'],
+  'demo-igry-dlya-zanyatiy-kitayskim-keys-2027': ['game', 'culture'],
   'gps-parka-broski-na-hodu-dopolnenie-listov-keys-2026': ['platform', 'auto'],
   'zakazy-pokupateley-plan-fakt-peremeshcheniya-tsd-keys-2026': ['platform', 'retail'],
   'server-klienta-lezhal-tri-dnya-kopiya-prodlenie-keys-2026': ['platform', 'services'],

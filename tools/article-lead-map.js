@@ -145,6 +145,7 @@ Object.assign(MAP, require('./article-lead-map-25.js')({ os, LLM }));
 Object.assign(MAP, require('./article-lead-map-26.js')({ os, LLM }));
 Object.assign(MAP, require('./article-lead-map-27.js')({ os, LLM }));
 Object.assign(MAP, require('./article-lead-map-28.js')({ os, LLM }));
+Object.assign(MAP, require('./article-lead-map-29.js')({ os, LLM }));
 Object.assign(MAP, require('./article-lead-map-regiony.js')());
 Object.assign(MAP, require('./article-lead-map-regiony-dfo.js')());
 Object.assign(MAP, require('./article-lead-map-chukotka.js')());
