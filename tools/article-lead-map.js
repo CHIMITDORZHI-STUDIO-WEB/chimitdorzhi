@@ -168,6 +168,7 @@ Object.assign(MAP, require('./article-lead-map-36.js')());
 Object.assign(MAP, require('./article-lead-map-37.js')());
 Object.assign(MAP, require('./article-lead-map-38.js')());
 Object.assign(MAP, require('./article-lead-map-39.js')());
+Object.assign(MAP, require('./article-lead-map-etrn-markirovka.js')());
 Object.assign(MAP, require('./article-lead-map-ai-dodelka.js')({ os, LLM }));
 const priceOf = (p) => {
   if (/₽/.test(p)) return p;
