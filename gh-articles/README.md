@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3894**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3898**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2421,6 +2421,10 @@
 - [Маркировка кабеля: что попадает, сроки и продажа отрезами](./markirovka-kabelya-v-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/markirovka-kabelya-v-1s-2027/)
 - [Разрешительный режим в 1С: настройка и разбор отказов на кассе](./razreshitelnyy-rezhim-v-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razreshitelnyy-rezhim-v-1s-2027/)
 - [Маркировка 2027: календарь новых групп и дат](./markirovka-2027-kalendar-grupp-i-dat.md) · [читать на сайте](https://chimitdorzhi.tech/blog/markirovka-2027-kalendar-grupp-i-dat/)
+- [Настройка ЭТрН под ключ: что входит и сколько стоит](./nastroyka-etrn-pod-klyuch-chto-vhodit-i-cena-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-etrn-pod-klyuch-chto-vhodit-i-cena-2027/)
+- [ЭТрН в 1С через СБИС, Контур или Астрал: что выбрать и проверить](./etrn-v-1s-cherez-sbis-kontur-astral-chto-vybrat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/etrn-v-1s-cherez-sbis-kontur-astral-chto-vybrat-2027/)
+- [Контроль неподписанных ЭТрН: напоминания водителям и складу в мессенджер](./kontrol-nepodpisannyh-etrn-napominaniya-voditelyam-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kontrol-nepodpisannyh-etrn-napominaniya-voditelyam-2027/)
+- [Настройка 1С под «Честный знак»: цена и что входит](./nastroyka-1s-pod-chestnyy-znak-cena-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-1s-pod-chestnyy-znak-cena-2027/)
 - [Корзина на сайт от нейросети: что доделать до оплаты](./korzina-i-oplata-na-sayte-sobrannom-s-ii-chto-dodelat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/korzina-i-oplata-na-sayte-sobrannom-s-ii-chto-dodelat-2027/)
 - [Сделать личный кабинет на сайте от нейросети и не открыть чужие данные](./lichnyy-kabinet-v-proekte-ot-neyroseti-kak-dobavit-i-ne-otkryt-chuzhie-dannye-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/lichnyy-kabinet-v-proekte-ot-neyroseti-kak-dobavit-i-ne-otkryt-chuzhie-dannye-2027/)
 - [Письма с сайта не приходят: где теряются заявки и формы](./zayavki-s-sayta-ne-prihodyat-gde-teryayutsya-pisma-i-formy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zayavki-s-sayta-ne-prihodyat-gde-teryayutsya-pisma-i-formy-2027/)
