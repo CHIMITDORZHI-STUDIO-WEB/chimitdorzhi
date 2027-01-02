@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3746**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3754**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2277,6 +2277,14 @@
 
 ## Разработка
 
+- [Настройка онлайн-кассы в Улан-Удэ: от покупки до первого чека](./nastroyka-onlayn-kassy-v-ulan-ude-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-onlayn-kassy-v-ulan-ude-2027/)
+- [Подключение ЭДО в Улан-Удэ: оператор, подпись и обмен с поставщиками](./podklyuchenie-edo-v-ulan-ude-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/podklyuchenie-edo-v-ulan-ude-2027/)
+- [Настройка ЕГАИС в Улан-Удэ: подключение магазина и кафе по шагам](./nastroyka-egais-v-ulan-ude-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-egais-v-ulan-ude-2027/)
+- [Программа учета товара в Улан-Удэ: магазин, склад и сайт с одними остатками](./programma-ucheta-tovara-v-ulan-ude-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-tovara-v-ulan-ude-2027/)
+- [Настройка онлайн-кассы в Чите: разбор поломок, ошибок ОФД и замены накопителя](./nastroyka-onlayn-kassy-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-onlayn-kassy-v-chite-2027/)
+- [Подключение ЭДО в Чите для перевозок и поставок: накладные, подписи, водители](./podklyuchenie-edo-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/podklyuchenie-edo-v-chite-2027/)
+- [ЕГАИС в Чите не работает: накладные не приходят, УТМ и ключ](./nastroyka-egais-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-egais-v-chite-2027/)
+- [Программа учета товара в Чите: товар в пути, партии и настоящая себестоимость](./programma-ucheta-tovara-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-tovara-v-chite-2027/)
 - [Программа для учета доходов и расходов: что выбрать малому бизнесу](./programma-dlya-ucheta-dohodov-i-rashodov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-dohodov-i-rashodov-2027/)
 - [Программа для учета расчетов с контрагентами: долги, сроки и акты сверки](./programma-dlya-ucheta-raschetov-s-kontragentami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-raschetov-s-kontragentami-2027/)
 - [Программа для учета НДС в 2027 году: что считать и где ошибаются](./programma-dlya-ucheta-nds-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-nds-2027/)
