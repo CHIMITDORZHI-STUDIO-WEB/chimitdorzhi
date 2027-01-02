@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3876**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3880**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -49,6 +49,10 @@
 - [Распознавание лиц и подсчет посетителей в Калининграде: что можно](./videoanalitika-i-raspoznavanie-lic-na-kamerah-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/videoanalitika-i-raspoznavanie-lic-na-kamerah-v-kaliningrade-2027/)
 - [Распознавание накладных и счетов в Иркутске: из фото в 1С](./raspoznavanie-nakladnyh-i-schetov-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspoznavanie-nakladnyh-i-schetov-v-irkutske-2027/)
 - [Распознавание накладных и счетов в Калининграде: очередь без ручного ввода](./raspoznavanie-nakladnyh-i-schetov-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspoznavanie-nakladnyh-i-schetov-v-kaliningrade-2027/)
+- [Сервер для ИИ и ИИ-агента: какое железо взять, купить или арендовать](./kakoy-server-dlya-ii-kupit-ili-arendovat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kakoy-server-dlya-ii-kupit-ili-arendovat-2027/)
+- [Настройка Ollama на сервере компании под ключ: что менять после установки](./nastroyka-ollama-na-servere-kompanii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-ollama-na-servere-kompanii-2027/)
+- [Корпоративная нейросеть: один доступ для всех сотрудников и права на документы](./korporativnaya-neyroset-dlya-vseh-sotrudnikov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/korporativnaya-neyroset-dlya-vseh-sotrudnikov-2027/)
+- [Нейросеть для анализа документов на своем сервере: файлы не уходят наружу](./neyroset-dlya-analiza-dokumentov-na-svoem-servere-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/neyroset-dlya-analiza-dokumentov-na-svoem-servere-2027/)
 - [RAG система на заказ: цена, состав работ и расчет на 1200 файлов](./rag-sistema-na-zakaz-cena-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rag-sistema-na-zakaz-cena-2027/)
 - [Внедрение ИИ в бизнес: этапы, сроки и сколько стоит](./vnedrenie-ii-v-biznes-etapy-sroki-stoimost-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnedrenie-ii-v-biznes-etapy-sroki-stoimost-2027/)
 - [ИИ в 1С: что уже можно сделать и с чего начать](./ii-v-1s-chto-mozhno-sdelat-i-s-chego-nachat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-v-1s-chto-mozhno-sdelat-i-s-chego-nachat-2027/)
