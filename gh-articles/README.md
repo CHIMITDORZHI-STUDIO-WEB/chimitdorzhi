@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3764**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3793**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2295,6 +2295,35 @@
 - [Учет производства по заказам в Чите: этапы, наряды и сроки](./programma-ucheta-proizvodstva-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-proizvodstva-v-chite-2027/)
 - [Настройка ТСД в Улан-Удэ: терминал в магазине и на складе](./nastroyka-tsd-v-ulan-ude-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-tsd-v-ulan-ude-2027/)
 - [Настройка ТСД в Чите: склад, где пропадает связь](./nastroyka-tsd-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-tsd-v-chite-2027/)
+- [Настройка ЕГАИС в Иркутске и области: магазины, кафе и разлив](./nastroyka-egais-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-egais-v-irkutske-2027/)
+- [Программа учета товара в Иркутске: выбрать, настроить, не бросить](./programma-ucheta-tovara-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-tovara-v-irkutske-2027/)
+- [Настройка iiko в Иркутске: меню, склад и отчеты владельца](./nastroyka-iiko-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-iiko-v-irkutske-2027/)
+- [Электронные транспортные накладные в Иркутске: переход без простоев](./elektronnye-transportnye-nakladnye-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/elektronnye-transportnye-nakladnye-v-irkutske-2027/)
+- [Настройка Яндекс Директа в Иркутске: заявки, а не клики](./yandex-direkt-irkutsk-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandex-direkt-irkutsk-2027/)
+- [Настройка онлайн-кассы в Иркутске и области удаленно](./nastroyka-onlayn-kassy-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-onlayn-kassy-v-irkutske-2027/)
+- [Подключение ЭДО в Иркутске: подпись, оператор и роуминг](./podklyuchenie-edo-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/podklyuchenie-edo-v-irkutske-2027/)
+- [Учет древесины в Иркутской области: ФГИС ЛК и свой склад](./uchet-drevesiny-fgis-lk-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-drevesiny-fgis-lk-v-irkutske-2027/)
+- [Настройка ЕГАИС в Калининграде: поставки морем и сезон на побережье](./nastroyka-egais-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-egais-v-kaliningrade-2027/)
+- [Программа учета товара в Калининграде: склад, партии и товар в пути](./programma-ucheta-tovara-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-tovara-v-kaliningrade-2027/)
+- [Настройка iiko в Калининграде: кафе, гостиницы и сезон у моря](./nastroyka-iiko-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-iiko-v-kaliningrade-2027/)
+- [ФГИС «Зерно» в Калининградской области: СДИЗ из своего учета](./fgis-zerno-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/fgis-zerno-v-kaliningrade-2027/)
+- [Настройка Яндекс Директа в Калининграде: местные и туристы отдельно](./yandex-direkt-kaliningrad-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/yandex-direkt-kaliningrad-2027/)
+- [Электронные транспортные накладные в Калининграде: порт, паром, склад](./elektronnye-transportnye-nakladnye-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/elektronnye-transportnye-nakladnye-v-kaliningrade-2027/)
+- [Настройка онлайн-кассы в Калининграде: точки у моря и в городе](./nastroyka-onlayn-kassy-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-onlayn-kassy-v-kaliningrade-2027/)
+- [ФГИС «Зерно» в Амурской области: соя, зерно и СДИЗ из своего учета](./fgis-zerno-v-blagoveshchenske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/fgis-zerno-v-blagoveshchenske-2027/)
+- [Настройка ЕГАИС в Благовещенске и Амурской области](./nastroyka-egais-v-blagoveshchenske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-egais-v-blagoveshchenske-2027/)
+- [Программа учета товара в Благовещенске: склад, поставки из Китая, опт](./programma-ucheta-tovara-v-blagoveshchenske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-tovara-v-blagoveshchenske-2027/)
+- [Настройка ЕГАИС на Сахалине: удаленно, с учетом островной логистики](./nastroyka-egais-na-sahaline-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-egais-na-sahaline-2027/)
+- [Программа учета товара на Сахалине: запас с учетом моря и погоды](./programma-ucheta-tovara-na-sahaline-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-tovara-na-sahaline-2027/)
+- [Настройка ЕГАИС на Камчатке: Петропавловск, Елизово и поселки](./nastroyka-egais-na-kamchatke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-egais-na-kamchatke-2027/)
+- [Программа учета товара на Камчатке: запас на месяцы вперед](./programma-ucheta-tovara-na-kamchatke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-tovara-na-kamchatke-2027/)
+- [Настройка онлайн-кассы на Камчатке: магазины, туры и сезонные точки](./nastroyka-onlayn-kassy-na-kamchatke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-onlayn-kassy-na-kamchatke-2027/)
+- [Настройка ЕГАИС в Магадане и поселках области](./nastroyka-egais-v-magadane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-egais-v-magadane-2027/)
+- [Программа учета товара в Магадане: завоз, склад и точки на трассе](./programma-ucheta-tovara-v-magadane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-tovara-v-magadane-2027/)
+- [Настройка онлайн-кассы в Магадане и на Колыме](./nastroyka-onlayn-kassy-v-magadane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-onlayn-kassy-v-magadane-2027/)
+- [Настройка ЕГАИС в Кызыле и районах Тувы](./nastroyka-egais-v-kyzyle-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-egais-v-kyzyle-2027/)
+- [Программа учета товара в Кызыле: магазин, склад и товар под запись](./programma-ucheta-tovara-v-kyzyle-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-tovara-v-kyzyle-2027/)
+- [Настройка онлайн-кассы в Кызыле и селах Тувы](./nastroyka-onlayn-kassy-v-kyzyle-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-onlayn-kassy-v-kyzyle-2027/)
 - [Программа для учета доходов и расходов: что выбрать малому бизнесу](./programma-dlya-ucheta-dohodov-i-rashodov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-dohodov-i-rashodov-2027/)
 - [Программа для учета расчетов с контрагентами: долги, сроки и акты сверки](./programma-dlya-ucheta-raschetov-s-kontragentami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-raschetov-s-kontragentami-2027/)
 - [Программа для учета НДС в 2027 году: что считать и где ошибаются](./programma-dlya-ucheta-nds-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-nds-2027/)
