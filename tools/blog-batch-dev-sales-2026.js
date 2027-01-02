@@ -105,7 +105,7 @@ module.exports = [
     toc: T([{ id: 'chto-eto', text: 'Что такое парсер' }, { id: 'primery', text: 'Что обычно парсят' }, { id: 'legalno', text: 'Что законно, а что нет' }, { id: 'cena', text: 'Сроки и цена' }]),
     relatedSlugs: ['napisat-skript-na-zakaz-2026', 'integraciya-api-na-zakaz-2026', 'zaschita-sayta-ot-parsinga'] }),
 
-  E({ slug: 'dorabotka-sayta-2026', heroIcon: 'ph-fill ph-wrench',
+  E({ slug: 'dorabotka-sayta-2026', dateModified: '2027-01-02', heroIcon: 'ph-fill ph-wrench',
     servicesOffer: SVC_DEV, ctaInternal: CTA_DEV,
     title: 'Доработка сайта: доделать за прошлым исполнителем',
     metaTitle: 'Доработка сайта: доделать за исполнителем',
@@ -113,7 +113,7 @@ module.exports = [
     metaKeywords: 'доработка сайта, доделать сайт за фрилансером, доработка чужого сайта, починить сайт, поддержка сайта на заказ',
     excerpt: 'Что делать, если исполнитель пропал или сайт «полусделан»: как принять проект, починить, доработать функции и не переплатить за переделку.',
     tags: ['веб-разработка', 'доработка', 'поддержка', 'заказать'],
-    toc: T([{ id: 'kogda', text: 'Когда нужна доработка' }, { id: 'kak-prinimaem', text: 'Как принимаем чужой проект' }, { id: 'chto-delaem', text: 'Что чиним и добавляем' }, { id: 'cena', text: 'Сроки и цена' }]),
+    toc: T([{ id: 'kogda', text: 'Когда нужна доработка' }, { id: 'kak-prinimaem', text: 'Как принимаем чужой проект' }, { id: 'chto-delaem', text: 'Что чиним и добавляем' }, { id: 'ii-proekt', text: 'Если сайт собран нейросетью' }, { id: 'cena', text: 'Сроки и цена' }]),
     relatedSlugs: ['kak-vybrat-it-podryadchika-2027', 'napisat-skript-na-zakaz-2026', 'integraciya-api-na-zakaz-2026'] }),
 
   E({ slug: 'sozdat-svoy-veb-servis-saas-2026', heroIcon: 'ph-fill ph-rocket-launch',
