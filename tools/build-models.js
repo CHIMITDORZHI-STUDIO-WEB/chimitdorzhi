@@ -42,7 +42,9 @@ const ALL = require('./models-data.js').filter((m) => {
 });
 // Английская страница строится только для записей с готовым переводом.
 const hasEn = (m) => m.en && m.en.summary && Array.isArray(m.en.tasks) && m.en.tasks.length && Array.isArray(m.en.where);
-const MODELS = { ru: ALL, en: ALL.filter(hasEn) };
+// Английское название карточки: _en_names.json или en.name; без них остаётся русское.
+const EN_NAMES = require('./models/_en_names.json');
+const MODELS = { ru: ALL, en: ALL.filter(hasEn).map((m) => ({ ...m, name: EN_NAMES[m.id] || m.en.name || m.name })) };
 const EN_IDS = new Set(MODELS.en.map((m) => m.id));
 // Поля записи на нужном языке.
 function loc(m, lang) {
