@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3793**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3819**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2324,6 +2324,32 @@
 - [Настройка ЕГАИС в Кызыле и районах Тувы](./nastroyka-egais-v-kyzyle-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-egais-v-kyzyle-2027/)
 - [Программа учета товара в Кызыле: магазин, склад и товар под запись](./programma-ucheta-tovara-v-kyzyle-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-ucheta-tovara-v-kyzyle-2027/)
 - [Настройка онлайн-кассы в Кызыле и селах Тувы](./nastroyka-onlayn-kassy-v-kyzyle-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-onlayn-kassy-v-kyzyle-2027/)
+- [Внедрение ИИ в бизнес в Иркутске: с какой задачи начать](./vnedrenie-ii-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnedrenie-ii-v-irkutske-2027/)
+- [ИИ для бизнеса в Калининграде: гости, поставки и документы без лишней переписки](./ii-dlya-biznesa-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-biznesa-v-kaliningrade-2027/)
+- [ИИ для бизнеса в Благовещенске: поставщики из Китая, документы и склад](./ii-dlya-biznesa-v-blagoveshchenske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-biznesa-v-blagoveshchenske-2027/)
+- [ИИ для бизнеса в Южно-Сахалинске: когда команда маленькая, а задач много](./ii-dlya-biznesa-v-yuzhno-sahalinske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-biznesa-v-yuzhno-sahalinske-2027/)
+- [ИИ для бизнеса на Камчатке: что подготовить до начала сезона](./ii-dlya-biznesa-na-kamchatke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-biznesa-na-kamchatke-2027/)
+- [ИИ для бизнеса в Кызыле: простые задачи для первого шага](./ii-dlya-biznesa-v-kyzyle-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-biznesa-v-kyzyle-2027/)
+- [ИИ для бизнеса в Магадане: когда на рутину не хватает людей](./ii-dlya-biznesa-v-magadane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-biznesa-v-magadane-2027/)
+- [ИИ для бизнеса в Чите: что отдать программе, а что оставить людям](./ii-dlya-biznesa-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-biznesa-v-chite-2027/)
+- [ИИ для бизнеса в Улан-Удэ: три задачи на первый месяц](./ii-dlya-biznesa-v-ulan-ude-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-biznesa-v-ulan-ude-2027/)
+- [Обучение сотрудников нейросетям в Иркутске на ваших рабочих задачах](./obuchenie-neyrosetyam-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obuchenie-neyrosetyam-v-irkutske-2027/)
+- [Нейросети для команды в Калининграде: что можно и чего нельзя в них загружать](./obuchenie-neyrosetyam-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obuchenie-neyrosetyam-v-kaliningrade-2027/)
+- [Обучение нейросетям в Благовещенске: переписка, переводы и таблицы](./obuchenie-neyrosetyam-v-blagoveshchenske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obuchenie-neyrosetyam-v-blagoveshchenske-2027/)
+- [Обучение нейросетям в Улан-Удэ: письма, отчеты и объявления](./obuchenie-neyrosetyam-v-ulan-ude-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obuchenie-neyrosetyam-v-ulan-ude-2027/)
+- [Обучение сотрудников нейросетям в Чите: план на первые две недели](./obuchenie-neyrosetyam-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/obuchenie-neyrosetyam-v-chite-2027/)
+- [Расшифровка звонков и планерок в Иркутске: итоги, задачи и сроки](./rasshifrovka-zvonkov-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rasshifrovka-zvonkov-v-irkutske-2027/)
+- [Расшифровка звонков в Калининграде: что обещали клиенту и кто это делает](./rasshifrovka-zvonkov-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rasshifrovka-zvonkov-v-kaliningrade-2027/)
+- [Расшифровка звонков в Улан-Удэ: где менеджер теряет клиента](./rasshifrovka-zvonkov-v-ulan-ude-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rasshifrovka-zvonkov-v-ulan-ude-2027/)
+- [Протокол планерки без секретаря: расшифровка совещаний в Чите](./protokol-planerki-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/protokol-planerki-v-chite-2027/)
+- [ИИ-помощник для сотрудников в Калининграде: ответы по вашим регламентам и прайсам](./ii-pomoshchnik-sotrudnikov-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-pomoshchnik-sotrudnikov-v-kaliningrade-2027/)
+- [ИИ-помощник по документам компании в Чите: новичок спрашивает бота, а не директора](./ii-pomoshchnik-po-dokumentam-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-pomoshchnik-po-dokumentam-v-chite-2027/)
+- [Чат-бот с ИИ в Благовещенске: ответы о наличии, ценах и сроках поставки](./chat-bot-s-ii-v-blagoveshchenske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chat-bot-s-ii-v-blagoveshchenske-2027/)
+- [Чат-бот с ИИ в Улан-Удэ: отвечает на вопросы своими словами, а не кнопками](./chat-bot-s-ii-v-ulan-ude-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chat-bot-s-ii-v-ulan-ude-2027/)
+- [ИИ-агент в Улан-Удэ: обращения ночью и в воскресенье](./ii-agent-v-ulan-ude-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-agent-v-ulan-ude-2027/)
+- [ИИ-агент для записи и бронирования в Чите](./ii-agent-dlya-zapisi-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-agent-dlya-zapisi-v-chite-2027/)
+- [Накладные из фото на телефоне в 1С: распознавание в Улан-Удэ](./raspoznavanie-nakladnyh-v-ulan-ude-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspoznavanie-nakladnyh-v-ulan-ude-2027/)
+- [Распознавание документов поставщиков в Чите: меньше перепечатывания](./raspoznavanie-dokumentov-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspoznavanie-dokumentov-v-chite-2027/)
 - [Программа для учета доходов и расходов: что выбрать малому бизнесу](./programma-dlya-ucheta-dohodov-i-rashodov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-dohodov-i-rashodov-2027/)
 - [Программа для учета расчетов с контрагентами: долги, сроки и акты сверки](./programma-dlya-ucheta-raschetov-s-kontragentami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-raschetov-s-kontragentami-2027/)
 - [Программа для учета НДС в 2027 году: что считать и где ошибаются](./programma-dlya-ucheta-nds-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-nds-2027/)
