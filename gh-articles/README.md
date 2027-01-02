@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3880**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3890**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2411,6 +2411,16 @@
 - [Резервное копирование сайта, который вы собрали сами](./rezervnoe-kopirovanie-sayta-kotoryy-sobrali-sami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rezervnoe-kopirovanie-sayta-kotoryy-sobrali-sami-2027/)
 - [Доработка бота от ChatGPT: почему он падает или молчит и как довести до рабочего](./bot-ot-chatgpt-padaet-ili-molchit-kak-dovesti-do-rabochego-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-ot-chatgpt-padaet-ili-molchit-kak-dovesti-do-rabochego-2027/)
 - [Как сделать из сайта приложение, если сайт собрала нейросеть](./sdelali-sayt-neyrosetyu-nuzhno-prilozhenie-kak-sdelat-i-opublikovat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sdelali-sayt-neyrosetyu-nuzhno-prilozhenie-kak-sdelat-i-opublikovat-2027/)
+- [Интеграция ЭТрН с 1С: варианты, доработка и проверка](./integraciya-etrn-s-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/integraciya-etrn-s-1s-2027/)
+- [ЭТрН при самовывозе: нужна ли и кто оформляет](./etrn-pri-samovyvoze-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/etrn-pri-samovyvoze-2027/)
+- [Ошибка в ЭТрН: как исправить, в том числе подписанную](./oshibka-v-etrn-kak-ispravit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/oshibka-v-etrn-kak-ispravit-2027/)
+- [Грузополучатель не подписывает ЭТрН: что делать](./gruzopoluchatel-ne-podpisyvaet-etrn-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/gruzopoluchatel-ne-podpisyvaet-etrn-2027/)
+- [Водитель и ЭТрН: подпись, замена водителя и памятка](./voditel-i-etrn-podpis-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/voditel-i-etrn-podpis-2027/)
+- [Штрафы за ЭТрН: что действует до 1 марта 2027 года](./shtrafy-za-etrn-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/shtrafy-za-etrn-2027/)
+- [Маркировка товаров для дома: что сделать в 1С, на складе и кассе](./markirovka-tovarov-dlya-doma-v-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/markirovka-tovarov-dlya-doma-v-1s-2027/)
+- [Маркировка кабеля: что попадает, сроки и продажа отрезами](./markirovka-kabelya-v-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/markirovka-kabelya-v-1s-2027/)
+- [Разрешительный режим в 1С: настройка и разбор отказов на кассе](./razreshitelnyy-rezhim-v-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razreshitelnyy-rezhim-v-1s-2027/)
+- [Маркировка 2027: календарь новых групп и дат](./markirovka-2027-kalendar-grupp-i-dat.md) · [читать на сайте](https://chimitdorzhi.tech/blog/markirovka-2027-kalendar-grupp-i-dat/)
 - [Программа для учета доходов и расходов: что выбрать малому бизнесу](./programma-dlya-ucheta-dohodov-i-rashodov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-dohodov-i-rashodov-2027/)
 - [Программа для учета расчетов с контрагентами: долги, сроки и акты сверки](./programma-dlya-ucheta-raschetov-s-kontragentami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-raschetov-s-kontragentami-2027/)
 - [Программа для учета НДС в 2027 году: что считать и где ошибаются](./programma-dlya-ucheta-nds-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-nds-2027/)
