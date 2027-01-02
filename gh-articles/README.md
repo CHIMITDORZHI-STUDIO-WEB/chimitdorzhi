@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3857**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3866**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2388,6 +2388,15 @@
 - [Распознавание паспортов и 152-ФЗ: где хранить сканы и что согласовать с клиентом](./raspoznavanie-pasportov-i-152-fz-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspoznavanie-pasportov-i-152-fz-2027/)
 - [Туристический портал региона: какие разделы нужны и кто будет их наполнять](./turisticheskiy-portal-regiona-razdely-i-napolnenie-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/turisticheskiy-portal-regiona-razdely-i-napolnenie-2027/)
 - [Бот для приема заявок: какие вопросы задавать, чтобы клиент не бросил на середине](./voprosy-bota-dlya-priema-zayavok-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/voprosy-bota-dlya-priema-zayavok-2027/)
+- [ИИ-агент в 1С: что ему поручить и сколько стоит](./ii-agent-v-1c-chto-poruchit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-agent-v-1c-chto-poruchit-2027/)
+- [Как подключить ИИ к 1С: способы и цена](./kak-podklyuchit-ii-k-1c-sposoby-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-podklyuchit-ii-k-1c-sposoby-2027/)
+- [Речевая аналитика для отдела продаж: внедрение и цена](./rechevaya-analitika-dlya-otdela-prodazh-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rechevaya-analitika-dlya-otdela-prodazh-2027/)
+- [ИИ для отдела закупок: сравнить предложения поставщиков](./ii-dlya-otdela-zakupok-sravnenie-predlozheniy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-otdela-zakupok-sravnenie-predlozheniy-2027/)
+- [Настройка MCP-сервера на заказ: что получает ИИ и как закрыть доступ](./nastroyka-mcp-servera-na-zakaz-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/nastroyka-mcp-servera-na-zakaz-2027/)
+- [Рукописные анкеты и акты: как перенести в программу и не набирать заново](./rukopisnye-ankety-i-akty-v-programmu-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rukopisnye-ankety-i-akty-v-programmu-2027/)
+- [Своя система тестирования сотрудников: с чего начать и когда она нужна](./svoya-sistema-testirovaniya-sotrudnikov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoya-sistema-testirovaniya-sotrudnikov-2027/)
+- [ИИ для ЖКХ: разбор заявок жильцов без потери срочных обращений](./ii-dlya-zhkh-razbor-zayavok-zhiltsov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-zhkh-razbor-zayavok-zhiltsov-2027/)
+- [Маркировка лекарств и 1С для аптек и клиник: как настроить обмен с МДЛП](./markirovka-lekarstv-i-1c-dlya-aptek-i-klinik-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/markirovka-lekarstv-i-1c-dlya-aptek-i-klinik-2027/)
 - [Программа для учета доходов и расходов: что выбрать малому бизнесу](./programma-dlya-ucheta-dohodov-i-rashodov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-dohodov-i-rashodov-2027/)
 - [Программа для учета расчетов с контрагентами: долги, сроки и акты сверки](./programma-dlya-ucheta-raschetov-s-kontragentami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-raschetov-s-kontragentami-2027/)
 - [Программа для учета НДС в 2027 году: что считать и где ошибаются](./programma-dlya-ucheta-nds-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-nds-2027/)
