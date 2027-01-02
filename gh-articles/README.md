@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3890**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3894**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2421,6 +2421,10 @@
 - [Маркировка кабеля: что попадает, сроки и продажа отрезами](./markirovka-kabelya-v-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/markirovka-kabelya-v-1s-2027/)
 - [Разрешительный режим в 1С: настройка и разбор отказов на кассе](./razreshitelnyy-rezhim-v-1s-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/razreshitelnyy-rezhim-v-1s-2027/)
 - [Маркировка 2027: календарь новых групп и дат](./markirovka-2027-kalendar-grupp-i-dat.md) · [читать на сайте](https://chimitdorzhi.tech/blog/markirovka-2027-kalendar-grupp-i-dat/)
+- [Корзина на сайт от нейросети: что доделать до оплаты](./korzina-i-oplata-na-sayte-sobrannom-s-ii-chto-dodelat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/korzina-i-oplata-na-sayte-sobrannom-s-ii-chto-dodelat-2027/)
+- [Сделать личный кабинет на сайте от нейросети и не открыть чужие данные](./lichnyy-kabinet-v-proekte-ot-neyroseti-kak-dobavit-i-ne-otkryt-chuzhie-dannye-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/lichnyy-kabinet-v-proekte-ot-neyroseti-kak-dobavit-i-ne-otkryt-chuzhie-dannye-2027/)
+- [Письма с сайта не приходят: где теряются заявки и формы](./zayavki-s-sayta-ne-prihodyat-gde-teryayutsya-pisma-i-formy-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/zayavki-s-sayta-ne-prihodyat-gde-teryayutsya-pisma-i-formy-2027/)
+- [Админ панель для сайта от нейросети: как сделать и закрыть](./adminka-dlya-sayta-sobrannogo-neyrosetyu-kak-sdelat-i-zakryt-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/adminka-dlya-sayta-sobrannogo-neyrosetyu-kak-sdelat-i-zakryt-2027/)
 - [Программа для учета доходов и расходов: что выбрать малому бизнесу](./programma-dlya-ucheta-dohodov-i-rashodov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-dohodov-i-rashodov-2027/)
 - [Программа для учета расчетов с контрагентами: долги, сроки и акты сверки](./programma-dlya-ucheta-raschetov-s-kontragentami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-raschetov-s-kontragentami-2027/)
 - [Программа для учета НДС в 2027 году: что считать и где ошибаются](./programma-dlya-ucheta-nds-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-nds-2027/)
