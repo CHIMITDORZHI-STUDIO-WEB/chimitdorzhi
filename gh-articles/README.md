@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3846**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3857**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2377,6 +2377,17 @@
 - [Мониторинг транспорта с отчетами в Иркутске: рейсы, простои, топливо](./monitoring-transporta-s-otchetami-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/monitoring-transporta-s-otchetami-v-irkutske-2027/)
 - [Мониторинг транспорта на Сахалине: техника, моточасы и отчеты](./monitoring-transporta-s-otchetami-na-sahaline-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/monitoring-transporta-s-otchetami-na-sahaline-2027/)
 - [Мониторинг транспорта в Калининграде: где машина и что с доставкой](./monitoring-transporta-s-otchetami-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/monitoring-transporta-s-otchetami-v-kaliningrade-2027/)
+- [Внедрение ИИ под ключ: что входит в работу и что вы получаете на руки](./chto-vhodit-vo-vnedrenie-ii-pod-klyuch-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/chto-vhodit-vo-vnedrenie-ii-pod-klyuch-2027/)
+- [Автоматизация онлайн-школы: что автоматизировать в первую очередь](./avtomatizaciya-onlayn-shkoly-s-chego-nachat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/avtomatizaciya-onlayn-shkoly-s-chego-nachat-2027/)
+- [Разработка ИИ-агента: что описать в задании, чтобы смета была честной](./tz-na-razrabotku-ii-agenta-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/tz-na-razrabotku-ii-agenta-2027/)
+- [ИИ-консультант для бизнеса: как подготовить базу ответов и проверить его до запуска](./baza-otvetov-dlya-ii-konsultanta-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/baza-otvetov-dlya-ii-konsultanta-2027/)
+- [Интеграция 1С с сайтом: как подготовить номенклатуру, цены и остатки](./podgotovka-1c-k-integracii-s-saytom-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/podgotovka-1c-k-integracii-s-saytom-2027/)
+- [Сколько стоит разработка программы: из чего складывается смета, разбор на примере](./smeta-na-razrabotku-programmy-po-chastyam-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/smeta-na-razrabotku-programmy-po-chastyam-2027/)
+- [Внедрение CRM: расходы, которых нет в первой смете](./skrytye-rashody-na-vnedrenie-crm-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/skrytye-rashody-na-vnedrenie-crm-2027/)
+- [Услуги DevOps: разовая задача или сопровождение для небольшой компании](./devops-razovo-ili-soprovozhdenie-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/devops-razovo-ili-soprovozhdenie-2027/)
+- [Распознавание паспортов и 152-ФЗ: где хранить сканы и что согласовать с клиентом](./raspoznavanie-pasportov-i-152-fz-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspoznavanie-pasportov-i-152-fz-2027/)
+- [Туристический портал региона: какие разделы нужны и кто будет их наполнять](./turisticheskiy-portal-regiona-razdely-i-napolnenie-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/turisticheskiy-portal-regiona-razdely-i-napolnenie-2027/)
+- [Бот для приема заявок: какие вопросы задавать, чтобы клиент не бросил на середине](./voprosy-bota-dlya-priema-zayavok-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/voprosy-bota-dlya-priema-zayavok-2027/)
 - [Программа для учета доходов и расходов: что выбрать малому бизнесу](./programma-dlya-ucheta-dohodov-i-rashodov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-dohodov-i-rashodov-2027/)
 - [Программа для учета расчетов с контрагентами: долги, сроки и акты сверки](./programma-dlya-ucheta-raschetov-s-kontragentami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-raschetov-s-kontragentami-2027/)
 - [Программа для учета НДС в 2027 году: что считать и где ошибаются](./programma-dlya-ucheta-nds-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-nds-2027/)
