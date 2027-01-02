@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3866**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3876**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -2397,6 +2397,16 @@
 - [Своя система тестирования сотрудников: с чего начать и когда она нужна](./svoya-sistema-testirovaniya-sotrudnikov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/svoya-sistema-testirovaniya-sotrudnikov-2027/)
 - [ИИ для ЖКХ: разбор заявок жильцов без потери срочных обращений](./ii-dlya-zhkh-razbor-zayavok-zhiltsov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-dlya-zhkh-razbor-zayavok-zhiltsov-2027/)
 - [Маркировка лекарств и 1С для аптек и клиник: как настроить обмен с МДЛП](./markirovka-lekarstv-i-1c-dlya-aptek-i-klinik-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/markirovka-lekarstv-i-1c-dlya-aptek-i-klinik-2027/)
+- [Доработка приложения, начатого с нейросетью: как довести до рабочего](./dorabotka-prilozheniya-nachatogo-s-neyrosetyu-kak-dodelat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/dorabotka-prilozheniya-nachatogo-s-neyrosetyu-kak-dodelat-2027/)
+- [Вайбкодинг приложения: что доделать до первых клиентов](./vaybkoding-prilozheniya-chto-dodelat-do-pervyh-klientov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vaybkoding-prilozheniya-chto-dodelat-do-pervyh-klientov-2027/)
+- [Хостинг для приложения от нейросети: что выбрать и как выложить](./hosting-dlya-prilozheniya-ot-neyroseti-chto-vybrat-i-kak-vylozhit-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/hosting-dlya-prilozheniya-ot-neyroseti-chto-vybrat-i-kak-vylozhit-2027/)
+- [Как подключить оплату в приложение, собранное с ИИ](./kak-podklyuchit-oplatu-v-prilozhenie-sobrannoe-s-ii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/kak-podklyuchit-oplatu-v-prilozhenie-sobrannoe-s-ii-2027/)
+- [База данных для сайта от нейросети: кто видит ваши записи](./baza-dannyh-v-proekte-ot-neyroseti-prava-dostupa-i-kopii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/baza-dannyh-v-proekte-ot-neyroseti-prava-dostupa-i-kopii-2027/)
+- [Аудит безопасности сайта, собранного с ИИ: что проверяют и что вы получите](./audit-bezopasnosti-sayta-sobrannogo-s-ii-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/audit-bezopasnosti-sayta-sobrannogo-s-ii-2027/)
+- [Аудит кода перед запуском проекта от нейросети: что смотрит человек](./audit-koda-pered-zapuskom-proekta-ot-neyroseti-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/audit-koda-pered-zapuskom-proekta-ot-neyroseti-2027/)
+- [Резервное копирование сайта, который вы собрали сами](./rezervnoe-kopirovanie-sayta-kotoryy-sobrali-sami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rezervnoe-kopirovanie-sayta-kotoryy-sobrali-sami-2027/)
+- [Доработка бота от ChatGPT: почему он падает или молчит и как довести до рабочего](./bot-ot-chatgpt-padaet-ili-molchit-kak-dovesti-do-rabochego-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/bot-ot-chatgpt-padaet-ili-molchit-kak-dovesti-do-rabochego-2027/)
+- [Как сделать из сайта приложение, если сайт собрала нейросеть](./sdelali-sayt-neyrosetyu-nuzhno-prilozhenie-kak-sdelat-i-opublikovat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/sdelali-sayt-neyrosetyu-nuzhno-prilozhenie-kak-sdelat-i-opublikovat-2027/)
 - [Программа для учета доходов и расходов: что выбрать малому бизнесу](./programma-dlya-ucheta-dohodov-i-rashodov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-dohodov-i-rashodov-2027/)
 - [Программа для учета расчетов с контрагентами: долги, сроки и акты сверки](./programma-dlya-ucheta-raschetov-s-kontragentami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-raschetov-s-kontragentami-2027/)
 - [Программа для учета НДС в 2027 году: что считать и где ошибаются](./programma-dlya-ucheta-nds-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-nds-2027/)
