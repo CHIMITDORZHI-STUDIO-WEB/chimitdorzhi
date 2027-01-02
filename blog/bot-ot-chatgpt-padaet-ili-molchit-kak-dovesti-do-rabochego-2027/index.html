@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark" data-lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Доработка бота от ChatGPT: если падает или молчит</title>
+    <meta name="description" content="Доработка бота, написанного нейросетью: ошибка 409, работа только на вашем компьютере, потеря данных, лимиты Telegram и MAX, перенос на сервер.">
+    <meta name="keywords" content="доработка бота, бот от ChatGPT, ошибка 409, Telegram и MAX">
+    <meta name="author" content="Дарижапов Чимитдоржи">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="canonical" href="https://chimitdorzhi.tech/blog/bot-ot-chatgpt-padaet-ili-molchit-kak-dovesti-do-rabochego-2027/">
+    <link rel="alternate" hreflang="ru" href="https://chimitdorzhi.tech/blog/bot-ot-chatgpt-padaet-ili-molchit-kak-dovesti-do-rabochego-2027/">
+    <link rel="alternate" hreflang="x-default" href="https://chimitdorzhi.tech/blog/bot-ot-chatgpt-padaet-ili-molchit-kak-dovesti-do-rabochego-2027/">
+    <link rel="alternate" type="application/rss+xml" title="Блог Чимитдоржи Дарижапова" href="https://chimitdorzhi.tech/blog/feed.xml">
+
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chimitdorzhi.tech/blog/bot-ot-chatgpt-padaet-ili-molchit-kak-dovesti-do-rabochego-2027/">
+    <meta property="og:title" content="Доработка бота от ChatGPT: если падает или молчит">
+    <meta property="og:description" content="Доработка бота, написанного нейросетью: ошибка 409, работа только на вашем компьютере, потеря данных, лимиты Telegram и MAX, перенос на сервер.">
+    <meta property="og:image" content="https://chimitdorzhi.tech/blog/bot-ot-chatgpt-padaet-ili-molchit-kak-dovesti-do-rabochego-2027/cover.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="CHIMITDORZHI.TECH">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Доработка бота от ChatGPT: если падает или молчит">
+    <meta name="twitter:description" content="Доработка бота, написанного нейросетью: ошибка 409, работа только на вашем компьютере, потеря данных, лимиты Telegram и MAX, перенос на сервер.">
+    <meta name="twitter:image" content="https://chimitdorzhi.tech/blog/bot-ot-chatgpt-padaet-ili-molchit-kak-dovesti-do-rabochego-2027/cover.jpg">
+
+    <link rel="icon" href="/favicon.svg?v=6" type="image/svg+xml">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=6">
+    <link rel="icon" type="image/png" sizes="120x120" href="/favicon-120.png?v=6">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+    <link rel="preload" href="/assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/phosphor/regular.css" media="print" onload="this.media='all'">
+    <link rel="stylesheet" href="/assets/phosphor/fill.css" media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="/assets/phosphor/regular.css">
+        <link rel="stylesheet" href="/assets/phosphor/fill.css">
+    </noscript>
+    <link rel="stylesheet" href="/style.css?v=79">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Доработка бота от ChatGPT: почему он падает или молчит и как довести до рабочего",
+  "description": "Доработка бота, написанного нейросетью: ошибка 409, работа только на вашем компьютере, потеря данных, лимиты Telegram и MAX, перенос на сервер.",
+  "image": "https://chimitdorzhi.tech/blog/bot-ot-chatgpt-padaet-ili-molchit-kak-dovesti-do-rabochego-2027/cover.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://chimitdorzhi.tech/#person",
+    "name": "Чимитдоржи Дарижапов",
+    "url": "https://chimitdorzhi.tech/about/",
+    "jobTitle": "IT-предприниматель, AI/ML-эксперт, специалист по 152-ФЗ",
+    "sameAs": [
+      "https://t.me/chimitdorzhi",
+      "https://t.me/chimitdorzhi_studio",
+      "https://max.ru/channel_chimitdorzhi",
+      "https://vk.com/chimitdorzhi",
+      "https://www.youtube.com/@chimitdorzhi_studio",
+      "https://github.com/chimitdorzhi",
+      "https://chimitdorzhi.tech/about/"
+    ],
+    "hasCredential": [
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "Vanderbilt University"
+        }
+      },
+      {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "certificate",
+        "recognizedBy": {
+          "@type": "Organization",
+          "name": "MongoDB Inc."
+        }
+      }
+    ]
+  },
+  "publisher": {
+    "@id": "https://chimitdorzhi.tech/#organization"
+  },
+  "isPartOf": {
+    "@id": "https://chimitdorzhi.tech/#website"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://chimitdorzhi.tech/blog/bot-ot-chatgpt-padaet-ili-molchit-kak-dovesti-do-rabochego-2027/"
+  },
+  "datePublished": "2027-01-02",
+  "dateModified": "2027-01-02",
+  "keywords": "доработка бота, бот от ChatGPT, ошибка 409, Telegram и MAX",
+  "articleSection": "Разработка",
+  "inLanguage": "ru",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      ".blog-lead",
+      ".blog-tldr"
+    ]
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://chimitdorzhi.tech/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Блог",
+      "item": "https://chimitdorzhi.tech/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Доработка бота от ChatGPT: почему он падает или молчит и как довести до рабочего",
+      "item": "https://chimitdorzhi.tech/blog/bot-ot-chatgpt-padaet-ili-molchit-kak-dovesti-do-rabochego-2027/"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Можно ли оставить бота на домашнем компьютере?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Для пробы можно. Для клиентов рискованно: сон, перезагрузка и обрыв связи останавливают прием сообщений, а вы узнаете об этом от людей."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Придется переписывать все заново?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Не обязательно. Сценарий и тексты обычно сохраняются, переделывают хранение, настройки и обработку ошибок. Решать надо после просмотра кода."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Можно просто попросить ChatGPT исправить?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Попробуйте: дайте ему текст ошибки и фрагмент кода без токена. С одной понятной ошибкой это часто помогает. Труднее, когда причина на сервере, во второй копии или в данных, которых нейросеть не видит."
+      }
+    }
+  ]
+}
+    </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+var inject=function(){for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)};
+var go=function(){('requestIdleCallback' in window)?requestIdleCallback(inject,{timeout:5000}):setTimeout(inject,3000)};var run=function(){var c=null;try{c=JSON.parse(localStorage.getItem('cookieConsent'))}catch(_){}if(c&&c.analytics){go()}else{m.addEventListener('cookieConsent',function(ev){if(ev.detail&&ev.detail.analytics)go()})}};
+(e.readyState==='complete')?run():m.addEventListener('load',run);})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=109281884','ym');
+ym(109281884,'init',{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});
+</script>
+<!-- /Yandex.Metrika counter -->
+<!-- Цели Метрики: клики по контактам и услугам -->
+<script type="text/javascript">
+(function(){
+  var GOALS = [
+    { re: /t\.me\//i,                     goal: 'tg_click' },
+    { re: /max\.ru\//i,                    goal: 'max_click' },
+    { re: /audit\.chimitdorzhi\.tech/i,    goal: 'audit_click' },
+    { re: /chimitdorzhi\.tech\/services\//i, goal: 'service_click' },
+    { re: /chimitdorzhi\.tech\/predlozheniya\//i, goal: 'offer_click' }
+  ];
+  document.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    var own = a.getAttribute('data-goal');
+    if (own) { try { if (window.ym) ym(109281884, 'reachGoal', own); } catch (err) {} }
+    for (var i = 0; i < GOALS.length; i++) {
+      if (GOALS[i].re.test(href)) {
+        try { if (window.ym) ym(109281884, 'reachGoal', GOALS[i].goal); } catch (err) {}
+        break;
+      }
+    }
+  }, true);
+})();
+</script>
+<link rel="stylesheet" href="/assets/lead-form.css?v=2">
+</head>
+<body class="wx-read">
+    <a href="#main" class="skip-link">Перейти к содержимому</a>
+    <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+    <div class="noise-overlay"></div>
+    <div class="gradient-blob blob-1"></div>
+    <div class="gradient-blob blob-2"></div>
+
+    <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+        <a href="/" class="logo">CHIMITDORZHI<span class="logo-dot">.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="/" data-i18n="nav.home">Главная</a></li>
+            <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+            <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+            <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+            <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+            <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+            <li class="nav-dropdown">
+                <a href="/cases/" class="nav-dropdown-toggle"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down nav-caret" aria-hidden="true"></i></a>
+                <div class="nav-dropdown-menu">
+                    <div class="nav-dropdown-label" data-i18n="nav.proj.label">Наши продукты</div>
+                    <a href="https://gerel.space" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title">Gerel.space</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/universe_buryat/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="/arey/" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.arey">AREY</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                        </span>
+                        <i class="ph ph-arrow-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="nav-dropdown-item">
+                        <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                        <span class="nav-dropdown-text">
+                            <span class="nav-dropdown-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                            <span class="nav-dropdown-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                        </span>
+                        <i class="ph ph-arrow-up-right nav-dropdown-arrow" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </li>
+            <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button class="nav-search-btn js-search-open" type="button" aria-label="Поиск по сайту"><i class="ph ph-magnifying-glass" aria-hidden="true"></i></button>
+            <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Выбор языка">
+                <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+                <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+                <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+                <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" aria-pressed="false">
+                <i class="ph ph-moon" aria-hidden="true"></i>
+            </button>
+            <a href="https://t.me/chimitdorzhi" target="_blank" class="btn btn-accent nav-cta" data-i18n="nav.cta">СВЯЗАТЬСЯ</a>
+        </div>
+        <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button>
+    </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+    <ul>
+        <li><a href="/" data-i18n="nav.home">Главная</a></li>
+        <li><a href="/services/" data-i18n="nav.services">Услуги</a></li>
+        <li><a href="/cases/" data-i18n="nav.cases">Кейсы</a></li>
+        <li><a href="/blog/" data-i18n="nav.blog">Блог</a></li>
+        <li><a href="/predlozheniya/" data-i18n="nav.offers">Предложения</a></li>
+        <li><a href="/about/" data-i18n="nav.about">Обо мне</a></li>
+        <li class="mobile-has-submenu">
+            <details>
+                <summary aria-label="Проекты — развернуть"><span data-i18n="nav.projects">Проекты</span> <i class="ph ph-caret-down" aria-hidden="true"></i></summary>
+                <ul class="mobile-submenu">
+                    <li>
+                        <a href="https://gerel.space" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--gerel"><i class="ph-fill ph-users-three" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title">Gerel.space</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.gerel_desc">Семейная соцсеть</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/universe_buryat/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/universe_buryat/logo.png" alt="Вселенная Бурят" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.universe">Вселенная Бурят</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.universe_desc">Культурный портал</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/arey/" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--logo"><img src="/assets/arey/logo.jpg" alt="AREY" loading="lazy"></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.arey">AREY</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.arey_desc">Музыкальный лейбл</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://audit.chimitdorzhi.tech/" target="_blank" rel="noopener" class="mobile-sub-item">
+                            <span class="nav-dropdown-icon nav-dropdown-icon--audit"><i class="ph-fill ph-seal-check" aria-hidden="true"></i></span>
+                            <span class="mobile-sub-text">
+                                <span class="mobile-sub-title" data-i18n="nav.audit">Аудит 152-ФЗ</span>
+                                <span class="mobile-sub-desc" data-i18n="nav.proj.audit_desc">Защита от штрафов до 500 млн</span>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                    </li>
+                </ul>
+            </details>
+        </li>
+        <li><a href="/#contact" data-i18n="nav.contact">Контакт</a></li>
+    </ul>
+    <div class="mobile-controls">
+        <div class="mobile-lang-switcher" role="group" aria-label="Выбор языка">
+            <button class="lang-btn active" data-lang="ru" aria-pressed="true" aria-label="Русский">RU</button>
+            <button class="lang-btn" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+            <button class="lang-btn" data-lang="cn" aria-pressed="false" aria-label="中文">CN</button>
+            <button class="lang-btn" data-lang="mn" aria-pressed="false" aria-label="Монгол">MN</button>
+                <button class="lang-btn" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+        </div>
+        <button class="theme-toggle mobile-theme-toggle" id="mobileThemeToggle" aria-label="Переключить тему" aria-pressed="false">
+            <i class="ph ph-moon" aria-hidden="true"></i>
+        </button>
+    </div>
+</div>
+
+<div class="search-modal" id="searchModal" hidden>
+  <div class="search-modal-backdrop js-search-close"></div>
+  <div class="search-modal-box">
+    <div class="search-modal-bar">
+      <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+      <input id="navSearchInput" type="search" placeholder="Поиск по статьям и предложениям…" autocomplete="off" aria-label="Поиск по сайту">
+      <button class="search-modal-close js-search-close" type="button" aria-label="Закрыть поиск"><i class="ph ph-x" aria-hidden="true"></i></button>
+    </div>
+    <div class="search-modal-results" id="navSearchResults"></div>
+  </div>
+</div>
+<style>
+.nav-search-btn{background:none;border:none;cursor:pointer;color:var(--text);font-size:1.2rem;padding:8px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;transition:color .2s;}
+.nav-search-btn:hover{color:var(--accent);}
+.search-modal{position:fixed;inset:0;z-index:10010;}
+.search-modal[hidden]{display:none;}
+.search-modal-backdrop{position:absolute;inset:0;background:rgba(10,12,16,.55);}
+.search-modal-box{position:relative;max-width:680px;margin:8vh auto 0;background:var(--bg-card);border:1.5px solid var(--border);border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.3);overflow:hidden;}
+.search-modal-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--border);}
+.search-modal-bar i{color:var(--text-secondary);font-size:1.3rem;}
+.search-modal-bar input{flex:1;border:none;background:none;color:var(--text);font-family:inherit;font-size:1.05rem;outline:none;}
+.search-modal-close{background:none;border:none;color:var(--text-secondary);font-size:1.1rem;cursor:pointer;padding:4px 8px;line-height:1;}
+.search-modal-results{max-height:60vh;overflow:auto;}
+.search-modal-results .search-item{display:block;padding:12px 16px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);}
+.search-modal-results .search-item:last-child{border-bottom:none;}
+.search-modal-results .search-item:hover{background:var(--bg-card-hover);}
+.search-modal-results .search-kind{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent);}
+.search-modal-results .search-t{display:block;font-weight:700;font-size:.98rem;line-height:1.3;margin-top:1px;}
+.search-modal-results .search-d{display:block;color:var(--text-secondary);font-size:.85rem;line-height:1.4;margin-top:2px;}
+.search-modal-results .search-empty{padding:16px;color:var(--text-secondary);}
+@media(max-width:600px){.search-modal-box{margin:0;border-radius:0;height:100%;max-width:none;}.search-modal-results{max-height:calc(100vh - 62px);}}
+</style>
+<script>
+(function(){
+  var modal=document.getElementById('searchModal');if(!modal)return;
+  var inp=document.getElementById('navSearchInput'),box=document.getElementById('navSearchResults');
+  var idx=null,loading=false,pending=null;
+  function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function load(cb){if(idx)return cb();if(loading){pending=cb;return;}loading=true;fetch('/search-index.json').then(function(r){return r.json();}).then(function(d){idx=d;cb();if(pending){var p=pending;pending=null;p();}}).catch(function(){});}
+  function render(q){var t=q.trim().toLowerCase();if(t.length<2){box.innerHTML='<div class="search-empty">Введите минимум 2 символа</div>';return;}var w=t.split(/\s+/);var res=idx.filter(function(it){var hay=(it.t+' '+it.d+' '+(it.g||'')+' '+(it.c||'')).toLowerCase();return w.every(function(x){return hay.indexOf(x)>=0;});});var n=res.length;res=res.slice(0,20);if(!n){box.innerHTML='<div class="search-empty">Ничего не найдено</div>';return;}box.innerHTML=res.map(function(it){return '<a class="search-item" href="'+it.u+'"><span class="search-kind">'+esc(it.k)+(it.c?' · '+esc(it.c):'')+'</span><span class="search-t">'+esc(it.t)+'</span><span class="search-d">'+esc(it.d).slice(0,110)+'</span></a>';}).join('')+(n>20?'<div class="search-empty">+ ещё '+(n-20)+' — уточните запрос</div>':'');}
+  function open(){modal.hidden=false;document.body.style.overflow='hidden';setTimeout(function(){inp.focus();},30);load(function(){render(inp.value);});}
+  function close(){modal.hidden=true;document.body.style.overflow='';}
+  document.addEventListener('click',function(e){if(e.target.closest('.js-search-open')){e.preventDefault();open();}else if(e.target.closest('.js-search-close')){close();}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)close();});
+  var deb;inp.addEventListener('input',function(){clearTimeout(deb);var q=inp.value;deb=setTimeout(function(){load(function(){render(q);});},110);});
+})();
+</script>
+
+    <main id="main" class="blog-article-wrap">
+        <div class="container">
+            <nav class="breadcrumbs" aria-label="Хлебные крошки">
+                <a href="/">Главная</a>
+                <span class="breadcrumbs-sep">›</span>
+                <a href="/blog/">Блог</a>
+                <span class="breadcrumbs-sep">›</span>
+                <span aria-current="page">Доработка бота от ChatGPT: почему он падает или молчит и как довести до рабочего</span>
+            </nav>
+
+            <div class="blog-article-layout">
+                <article class="blog-article">
+                    <div class="blog-meta">
+                        <a class="blog-meta-cat" href="/blog/category/development/"><i class="ph ph-bookmark" aria-hidden="true"></i> Разработка</a>
+                        <span><i class="ph ph-clock" aria-hidden="true"></i> 6 мин чтения</span>
+                        <time datetime="2027-01-02"><i class="ph ph-calendar" aria-hidden="true"></i> 2 января 2027</time>
+                    </div>
+
+                    <h1 class="blog-h1">Доработка бота от ChatGPT: почему он падает или молчит и как довести до рабочего</h1>
+
+                    <p class="blog-lead">Бот от нейросети отвечал на ноутбуке и замолчал, как только закрыли окно. Разбираю ошибку 409, память после перезапуска, лимиты, токен в коде и перенос на сервер с автозапуском и журналом.</p>
+
+                    <div class="blog-tags"><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>доработка бота</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>бот от ChatGPT</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>ошибка 409</span><span class="blog-tag"><i class="ph ph-hash" aria-hidden="true"></i>Telegram и MAX</span></div>
+
+                    <div class="blog-body">
+                        
+<div class="blog-tldr"><h3>Коротко (TL;DR)</h3><ul>
+<li>Бот, который работает только при открытом окне на вашем компьютере, пока черновик. Ему нужен сервер с автозапуском и журналом ошибок.</li>
+<li>Ошибка 409 в Telegram значит, что обновления с одним токеном забирает вторая копия или мешает включенный вебхук.</li>
+<li>Состояние диалогов, заказы и оплаты надо хранить в базе, токен держать вне кода.</li>
+</ul></div>
+<aside class="blog-inline-tg blog-lead-offer" style="grid-template-columns:minmax(0,1fr)" aria-label="Предложение по теме статьи">
+  <div class="blog-inline-tg-body">
+    <p class="blog-inline-tg-title">Доведу вашего бота до рабочего состояния</p>
+    <p>Посмотрю код, найду, почему бот падает или молчит, перенесу на сервер с автозапуском и журналом.</p>
+    <p class="blog-lead-price">От 3 000 ₽/час</p>
+  </div>
+  <div class="blog-inline-tg-actions">
+    <a href="#zayavka" class="btn btn-accent" data-lead-fill="@">Прислать бота на оценку</a>
+    <a href="https://t.me/chimitdorzhi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%B8%D1%88%D1%83%20%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%94%D0%BE%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0%20%D0%B1%D0%BE%D1%82%D0%B0%20%D0%BE%D1%82%20ChatGPT%3A%20%D0%BF%D0%BE%D1%87%D0%B5%D0%BC%D1%83%20%D0%BE%D0%BD%20%D0%BF%D0%B0%D0%B4%D0%B0%D0%B5%D1%82%20%D0%B8%D0%BB%D0%B8%20%D0%BC%D0%BE%D0%BB%D1%87%D0%B8%D1%82%20%D0%B8%20%D0%BA%D0%B0%D0%BA%20%D0%B4%D0%BE%D0%B2%D0%B5%D1%81%D1%82%D0%B8%20%D0%B4%D0%BE%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B5%D0%B3%D0%BE%C2%BB.%20%D0%94%D0%BE%D0%B2%D0%B5%D0%B4%D1%83%20%D0%B2%D0%B0%D1%88%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%BE%D1%82%D0%B0%20%D0%B4%D0%BE%20%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B5%D0%B3%D0%BE%20%D1%81%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D1%8F%3A%20%D1%85%D0%BE%D1%87%D1%83%20%D1%83%D0%B7%D0%BD%D0%B0%D1%82%D1%8C%20%D1%81%D1%80%D0%BE%D0%BA%20%D0%B8%20%D1%86%D0%B5%D0%BD%D1%83." target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_tg"><i class="ph-fill ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="/predlozheniya/dodelat-proekt-s-ii/" class="btn btn-ghost" data-goal="article_offer_page">Подробнее</a>
+  </div>
+</aside>
+
+
+<p>Доработка бота, написанного нейросетью, обычно нужна после первой же пробы вне рабочего стола. На вашем ноутбуке он отвечал, а потом вы закрыли крышку, и клиенты пишут в пустоту. Или окно открыто, но вместо ответов в консоли бегут красные строки. ChatGPT, Claude или Cursor хорошо собирают сценарий разговора. То, что вокруг сценария (сервер, перезапуск, хранение, лимиты), в чате часто остается за кадром, потому что об этом никто не спросил.</p>
+<p>Здесь речь о боте, который еще не доведен до рабочего состояния. Если ваш бот уже давно жил на сервере и вдруг замолчал, начните с другого разбора: <a href="/blog/bot-perestal-otvechat-diagnostika-15-minut-2026/">диагностика молчащего бота за 15 минут</a>.</p>
+
+<h2 id="tolko-na-kompyutere">Почему бот работает только на вашем компьютере</h2>
+<p>Бот, собранный в чате с нейросетью, часто устроен как обычная программа: запустили командой, она в цикле спрашивает у мессенджера новые сообщения. Это называется long polling. Пока программа жива, бот отвечает. Закрыли окно, компьютер уснул, пропал интернет или вышло обновление системы с перезагрузкой, и отвечать некому.</p>
+<p>Telegram хранит непрочитанные обновления не дольше 24 часов. Если выключить компьютер на выходные, часть обращений вы уже не увидите.</p>
+<p>Второй способ приема сообщений называется вебхук: платформа сама присылает события на ваш адрес. Для него нужны постоянно включенный сервер, домен и HTTPS. В Telegram оба способа взаимно исключают друг друга.</p>
+
+<h2 id="oshibka-409">Ошибка 409: два экземпляра с getUpdates</h2>
+<p>Текст выглядит так: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running. С одним токеном обновления может забирать только один получатель. Где обычно прячется второй:</p>
+<ul>
+<li>копия на ноутбуке, которую забыли остановить после переноса на сервер;</li>
+<li>второе окно терминала или кнопка запуска в редакторе, нажатая дважды;</li>
+<li>пробный запуск на бесплатной площадке или у знакомого, который помогал;</li>
+<li>служба на сервере, которая уже работает, пока вы запускаете то же самое вручную.</li>
+</ul>
+<p>Похожая ошибка появляется, когда у бота включен вебхук, а код вызывает getUpdates. Текущее состояние показывает метод getWebhookInfo: при работе через getUpdates поле url пустое.</p>
+<p>Если вторую копию найти не получается, выпустите новый токен в BotFather командой /token и пропишите его только в рабочем месте. Остальные копии потеряют доступ. Для проверок заведите отдельного тестового бота.</p>
+<p>В MAX правило похожее: по документации нельзя подключить несколько long polling для одного бота, а вместе с вебхуком он не работает.</p>
+
+<h2 id="pamyat">Что пропадает после перезапуска</h2>
+<p>Частая ловушка в коде из чата: все хранится в переменных. Кто на каком шаге анкеты, что лежит в корзине, кто уже оплатил. Пока программа запущена, это выглядит как настоящий учет. После перезапуска или падения бот забывает всех, и человек на третьем вопросе получает молчание или начало сначала.</p>
+<p>Библиотеки это не скрывают. Например, в документации aiogram про хранилище MemoryStorage прямо сказано, что для рабочего бота оно не рекомендуется: при перезапуске данные теряются.</p>
+<p>Что должно лежать в базе: пользователи, текущий шаг диалога, заявки и заказы, статусы оплат, номера уже обработанных платежей. Для небольшого бота хватает файла SQLite. Повторное уведомление об оплате не должно выдавать товар второй раз, это проверяют отдельно.</p>
+
+<h2 id="limity">Лимиты Telegram и MAX</h2>
+<p>На тесте из трех человек лимиты незаметны. На первой рассылке бот получает отказы с кодом 429. Telegram в справке для разработчиков советует не отправлять в один чат больше одного сообщения в секунду, в группе разрешено не больше 20 сообщений в минуту, а массовая рассылка без платного расширения ограничена примерно 30 сообщениями в секунду.</p>
+<p>В ответе с отказом Telegram может передать поле retry_after: сколько секунд подождать перед повтором. Рабочий бот ждет это время и досылает из очереди. Черновик без такой обработки может упасть на первой же ошибке или потерять остаток списка. У MAX при превышении тоже приходит 429. Про очереди и паузы есть отдельная статья: <a href="/blog/limity-telegram-i-max-rassylka-vstala-2026/">рассылка встала из-за лимитов</a>.</p>
+
+<h2 id="token">Токен в коде</h2>
+<p>Токен дает полное управление ботом. Если он вписан строкой прямо в файл, он уезжает вместе с кодом: в открытый репозиторий, в архив для помощника, в сообщение нейросети с просьбой найти ошибку.</p>
+<p>Порядок простой. Токен и ключи лежат в переменных окружения или в отдельном файле настроек, который не попадает в репозиторий. Если токен уже где-то засветился, выпустите новый. Удаления строки из файла мало: старая версия остается в истории репозитория.</p>
+
+<h2 id="server">Доработка бота: перенос на сервер с автозапуском</h2>
+<p>Последовательность, по которой я иду с таким ботом:</p>
+<ol>
+<li>Записать список библиотек с версиями, чтобы на сервере встало то же, что у вас.</li>
+<li>Вынести токен, ключи и пути из кода в настройки.</li>
+<li>Перевести состояние из памяти в базу.</li>
+<li>Остановить копию на компьютере.</li>
+<li>Запустить бота на сервере как службу, которая поднимается сама.</li>
+<li>Проверить перезагрузку сервера и чтение журнала.</li>
+<li>Настроить копии базы и оповещение, если бот перестал отвечать.</li>
+</ol>
+<p>Доступность Telegram с российских серверов уточняйте до того, как платить за аренду.</p>
+<p>На Linux службу описывают в systemd. Пример файла /etc/systemd/system/mybot.service, пути и имя пользователя замените своими:</p>
+<pre><code>[Unit]
+Description=My bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=botuser
+WorkingDirectory=/opt/mybot
+EnvironmentFile=/etc/mybot.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/mybot/venv/bin/python bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target</code></pre>
+<p>Включается командами sudo systemctl daemon-reload и sudo systemctl enable --now mybot. Журнал читается так: journalctl -u mybot -n 100 -f. Строка PYTHONUNBUFFERED нужна, чтобы сообщения программы на Python попадали в журнал без задержки. Токен в журнал выводить нельзя.</p>
+<p>Restart=always поднимает программу после падения, но причину не лечит. Если бот перезапускается по кругу, откройте журнал и разберите первую ошибку.</p>
+<p>Если дойти до этого самому не выходит, пришлите проект на <a href="/predlozheniya/dodelat-proekt-s-ii/">доделку проекта, собранного с ИИ</a>: выложу на ваш сервер и исправлю то, что мешает работать.</p>
+
+<h2 id="max">Если бот для MAX</h2>
+<p>Здесь стоит перечитать код особенно внимательно, потому что требования платформы менялись. По документации на начало 2027 года запросы идут на platform-api2.max.ru, токен передается в заголовке Authorization, а сертификат Минцифры должен быть в доверенных. Если в коде остался старый адрес, замените его.</p>
+<p>Long polling в MAX предназначен для разработки и тестов, в рабочем окружении нужен вебхук. Адрес принимается по HTTPS на порту 443, самоподписанный сертификат не подойдет, ответ 200 нужен в пределах 30 секунд. Если восемь часов подряд успешного ответа нет, бот отписывается от вебхука, и подписку придется оформить снова.</p>
+
+<h2 id="ceny">Сколько стоит довести бота</h2>
+<div class="blog-table"><table>
+<thead><tr><th>Что делаем</th><th>Ориентир по прайсу</th></tr></thead>
+<tbody>
+<tr><td>Доработки по часам</td><td>от 3 000 ₽ в час</td></tr>
+<tr><td>Выложить проект на ваш сервер</td><td>от 15 000 ₽</td></tr>
+<tr><td>Технический аудит перед запуском</td><td>от 50 000 ₽</td></tr>
+</tbody>
+</table></div>
+<p>Срок от 3 дней. Аренду сервера и платные сервисы вы оплачиваете отдельно, на свое имя.</p>
+
+<section class="lead lead-art" id="zayavka" aria-labelledby="leadH">
+  <div class="lead-intro">
+    <p class="lead-h" id="leadH" role="heading" aria-level="2">Доведу вашего бота до рабочего состояния</p>
+    <p>От 3 000 ₽/час. Сначала посмотрю вашу ситуацию и назову точную сумму и срок, потом решаете вы.</p>
+  </div>
+  <form class="lead-form" action="https://lead.chimitdorzhi.tech/api/site-lead" method="post" novalidate data-source="Статья: Доработка бота от ChatGPT: почему он падает или молчит и как довести до рабочего" data-tg="Здравствуйте! Пишу после статьи «Доработка бота от ChatGPT: почему он падает или молчит и как довести до рабочего»." data-btn="Прислать бота на оценку">
+    <div class="lead-field">
+      <label class="lead-label" for="leadMsg">Что случилось или что нужно</label>
+      <textarea id="leadMsg" name="message" rows="3" maxlength="2000" placeholder="Что делает бот, Telegram или MAX, текст ошибки. Токен не присылайте"></textarea>
+    </div>
+    <div class="lead-field">
+      <label class="lead-label" for="leadContact">Телефон, Telegram или MAX</label>
+      <input id="leadContact" name="contact" type="text" autocomplete="tel" maxlength="160" required aria-describedby="leadContactErr" placeholder="+7 900 000-00-00 или @username">
+      <span class="lead-err" id="leadContactErr" hidden>Оставьте контакт, иначе я не смогу ответить</span>
+    </div>
+    <div class="lead-hp" aria-hidden="true"><input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true"></div>
+    <label class="lead-consent">
+      <input name="consent" type="checkbox" required aria-describedby="leadConsentErr">
+      <span>Согласен на обработку персональных данных по <a href="/privacy_policy.html" target="_blank" rel="noopener">политике конфиденциальности</a></span>
+    </label>
+    <span class="lead-err" id="leadConsentErr" hidden>Без согласия я не могу принять заявку</span>
+    <div class="lead-actions">
+      <button type="submit" class="btn btn-accent lead-submit"><span>Прислать бота на оценку</span></button>
+      <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-ghost" data-goal="article_offer_max">Написать в MAX</a>
+    </div>
+    <div class="lead-status" role="status" aria-live="polite"></div>
+  </form>
+</section>
+<h2 id="faq">Частые вопросы</h2>
+<h3>Можно ли оставить бота на домашнем компьютере?</h3>
+<p>Для пробы можно. Для клиентов рискованно: сон, перезагрузка и обрыв связи останавливают прием сообщений, а вы узнаете об этом от людей.</p>
+<h3>Придется переписывать все заново?</h3>
+<p>Не обязательно. Сценарий и тексты обычно сохраняются, переделывают хранение, настройки и обработку ошибок. Решать надо после просмотра кода.</p>
+<h3>Можно просто попросить ChatGPT исправить?</h3>
+<p>Попробуйте: дайте ему текст ошибки и фрагмент кода без токена. С одной понятной ошибкой это часто помогает. Труднее, когда причина на сервере, во второй копии или в данных, которых нейросеть не видит.</p>
+
+<h2 id="vyvody">Коротко о главном</h2>
+<p>Рабочий бот живет на сервере, поднимается сам, пишет журнал, помнит людей после перезапуска, выдерживает лимиты и не носит токен в коде. Пройдите по этим пунктам до того, как давать ссылку клиентам. Переезд уже работающего бота с людьми в базе разобран отдельно: <a href="/blog/perenesti-bota-na-drugoy-server-ne-poteryav-polzovateley-2026/">как перенести бота на другой сервер</a>.</p>
+
+<h2 id="prislat">Что прислать для оценки</h2>
+<ul>
+<li>Что бот должен делать и для кого: Telegram, MAX или оба.</li>
+<li>Код архивом или ссылкой на репозиторий, без токенов и паролей.</li>
+<li>Текст ошибки из консоли, если он есть.</li>
+<li>Где бот запускается сейчас и есть ли сервер.</li>
+</ul>
+<p>Оставьте заявку на странице <a href="/predlozheniya/dodelat-proekt-s-ii/">«Доделаем проект, собранный с ИИ»</a>. Токен, пароли и ключи присылать не нужно.</p>
+
+                    </div>
+                    
+                    
+
+                    
+                    
+                    
+                    <div class="blog-cta-card">
+                        <div class="blog-cta-card-body">
+                            <h3>Всё о мессенджере MAX в одном месте</h3>
+                            <p>Эта статья — часть кластера материалов о MAX: разработка ботов и мини-аппов, продвижение канала, воронки, отраслевые сценарии и кейсы с реальными результатами.</p>
+                        </div>
+                        <div class="blog-cta-card-actions">
+                            <a href="/blog/max-messendzher-dlya-biznesa-2026/" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> Опорная страница по MAX</a>
+                        </div>
+                    </div>
+                    
+                    
+                    
+                    <section class="blog-related">
+  <h2>Читайте также</h2>
+  <div class="blog-grid"><a class="blog-card" href="/blog/bot-perestal-otvechat-diagnostika-15-minut-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-heartbeat"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Бот перестал отвечать: диагностика за 15 минут</h3>
+  <p>Клиенты пишут, а бот молчит. Разбираем, как за 15 минут найти причину: процесс, токен (getMe), вебхук (getWebhookInfo), лимиты и блокировки, права в чате, база и внешние сервисы. И как настроить проверку, чтобы узнавать о поломке раньше клиентов.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 2 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/perenesti-bota-na-drugoy-server-ne-poteryav-polzovateley-2026/" data-category="expert" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-arrows-left-right"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Экспертный блог</span>
+  <h3>Как перенести бота на другой сервер и не потерять пользователей</h3>
+  <p>Пошаговый переезд бота Telegram или MAX: что перенести, как отрепетировать на тестовом боте, в каком порядке выключать старый и включать новый, чем вебхук отличается от long polling при переключении и что проверить до отключения старого сервера.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 26 ноября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 8 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/limity-telegram-i-max-rassylka-vstala-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-hourglass-medium"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Рассылка в боте встала на половине: лимиты Telegram и MAX</h3>
+  <p>Рассылка дошла до половины базы и встала, а исполнитель говорит «Telegram ограничил». Разбираем лимиты Telegram и MAX по документации, ошибку 429, расчёт времени рассылки и очередь с паузой, повторами и учётом блокировок.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 2 октября 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a>
+<a class="blog-card" href="/blog/bot-zapisan-na-razrabotchika-kak-zabrat-bota-token-i-bazu-klientov-2026/" data-category="development" data-clicks="0">
+  
+  <div class="blog-card-icon"><i class="ph-fill ph-key"></i></div>
+  <span class="blog-card-cat"><i class="ph ph-tag" aria-hidden="true"></i>Разработка</span>
+  <h3>Как забрать бота у разработчика: токен, права и база клиентов</h3>
+  <p>Бот принимает ваши заявки, а токен, сервер и база у исполнителя. Разбираю, что можно передать в Telegram и MAX, что восстановить самим и что прописать в договоре.</p>
+  <div class="blog-card-meta">
+    <span><i class="ph ph-calendar" aria-hidden="true"></i> 15 декабря 2026</span>
+    <span><i class="ph ph-clock" aria-hidden="true"></i> 4 мин</span>
+  </div>
+  <span class="blog-card-link">Читать <i class="ph ph-arrow-right" aria-hidden="true"></i></span>
+</a></div>
+</section>
+                    
+                    <section class="blog-subscribe">
+  <div class="blog-subscribe-body">
+    <strong>Пишу о разработке, ИИ и законах для бизнеса</strong>
+    <p>Разборы, кейсы и практика — без воды. Выходит регулярно, читать 3–5 минут.</p>
+  </div>
+  <div class="blog-subscribe-actions">
+    <a href="https://t.me/chimitdorzhi_studio" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+    <a href="https://max.ru/channel_chimitdorzhi" target="_blank" rel="noopener" class="btn btn-ghost"><i class="ph ph-broadcast" aria-hidden="true"></i> MAX</a>
+  </div>
+</section>
+                    
+                    
+                    
+                    
+                    
+                    <a class="blog-offer-cta" href="/predlozheniya/">
+                        <span class="blog-offer-cta-body">
+                            <span class="blog-offer-cta-eyebrow"><span class="b-l b-l-ru">Готовые решения под ключ</span><span class="b-l b-l-en" lang="en">Turnkey solutions</span><span class="b-l b-l-es" lang="es">Soluciones llave en mano</span><span class="b-l b-l-cn" lang="zh">交钥匙解决方案</span><span class="b-l b-l-mn" lang="mn">Түлхүүр гардуулах шийдэл</span></span>
+                            <span class="blog-offer-cta-title"><span class="b-l b-l-ru">475 готовых IT-решений для бизнеса</span><span class="b-l b-l-en" lang="en">475 ready-made IT solutions for business</span><span class="b-l b-l-es" lang="es">475 soluciones IT listas para empresas</span><span class="b-l b-l-cn" lang="zh">475 个面向企业的现成 IT 解决方案</span><span class="b-l b-l-mn" lang="mn">Бизнест зориулсан 475 бэлэн IT шийдэл</span></span>
+                            <span class="blog-offer-cta-price"><span class="b-l b-l-ru">Автоматизация, боты, AI, 152-ФЗ и платформы · бесплатная консультация</span><span class="b-l b-l-en" lang="en">Automation, bots, AI, data privacy and platforms · free consultation</span><span class="b-l b-l-es" lang="es">Automatización, bots, IA, privacidad de datos y plataformas · consulta gratis</span><span class="b-l b-l-cn" lang="zh">自动化、机器人、AI、数据合规与平台 · 免费咨询</span><span class="b-l b-l-mn" lang="mn">Автоматжуулалт, бот, AI, өгөгдлийн хамгаалалт ба платформ · үнэгүй зөвлөгөө</span></span>
+                        </span>
+                        <span class="btn btn-accent"><i class="ph ph-squares-four" aria-hidden="true"></i> <span class="b-l b-l-ru">Смотреть каталог</span><span class="b-l b-l-en" lang="en">View catalog</span><span class="b-l b-l-es" lang="es">Ver catálogo</span><span class="b-l b-l-cn" lang="zh">查看目录</span><span class="b-l b-l-mn" lang="mn">Каталог үзэх</span></span>
+                    </a>
+                </article>
+
+                <aside class="blog-toc" aria-label="Оглавление">
+  <h2><i class="ph ph-list-bullets" aria-hidden="true"></i> Содержание</h2>
+  <ol><li><a href="#tolko-na-kompyutere"><span class="blog-toc-num">01</span> Почему бот работает только на вашем компьютере</a></li>
+<li><a href="#oshibka-409"><span class="blog-toc-num">02</span> Ошибка 409: два экземпляра с getUpdates</a></li>
+<li><a href="#pamyat"><span class="blog-toc-num">03</span> Что пропадает после перезапуска</a></li>
+<li><a href="#limity"><span class="blog-toc-num">04</span> Лимиты Telegram и MAX</a></li>
+<li><a href="#token"><span class="blog-toc-num">05</span> Токен в коде</a></li>
+<li><a href="#server"><span class="blog-toc-num">06</span> Доработка бота: перенос на сервер с автозапуском</a></li>
+<li><a href="#max"><span class="blog-toc-num">07</span> Если бот для MAX</a></li>
+<li><a href="#ceny"><span class="blog-toc-num">08</span> Сколько стоит довести бота</a></li>
+<li><a href="#faq"><span class="blog-toc-num">09</span> Частые вопросы</a></li>
+<li><a href="#vyvody"><span class="blog-toc-num">10</span> Коротко о главном</a></li>
+<li><a href="#prislat"><span class="blog-toc-num">11</span> Что прислать для оценки</a></li></ol>
+</aside>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact" class="footer">
+    <div class="container footer-inner">
+        <div class="footer-cta">
+            <span class="section-label" data-i18n="footer.label">КОНТАКТ</span>
+            <h2 data-i18n="footer.h1">ЕСТЬ ЗАДАЧА?</h2>
+            <h2 class="text-gradient" data-i18n="footer.h2">ДАВАЙТЕ РЕШИМ.</h2>
+            <div class="footer-actions">
+                <a href="https://t.me/chimitdorzhi" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-telegram-logo" aria-hidden="true"></i> Telegram</a>
+                <a href="https://max.ru/u/f9LHodD0cOLXD_tKv7-yIJbrYDdCF0EqSZdx-aDG8oYlDHviSiPvwfhTdvs" target="_blank" rel="noopener" class="btn btn-accent"><i class="ph ph-chat-circle-dots" aria-hidden="true"></i> MAX</a>
+                <a href="mailto:chimitdorzhi26@gmail.com" class="btn btn-ghost">chimitdorzhi26@gmail.com</a>
+                <a href="tel:+971563369591" class="btn btn-ghost"><i class="ph ph-phone" aria-hidden="true"></i> +971 56 336 9591</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">&copy; 2026 <span data-i18n="footer.copy">Дарижапов Чимитдоржи. Все права защищены.</span></p>
+            <div class="footer-legal">
+                <p class="footer-legal-name" data-i18n="footer.legal_name">RA Standard - F.Z.E</p>
+                <p class="footer-legal-details">
+                    <span data-i18n="footer.legal_licence">Лицензия 57033</span><span> · </span><span data-i18n="footer.legal_authority">Free Zones Authority of Ajman</span>
+                </p>
+                <p class="footer-legal-details" data-i18n="footer.legal_address">Эмират Аджман, ОАЭ</p>
+            </div>
+            <div class="footer-links">
+                <a href="/about/" class="footer-policy-link">Об авторе</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/cases/" class="footer-policy-link">Кейсы</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/slovar/" class="footer-policy-link">Словарь терминов</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/privacy_policy.html" class="footer-policy-link" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/oferta.html" class="footer-policy-link" data-i18n="footer.oferta">Публичная оферта</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/terms.html" class="footer-policy-link" data-i18n="footer.terms">Пользовательское соглашение</a>
+                <span class="footer-legal-sep"> · </span>
+                <a href="/accessibility/" class="footer-policy-link" data-i18n="footer.a11y">Доступность</a>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="/i18n.js?v=44" defer></script>
+<script src="/services-i18n.js?v=44" defer></script>
+<script src="/script.js?v=41" defer></script>
+<script src="/search-widget.js?v=1" defer></script>
+    <script>
+    (function(){
+      var bar=document.getElementById('readingProgress');
+      var art=document.querySelector('.blog-article');
+      if(!bar||!art)return;
+      if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){bar.style.display='none';return;}
+      function upd(){
+        var r=art.getBoundingClientRect();
+        var total=art.offsetHeight-window.innerHeight;
+        var passed=Math.min(Math.max(-r.top,0),total);
+        bar.style.width=(total>0?(passed/total*100):0)+'%';
+      }
+      window.addEventListener('scroll',upd,{passive:true});
+      window.addEventListener('resize',upd,{passive:true});
+      upd();
+    })();
+    </script>
+    <script>
+    (function(){
+      var toc=document.querySelector('.blog-toc');
+      if(!toc)return;
+      var links=[].slice.call(toc.querySelectorAll('a[href^="#"]'));
+      if(!links.length)return;
+      var map={};
+      var targets=links.map(function(l){
+        var id=l.getAttribute('href').slice(1);
+        var el=document.getElementById(id);
+        if(el)map[id]=l;
+        return el;
+      }).filter(Boolean);
+      if(!targets.length)return;
+      var current=null;
+      function setActive(id){
+        if(current===id)return;
+        current=id;
+        links.forEach(function(l){l.classList.remove('active');});
+        if(map[id])map[id].classList.add('active');
+      }
+      var obs=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if(e.isIntersecting)setActive(e.target.id);
+        });
+      },{rootMargin:'-20% 0px -70% 0px',threshold:0});
+      targets.forEach(function(t){obs.observe(t);});
+    })();
+    </script>
+<script src="/assets/lead-form.js?v=2" defer></script></body>
+</html>
