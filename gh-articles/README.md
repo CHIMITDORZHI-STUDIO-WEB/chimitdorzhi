@@ -2,7 +2,7 @@
 
 > Markdown-зеркало экспертного блога [chimitdorzhi.tech](https://chimitdorzhi.tech/) — IT, AI/ML, кибербезопасность и 152-ФЗ для бизнеса в России. Автор: **Чимитдоржи Дарижапов** (Chimitdorzhi Darizhapov).
 
-Всего статей: **3819**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
+Всего статей: **3846**. Оригиналы и удобное чтение — на сайте: https://chimitdorzhi.tech/blog/
 
 ## AI для жизни и работы
 
@@ -37,6 +37,18 @@
 
 ## AI для разработчиков
 
+- [ИИ-агенты для бизнеса в Иркутске: заявки без перепечатывания](./ii-agent-dlya-biznesa-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-agent-dlya-biznesa-v-irkutske-2027/)
+- [ИИ-агент для бизнеса в Кызыле: кто ответит клиенту, пока вы в дороге](./ii-agent-dlya-biznesa-v-kyzyle-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-agent-dlya-biznesa-v-kyzyle-2027/)
+- [ИИ-агент для бизнеса в Магадане: когда с Москвой восемь часов разницы](./ii-agent-dlya-biznesa-v-magadane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-agent-dlya-biznesa-v-magadane-2027/)
+- [ИИ-агенты для бизнеса на Сахалине: заявки, документы и сроки подрядчика](./ii-agent-dlya-biznesa-na-sahaline-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-agent-dlya-biznesa-na-sahaline-2027/)
+- [ИИ-агент для бизнеса на Камчатке: гости, погода и переносы туров](./ii-agent-dlya-biznesa-na-kamchatke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-agent-dlya-biznesa-na-kamchatke-2027/)
+- [ИИ-агенты для бизнеса в Калининграде: заказы и вопросы о доставке](./ii-agent-dlya-biznesa-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-agent-dlya-biznesa-v-kaliningrade-2027/)
+- [Распознавание лиц и видеоаналитика на камерах в Иркутске: что реально](./videoanalitika-i-raspoznavanie-lic-na-kamerah-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/videoanalitika-i-raspoznavanie-lic-na-kamerah-v-irkutske-2027/)
+- [Видеоаналитика и распознавание лиц на Сахалине: охрана баз и въезда](./videoanalitika-i-raspoznavanie-lic-na-kamerah-na-sahaline-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/videoanalitika-i-raspoznavanie-lic-na-kamerah-na-sahaline-2027/)
+- [Видеоаналитика на камерах на Камчатке: счет ящиков, цех и склад](./videoanalitika-i-raspoznavanie-lic-na-kamerah-na-kamchatke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/videoanalitika-i-raspoznavanie-lic-na-kamerah-na-kamchatke-2027/)
+- [Распознавание лиц и подсчет посетителей в Калининграде: что можно](./videoanalitika-i-raspoznavanie-lic-na-kamerah-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/videoanalitika-i-raspoznavanie-lic-na-kamerah-v-kaliningrade-2027/)
+- [Распознавание накладных и счетов в Иркутске: из фото в 1С](./raspoznavanie-nakladnyh-i-schetov-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspoznavanie-nakladnyh-i-schetov-v-irkutske-2027/)
+- [Распознавание накладных и счетов в Калининграде: очередь без ручного ввода](./raspoznavanie-nakladnyh-i-schetov-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspoznavanie-nakladnyh-i-schetov-v-kaliningrade-2027/)
 - [RAG система на заказ: цена, состав работ и расчет на 1200 файлов](./rag-sistema-na-zakaz-cena-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/rag-sistema-na-zakaz-cena-2027/)
 - [Внедрение ИИ в бизнес: этапы, сроки и сколько стоит](./vnedrenie-ii-v-biznes-etapy-sroki-stoimost-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/vnedrenie-ii-v-biznes-etapy-sroki-stoimost-2027/)
 - [ИИ в 1С: что уже можно сделать и с чего начать](./ii-v-1s-chto-mozhno-sdelat-i-s-chego-nachat-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-v-1s-chto-mozhno-sdelat-i-s-chego-nachat-2027/)
@@ -2350,6 +2362,21 @@
 - [ИИ-агент для записи и бронирования в Чите](./ii-agent-dlya-zapisi-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/ii-agent-dlya-zapisi-v-chite-2027/)
 - [Накладные из фото на телефоне в 1С: распознавание в Улан-Удэ](./raspoznavanie-nakladnyh-v-ulan-ude-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspoznavanie-nakladnyh-v-ulan-ude-2027/)
 - [Распознавание документов поставщиков в Чите: меньше перепечатывания](./raspoznavanie-dokumentov-v-chite-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/raspoznavanie-dokumentov-v-chite-2027/)
+- [Учет рабочего времени и пропуска в Иркутске: смены без тетрадей](./uchet-rabochego-vremeni-i-propuska-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-rabochego-vremeni-i-propuska-v-irkutske-2027/)
+- [Учет рабочего времени в Кызыле: бригады на объектах без проходной](./uchet-rabochego-vremeni-i-propuska-v-kyzyle-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-rabochego-vremeni-i-propuska-v-kyzyle-2027/)
+- [Учет рабочего времени и пропуска в Магадане: вахта и участки без связи](./uchet-rabochego-vremeni-i-propuska-v-magadane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-rabochego-vremeni-i-propuska-v-magadane-2027/)
+- [Учет рабочего времени и пропуска на Сахалине: объекты заказчика](./uchet-rabochego-vremeni-i-propuska-na-sahaline-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-rabochego-vremeni-i-propuska-na-sahaline-2027/)
+- [Учет рабочего времени на Камчатке: пропуска и смены в путину](./uchet-rabochego-vremeni-i-propuska-na-kamchatke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-rabochego-vremeni-i-propuska-na-kamchatke-2027/)
+- [Учет рабочего времени и пропуска в Калининграде: проходы в табель 1С](./uchet-rabochego-vremeni-i-propuska-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-rabochego-vremeni-i-propuska-v-kaliningrade-2027/)
+- [Учет топлива и путевых листов в Иркутске: дальние рейсы и нормы](./uchet-topliva-i-putevyh-listov-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-topliva-i-putevyh-listov-v-irkutske-2027/)
+- [Учет топлива и путевых листов в Кызыле: порядок для малого парка](./uchet-topliva-i-putevyh-listov-v-kyzyle-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-topliva-i-putevyh-listov-v-kyzyle-2027/)
+- [Учет топлива и путевых листов в Магадане: емкости, участки, морозы](./uchet-topliva-i-putevyh-listov-v-magadane-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-topliva-i-putevyh-listov-v-magadane-2027/)
+- [Учет топлива и путевых листов на Сахалине: расходы по объектам](./uchet-topliva-i-putevyh-listov-na-sahaline-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-topliva-i-putevyh-listov-na-sahaline-2027/)
+- [Учет топлива на Камчатке: машины, катера и генераторы в одной системе](./uchet-topliva-i-putevyh-listov-na-kamchatke-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-topliva-i-putevyh-listov-na-kamchatke-2027/)
+- [Учет топлива и путевых листов в Калининграде: много коротких поездок](./uchet-topliva-i-putevyh-listov-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/uchet-topliva-i-putevyh-listov-v-kaliningrade-2027/)
+- [Мониторинг транспорта с отчетами в Иркутске: рейсы, простои, топливо](./monitoring-transporta-s-otchetami-v-irkutske-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/monitoring-transporta-s-otchetami-v-irkutske-2027/)
+- [Мониторинг транспорта на Сахалине: техника, моточасы и отчеты](./monitoring-transporta-s-otchetami-na-sahaline-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/monitoring-transporta-s-otchetami-na-sahaline-2027/)
+- [Мониторинг транспорта в Калининграде: где машина и что с доставкой](./monitoring-transporta-s-otchetami-v-kaliningrade-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/monitoring-transporta-s-otchetami-v-kaliningrade-2027/)
 - [Программа для учета доходов и расходов: что выбрать малому бизнесу](./programma-dlya-ucheta-dohodov-i-rashodov-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-dohodov-i-rashodov-2027/)
 - [Программа для учета расчетов с контрагентами: долги, сроки и акты сверки](./programma-dlya-ucheta-raschetov-s-kontragentami-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-raschetov-s-kontragentami-2027/)
 - [Программа для учета НДС в 2027 году: что считать и где ошибаются](./programma-dlya-ucheta-nds-2027.md) · [читать на сайте](https://chimitdorzhi.tech/blog/programma-dlya-ucheta-nds-2027/)
